@@ -42,7 +42,7 @@ Configs: {
 			Tooltip:
 				'''
 				[c/dd8877:安全地帯での揺れの強度]
-				「Rain World」の雨の間、安全地帯での揺れフィルターの強度を調整します
+				「Rain World」モードの雨天時に、安全地帯での画面の揺れの強さを調整します。
 				'''
 		}
 
@@ -51,7 +51,7 @@ Configs: {
 			Tooltip:
 				'''
 				[c/dd8877:豪雨中はバイオーム音楽を無効化]
-				「Rain World」の豪雨中、バイオームで再生される音楽を無効にします
+				「Rain World」モードの豪雨中、バイオームで再生される音楽を無効にします。
 				'''
 		}
 
@@ -60,10 +60,10 @@ Configs: {
 			Tooltip:
 				'''
 				[c/dd8877:サイクル表示の位置]
-				「Rain World」のサイクル表示の位置を調整します
+				「Rain World」モードのサイクル表示の位置を調整します。
 				[c/aaaaaa:変更後、自動的に保存されます]
 				'''
-			ValueUpdatedText: 値が更新された
+			ValueUpdatedText: 値を更新しました
 		}
 
 		cycleIndicatorPositionReset: {
@@ -86,8 +86,8 @@ Configs: {
 			Tooltip:
 				'''
 				[c/8899bb:Rain] [c/7788aa:Wor][c/8899bb:ld][c/7788aa:モード]
-				新たなゲームサイクルを追加し、雨のシステムを完全に再構築します。
-				「Rain World」のように、逃げたり隠れたりして生き延びよう！
+				環境モードに代わり、ゲーム「Rain World」のサイクルシステムを追加します。
+				豪雨にご注意ください！
 				[c/aaaaaa:ゲーム内体験に影響します]
 				'''
 		}
@@ -97,7 +97,7 @@ Configs: {
 			Tooltip:
 				'''
 				[c/dd8877:雨がタウンNPCに影響]
-				「Rain World」モードの際、不注意なタウンNPCを押しつぶしたい場合は有効にしてください
+				有効にすると、「Rain World」モードの雨天時に、逃げ遅れたタウンNPCが雨に押しつぶされます。
 				'''
 		}
 
@@ -106,7 +106,7 @@ Configs: {
 			Tooltip:
 				'''
 				[c/dd8877:雨がNPCに影響]
-				「Rain World」モードの際、不注意なNPCを押しつぶしたい場合は有効にしてください
+				有効にすると、「Rain World」モードの雨天時に、逃げ遅れたNPCが雨に押しつぶされます。
 				[c/aaaaaa:この設定はタウンNPCに影響しません]
 				'''
 		}
@@ -116,8 +116,8 @@ Configs: {
 			Tooltip:
 				'''
 				[c/ff6688:Wrath of the Gods互換性]
-				Rift Eclipse中にRain Overhaulを無効化したい場合は有効にする。
-				[c/aaaaaa:本来、Rift Eclipseは雨を雪に置き換える。]
+				有効にすると、Rift Eclipse中はRain Overhaulが無効になります。
+				[c/aaaaaa:本来、Rift Eclipseは雨を雪に置き換えます。]
 				'''
 		}
 
@@ -126,8 +126,8 @@ Configs: {
 			Tooltip:
 				'''
 				[c/8899bb:永久の雨]
-				「Rain World」モードで雨を永遠に降らせる
-				[c/aaaaaa:安全地帯外で有効にしない事をおすすめします...]
+				「Rain World」モードで雨がやまなくなります。
+				[c/aaaaaa:安全地帯の外では有効にしないことをおすすめします…]
 				'''
 		}
 	}

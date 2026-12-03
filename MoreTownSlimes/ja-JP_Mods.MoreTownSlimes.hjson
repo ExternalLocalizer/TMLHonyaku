@@ -1,129 +1,414 @@
 NPCs: {
-    PrideSlime: {
-        DisplayName: プライドスライム
+	PrideSlime: {
+		DisplayName: プライドスライム
+		Census.SpawnCondition: レインボースライムを撃破時、50%の確率で現れる
+		Bestiary: ちっちゃくて、ちょっとおとぼけなやつ。
 
-		Census: {
-			SpawnCondition: レインボースライムを撃破後
+		Chat: {
+			Line0: *色っぽくぷにゅっと鳴る*
+			Line1: あわがパチン！ 虹色ダンス！
+			Line2: ばしゃっ！ さっ！ キラッ！
+			Line3: フリフリ、ゆらゆら！ ぶくぶく！
+			Line4: ぴかぴか、きらり！ ぱしゃっ！
+			Line5: キラッ！ ばしゃっ！ ゴージャス！
+			Line6: オンコリンクス・ミキス！ このニジマスたち、ゲイなんだ。いいね、いいね！
+		}
+
+		Names: {
+			Name0: フレディ
+			Name1: エルトン
+			Name2: チューリング
+			Name3: ノア
+			Name4: ルー
 		}
 	}
 
 	ShookSlime: {
 		DisplayName: ショックスライム
+		Census.SpawnCondition: ウォールオブフレッシュを撃破後
+		Bestiary: ショックスライムはいつも気が張っていて、何にでもびくっとする。驚くとすぐさま大騒ぎしてカッとなる、個性的でちょっぴり付き合いづらい町の住人だ。
 
-		Census: {
-			SpawnCondition: ウォールオブフレッシュを撃破後
+		Chat: {
+			Line0: ぶるぶる、ぶくぶく！ むう！
+			Line1: ガタガタ……ふんっ！
+			Line2: *スライムが怒った音*
+			Line3: びくっ、びくっ……ごくり！
+			Line4: *ガタガタ震える*
+			Line5: うわあっ！！！
+			Line6: ああああああああああああ！
+		}
+
+		Names: {
+			Name0: ショック
+			Name1: ジッター
+			Name2: ラトル
+			Name3: フリンチ
+			Name4: シェイク
+			Name5: スノット
+			Name6: シュティック
+			Name7: フラッシュ
+			Name8: トゥイーク
 		}
 	}
 
 	BombSlime: {
 		DisplayName: 爆弾スライム
+		Bestiary: 爆弾スライムは何かにつけて爆発する、危なっかしい生き物だ。もともとはスライメンハイマーがムーンロードを倒す兵器として作った。そばにいるだけでスリル満点だが、取り扱いにはくれぐれもご注意を。
 
-		Census: {
-			SpawnCondition: ムーンロードのコアをグレネードで攻撃
+		Chat: {
+			Line0: ドカーン！ むう！
+			Line1: バーン！
+			Line2: ごぼごぼ？ ドゴーン！
+			Line3: ぷすっ……ボン！
+			Line4: バン、ポン！
+			Line5: どっかーん！
 		}
+
+		Names: {
+			Name0: ブラスト
+			Name1: テッド
+			Name2: バスター
+			Name3: ブラモ
+			Name4: ファットマン
+			Name5: ツァーリ・ボンバ
+			Name6: リトルボーイ
+			Name7: C4
+		}
+
+		Census.SpawnCondition: ムーンロードのコアを手榴弾[i:168]で攻撃
 	}
 
 	PoopSlime: {
 		DisplayName: ウンチスライム
+		Census.SpawnCondition: 50個のうんち[i:5395]からクラフト
+		Bestiary: ウンチスライムは、なかなか不快な生き物だ。残念なにおいを放ち、行く先々を汚していく。見た目はこうだが、普通のスライムとの共通点は多い。
 
-		Census: {
-			SpawnCondition: 50個のうんちからクラフト
+		Chat: {
+			Line0: ぶくぶく？ べちゃっ！
+			Line1: ぼちゃん！ ぽとっ……うん。
+			Line2: ぽとっ！
+			Line3: *こっちに悪臭を放つ*
+			Line4: ぐるぐる？ ぷすっ！
+			Line5: こんにちは、産みの親！
+		}
+
+		Names: {
+			Name0: ダング
+			Name1: クラップ
+			Name2: マニュア
+			Name3: スティーマー
+			Name4: シャイセ
+			Name5: スキャット
+			Name6: デトリタス
+			Name7: ラ・カカ
+			Name8: フィーシーズ
+			Name9: スツール
+			Name10: マック
 		}
 	}
 
 	GDHarderSlime: {
 		DisplayName: GDハーダースライム
+		Census.SpawnCondition: 最初から一緒、避けられない
+		Bestiary: GDハーダースライムは、製作者たちのアホさを全部混ぜてできた存在だ。長時間一緒にいると、脳みそが手遅れになるほど腐りかねない。
 
-		Census: {
-			SpawnCondition: 最初から一緒、避けられない
+		Chat: {
+			Line0: グルルルル！！！
+			Line1: ドゴラン・コール
+			Line2: 1兆で、チェストがもらえる（死なない）
+			Line3: なんで進むのおっそいんだよ？
+			Line4: エル・オリヘン・デ・アーニャ？ いでよ、オレ。
+			Line5: おーい、ルフィ！ 会えてうれしいぜ、相棒！
+			Line6: アンボングルサス！！！！！！！！1！＋！＋！！＋！＋！＋＋＋＋！！！！！＠！！！
+			Line7: お前、C#分かんの？
+			Line8: ノヴァーメカフ・ブバー
+			Line9: ノーパソをバカッと開いてamazonprime.comで注射用の手指消毒液をポチって、ベロベロになってやるぜ。
+			Line10: ワッフルに陰毛が。
+			Line11: お前、今までにさ…… *カエルみたいなゲップ*
+			Line12: *ゲップ* 90度建築でキメるぜ、モーティ。
+			Line13: ファイア・イン・ザ・ホール！
+			Line14_ZootedPresent: ズーテッドスライム、今めっちゃ草キメてんじゃん。
+			Line15_ReincarnatedPresent: リムルは転生スライムじゃなくて再収監スライムになるべきだったな……
 		}
-	}
 
-	GoldenSlime: {
-		DisplayName: ゴールデンスライム
-
-		Census: {
-			SpawnCondition: 条件不明
+		Names: {
+			Name0: エミット
+			Name1: ザック
 		}
 	}
 
 	PinkSlime: {
 		DisplayName: ピンクスライム
+		Census.SpawnCondition: ピンキーを倒すと33%の確率で現れる
+		Bestiary: ピンクスライムは、遠くの牧場にいる親戚によく似た陽気なスライムだ。あちこちを楽しげに跳ね回り、元気と好奇心があふれている。にっこり笑っているが、冒険したくてたまらないので取り扱いにはご注意を。
 
-		Census: {
-			SpawnCondition: ピンキーを撃破後
+		Chat: {
+			Line0: わーい！
+			Line1: やったー！
+			Line2: きゃっ！
+			Line3: *バリッ*
+			Line4: *お腹がぐうと鳴る*
+		}
+
+		Names: {
+			Name0: ベアトリクス
+			Name1: オグデン
+			Name2: モチ
+			Name3: ビクター
+			Name4: ﾎﾞぶ
 		}
 	}
 
 	RaccoonSlime: {
 		DisplayName: ラクーンスライム
+		Census.SpawnCondition: 地上で発見
+		Bestiary: ラクーンスライムは、アライグマのいたずら好きとスライムのぷるぷるした体が合わさった不思議な生き物だ。光り物をあさったり、油断した冒険者の荷物に忍び込んだりする。魔法のゴミ箱に好奇心旺盛なスライムが近づき、魔法が暴走したことから生まれたという。
 
-		Census: {
-			SpawnCondition: 地上で発見
+		Chat: {
+			Line0: キュッキュッ、もぐもぐ！
+			Line1: ぱたぱた
+			Line2: きゃっ！
+			Line3: *ガジガジ*
+			Line4: *シャーッ！*
+		}
+
+		Names: {
+			Name0: ロケット
+			Name1: RJ
+			Name2: スライ
+			Name3: ラスカル
+			Name4: リグビー
 		}
 	}
 
 	WispSlime: {
 		DisplayName: ウィスプスライム
+		Census.SpawnCondition: ダンジョンスピリットを倒すと10%の確率で現れる
+		Bestiary: ウィスプスライムは、世界の暗がりを舞う鬼火に似た、内側から光を放つ幽玄な生き物だ。ゼリーのような体に魔力が脈打ち、その妖しい輝きに冒険者は引き寄せられる。
 
-		Census: {
-			SpawnCondition: ダンジョンスピリットを撃破後
+		Chat: {
+			Line0: うぅぅおぉぉうぅぅおぉぉぉ……
+			Line1: うぅ……妖しいぬめり……
+			Line2: ばあっ！
+			Line3: *幽霊のようなうめき声*
+		}
+
+		Names: {
+			Name0: ウィスパー
+			Name1: スペクトラ
+			Name2: エニグマ
+			Name3: ルミナ
 		}
 	}
 
 	GoldSlime: {
 		DisplayName: ゴールドスライム
+		Census.SpawnCondition: バニラの生き物図鑑を100%埋める
+		Bestiary: ゴールドスライムは誰もが出会いたがる希少な生き物だ。その金色の体は日差しを受けるとまばゆく輝く。姿を現すと幸運が訪れると伝えられ、ひと目見ようと各地から冒険者がやってくる。
 
-		Census: {
-			SpawnCondition: モンスター図鑑を100%埋める
+		Chat: {
+			Line0: キラキラ！
+			Line1: ぴかっ、キラッ、ウインク！
+			Line2: キラキラ……べちゃっ。
+			Line3: *光り輝く*
+			Line4: キラッ。グェプッ *ゲップ* ……えへへ。
+		}
+
+		Names: {
+			Name0: グリーム
+			Name1: アウルム
+			Name2: ルクス
+			Name3: ルミナ
+			Name4: ギルドラ
+			Name5: グリームスター
+			Name6: ゴールデンベイプス
 		}
 	}
 
 	QiSlime: {
 		DisplayName: チースライム
+		Census.SpawnCondition: インベントリにスタードロップ [i:5276] を持つ
+		Bestiary: 別の宇宙から来たスライム。分かっていることは少ないが、ミスター・チーという男が作ったらしい。
+		Chat.Line0: ...
 
-		Census: {
-			SpawnCondition: インベントリにスタードロップを持つ
+		Names: {
+			Name0: チー
+			Name1: アレックス
+			Name2: エリオット
+			Name3: ハーヴィー
+			Name4: サム
+			Name5: セバスチャン
+			Name6: シェーン
+			Name7: アビゲイル
+			Name8: エミリー
+			Name9: ヘイリー
+			Name10: リア
+			Name11: マル
+			Name12: ペニー
+			Name13: キャロライン
+			Name14: クリント
+			Name15: ディメトリウス
+			Name16: エブリン
+			Name17: ジョージ
+			Name18: ガス
+			Name19: ジャス
+			Name20: ジョディ
+			Name21: ケント
+			Name22: クロバス
+			Name23: レオ
+			Name24: ルイス
+			Name25: ライナス
+			Name26: マーニー
+			Name27: パム
+			Name28: ピエール
+			Name29: ロビン
+			Name30: サンディ
+			Name31: ヴィンセント
+			Name32: ウィリー
+			Name33: M・ラズモディアス
 		}
 	}
 
 	ReincarnatedSlime: {
 		DisplayName: 転生スライム
+		Census.SpawnCondition: クイーンスライムを撃破後
+		Bestiary: どんな状況でも大抵はおおらかだが、頭の中では慎重に先を読んでいる。根は平和主義者で、犠牲を避け、助けられる者は助け、人間とも良い関係を築きたいと考えている。
 
-		Census: {
-			SpawnCondition: クイーンスライムを撃破後
+		Chat: {
+			Line0: 俺の胃袋に入ってみるか？
+			Line1: オレは悪いスライムじゃないよ！*
+			Line2: スキルの獲得に夢中になってたら、世の中が大変なことになってた！
+			Line3: 今さら何があっても動じないさ。
+			Line4: 理想なき力は無価値だし、力なき理想も無意味だ。
+			Line5: 安心しろ。お前の罪ごと、俺が喰らってやる。
 		}
+
+		Names.Name0: リムル
 	}
 
 	SpaceSlime: {
 		DisplayName: スペーススライム
+		Census.SpawnCondition: 火星人を撃破後
+		Bestiary: スペーススライムは宇宙から降りてきたぷよぷよの地球外生命体だ。星くずのようなものがゼリー状の体に散りばめられ、ほかのスライムとはひと味違う見た目をしている。意外にも好奇心旺盛で、新しい地上の住みかを隅々まで探検している。人懐っこくおとなしい。騒ぎを起こすより星を眺める方が好きらしい。
 
-		Census: {
-			SpawnCondition: 火星人を撃破後
+		Chat: {
+			Line0: ぴこぽこ……うーん……星だ！
+			Line1: バ！ バ！ バババ！ 宇宙！ バ！ バ！ バババ！
+			Line2: ぼこっ……ぴこぽこ！
+			Line3: 宇宙。宇宙。宇宙。宇宙。彗星。恒星。銀河。オリオン。
+			Line4: 銀河はオリオンのベルトにある。
+		}
+
+		Names: {
+			Name0: 水星
+			Name1: 金星
+			Name2: 火星
+			Name3: 木星
+			Name4: 土星
+			Name5: 天王星
+			Name6: 海王星
+			Name7: ケレス
+			Name8: 冥王星
+			Name9: ハウメア
+			Name10: マケマケ
+			Name11: エリス
+			Name12: ナメック
+			Name13: ベジータ
+			Name14: ガルガンチュア
 		}
 	}
 
 	ZootedSlime: {
 		DisplayName: ズーテッドスライム
+		Census.SpawnCondition: エールトサー[i:3821]を使ってトキシックスラッジにエールを投げる
+		Bestiary: ズーテッドスライムは、いつだって至福のひとときを漂うように過ごしている。半開きの目でのんびり構えていて、そばにいるとこちらまで気がゆるむ。ゼリー状の体からはときおり甘い香りのする薄い煙を放ち、気ままな雰囲気に拍車をかける。ふるまいは変わっているが人懐っこく無害で、行く先々にのどけさを運んでくる。
 
-		Census: {
-			SpawnCondition: エールトサーを使ってトキシックスラッジにエールを投げる
+		Chat: {
+			Line0: デイヴならいないよ……
+			Line1: *ぶっといタバコを吸う*
+			Line2: *ジョイントを吸う* ゴホッ、ゴホッ
+			Line3: ..............................................へへっ.......
+			Line4: *舌を鳴らす* だな
+			Line5: ぐるっ……気楽にいこうぜ……
+			Line6: じゅう……まったり……
+			Line7: 一服する？
+			Line8: ごくっ……いい感じだ……
+		}
+
+		Names: {
+			Name0: チーチ
+			Name1: チョン
+			Name2: スヌープ
+			Name3: シャギー
+			Name4: ゾンコイド
 		}
 	}
 
 	CoolerSlime: {
 		DisplayName: クーラースライム
+		Census.SpawnCondition: クールなスライムが存在
+		Bestiary: 誰かがジョークを言うと、同じネタをもっとデカい声で言い直すやつ。いちばんイケてるスライム2匹をパクったのに、ちゃっかり許されている。
 
-		Census: {
-			SpawnCondition: クールなスライムが存在
+		Chat: {
+			Line0: お前はどうせ……この先は言うなって言われてる。
+			Line1: 仕事に戻れ！
+			Line2: パフ先生なんか嫌いだ。
+			Line3: ジョンソン。
+			Line4: ズーテッドスライムがたまに一服させてくれるんだ。
+		}
+
+		Names: {
+			Name0: ジェット
+			Name1: シズリン・J
+			Name2: Jマネー
+			Name3: ノトーリアス・BIJ
+			Name4: ジュテーム
+			Name5: ジャー
+			Name6: ウェポナイズドバター
 		}
 	}
 
 	OppenheimerSlime: {
 		DisplayName: オッペンハイマースライム
+		Census.SpawnCondition: ムーンロードを撃破後
+		Bestiary: 正体は誰にも分からない。スライムの姿に生まれ変わったという噂がある。ここに来て真っ先に始めたのは、爆弾作りだった。
 
-		Census: {
-			SpawnCondition: ムーンロードを撃破後
+		Chat: {
+			PridePresent: プライドスライムはレインボースライムを倒すとここに来る……何か別の狙いがある気がするんだ。
+			ShookPresent: ショックスライムは僕の宿敵だ。
+			BombPresent: ムーンロードを倒すために爆弾スライムを作ったんだ。結局取り込まれてしまったが……君がやり遂げてくれた！
+			PoopPresent: ウンチスライムは名前そのままのにおいがするよ……
+			PinkPresent: ピンクスライムは僕を食べようとしたことがあるんだ。
+			RaccoonPresent: ……どうして野生動物を飼ってるんだい？
+			WispPresent: ウィスプスライムは思っていたより少し温かいね。
+			GoldPresent: 図鑑を完成させてゴールドスライムを迎えるとは、たいしたもんだ。よくやったね！
+			GDHarderPresent: GDハーダースライムか……作った連中、相当キマってたんだろうな。
+			ReincarnatedPresent: リムルは敵に回したくないな……あいつならこの世界をひとりで相手にできる。
+			QiPresent: チースライム？ チーって何だい？
+			SpacePresent: スペーススライムを見ていると、果てしない虚む……ちょっと待った。
+			ZootedPresent: ズーテッドスライムは何でも自家栽培らしいが、どこで育ててるのか誰も知らない。
+			CoolerPresent: クーラースライムはちょっと張り切りすぎだ。
+			CatPresent: タナースライムのモデルは、開発者のひとりが飼っているネコなんだ。
+			HeroPresent: ヒーロースライムは、いくつもの世界を滅亡から救ってきたと聞いている。
+			SidekickPresent: サイドキックスライムか。何の役にも立たなくて、何ひとつ成し遂げたことがない。おまけにひどく鬱陶しいときた。
+			VillainPresent: ヴィランスライムは興味深いやつだ……何を話すのか気になるね。
+			SheikahPresent: シーカーストーンは、この地のあちこちで起きたことを話してくれるらしい。
+			BoomPresent: あの爆発スライムはピンクスライムとずいぶん仲が良いみたいだ。
+			SaberPresent: セーバースライムは、なぜか赤と青のフェーズセーバーにだけ目がないようだ。どうしてだろうな……
+			ShadowPresent: シャドウスライムについては何も言えないな。何か分かるほど長く近くにいさせてくれないんだ。
+			PatchworkPresent: どうしてつぎはぎスライムを作ったのか、僕には分からない。体がいつもほつれて苦しいだろうに、本人はずいぶんご機嫌なようだ。
+			PlushPresent: 君が石を集めてぬいぐるみスライムが引っ越してきて以来、あれこれ知りたくて近づく機会をうかがっているんだ。伝説ではいろいろ聞いたけど、当の本人が石ころに夢中だなんて、拍子抜けだな……
+			REPOPresent: セミボットスライムはどうも盗っ人のように見える。大事な宝箱や絵のそばでは目を離さないようにな……
+			EmilPresent: あのエミールという生き物には、言い知れない不安を覚える。古い存在だ。今まで出会った何よりもはるかに古い。あの無邪気さの奥に、僕が作り上げたすべてがちっぽけに思えるほどの破壊の力を感じるんだ。
+			Line0: 僕も自分でムーンロードに挑んでみたんだが、結果はさんざんだった。
+			Line1: 今や我はスライムなり、星々を滅ぼす者なり。
+			Line2: 誰にも言わないでくれよ……僕はもともと人間だったんだ。
+			Line3: ムーンロードと戦う前に、かなりの装備を集めたんだ。研究に資金を出してくれるなら……君に譲るよ。
+		}
+
+		Names: {
+			Name0: スライメンハイマー
+			Name1: オッペンスライマー
 		}
 
 		TownNPCMood: {
@@ -140,78 +425,475 @@ NPCs: {
 
 	CatSlime: {
 		DisplayName: キャットスライム
+		Census.SpawnCondition: タウンキャットが存在
+		Bestiary: お腹をなでてもらうことと、夜中の3時に駆け回ることが大好き。あちこちで浮名を流すものの、血筋を残す手立てがない。どうやら別の次元にも存在しているらしい。
 
-		Census: {
-			SpawnCondition: タウンキャットが存在
+		Chat: {
+			Line0: んなぁぁ
+			Line1: *ゴロゴロと喉を鳴らす*
+			Line2: にゃあ？
+			Line3: *おやつをねだる*
 		}
+
+		Names.Name0: タナー
 	}
 
 	Trash: {
 		DisplayName: ゴミ
+		Chat.Line0: キィィーッ！！
 	}
 
 	VillainSlime: {
 		DisplayName: ヴィランスライム
+		Census.SpawnCondition: オールドワンズ・アーミーでベッツィを撃破後
+		Bestiary: ヴィランスライムはIQ5000の頭脳を持ち、現実をゆがめる技術や次元間転移さえ生み出せる。ふさわしい軍勢を求めて各地を巡り、今ではオールドワンズ・アーミーを丸ごと手中に収めている。いちばん忠実で、なぜだかいちばんかわいいペットのベッツィも一緒だ。
 
-		Census: {
-			SpawnCondition: オールドワンズアーミーでベッツィを撃破後
+		Chat: {
+			Line0: 見事な戦いぶりだ。
+			Line1: ベッツィは私の最愛の乗騎だった。
+			Line2: ベッツィを蘇らせることはできるが、手間がかかる。
+			Line3: 悪役はどうしても勝てないものだな。
+			Line4: やあ。
+			Line5: 失せろ。
+			Line6: ...
+			Line7: 私の得意分野は、現実に次元の裂け目を開くことだ。何であろうと別の世界へ送り込める。
+			WithOppenheimer: 爆弾スライムを作った男か……手法を聞いてみるとしよう。
+			WithHero0: この町から追い出すべきだ……誰のことか分かっているな。
+			WithHero1: あの「ヒーロー」殿には頭に来る。
+			WithQi: チースライムをこの世界へ連れてきたのは私だ。事故だった。
+		}
+
+		Names: {
+			Name0: スローグ
+			Name1: ドクター・スローギンボーギン
+			Name2: スレッグマン
+			Name3: スラノス
+			Name4: スライゼン
+			Name5: シルミ
+			Name6: フラス・スリング
+			Name7: スラーグ皇帝
 		}
 	}
 
 	SidekickSlime: {
 		DisplayName: サイドキックスライム
+		Census.SpawnCondition: オールドワンズ・アーミーでオーガを撃破後
+		Bestiary: 役立たず。弱い。ガラクタ。ゴミ。変人。面倒。うざい。愚か。ひどい。間抜け。水準以下。陰気。最低。力不足。お断り。
 
-		Census: {
-			SpawnCondition: オールドワンズアーミーでオーガを撃破後
+		Chat: {
+			Line0: いつも遅れちゃうんだ……
+			Line1: ぼくに特別なところはないけど、精一杯がんばってるよ！
+			Line2: まさかあのオーガを倒すなんて！ ヴィランスライムだって、本当に倒せるかも！
+			Line3: ぼくは争いごとが苦手だけど……ボスのやることに口出しはできないんだ。
+			Line4: ボスは血に飢えてるんだ……喉が渇くと血を飲むってくらい。
+			Line5: ねえ……なんでぼくはしゃべれるんだろう？
+			Line6: 正直に言って……ぼくって弱そう？
+			Line7: きみみたいに、超かっこいい武器が欲しいな！
+			Line8: このマスクをつけると、猛獣になった気分だ！
+			Line9: 何か聞きたければボスに聞いて。ぼくはいつも聞いてるから。
+			Line10: 金色の動物を見たことある？ ここに住んでるんだけど、めちゃくちゃおいしいんだ！
+			Line11: うるさかったら言ってね！
+			Line12: ！！！
+		}
+
+		Names: {
+			Name0: スロビン
+			Name1: クライ・スルーパー
+			Name2: スリム
+			Name3: スリック
+			Name4: ザ・スライド
+			Name5: スロロ
 		}
 	}
 
 	HeroSlime: {
 		DisplayName: ヒーロースライム
+		Census.SpawnCondition: オールドワンズ・アーミーでダークメイジを撃破後
+		Bestiary: ヒーロースライムは、この世界に残された希望の火だ。オールドワンズ・アーミーを率いるヴィランスライムの野望を阻止しようとしている。頼りにしているが役には立たない相棒と、君が力を貸せば、ヴィランスライムに今度こそとどめを刺せるだろう。
 
-		Census: {
-			SpawnCondition: オールドワンズアーミーでダークメイジを撃破後
+		Chat: {
+			Line0: スロビンの時間だ。
+			Line1: ヒーローに睡眠は要らない。
+			Line2: 私の相棒はいつも遅れてくる。
+			Line3: オールドワンズアーミーを倒さなければ。ヴィランスライムを倒すんだ！
+			Line4: 秘密基地を教えられるほど君を信用してはいない。
+			Line5: もういい。
+			Line6: ...
+			Line7: あのダークメイジに封印されていたんだ。解放してくれてありがとう。
+			Line8: 任務を続けよう。
+			Line9: 騎士見習いスライムは役に立ちそうだ……
+			Line10: なぜ私の宿敵がここで一緒に暮らしている？
+			Line11: やつの心が折れるまで……軍勢を倒し続けなければ。
+			Line12: 眠っている間に仕留めさせてくれ。
+		}
+
+		Names: {
+			Name0: スーパースライム
+			Name1: スライムマン
+			Name2: ミスター・スライムタスティック
+			Name3: ザ・スライム
+			Name4: インクレディブル・スライム
+			Name5: スライマー
+			Name6: スロービウス
 		}
 	}
 
 	SheikahSlime: {
 		DisplayName: シーカーストーン
+		Census.SpawnCondition: 地表以下でシーカーストーンを見つける
+		Bestiary: 誰が作ったか分からないスライム。異世界で昔の勇者を助けたとされる石の模様によく似ている。
 
-		Census: {
-			SpawnCondition: 地表以下でシーカーストーンを見つける
+		Chat: {
+			TimeLine:
+				'''
+				ピコーン！ ピコーン！
+				現在の時刻は {0}:{1} {2}！
+				'''
+			Line1: ひとつ目のスライムに、心の奥まで見透かされるようだ……
+			BossHint0: 夜になると邪悪な巨大な目玉がさまよい出すという。脅威と見なした者が強くなる前に始末するためだ。
+			BossHint1_Corruption: 呪われた大地の奥深くに巨大なワームが潜むという。眠りを邪魔する者を、腹をすかせて待ち構えている。
+			BossHint1_Crimson: 臓物めいた大地、その肉でできた洞窟には、古の邪神の脳が潜むという。
+			BossHint2: とある老人が、迷宮のごとき古いダンジョンの番人に邪悪な呪いをかけられたという。
+			BossHint3: 地獄の深淵では、恐ろしい怪物が光と闇の古の精霊を封じ込めているという。
+			MechHintTwins: 日が沈むと、機械仕掛けの目玉が二つ、空を巡るという。好敵手と見なした者に狙いを定めるのだ。
+			MechHintDestroyer: 悪魔の脅威を世界から取り除こうとする者を滅ぼすため、夜になると巨大な機械仕掛けのワームが姿を現すという。
+			MechHintPrime: 月の下、恐るべき四本の腕を持つ機械仕掛けの番人が現れるという。
+			PostMechHintPlantera: ジャングルの地下深くには、人の肉の味を覚えた植物が育つという。
+			PostPlanteraHintGolem: ジャングルの地下には、忘れ去られた古代技術が眠る神殿が隠されているという。
+			PostGolemHintCult: ダンジョンの入口には、月の神を崇める教団が集まっているという。
+			PostCultHintMoonLord: 月に潜む大いなる邪悪に挑む勇者が現れたという。
+			FinalHint: 新しい日の夜明けが訪れたという。
+		}
+
+		Names: {
+			Name0: インパ
+			Name1: シーク
+			Name2: プルア
+			Name3: ロベリー
+			Name4: パーヤ
+			Name5: シモン
+			Name6: グラネット
+			Name7: ドゥラン
 		}
 	}
 
 	BoomSlime: {
 		DisplayName: 爆発スライム
+		Census.SpawnCondition: 爆破技師が販売する爆発スライムライセンス [i:MoreTownSlimes/BoomSlimeLicense] を使用
+		Bestiary: この世界にはそぐわぬ存在。ピンクスライムと同じ場所から来たらしい。爆弾スライムとは敵同士のようだ。
 
-		Census: {
-			SpawnCondition: 爆破技師が販売する爆発スライムライセンス [i:MoreTownSlimes/BoomSlimeLicense] を使用
+		Chat: {
+			Line0: ドッカーーーーン！！！！！！！！！！！！！！！！！
+			Line1: ドカン？
+			Line2: ドカン。
+			Line3: ドカンドカン、ドカン。ドカンドカンドカン、ドカンドカン、ドカン、ド、カン。
+			Line4: どかどかドカン！
+			Line5: どっかーん！！
+			Line6: ブーマー。
+			Line7: ドォォオォォオオォォォカァァアァァン。
+		}
+
+		Names: {
+			Name0: ブーマー
+			Name1: ニトロ
+			Name2: メガトン
+			Name3: マイケル・ベイ
+			Name4: ファイアクラッカー
+			Name5: ビリリダマ
+			Name6: アトミック
+			Name7: 赤犬
 		}
 	}
 
 	SaberSlime: {
 		DisplayName: セーバースライム
+		Census.SpawnCondition: インベントリにフェーズセーバー（赤） [i:3765] とフェーズセーバー（青） [i:3764] を同時に持つ
+		Bestiary: セーバースライムは数々のBeat Saber大会で上位に入り続け、その驚異的な正確さと速さで名を知られている。愛用は昔ながらの赤と青のセーバー。プロのテラリアン数人にBeat Saberで勝負を挑んだこともあるが、残念ながら相手はTerrariaのプロだった。
 
-		Census: {
-			SpawnCondition: インベントリに赤いフェーズセーバーと青いフェーズセーバーを同時に持つ
+		Chat: {
+			Line0: 今セーバー振ってるやついる？
+			Line1: 「Ghost」、曲速アップ、プロモードでやらない？
+			Line2: 毎秒8ノーツ以上の曲しかやらない。
+			Line3: Beat Saberは毎日最低15時間プレイしてる。
+			Line4: Beat Saberが出てる全機種で実績100%にしたよ。
+			Line5: Beat Saberやらない？？
+			Line6: ほかの音ゲーもやってみたけど……どうも長続きしないんだ。
+			Line7: Beat Saberをオリンピック競技にすべきだよ。そうなったら大儲けできるのに。
+			Line8: なんでBeat Saberがそんなに好きなのかって？ 知らないよ。腕すらないのにさ。
+			Line9: ほぼ初代PS VRしか使ってないよ。
 		}
+
+		Names: {
+			Name0: かめりあ
+			Name1: Joetastic
+			Name2: Monteblanco
+			Name3: LSToast
+			Name4: Bytesy
+			Name5: cerret
+			Name6: Aquaflee
+			Name7: OlbmaPhlee
+			Name8: Reddek
+		}
+	}
+
+	REPOSlime: {
+		DisplayName: セミボットスライム
+		Census.SpawnCondition: スケルトロン撃破後、地下の小屋やダンジョンで発見。レンチ（赤）[i:509]で修理できる
+		Bestiary: セミボットスライムは、冒険者も学者も首をかしげる奇妙な生き物だ。いくら調べても、金属でできているのか、スライムでできているのか分からない。地下の建物をうろついては隠されたお宝を探し回るが、うかつな性格が災いして、ボロボロになって修理が必要になることもしょっちゅうだ。
+
+		Chat: {
+			Line0: うっわ
+			Line1: おっと、敵だ。
+			Line2: おぉぉぉーい。
+			Line3: うおおおおおおー！
+			Line4:
+				'''
+				だぁぁい好き
+				だぁぁぁい好き
+				'''
+			Line5: 見ろよ、銀背の薄汚いポンコツロボだぜ！
+			Line6: あいつ、もうすぐぶっ壊されるぞ！
+			Line7: なんてこった！
+			Line8: スライムにタマをぶっ潰されるぞ、あのマヌケ！
+			Line9: うっわあああああ
+		}
+
+		Names: {
+			Name0: ウォルター
+			Name1: ポントゥス
+			Name2: アクセル
+			Name3: ヤネク
+			Name4: ミニカ
+			Name5: ロビン
+			Name6: ルーベン
+			Name7: サンナ
+		}
+	}
+
+	PlushSlime: {
+		DeathMessage: "{0}はゴマージュされた！"
+		DisplayName: ぬいぐるみスライム
+		Census.SpawnCondition: エスキエの石 [i:MoreTownSlimes/Dorrie][i:MoreTownSlimes/Florrie][i:MoreTownSlimes/Soarrie][i:MoreTownSlimes/Urrie] を宝箱やクラフトで手に入れ、すべてインベントリに入れる
+		Bestiary: この不思議なスライムは、やけに物思いにふけっている。石の中に何か聞こえるかのように、いつまでもそれを見つめている。何が聞こえるにせよ、よほど面白いのだろう。
+
+		Chat: {
+			Line0: 石をなくしたって、最初から持ってないよりいいよ。
+			Line1: 僕も「うぅ〜」ってなるよ。でも「わーい！」ってなることもある。だから「わーい」と「うぅ〜」で釣り合うんだ。
+			Line2: 僕は不機嫌だもん。
+			Line3: モナミ！
+			Line4: 転がる石には苔が生えないよ。
+			Line5: 人は山にはつまずかない。つまずくのは石ころさ。
+			Line6: カタツムリみたいに、さあ出航だ〜！
+			Line7: 泳ごう、泳ごう！
+			Line8: *小さく唇を震わせてぶーっと鳴らす*
+			Line9: 星は空に実るリンゴだよ。
+			Line10: エスキエはしょんぼりもするし、わるい子にも、イケてる子にもなるよ！ でもカンカンにはならないんだ。
+			Line11: 一緒に冒険に行こうよ！
+		}
+
+		Names.Name0: エスキエ
+	}
+
+	PatchworkSlime: {
+		DisplayName: つぎはぎスライム
+		Census.SpawnCondition: 機織り機で流れ星 [i:75] 1個、シルク [i:225] 5個、フリンクスの毛皮 [i:5070] 4個、各色の糸 [i:254][i:255][i:981] 1個ずつからクラフト
+		Bestiary: 布切れはばらばらで縫い目もゆるいが、ほかのスライムと同じようにご機嫌でぷるぷる跳ね回っている。ときおり糸が一本ほつれて落ちるが……なぜかいつも元に戻っている。
+
+		Chat: {
+			Line0: 新品同然！
+			Line1: ***スライムが真っ二つに裂ける*** おっと！
+			Line2: 中綿、見えてる？
+			Line3: 古い糸、どこかに余ってない？
+			Line4: ポケットに入ってるのはリッパー？ それとも会えてそんなにうれしいの？
+			Line5: 君が星に願ったから、僕は生まれたんだ！
+			Line6: うわあ！ 足の感覚がない！ あっ、そもそも足なんてなかった。あはは！
+			Line7: 針刺しに見えるって、どういうこと？
+		}
+
+		Names: {
+			Name0: スティッチ
+			Name1: パッチ
+			Name2: パッチリック
+			Name3: ホットフィックス
+			Name4: ボタン
+			Name5: シーム
+			Name6: スニップ
+			Name7: スナッグ
+			Name8: バギン
+			Name9: スタッフィー
+		}
+	}
+
+	ShadowSlime: {
+		DisplayName: シャドウスライム
+		Census.SpawnCondition: ポゼッションアーマーを倒すと0.2%の確率でドロップ
+		Bestiary: 爆発スライムと同じく、この世界にはそぐわぬ存在。ピンクスライムは故郷の顔なじみを一匹でも多く連れてきたいらしい。このスライムは暗がりにばかり隠れているので、自分の影と間違える冒険者もいる……跳ねるまでは。遠くへテレポートさせられることもある。
+
+		Chat: {
+			Line0: ハハハ！
+			Line1: わっほー！
+			Line2: はっほー！
+			Line3: *シュバッ*
+			Line4: わっはー！
+			Line5: わーい！
+		}
+
+		Names: {
+			Name0: マーベイ
+			Name1: クリケット
+			Name2: シメオン
+			Name3: ロドルフォ
+			Name4: スーレン
+			Name5: ケイト
+			Name6: デイシー
+			Name7: パール
+			Name8: アレクサンドリア
+		}
+	}
+
+	EmilSlime: {
+		DisplayName: 不思議なスライム
+		Census.SpawnCondition: 月の涙を入手
+		Bestiary: ある日、何の前触れもなく現れた不思議な丸い生き物。いくつもの世界を旅してきたと言うが、どこから来たのかは思い出せないらしい。ずっと何かを探し続けているようだ。
+
+		Chat: {
+			Line0: ずっと何かを探してた気がするんですけど……何だったか思い出せないんです！
+			Line1: わけもなく悲しくなるときがあるんです。でも、お花を見つけると元気が出るんですよ！
+			Line2: 前に会ったこと、ありましたっけ？ 会ったことがあるような気がして。
+			Line3: 昔は友達がたくさんいたと思うんですけど……夢で見ただけかも。
+			Line4: すごーく長く生きてきた気がするときって、ありませんか？ 僕はたまにあるんです。
+			Line5: 今日、お花を見つけたんです！ どうしてだか、ちょっと泣きたくなっちゃって。おかしいですよね。
+			Line6: ときどき歌を思い出すんですけど、誰に教わったかは思い出せないんです。
+			Line7: なんだか懐かしい気がします。昔、僕が守っていた人に似てるような。
+			Line8:
+				'''
+				いろんな世界を旅してきたけど、どうして旅に出たのか思い出せなくて…… 
+				何かを探してたんだと思います……
+				'''
+			Line9: ここ、いいところですね。あの白い花が好きだから、しばらくここにいようかな。
+			BetsyDead: あなたが戦った、あの赤いドラゴン……何かを思い出しそうな……？
+		}
+
+		Names.Name0: エミール
+	}
+
+	REPOHead: {
+		DisplayName: ロボットの頭
+
+		Chat: {
+			Line0: これは修理できそうだ……
+			NoWrench: レンチがあれば修理できそうだ。
+		}
+	}
+
+	REPOHead_Red: {
+		DisplayName: ロボットの頭
+
+		Chat: {
+			Line0: これは修理できそうだ……
+			NoWrench: レンチがあれば修理できそうだ。
+		}
+	}
+
+	REPOHead_Orange: {
+		DisplayName: ロボットの頭
+
+		Chat: {
+			Line0: これは修理できそうだ……
+			NoWrench: レンチがあれば修理できそうだ。
+		}
+	}
+
+	REPOHead_Yellow: {
+		Chat: {
+			Line0: これは修理できそうだ……
+			NoWrench: レンチがあれば修理できそうだ。
+		}
+
+		DisplayName: ロボットの頭
+	}
+
+	REPOHead_Blue: {
+		Chat: {
+			Line0: これは修理できそうだ……
+			NoWrench: レンチがあれば修理できそうだ。
+		}
+
+		DisplayName: ロボットの頭
+	}
+
+	REPOHead_Purple: {
+		Chat: {
+			Line0: これは修理できそうだ……
+			NoWrench: レンチがあれば修理できそうだ。
+		}
+
+		DisplayName: ロボットの頭
+	}
+
+	REPOHead_Green: {
+		Chat: {
+			Line0: これは修理できそうだ……
+			NoWrench: レンチがあれば修理できそうだ。
+		}
+
+		DisplayName: ロボットの頭
+	}
+
+	REPOHead_Pink: {
+		Chat: {
+			Line0: これは修理できそうだ……
+			NoWrench: レンチがあれば修理できそうだ。
+		}
+
+		DisplayName: ロボットの頭
 	}
 
 	SheikahStone: {
 		DisplayName: シーカーストーン
+		Chat.Line0: ひとつ目の像に、心の奥まで見透かされるようだ……
 	}
 }
 
 Items: {
-    LivingPoo: {
-        DisplayName: 生きてるウンチ
-        Tooltip: 「あなただけのケツの赤ちゃん」
-    }
+	LivingPoo: {
+		DisplayName: 生きてるウンチ
+		Tooltip: 「あなただけのケツの赤ちゃん」
+	}
 
 	BoomSlimeLicense: {
 		DisplayName: 爆発スライムライセンス
 		Tooltip: 爆発スライムを町の住人に加えます。
 		LicenseExampleTownPetUse: ライセンスは爆発スライムの配達サービスにテレポートします…
+	}
+
+	PatchworkSummon: {
+		DisplayName: つぎはぎスライム
+		Tooltip: 星にかけた願いがかなった！
+	}
+
+	Dorrie: {
+		DisplayName: ドーリー
+		Tooltip: 4種類すべての石を見つければ、ほどなくして幻の生き物が君の前に現れるという。
+	}
+
+	Florrie: {
+		DisplayName: フローリー
+		Tooltip: 4種類すべての石を見つければ、ほどなくして幻の生き物が君の前に現れるという。
+	}
+
+	Soarrie: {
+		DisplayName: ソアリー
+		Tooltip: 4種類すべての石を見つければ、ほどなくして幻の生き物が君の前に現れるという。
+	}
+
+	Urrie: {
+		DisplayName: ウーリー
+		Tooltip: 4種類すべての石を見つければ、ほどなくして幻の生き物が君の前に現れるという。
+	}
+
+	SlimeEncyclopediaItem: {
+		DisplayName: スライム図鑑
+		Tooltip: ""
 	}
 }
