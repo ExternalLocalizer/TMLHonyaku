@@ -10,7 +10,7 @@ Modes: {
 SupportedMods: {
 	Tooltip:
 		'''
-		注: {0} または {1} を押してボスを選択
+		注意: {0} または {1} を押してボスを選択
 		{2} を押すとAI変更内容を表示
 
 		対応ボス:
@@ -20,6 +20,25 @@ SupportedMods: {
 		-<Lepus>Mods.Consolaria.NPCs.Lepus.DisplayName
 		-<Turkor>Mods.Consolaria.NPCs.TurkortheUngrateful.DisplayName
 		-<Ocram>Mods.Consolaria.NPCs.Ocram.DisplayName
+		'''
+	ContinentOfJourney:
+		'''
+		-<BigDipper>Mods.ContinentOfJourney.NPCs.BigDipper.DisplayName
+		-<GoblinChariot>Mods.ContinentOfJourney.NPCs.GoblinChariot.DisplayName
+		-<Motherbrain>Mods.ContinentOfJourney.NPCs.TheMotherbrain.DisplayName
+		-<ScarabBelief>Mods.ContinentOfJourney.NPCs.ScarabBelief.DisplayName
+		'''
+	Redemption:
+		'''
+		-<Thorn>Mods.Redemption.NPCs.Thorn.DisplayName
+		-<Erhan>Mods.Redemption.NPCs.Erhan.DisplayName
+		-<Keeper>Mods.Redemption.NPCs.Keeper.DisplayName
+		-<SeedofInfection>Mods.Redemption.NPCs.SoI.DisplayName
+		-<KingSlayer>Mods.Redemption.NPCs.KS3.DisplayName
+		-<Gigapora>Mods.Redemption.NPCs.Gigapora.DisplayName
+		-<OmegaObliterator>Mods.Redemption.NPCs.OO.DisplayName
+		-<PatientZero>Mods.Redemption.NPCs.PZ.DisplayName
+		-<Nebuleus>Mods.Redemption.NPCs.Nebuleus.DisplayName
 		'''
 	SOTS:
 		'''
@@ -40,124 +59,269 @@ SupportedMods: {
 		-<OrroBoro>Mods.Spooky.NPCs.OrroHead.DisplayName & Mods.Spooky.NPCs.BoroHead.DisplayName
 		-<BigBone>Mods.Spooky.NPCs.BigBone.DisplayName
 		'''
+	Split:
+		'''
+		-<Spirit>Mods.Split.NPCs.TheSpirit.DisplayName
+		-<OneShot>Mods.Split.NPCs.OneShot.DisplayName
+		-<Paraffin>Mods.Split.NPCs.Paraffin.DisplayName
+		-<Insurgent>Mods.Split.NPCs.Insurgent.DisplayName
+		-<Seth>Mods.Split.NPCs.Seth.DisplayName
+		'''
 }
 
 AIChanges: {
 	Lepus:
 		'''
 		[Revengeance]
-		-レパスの移動速度が大幅に上昇
-		-小さな卵の孵化が早くなる
+		- 『わざわいのウサギ』の移動速度が大幅に上昇
+		- 小さな卵の孵化速度が上昇
 
 		[Death]
-		-小さな卵は破壊不可
-		-小さな卵の孵化速度がさらに上昇
-		-大きな卵も早く孵化する
+		- 小さな卵の破壊が不可能
+		- 小さな卵の孵化速度がさらに上昇
+		- 大きな卵の孵化速度が上昇
 
 		[Eternity]
-		-Calamityの変更が無効化
-		-高速落下時にナイフを2本落とす
-		-弱ジャンプ時にナイフを4本落とす
-		-チャージ中に爆発する卵を発射
-		-たまに立ち止まって嘔吐する
-		-レパスの攻撃で「罪悪感」付与
-		-ほとんどの攻撃で「気絶」「腐敗」「無防備」のいずれかを付与
+		- Calamityの変更が無効化
+		- 高速落下時にナイフを2本落とす
+		- 弱ジャンプ時にナイフを4本落とす
+		- チャージ中に爆発する卵を発射
+		- たまに立ち止まって嘔吐する
+		- 『わざわいのウサギ』の攻撃で『罪悪感』を付与
+		- ほとんどの攻撃で『スタン』『腐敗』『無防備』のいずれかを付与
 
 		[Eternity+Death]
-		-Calamityの変更が再度有効化
-		-高速落下時のナイフが4本に増加
-		-弱ジャンプ時のナイフが5本に増加
-		-爆発卵の発射速度が大幅に上昇
+		- Calamityの変更が再度有効化
+		- 高速落下時に落とすナイフが4本に増加
+		- 弱ジャンプ時に落とすナイフが5本に増加
+		- 爆発する卵の発射速度が大幅に上昇
 		'''
 	Turkor:
 		'''
 		[Revengeance]
-		-ダッシュ攻撃と投射物に別バージョンが存在
-		-ナイフの飛距離が増加
+		- 突進攻撃と飛び道具攻撃に新たなパターンが追加
+		- ナイフの飛距離が増加
 
 		[Death]
-		-近接と遠距離を同時に使うことがある
-		-ナイフの飛距離がさらに増加
+		- まれに近接攻撃と遠距離攻撃を同時に行う
+		- ナイフの飛距離がさらに増加
 
 		[Eternity]
-		-Calamityの変更が無効化
-		-本体がたまにナイフの螺旋を発生させる
-		-ほとんどの攻撃で「罪悪感」「腐敗」「スタン」のいずれかを付与
+		- Calamityの変更が無効化
+		- まれに本体から螺旋状にナイフを放つ
+		- ほとんどの攻撃で『罪悪感』『腐敗』『スタン』のいずれかを付与
 
 		[Eternity+Death]
-		-Calamityの変更が再度有効化
-		-ナイフ螺旋はHP75%以下のときのみ発生
+		- Calamityの変更が再度有効化
+		- 螺旋状にナイフを放つのはHP75%未満のときのみ
 		'''
 	Ocram:
 		'''
 		[Revengeance]
-		-ダッシュの移動量が増加
-		-フェーズ2でさらに増加
-		-フェーズ移行中は無敵
-		-フェーズ1のレーザー乱射後にドクロを発射
-		-フェーズ2のレーザー中にもドクロを発射
-		-多くの攻撃が「燃える血」または「脳の腐敗」を付与
+		- ダッシュの移動距離が増加
+		- 第2形態でダッシュ距離がさらに増加
+		- 形態移行中は無敵になる
+		- 第1形態のレーザー弾幕後にドクロを発射
+		- 第2形態のレーザー弾幕中にドクロを発射
+		- ほとんどの攻撃で『燃える血』『脳の腐敗』のいずれかを付与
 
 		[Death]
-		-ダッシュの移動量がさらに増加
-		-フェーズ1のレーザーが1本から3本に増加
-		-ドクロの発射数が大幅に増加
+		- ダッシュの移動距離がさらに増加
+		- 第1形態の連射レーザーが1本から3本に増加
+		- ドクロの発射数が大幅に増加
 
 		[Eternity]
-		-Calamityの変更が無効化
-		-モブがホーミングする幽霊の炎を発射する
-		-ダッシュがカーブし、鎌の軌跡を残す
-		-新たな攻撃を持つ第3フェーズが追加
-		-攻撃に多種多様なデバフ効果
+		- Calamityの変更が無効化
+		- オクラムのしもべが追尾する霊炎を発射
+		- 突進の軌道がわずかに曲がり、軌跡に大鎌を残す
+		- 新たな攻撃パターンを持つ第3形態が追加
+		- ほとんどの攻撃で様々なデバフを付与
 
 		[Eternity+Death]
-		-Calamityの変更を再適用
-		-フェーズ3での鎌の数を増加
-		-フェーズ3のレーザー掃射がより速くなる
+		- Calamityの変更が再度有効化
+		- 第3形態の大鎌の数が増加
+		- 第3形態の薙ぎ払いレーザーの旋回速度が上昇
+		'''
+	Thorn:
+		'''
+		[Revengeance]
+		- 木片の球と共に木片の弾幕を放つ
+		- 吸血ツタの出現頻度が上昇
+
+		[Death]
+		- 木片の球が炸裂した際に放たれる木片の数が増加
+		- 吸血ツタの出現頻度がさらに上昇
+
+		[Eternity]
+		- Calamityの変更が無効化
+		- 木片の球が短時間プレイヤーを追尾する
+		- ほとんどの攻撃で『感染症』と『腐敗』を付与
+
+		[Eternity+Death]
+		- Calamityの変更が再度有効化
+		'''
+	Erhan:
+		'''
+		[Revengeance]
+		- 第1形態のレーザー弾幕中に追尾する光弾を発射
+		- 第1形態で出現する光の剣の数が2倍に増加
+		- 第2形態では聖書による攻撃中にも槍を投げる
+
+		[Death]
+		- 疲労しなくなる
+		- 次の形態へより早く移行する
+		- 第1形態でも聖書による攻撃中に槍を投げる
+
+		[Eternity]
+		- Calamityの変更が無効化
+		- ほとんどの攻撃で『天罰』を付与
+
+		[Eternity+Death]
+		- Calamityの変更が再度有効化
+		'''
+	Keeper:
+		'''
+		[Revengeance]
+		- ほとんどの攻撃で『燃える血』を付与
+		- 血の波の移動速度が上昇
+
+		[Death]
+		- 第2形態の一部の攻撃時にドクロを発射
+
+		[Eternity]
+		- Calamityの変更が無効化
+		- 第1形態では突進後に血の波を連続で放つ
+		- 第2形態では突進の軌跡に加速する爪を残す
+		- ほとんどの攻撃で『腐敗』『鈍重』『狂暴化』『シャドウフレイム』のいずれかを付与
+
+		[Eternity+Death]
+		- Calamityの変更が再度有効化
+		'''
+	SeedofInfection:
+		'''
+		[Revengeance]
+		- 破片の移動速度が上昇
+		- 突進速度が上昇
+
+		[Death]
+		- ほとんどの攻撃で『被曝』を付与
+		- 突進速度がさらに上昇
+
+		[Eternity]
+		- 突進時に感染性の大鎌を軌跡に残す
+		- 第2形態のレーザー発射時に飛び道具の壁を形成する
+		- Calamityの変更が無効化
+
+		[Eternity+Death]
+		- Calamityの変更が再度有効化
+		'''
+	KingSlayer:
+		'''
+		[Revengeance]
+		- ミサイルドローンの発射頻度が上昇
+
+		[Death]
+		- ミサイルドローンの発射頻度がさらに上昇
+
+		[Eternity]
+		- ほとんどの攻撃で『避雷針』『ナノマシン』を付与する
+		- 閃光手榴弾がプレイヤーを気絶させる
+		- Calamityの変更が無効化
+
+		[Eternity+Death]
+		- Calamityの変更が再度有効化
+		'''
+	Gigapora:
+		'''
+		[Revengeance]
+		- ギガビームがタナトスと同様に壁状のレーザー弾幕を放つ
+
+		[Revengeance]
+		- シールドコアがプレイヤーの移動先を予測して光弾を放つ
+		- プレイヤーとの距離が離れているとレーザーでプレイヤーを狙う
+
+		[Eternity]
+		- Calamityの変更が無効化
+		- 全ての攻撃で『避雷針』『ナノマシン』を付与
+
+		[Eternity+Death]
+		- Calamityの変更が再度有効化
+		- シールドコアの光弾の予測射撃精度が低下
+		'''
+	OmegaObliterator:
+		'''
+		[Eternity]
+		- 全ての攻撃で『避雷針』『ナノマシン』を付与
+		- スタンビームがプレイヤーを気絶させる
+		'''
+	PatientZero:
+		'''
+		[Death]
+		- ほとんどの攻撃で『被曝』を付与
+
+		[Eternity]
+		- ほとんどの攻撃で『腐敗』を付与
+		'''
+	Nebuleus:
+		'''
+		[Revengeance]
+		- 貫通星雲を使う一部の攻撃で弾が複製される
+
+		[Death]
+		- 貫通星雲の複製数がさらに増加
+		- 宇宙の鎖による攻撃を行わなくなる
+
+		[Eternity]
+		- Calamityの変更が無効化
+		- 宇宙の鎖による攻撃が星の弾幕に変更
+		- ほとんどの攻撃で『天罰』『ディスペル』を付与
+
+		[Eternity+Death]
+		- Calamityの変更が再度有効化（宇宙の鎖の無効化を除く）
 		'''
 	Glowmoth:
 		'''
 		[Revengeance]
-		-グロウボムの連鎖効果の射程を延長
-		-プレイヤーを追いかける時間を短縮
+		- グロウボムの連鎖効果の射程を延長
+		- プレイヤーを追いかける時間を短縮
 
 		[Death]
-		-ダッシュ後に発射する弾が8発から16発に増加
+		- ダッシュ後に発射する弾が8発から16発に増加
 
 		[Eternity]
-		-Calamityの変更を無効化
-		-フェーズ1にて停止状態から追尾する光弾を発射する新攻撃を追加
-		-フェーズ2にてプレイヤーの周囲を回りながら光弾を撃つ新攻撃を追加
+		- Calamityの変更を無効化
+		- フェーズ1にて停止状態から追尾する光弾を発射する新攻撃を追加
+		- フェーズ2にてプレイヤーの周囲を回りながら光弾を撃つ新攻撃を追加
 
 		[Eternity+Death]
-		-Calamityの変更を再適用
-		-円形攻撃とグロウスパイラル攻撃の弾数を増加
+		- Calamityの変更を再適用
+		- 周回攻撃とグロウスパイラル攻撃の弾数を増加
 		'''
 	PutridPinky:
 		'''
 		[Revengeance]
-		-バーストレーザーの間隔を短縮
-		-レーザービーム攻撃の後に二重螺旋攻撃を追加
-		-透明化攻撃の後に複数回ダッシュ
-		-回転フック攻撃中に追尾弾を発射
+		- バーストレーザーの間隔を短縮
+		- レーザービーム攻撃の後に二重螺旋攻撃を追加
+		- 透明化攻撃の後に複数回ダッシュ
+		- 回転フック攻撃中に追尾弾を発射
 
 		[Death]
-		-全体的に攻撃速度が上昇
-		-バーストレーザーの間隔をさらに短縮
-		-ダッシュ距離を大幅に増加
+		- 全体的に攻撃速度が上昇
+		- バーストレーザーの間隔をさらに短縮
+		- ダッシュ距離を大幅に増加
 
 		[Eternity]
-		-Calamityの変更を無効化
-		-フェーズ1でフェーズ2の弱体版のような専用モーションを使用
-		-巨大なスライム弾を発射し、それが6つに分裂後レーザーを放つ
-		-透明化後、プレイヤーの横に浮遊してホーミング弾＋単発ヘリックスを発射
-		-ほとんどの攻撃がLethargicを付与
+		- Calamityの変更を無効化
+		- 第1形態では、第2形態より弱めの専用攻撃パターンを使う
+		- 発射した巨大なスライム弾が6つに分裂した後、レーザーを放つ
+		- 透明化攻撃の後、プレイヤーの横に浮かび、追尾するスライム弾と単螺旋弾を発射
+		- ほとんどの攻撃で『鈍重』を付与
 
 		[Eternity+Death]
-		-Calamityの変更を再適用（全体的な攻撃速度の上昇は除く）
-		-巨大なスライム弾がわずかにホーミングし、8つに分裂するように
-		-単発ヘリックスの後にダッシュ攻撃を行う（透明化後ではなく）
-		-デュアルヘリックスの波形がさらに外側まで広がる
+		- Calamityの変更を再適用（全体的な攻撃速度の上昇は除く）
+		- 巨大なスライム弾がわずかに追尾し、分裂数が6つから8つに増加
+		- 単螺旋攻撃の後にダッシュ攻撃を行う（従来は透明化攻撃の後）
+		- 二重螺旋がさらに外側まで広がる
 		'''
 	PharaohsCurse:
 		'''
@@ -169,26 +333,27 @@ AIChanges: {
 
 		[Death]
 		- フェーズ1の触手攻撃中の弾数が増加
-		- ダッシュ前に呪いの弾を6発発射
+		- ダッシュ前にも呪いの弾を6発発射
 
 		[Eternity]
-		- Calamityの変更は無効（ただし呪い付与は除く）
-		- Cursed Coffinの一部攻撃を引き継ぐ（衝撃波とクロスボーン）
+		- Calamityの変更は無効化（弾による『呪い』の付与は引き続き有効）
+		- カースドコフィンの攻撃を一部引き継ぐ（衝撃波と交差した骨）
 		- ほとんどの攻撃が腐敗または呪いを付与
 
 		[Eternity+Death]
 		- Calamityの変更が再び有効
-		- 全体のバランス調整のため、連射攻撃を弱体化
-		- 呪いの腕がボスをわずかに回復（Champion of Spiritと同様）
+		- 交差した骨と同時に繰り出すため、連射攻撃は弱体化
+		- 呪いの腕がボスをわずかに回復（精霊の覇者と同様）
 		'''
 	Advisor:
 		'''
 		[Revengeance]
 		- ミサイルの速度が上昇し、旋回時間が短縮
+		- プレイヤーの真上にいる間の被ダメージ減少
 
 		[Death]
 		- 雷弾が高速化、ただし持続時間が短縮
-		- 紫球が8発ではなく16発に分裂
+		- 紫色の弾の分裂数が8発から16発に増加
 
 		[Eternity]
 		- Calamityの変更は無効
@@ -197,14 +362,20 @@ AIChanges: {
 		- ほとんどの攻撃が天罰または避雷針を付与
 
 		[Eternity+Death]
-		- Calamityの変更が再び有効
+		- Calamityの変更が再度有効化
 		- 螺旋ビーム前の雷球がさらに増加
+
+		'''
+	Excavator:
+		'''
+		[Eternity]
+		- ほとんどの攻撃で『導火線』『避雷針』『無防備』のいずれかを付与
 		'''
 	Polaris:
 		'''
 		[Eternity]
 		- ほとんどの攻撃が鈍重または無防備を付与
-		- レーザーが鈍重と無防備を付与
+		- レーザーで『天罰』と『無防備』を付与
 		'''
 	Lux:
 		'''
@@ -217,19 +388,19 @@ AIChanges: {
 
 		[Eternity]
 		- Calamityの変更は無効
-		- Lieflightの一部攻撃（光場）を引き継ぐ
-		- レーザー壁攻撃時に第2の弾壁が出現
-		- ほとんどの攻撃が天罰またはディスペルを付与
+		- ライフライトの攻撃を一部引き継ぐ（光のフィールド）
+		- レーザーの壁を使う攻撃中、飛び道具の壁がもう1列出現
+		- ほとんどの攻撃で『天罰』『ディスペル』のいずれかを付与
 
 		[Eternity+Death]
-		- Calamityの変更が再び有効
+		- Calamityの変更が再度有効化
 		'''
 	SubspaceSerpent:
 		'''
 		[Revengeance]
 		- 円状攻撃中に赤と緑のペレットを発射
 		- ダッシュのたびに赤ペレットを遅れて連射
-		- フェーズ2のレーザー壁チェイス中に赤ペレット発射
+		- 第2形態でレーザーの壁を出しながら追跡する際に、赤いペレットを発射
 		- 赤ペレットとフェーズ2の火の玉が煉獄の炎を付与
 
 		[Death]
@@ -239,17 +410,17 @@ AIChanges: {
 
 		[Eternity]
 		- Calamityの変更は無効
-		- フェーズ2の火雨ダッシュ前に火球リング攻撃を追加
-		- 火雨ダッシュのたびに広範囲火炎攻撃を追加
-		- ほとんどの攻撃が天罰、避雷針、導火線のいずれかを付与
+		- 第2形態で炎を降らせる突進の前に、輪状に火の玉を放つ
+		- 炎を降らせる突進のたびに、火炎放射で薙ぎ払う
+		- ほとんどの攻撃で『天罰』『避雷針』『導火線』のいずれかを付与
 
 		[Eternity+Death]
-		- Calamityの変更が再び有効
+		- Calamityの変更が再度有効化
 		'''
 	RotGourd:
 		'''
 		[Revengeance]
-		- 高跳び着地時に胞子を放出
+		- 高く跳び上がった後、着地時に胞子を放出
 
 		[Death]
 		- ハエに持ち上げられている間に胞子を放出
@@ -257,10 +428,10 @@ AIChanges: {
 		[Eternity]
 		- Calamityの変更は無効
 		- 地面叩きつけ時に衝撃波発生
-		- ほとんどの攻撃が腐敗、感染症のいずれかを付与
+		- ほとんどの攻撃で『腐敗』『感染症』『呆然』のいずれかを付与
 
 		[Eternity+Death]
-		- Calamityの変更が再び有効
+		- Calamityの変更が再度有効化
 		'''
 	SpookySpirit:
 		'''
@@ -268,7 +439,7 @@ AIChanges: {
 		- ダッシュ回数が+1回
 		- ダッシュ間隔が短縮
 		- テレポート速度上昇
-		- ビームが被曝を付与
+		- 目から放つビームで『被曝』を付与
 
 		[Death]
 		- ダッシュ回数が+2回に変更
@@ -279,26 +450,26 @@ AIChanges: {
 
 		[Eternity]
 		- Calamityの変更は無効
-		- 眼ビームがsmiteを付与
+		- 目から放つビームで『天罰』を付与
 		- 眼ビーム中にも眼弾を発射
 		- ダッシュ時に鎌を連射
-		- 頭蓋雨中に狙い鎌を発射
-		- フェーズ2のチェイス中に火を放つ
+		- ドクロを降らせながら、プレイヤーを狙って鎌を放つ
+		- 第2形態ではプレイヤーを追いかけながら炎を放つ
 
 		[Eternity+Death]
 		- Calamityの変更が再び有効
-		- Eternityモードの攻撃の弾数が増加
+		- エタニティモードの攻撃の弾数が増加
 		'''
 	Moco:
 		'''
 		[Revengeance]
-		- Oozedデバフの持続が延長
+		- 『唾液まみれ』デバフの持続が延長
 		- ダッシュ移動量が増加
 		- ダッシュ回数+1
 		- 巨大な鼻水を2回発射
 
 		[Death]
-		- Oozedの持続がさらに延長
+		- 『唾液まみれ』の持続がさらに延長
 		- ダッシュ移動量をさらに増加
 		- ダッシュ回数+2
 		- 巨大な鼻水を3回発射
@@ -324,44 +495,163 @@ AIChanges: {
 	OrroBoro:
 		'''
 		[Revengeance]
-		- 長距離ダッシュ前に両者が拡散パターンで唾を吐く
-		- 唾攻撃とOrroの血塊弾が脳の腐敗を付与
-		- 肉柱とBoroの血塊弾が燃える血液を付与
+		- 両者が長距離突進前に拡散する唾液弾を放つ
+		- 全ての唾液攻撃とオーロの血塊弾で『脳の腐敗』を付与
+		- 肉柱とボロの血塊弾で『燃える血』を付与
+		- 激怒時、ボロが突進中に唾液弾を3発放つ
+		- 激怒時、オーロが突進直後に爆弾を生成する
 
 		[Death]
-		- 長距離ダッシュ前の唾の速度が大幅上昇
+		- 長距離突進前に放つ唾液弾の速度が大幅に上昇
 
 		[Eternity]
-		- Calamityの変更は無効
-		- 眼の唾が鈍重と無防備を付与
+		- Calamityの変更が無効化
+		- 目から吐く唾液弾で『鈍重』と『無防備』を付与
 		- 血塊と肉柱が腐敗を付与
-		- Boroが長距離ダッシュ中にヒルの軌跡を残す
-		- Orroが長距離ダッシュ中に回虫の壁を作る
-		- Boroが舌攻撃中にホーミングする歯を放つ
+		- ボロが長距離突進中にヒルの軌跡を残す
+		- オーロが長距離突進中にサナダムシの壁を作る
+		- ボロが舌攻撃中にホーミングする歯を放つ
 
 		[Eternity+Death]
-		- Calamityの変更が再び有効
+		- Calamityの変更が再度有効化
 		'''
 	BigBone:
 		'''
 		[Revengeance]
-		- 頭突きが2回に
+		- 跳ね回る花を生成しながら追尾する花を放つ
 
 		[Death]
-		- フェーズ1で跳ねる花弾と一緒にホーミング花弾を2発発射
-		- フェーズ2ではホーミング花弾をさらに2発追加
+		- 花の速度と発射頻度が大幅に上昇
 
 		[Eternity]
-		- Calamityの変更は無効
-		- 頭突き時に花びらの輪を放つ
-		- 火攻撃が導火線を付与
-		- 棘と胞子攻撃が感染症を付与
-		- 花と骨攻撃が腐敗を付与
-		- カミソリ攻撃が感染症と無防備を付与
+		- Calamityの変更が無効化
+		- 炎攻撃で『導火線』を付与
+		- トゲと胞子の攻撃で『感染症』を付与
+		- 花と骨の攻撃で『腐敗』を付与
+		- 刃による攻撃で『感染症』『無防備』を付与
 
 		[Eternity+Death]
-		- Calamityの変更が再び有効
-		- 花びらの輪がより高速で発射される
+		- Calamityの変更が再度有効化
+		'''
+	BigDipper:
+		'''
+		[Revengeance]
+		- 突進時の移動距離が増加
+
+		[Death]
+		- 突進時の移動距離がさらに増加
+
+		[Eternity]
+		- Calamityの変更が無効化
+		- 単一レーザーの照射中に円状の弾幕を放つ
+		- 二重レーザーの照射中に拡散弾幕を放つ
+		- ほとんどの攻撃で『天罰』『避雷針』を付与
+
+		[Eternity+Death]
+		- 円状の弾幕を構成する弾の数が増加
+		- Calamityの変更が再度有効化
+		'''
+	GoblinChariot:
+		'''
+		[Revengeance]
+		- 降り注ぐ砲弾の数が増加
+
+		[Death]
+		- プレイヤーの真上にいる場合、巨大球体による攻撃を即座に行う
+		- 降り注ぐ砲弾の数がさらに増加
+
+		[Eternity]
+		- Calamityの変更が無効化
+		- ほとんどの攻撃で『無防備』『スタン』『導火線』を付与
+
+		[Eternity+Death]
+		- Calamityの変更が再度有効化
+		'''
+	Motherbrain:
+		'''
+		[Revengeance]
+		- クリーパーによる格子状の攻撃を2回行う
+		- クリーパーによる螺旋状の攻撃を1回多く行う
+
+		[Death]
+		- クリーパーによる螺旋状の攻撃の追加回数が1回から2回になる
+
+		[Eternity]
+		- Calamityの変更が無効化
+		- クリーパーの攻撃で『避雷針』『無防備』を付与
+		- リンカのホログラム形態は、模倣対象がエタニティモードで付与するデバフを引き継ぐ
+
+		[Eternity+Death]
+		- Calamityの変更が再度有効化
+		'''
+	ScarabBelief:
+		'''
+		[Revengeance]
+		- ビーム攻撃時にランダムな方向へ光線を放つ
+
+		[Death]
+		- ランダムな方向へ放つ光線が3本ずつ拡散する
+
+		[Eternity]
+		- Calamityの変更が無効化
+		- 全ての攻撃で『天罰』『ディスペル』を付与
+
+		[Eternity+Death]
+		- Calamityの変更が再度有効化
+		'''
+	Spirit:
+		'''
+		[Revengeance]
+		- 霊魂弾攻撃時の飛び道具が落下しない
+
+		[Death]
+		- 霊魂弾の速度が上昇
+		- 霊魂弾攻撃のすべての飛び道具をより速く発射する
+		'''
+	OneShot:
+		'''
+		[Revengeance]
+		- テレポートが高速化
+		- 雪雲攻撃の予備動作が大幅に短縮
+
+		[Death]
+		- 通常弾の速度が上昇
+		- 爆弾の落下速度が上昇
+		'''
+	Paraffin:
+		'''
+		[Revengeance]
+		- めまいからの回復が大幅に早くなる
+		- 拳がわずかに追尾する
+		- 炎の音符と追尾弾で『煉獄の炎』を付与
+
+		[Death]
+		- めまいを起こさなくなる
+		- 飛び道具の速度が上昇
+		'''
+	Insurgent:
+		'''
+		[Revengeance]
+		- 第2形態の攻撃を使用し始めるタイミングが大幅に早まる
+		- 緑色の波動攻撃の弾数が常に4発になる
+		- 骨、緑色の波動、接触ダメージで『疫病』を付与
+
+		[Death]
+		- 体力33%未満で攻撃性が増す
+		- 骨の爆発と緑色の波動攻撃の予備動作が短縮
+		- 飛び道具の速度が上昇
+		'''
+	Seth:
+		'''
+		[Revengeance]
+		- ヒートスナップ攻撃の回転速度が上昇
+		- ヒートスナップの回転が一定速度を下回らなくなる
+		- ヒートスナップを受けて生き延びた場合、『竜の炎』を付与
+		- 剣の回転攻撃で『煉獄の炎』を付与
+
+		[Death]
+		- ヒートスナップ攻撃の回転速度がさらに上昇
+		- ヒートスナップの規則性がなくなり、攻撃開始時の方向がランダムになる
 		'''
 }
 
@@ -401,6 +691,11 @@ InfernumTitle: {
 		Otherworldly Spirit
 		The Advisor
 		'''
+	Excavator:
+		'''
+		World Digger
+		Excavator
+		'''
 	Polaris:
 		'''
 		The North Star
@@ -418,7 +713,7 @@ InfernumTitle: {
 		'''
 	RotGourd:
 		'''
-		Gourd Guardian
+		Rotting Guardian
 		Rot Gourd
 		'''
 	SpookySpirit:
@@ -446,96 +741,132 @@ InfernumTitle: {
 		Sealed in the Catacombs
 		Big Bone
 		'''
+	BigDipper:
+		'''
+		Herald of the North Star
+		Big Dipper
+		'''
+	GoblinChariot:
+		'''
+		Unstoppable Contraption
+		Goblin Chariot
+		'''
+	PupperOpera:
+		'''
+		The Other Puppet
+		Phantom of the Opera
+		'''
+	TheMotherbrain:
+		'''
+		Long Lost Warmind
+		The Motherbrain
+		'''
+	WallofShadow:
+		'''
+		Ancient Spirit of Darkness
+		Wall of Shadows
+		'''
+	ScarabBelief:
+		'''
+		Ancient Spirit of Light
+		Scarab Belief
+		'''
+	TheLifebringerHead:
+		'''
+		Deity of Life
+		The Lifebringer
+		'''
+	TheMaterealizer:
+		'''
+		Deity of Creation
+		The Materializer
+		'''
+	TheOverwatcher:
+		'''
+		Deity of Time
+		The Overwatcher
+		'''
+	SlimeGod:
+		'''
+		Mindless Sun Deity
+		Slime God
+		'''
+	WorldsEndEverlastingFallingWhale:
+		'''
+		World's End
+		Everlasting Falling Whale
+		'''
+	TheSpirit:
+		'''
+		              
+		The Spirit
+		'''
+	Menace:
+		'''
+		Possessed Astrologist
+		The Menace
+		'''
+	OneShot:
+		'''
+		Rogue Space Pirate
+		Oscar Loneshot
+		'''
+	Paraffin:
+		'''
+		The (Not So) Great
+		Paraffin
+		'''
+	Insurgent:
+		'''
+		Spirit of Captivity
+		The Insurgent
+		'''
+	Mirage:
+		'''
+		The Wanderer in the Desert
+		Mirage
+		'''
+	CommandoBoss:
+		'''
+		Martian Leader
+		The Commando
+		'''
+	Seth:
+		'''
+		The Roaring Sunstorm
+		Seth
+		'''
 }
 
 Projectiles: {
-	AchingTooth: {
-		DisplayName: Aching Tooth
-	}
-
-	BossRushTeleporter: {
-		DisplayName: Boss Rush Teleporter
-	}
-
-	CurseCrossbone: {
-		DisplayName: Curse Crossbone
-	}
-
-	CurseShockwave: {
-		DisplayName: Curse Shockwave
-	}
-
-	ExplosiveEasterEgg: {
-		DisplayName: Explosive Easter Egg
-	}
-
-	FallingPetal: {
-		DisplayName: Falling Petal
-	}
-
-	FakeLux: {
-		DisplayName: Chaos Illusion
-	}
-
-	GourdSlam: {
-		DisplayName: Gourd Slam
-	}
-
-	Leech: {
-		DisplayName: Leech
-	}
-
-	LesserPhaseBolt: {
-		DisplayName: Lesser Phase Bolt
-	}
-
-	ManaDrain: {
-		DisplayName: Mana Drain
-	}
-
-	OcramBeam: {
-		DisplayName: Ocram Beam
-	}
-
-	OcramBeamTelegraph: {
-		DisplayName: Ocram Beam
-	}
-
-	OcramRay: {
-		DisplayName: Death Stare
-	}
-
-	PinkBomb: {
-		DisplayName: Pink Bomb
-	}
-
-	PinkHelix: {
-		DisplayName: Pink Helix
-	}
-
-	PinkPellet: {
-		DisplayName: Pink Pellet
-	}
-
-	PinkSplat: {
-		DisplayName: Pink Splat
-	}
-
-	Sceyethe: {
-		DisplayName: Sc-Eye-the
-	}
-
-	SpookyFlames: {
-		DisplayName: Spooky Flames
-	}
-
-	SubspaceFireBreath: {
-		DisplayName: Subspace Fire Breath
-	}
-
-	Tapeworm: {
-		DisplayName: Tapeworm
-	}
+	AchingTooth.DisplayName: Aching Tooth
+	BossRushTeleporter.DisplayName: Boss Rush Teleporter
+	CurseCrossbone.DisplayName: Curse Crossbone
+	CurseShockwave.DisplayName: Curse Shockwave
+	ExplosiveEasterEgg.DisplayName: Explosive Easter Egg
+	FallingPetal.DisplayName: Falling Petal
+	FakeLux.DisplayName: Chaos Illusion
+	GourdSlam.DisplayName: Rotting Slam
+	InfectiousScythe.DisplayName: Infectious Scythe
+	InfectiousShard.DisplayName: Infectious Shard
+	KeeperClaw.DisplayName: Keeper's Claw
+	Leech.DisplayName: Leech
+	LesserPhaseBolt.DisplayName: Lesser Phase Bolt
+	ManaDrain.DisplayName: Mana Drain
+	NullPointer.DisplayName: Null Pointer
+	OcramBeam.DisplayName: Ocram Beam
+	OcramBeamTelegraph.DisplayName: Ocram Beam
+	OcramRay.DisplayName: Death Stare
+	PinkBomb.DisplayName: Pink Bomb
+	PinkHelix.DisplayName: Pink Helix
+	PinkPellet.DisplayName: Pink Pellet
+	PinkSplat.DisplayName: Pink Splat
+	ScarabBeam.DisplayName: Scarab Beam
+	Sceyethe.DisplayName: Sc- Eye- the
+	SeventhSeraphStar.DisplayName: Seventh Seraph Star
+	SpookyFlames.DisplayName: Spooky Flames
+	SubspaceFireBreath.DisplayName: Subspace Fire Breath
+	Tapeworm.DisplayName: Tapeworm
 }
 
 Configs: {
@@ -543,24 +874,33 @@ Configs: {
 		DisplayName: デバッグ設定
 
 		calamityDifficulty: {
-			Label: Calamity 難易度テスター
+			Label: Calamity難易度テスター
 			Tooltip:
 				'''
-				Calamity の難易度が有効になっているとゲームに錯覚させる
-				Calamity 本体が有効な場合は機能しない
+				Calamityの難易度が有効な場合の挙動をテストできます。
+				Calamity本体が有効な場合は機能しません。
 				0 - 無効
 				1 - Revengeance
 				2 - Death
-				3 - Malice または Boss Rush
+				3 - Malice または ボスラッシュ
 				'''
 		}
 
 		eternityMode: {
-			Label: Eternity モードテスター
+			Label: エタニティモードテスター
 			Tooltip:
 				'''
-				Eternityモードが有効になっているとゲームに錯覚させる
-				Fargo's Souls本体が有効な場合は機能しない
+				エタニティモードが有効な場合の挙動をテストできます。
+				Fargo's Souls本体が有効な場合は機能しません。
+				'''
+		}
+
+		forceHJAltSprites: {
+			Label: Homeward Journeyの代替スプライトの強制適用
+			Tooltip:
+				'''
+				Homeward Journeyの一部のボスには代替スプライトが存在します。
+				代替スプライトを強制的に適用し、不具合が発生するか確認できます。
 				'''
 		}
 	}
@@ -570,31 +910,31 @@ Configs: {
 
 		Calamity: {
 			Label: "[i/s1:1281] Revengeance AI"
-			Tooltip: 他のModにRevengeanceモードのAIを適用
+			Tooltip: 他のModにRevengeanceモードのAIを適用します。
 		}
 
 		Eternity: {
-			Label: "[i/s1:3577] Eternity AI"
-			Tooltip: 他のModにEternityモードのAIを適用
+			Label: "[i/s1:3577] エタニティAI"
+			Tooltip: 他のModにエタニティモードのAIを適用します。
 		}
 
 		Infernum: {
-			Label: "[i/s1:2701] InfernumをEternityとして扱う"
-			Tooltip: InfernumモードをMalice + Eternityとして扱い、対応Modのボスに適用
+			Label: "[i/s1:2701] Infernumをエタニティとして扱う"
+			Tooltip: Infernumモードでは、対応ModのボスにMalice＋エタニティモードのAIを適用します。
 		}
 
 		BossRush: {
-			Label: "[i/s1:43] Boss Rush対応"
+			Label: "[i/s1:43] ボスラッシュ対応"
 			Tooltip:
 				'''
-				対応ModのボスをBoss Rushに追加する
-				※各Modの対応トグルが有効になっている必要あり
+				対応Modのボスをボスラッシュに追加します。
+				※追加するには、対象Modごとの対応設定を有効にしてください。
 				'''
 		}
 
 		DefenseDamage: {
-			Label: "[i/s1:442] 防御力ダメージ対応"
-			Tooltip: 対応Modで防御力ダメージの統合を可能にする
+			Label: "[i/s1:442] 防御ダメージ対応"
+			Tooltip: 対応Modで防御ダメージが適用されるようにします。
 		}
 
 		Consolaria: {
@@ -602,14 +942,29 @@ Configs: {
 			Tooltip: <Revengeance+>Consolaria
 		}
 
+		Homeward: {
+			Label: "[i/s1:4765] Homeward Journey"
+			Tooltip: <Revengeance+>ContinentOfJourney
+		}
+
+		Redemption: {
+			Label: "[i/s1:554] Redemption"
+			Tooltip: <Revengeance+>Redemption
+		}
+
 		SOTS: {
-			Label: "[i/s1:3581] Secret of the Shadows"
+			Label: "[i/s1:3581] Secrets of the Shadows"
 			Tooltip: <Revengeance+>SOTS
 		}
 
 		Spooky: {
 			Label: "[i/s1:1725] Spooky"
 			Tooltip: <Revengeance+>Spooky
+		}
+
+		Split: {
+			Label: "[i/s1:121] Split"
+			Tooltip: <Revengeance+>Split
 		}
 	}
 }

@@ -264,7 +264,7 @@ AnglerQuest: {
 	}
 
 	PinkSeaBunny: {
-		Description: 
+		Description:
 			'''
 			珍しい色のウミウサギがいるらしいんだが、そいつを手に入れるためなら大金を積む物好きもいるらしい。
 			え、ボクが探せって！？そんな暇があるように見える？
@@ -298,7 +298,7 @@ ArmorSetBonus: {
 	SharkBoneArmor:
 		'''
 		共に戦う骸骨ザメを召喚する
-		サメの強さは装備中の釣り竿のパワーに比例する
+		サメの強さは手に持っている釣り竿のフィッシング・パワーに比例する
 		'''
 	GourdArmor:
 		'''
@@ -309,7 +309,7 @@ ArmorSetBonus: {
 	SpiderArmor:
 		'''
 		{0}方向に2回入力で、10秒間スパイダー・ステルスに入る
-		ステルス中は被ダメージが12%軽減される
+		ステルス中は被ダメージ軽減率が12%上昇する
 		再使用に2分かかる
 		'''
 	SpiritHorsemanArmor: かぼちゃ頭が今、一緒に戦う！
@@ -1630,6 +1630,11 @@ Buffs: {
 		DisplayName: インクサーペント
 		Description: 描かれたヘビたちが代わりに戦ってくれる
 	}
+
+	TinyPumpPuttyBuff: {
+		DisplayName: ちびパティパンプキン
+		Description: パティパンプキンが敵を押しつぶす！
+	}
 }
 
 Conditions: {
@@ -1702,7 +1707,7 @@ Configs: {
 				'''
 				Spooky Modでは、利便性のためにハロウィンイベントが常時有効になっています
 				有効にすると常にハロウィン仕様になり、
-				無効にすると、ハロウィンイベントは通常の条件を満たした場合にのみ発生する
+				無効にすると、ハロウィンイベントは通常の条件を満たした場合にのみ発生します
 				（10月の期間中や、夜明けまでにパンプキンムーンのウェーブ15に到達した場合など）
 				'''
 		}
@@ -1755,10 +1760,10 @@ Configs: {
 				ジャングル：常にジャングル側に生成
 				ダンジョン：常にダンジョン側に生成
 				他のMODと干渉しないように調整したい場合に有効です
-				[c/FF1D00:WARNING!] CalamityまたはThoriumが有効な場合、この設定は無視されます
-				Calamityのみ有効な場合、ジャングル側（Sulphur Seaの反対側）に生成されます
-				Thoriumのみ有効な場合、ダンジョン側（Aquatic Depthsの反対側）に生成されます
-				両方が有効な場合、Sulphur Seaの隣に生成されます
+				[c/FF1D00:警告！] CalamityまたはThoriumが有効な場合、この設定は無視されます
+				Calamityのみ有効な場合、ジャングル側（硫黄の海の反対側）に生成されます
+				Thoriumのみ有効な場合、ダンジョン側（深海の洞窟の反対側）に生成されます
+				両方が有効な場合、硫黄の海の隣に生成されます
 				※設定は新ワールド生成時に反映されます
 				'''
 		}
@@ -5250,7 +5255,7 @@ Items: {
 			'''
 			カーソル位置に、敵にダメージを与える青い螺旋を召喚する
 			5回分のチャージを蓄え、敵に命中した際1チャージ消費する
-			敵に当たっていない間、チャージが自動的に回復する
+			螺旋が敵に命中していない間、チャージが自動的に回復する
 			失ったチャージ1つにつきクリティカル率が2%上昇する
 			「干渉すべきでない機密情報」
 			'''
@@ -6131,7 +6136,7 @@ Items: {
 		DisplayName: サーベルタイガーの鎌
 		Tooltip:
 			'''
-			棒先でサーベルタイガーを素早く振る
+			サーベルタイガーの牙を付けた棒を素早く振る
 			2回目の攻撃ごとに刃が棒から飛び出す
 			'''
 	}
@@ -7434,8 +7439,8 @@ Items: {
 		Tooltip:
 			'''
 			左クリックでジョロウバエを呼び出し、低威力だが単体の敵を高速で連続攻撃する
-			右クリックで爆発するジョロを呼び出し、周囲のすべての敵に大ダメージを与える
-			爆発ジョロウのミニオンは1体につきミニオン枠を2つ消費する
+			右クリックで爆発ジョロウを呼び出し、周囲のすべての敵に大ダメージを与える
+			爆発ジョロウは1体につきミニオン枠を2つ消費する
 			'''
 	}
 
@@ -7664,6 +7669,11 @@ Items: {
 			'''
 	}
 
+	CreepyCandelabra: {
+		DisplayName: いっそう不気味な燭台
+		Tooltip: しばらく残り、近くの敵を燃やすロウソクを呼び出す
+	}
+
 	CreepyCandle: {
 		DisplayName: 不気味な蝋燭
 		Tooltip: 魔法攻撃でまれに敵に火をつける
@@ -7776,6 +7786,16 @@ Items: {
 	OldWoodSword: {
 		DisplayName: 朽ちた木の剣
 		Tooltip: ""
+	}
+
+	PumpkinPuttyStick: {
+		DisplayName: ベタつくパティの杖
+		Tooltip: 共に戦うパティパンプキンを召喚する
+	}
+
+	ScarecrowShotgun: {
+		DisplayName: 呪われたショットガン
+		Tooltip: 銃に閉じ込められた迷える魂を拡散発射する
 	}
 
 	ShroomFlail: {
@@ -7902,6 +7922,11 @@ Items: {
 			超高速走行できる
 			4段ジャンプとオートジャンプが可能になる
 			'''
+	}
+
+	WitchesBrew: {
+		DisplayName: 魔女の調合薬
+		Tooltip: 毒ガスが詰まったガラス瓶
 	}
 
 	EyeBody: {
@@ -8227,7 +8252,7 @@ Items: {
 			'''
 			2回振った後、ブーメランのように投げる
 			敵に命中するとまれに防御力を永続的に1減少させ、最大で15まで蓄積する
-			ライフ半分以下の敵に高いダメージを与える
+			ライフが半分未満の敵により大きなダメージを与える
 			「定期的に歯医者に連れて行くべき」
 			'''
 	}
@@ -9646,8 +9671,8 @@ Items: {
 		DisplayName: オルゴール（レイヴヤード）
 		Tooltip:
 			'''
-			天井に設置可能
-			[c/6FE4A5:Graveyard Without The G] by BananaLizard
+			天井にのみ設置可能
+			[c/6FE4A5:Raveyard Medley] by BananaLizard
 			'''
 	}
 
@@ -10241,8 +10266,8 @@ Items: {
 		DisplayName: 沼墓地のパイロン
 		Tooltip:
 			'''
-			２人以上の住民が近くにいる別のパイロンへテレポート
-			１種につき１つだけ、適したバイオームに設置することができる
+			2人以上の住民が近くにいる別のパイロンへテレポート
+			1種につき1つだけ、適したバイオームに設置できる
 			'''
 	}
 
@@ -10251,7 +10276,7 @@ Items: {
 		Tooltip:
 			'''
 			近くにいる住民の数にかかわらずテレポート可能
-			１種につき１つだけ、適したバイオームに設置することができる
+			1種につき1つだけ、適したバイオームに設置できる
 			'''
 	}
 
@@ -10259,8 +10284,8 @@ Items: {
 		DisplayName: 沼地の造船所のパイロン
 		Tooltip:
 			'''
-			２人以上の住民が近くにいる別のパイロンへテレポート
-			１種につき１つだけ、適したバイオームに設置することができる
+			2人以上の住民が近くにいる別のパイロンへテレポート
+			1種につき1つだけ、適したバイオームに設置できる
 			'''
 	}
 
@@ -10268,8 +10293,8 @@ Items: {
 		DisplayName: クモ洞窟のパイロン
 		Tooltip:
 			'''
-			２人以上の住民が近くにいる別のパイロンへテレポート
-			１種につき１つだけ、適したバイオームに設置することができる
+			2人以上の住民が近くにいる別のパイロンへテレポート
+			1種につき1つだけ、適したバイオームに設置できる
 			'''
 	}
 
@@ -10277,8 +10302,8 @@ Items: {
 		DisplayName: 奇妙な森のパイロン
 		Tooltip:
 			'''
-			２人以上の住民が近くにいる別のパイロンへテレポート
-			１種につき１つだけ、適したバイオームに設置することができる
+			2人以上の住民が近くにいる別のパイロンへテレポート
+			1種につき1つだけ、適したバイオームに設置できる
 			'''
 	}
 
@@ -10287,7 +10312,7 @@ Items: {
 		Tooltip:
 			'''
 			近くにいる住民の数にかかわらずテレポート可能
-			１種につき１つだけ、適したバイオームに設置することができる
+			1種につき1つだけ、適したバイオームに設置できる
 			'''
 	}
 
@@ -10426,6 +10451,11 @@ Items: {
 		Tooltip: ""
 	}
 
+	RotWoodPlatformItem: {
+		DisplayName: 腐った木の足場
+		Tooltip: ""
+	}
+
 	RotWoodSinkItem: {
 		DisplayName: 腐った木のシンク
 		Tooltip: ""
@@ -10514,6 +10544,16 @@ Items: {
 	TintedGlassWallItem: {
 		DisplayName: 色付きガラスの壁
 		Tooltip: ""
+	}
+
+	SporeShroomTreeSaplingItem: {
+		DisplayName: 胞子キノコの胞子
+		Tooltip: 胞子キノコの苗を植える
+	}
+
+	WaxcapTreeSaplingItem: {
+		DisplayName: ワックスキャップの苗
+		Tooltip: ワックスキャップの苗を植える
 	}
 
 	BirchBathtubItem: {
@@ -11751,10 +11791,10 @@ MusicDisplay: {
 	RotGourd: Funky Pumpkin
 	SwampyCemetery: A Boneyard Too Far
 	SwampyCemeteryNight: Boneyard Fo Real
-	Raveyard: Graveyard Without The G & Bonerattlin' Raving
+	Raveyard: Raveyard Medley
 	Raveyard1: Graveyard Without The G
-	Raveyard2: Bonerattlin' Raving
-	RaveyardLegacy: Graveyard Without The G (Legacy Version)
+	Raveyard2: Neo Alkahouse
+	RaveyardLegacy: Graveyard Without The G (Legacy)
 	RaveyardLegacy2: Bonerattlin' Raving (Legacy)
 	SpookySpirit: Groovy Geist
 	UpperCatacombs: Tomb Crawlin'
@@ -13147,6 +13187,17 @@ Projectiles: {
 	HermitCrabSnip.DisplayName: Hermit Crab
 	HermitCrabGroundEffect.DisplayName: ""
 	QueenConchShellFall.DisplayName: Queen Conch Shell Fall
+	CatacombBoulderProj.DisplayName: Skullder
+	CatacombBoulderProj2.DisplayName: Skullder
+	CatacombBoulderProjGold.DisplayName: Golder
+	CatacombBoulderProj2Gold.DisplayName: Golder
+	WitchPotionMist.DisplayName: Nasty Gas
+	TinyPumpPutty.DisplayName: Tiny Pumpkin Putty
+	LingeringCandle.DisplayName: Lingering Candle
+	WitchesBrewProj.DisplayName: Witch's Brew
+	WitchesBrewMist.DisplayName: Poison Gas
+	ScarecrowBullet.DisplayName: Possessed Bullet
+	ScarecrowShotgunSoul.DisplayName: Soul
 }
 
 Tiles: {
@@ -13237,14 +13288,14 @@ Tiles: {
 
 	SpiritPotstiary: {
 		ShipyardShellPotName: 貝殻のツボ
-		ShipyardShellPotDescription: 
+		ShipyardShellPotDescription:
 			'''
 			お宝が
 			詰まった
 			古い貝殻。
 			'''
 		ShipyardCratePotName: 腐ったクレート
-		ShipyardCratePotDescription: 
+		ShipyardCratePotDescription:
 			'''
 			基本的な
 			物資が
@@ -13252,7 +13303,7 @@ Tiles: {
 			古木箱。
 			'''
 		CatacombPotUpperName: カタコンベ表層のツボ
-		CatacombPotUpperDescription: 
+		CatacombPotUpperDescription:
 			'''
 			宝物が
 			入った
@@ -13260,7 +13311,7 @@ Tiles: {
 			ツボ。
 			'''
 		CatacombPotLowerName: カタコンベ深層のツボ
-		CatacombPotLowerDescription: 
+		CatacombPotLowerDescription:
 			'''
 			宝物が
 			入った
@@ -13268,7 +13319,7 @@ Tiles: {
 			ツボ。
 			'''
 		ChristmasPotName: クリスマスプレゼント
-		ChristmasPotDescription: 
+		ChristmasPotDescription:
 			'''
 			珍しい
 			ポーションや
@@ -13277,7 +13328,7 @@ Tiles: {
 			入っている。
 			'''
 		TarPitsPotName: タール坑のツボ
-		TarPitsPotDescription: 
+		TarPitsPotDescription:
 			'''
 			古代の
 			陶器。
@@ -13288,7 +13339,7 @@ Tiles: {
 			いる。
 			'''
 		OceanPotName: 骨の山
-		OceanPotDescription: 
+		OceanPotDescription:
 			'''
 			何かの
 			...残骸。
@@ -13298,7 +13349,7 @@ Tiles: {
 			ことがある。
 			'''
 		FarmsPotName: 悪臭を放つ植木鉢
-		FarmsPotDescription: 
+		FarmsPotDescription:
 			'''
 			植物を
 			育てるための
@@ -13308,7 +13359,7 @@ Tiles: {
 			いる。
 			'''
 		NoseTemplePotName: デカ鼻のツボ
-		NoseTemplePotDescription: 
+		NoseTemplePotDescription:
 			'''
 			鼻の教団が
 			崇拝する
@@ -13317,7 +13368,7 @@ Tiles: {
 			作ったもの。
 			'''
 		SpiderCavePotName: 調理鍋
-		SpiderCavePotDescription: 
+		SpiderCavePotDescription:
 			'''
 			大昔の人々が
 			食事を
@@ -13326,7 +13377,7 @@ Tiles: {
 			もの。
 			'''
 		SpookyBiomePotName: 不気味なツボ
-		SpookyBiomePotDescription: 
+		SpookyBiomePotDescription:
 			'''
 			ハロウィンの
 			お菓子入れに
@@ -13390,11 +13441,9 @@ Tiles: {
 	LabSafe.MapEntry: Rusty Safe
 	EyeTreeShort.MapEntry: Eye Stalk
 	LittleSpiderJar.MapEntry: Little Spider Jar
-	GrottoTree1.MapEntry: Grotto Tree
-	GrottoTree2.MapEntry: Grotto Tree
-	GrottoTree3.MapEntry: Grotto Tree
 	GrottoTreeSapling.MapEntry: Sapling
 	SporeShroomTreeSapling.MapEntry: Sapling
+	SporeShroomTree.MapEntry: Giant Spore Shroom
 	BirchChest.MapEntry: Old Birch Chest
 	BroccoliSapling.MapEntry: Broccoli Sapling
 	TubeWormSapling.MapEntry: Tube Worm Polyp
@@ -13406,6 +13455,8 @@ Tiles: {
 	GiantPirateChest.MapEntry: Pirate's Treasure
 	RotWoodChest.MapEntry: Rotted Wood Chest
 	ShipyardPylon.MapEntry: Shipyard Pylon
+	WaxcapTreeSapling.MapEntry: Waxcap Sapling
+	WaxcapTree.MapEntry: Giant Waxcap
 }
 
 UI: {

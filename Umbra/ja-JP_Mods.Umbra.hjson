@@ -1,422 +1,129 @@
-Projectiles: {
-	DodgeDagger: {
-		DisplayName: ドッジ・ダガー
-	}
-}
+# This file will automatically update with entries for new content after a build and reload.
 
-Buffs: {
-	Doomed: {
-		Description: 被ダメージが50%増加
-		DisplayName: 呪われた
-	}
-}
-
-Passives: {
-	Halfbloods: {
-		Tooltip: 夜の後半は常にブラッドムーンになる
-		Name: ハーフブラッド
-	}
-
-	BloodMoonBleed: {
-		Tooltip: ブラッドムーン中に出現する敵は[c/AAAAFF:+10%]の確率で出血を付与
-		Name: ブラッドムーン敵出血率
-	}
-
-	BloodMoonStrength: {
+Items: {
+	DebugStick: {
+		DisplayName: デバッグスティック
 		Tooltip:
 			'''
-			ブラッドムーン中に出現する敵は[c/AAAAFF:+1]のダメージ
-			ブラッドムーン中に出現する敵は[c/AAAAFF:+1]の防御力
+			アイテムのテンプレート
+			このツールチップは置き換える義務あり 
+			富士山に雪が降っている
 			'''
-		Name: ブラッドムーン敵強化
 	}
 
-	CreepingDarkness: {
-		Tooltip: 暗闇にいる間は光が減少し、明るい場所に戻るとゆっくり回復
-		Name: 忍び寄る闇
+	UmbraPickup: {
+		DisplayName: アンブラポイント
+		Tooltip: ""
 	}
 
-	Darkness: {
-		Tooltip: 光量が[c/AAAAFF:0.5%]減少
-		Name: 闇
-	}
-
-	FlyingDaggers: {
-		Tooltip: 敵が回避するとランダムな方向に短剣を投げる
-		Name: 飛び交う短剣
-	}
-
-	Mundanity: {
-		Tooltip: 最初の[c/AAAAFF:2]つのアクセサリスロットが封印される
-		Name: 平凡
-	}
-
-	TemporalTrance: {
-		Tooltip: 全ての動作が[c/AAAAFF:25%]高速化
-		Name: 時の恍惚
-	}
-
-	VampiricHorde: {
-		Tooltip: 敵が近接攻撃で[c/AAAAFF:100]ライフを回復
-		Name: 吸血の群れ
-	}
-
-	TwistOfFate: {
+	MundanityItem: {
+		DisplayName: 平凡
 		Tooltip:
 			'''
-			呪いのポジティブ効果の多くを無効化・無効にする
-
-			[c/FF4444:警告]: [c/FFAAAA:有益な効果は一切ありません！]
+			[c/888888:効果なし]
+			[c/888888:取り外し不可]
 			'''
-		Name: 運命のいたずら
 	}
 
-	PanicGuard: {
-		Tooltip: HPが[c/AAAAFF:33%]以下の敵は[c/AAAAFF:+15]防御力を得る
-		Name: パニックガード
-	}
-
-	Mending: {
-		Tooltip: 敵のライフ自然回復が[c/AAAAFF:50%]増進
-		Name: 回復強化
-	}
-
-	ManaFlux: {
-		Tooltip: 出血中のプレイヤーはマナを急速に失う
-		Name: マナの乱流
-	}
-
-	PiercePenalty: {
-		Tooltip: 敵に当たると[c/AAAAFF:+1]ピアースを消費
-		Name: ピアース低下
-	}
-
-	ManaDamage: {
-		Tooltip: ダメージを受けると[c/AAAAFF:10]マナを失う
-		Name: マナ吸収
-	}
-
-	ManaCost: {
-		Tooltip: すべての武器の使用に[c/AAAAFF:+1]マナが必要
-		Name: マナ消費増加
-	}
-
-	ManaTithe: {
-		Tooltip: すべての武器の使用に[c/AAAAFF:+4]マナが必要
-		Name: マナの重み
-	}
-
-	Heartbreakers: {
-		Tooltip: 被ダメ時に最大HPが[c/AAAAFF:20]減少し、時間経過で回復
-		Name: ハートブレイカー
-	}
-
-	BadMedicine: {
+	ShrineItem: {
+		DisplayName: アンブラの祠
 		Tooltip:
 			'''
-			回復アイテムを使うと[c/AAAAFF:5]秒間呪われた状態になる
-			呪いは被ダメージを50%増加させるデバフ
+			アンブラを保管できる闇の祠
+			祠を右クリックすると、持っているアンブラをすべて預ける
+			アンブラを持っていないときに右クリックすると、預けていたアンブラを引き出す
 			'''
-		Name: 悪い薬
 	}
 
-	HardmodeEndurance: {
-		Tooltip: 敵が受けるダメージが[c/AAAAFF:6%]減少
-		Name: 敵耐久強化
+	Slottable: {
+		DisplayName: 開発用の宝石
+		Tooltip: 宝石システムのテストに使用する
 	}
 
-	EnemyMoreLife: {
-		Tooltip: 敵のHPが[c/AAAAFF:10%]増加
-		Name: 敵HP増加
-	}
-
-	SicklyPotions: {
-		Tooltip: 回復アイテムの効果が即時ではなく徐々に回復する
-		Name: 不健康なポーション
-	}
-
-	PotionHealing: {
-		Tooltip: 回復アイテムの効果が[c/AAAAFF:-5]減少
-		Name: 回復量減少
-	}
-
-	PotionSickness: {
-		Tooltip: ポーション酔いの持続が[c/AAAAFF:5]秒延長
-		Name: ポーション酔い延長
-	}
-
-	EnemyDodge: {
-		Tooltip: 敵がダメージを回避する確率が[c/AAAAFF:+2%]
-		Name: 敵の回避率
-	}
-
-	CalamityDamage: {
-		Tooltip: Calamityの敵のダメージが[c/AAAAFF:+1]
-		Name: Calamity敵ダメージ
-	}
-
-	CalamityGate: {
-		Tooltip: Calamityが有効化されているときのみ取得可能
-		Name: Mod制限：Calamity
-	}
-
-	StarlightEnemyBarrier: {
-		Tooltip: 敵の最大バリアが[c/AAAAFF:+20]
-		Name: 敵バリア
-	}
-
-	StarlightRiverGate: {
-		Tooltip: Starlight Riverが有効化されているときのみ取得可能
-		Name: Mod制限：Starlight River
-	}
-
-	WormsInfluence: {
+	CraftedGem: {
+		DisplayName: "{0}{1}（加工宝石）"
 		Tooltip:
 			'''
-			敵が受けるダメージが[c/AAAAFF:15%]減少
-			ワーム系の敵はさらに[c/AAAAFF:10%]減少
+			[c/AAAAAA:アンブラの樹のソケットにはめると、効果を得る]
+			[c/AAAAAA:リフォージで一部の効果を変更できる]
 			'''
-		Name: ワームの影響
+		Variant1_0: 粗削りな
+		Variant1_1: 人造の
+		Variant1_2: 不完全な
+		Variant1_3: くすんだ
+		Variant1_4: 傷のある
+		Variant2_0: 結晶群
+		Variant2_1: 晶洞
+		Variant2_2: 結晶
+		Variant2_3: 塊
+		Variant2_4: 石
 	}
 
-	VengefulShades: {
+	LargeGem: {
+		DisplayName: "{0}{1}（大粒の宝石）"
+		Tooltip: "[c/AAAAAA:アンブラの樹のソケットにはめると、効果を得る]"
+		Variant1_0: きらめく
+		Variant1_1: 輝く
+		Variant1_2: まばゆい
+		Variant1_3: 光り輝く
+		Variant1_4: 星のように輝く
+		Variant2_0: 結晶群
+		Variant2_1: 晶洞
+		Variant2_2: 結晶
+		Variant2_3: 宝玉
+		Variant2_4: 石
+	}
+
+	BasicSetting: {
+		DisplayName: 基本の台座
+		Tooltip: 宝石のクラフトに使用する
+	}
+
+	DoomSigil: {
+		DisplayName: 呪いの印章
 		Tooltip:
 			'''
-			敵が死亡時に[c/AAAAFF:10%]の確率でレイスを召喚
-			レイスは必ず追加のアンブラをドロップ
+			宝石用ソケットを埋める。有益な効果はない
+			[c/AAAAAA:アンブラの樹のソケットにはめると、効果を得る]
 			'''
-		Name: 復讐の影
 	}
 
-	SpontaneousGeneration: {
-		Tooltip: 敵が死亡時に[c/AAAAFF:10%]の確率で分裂する
-		Name: 自然発生
+	CraftableGemCraft: {
+		DisplayName: ランダムな加工宝石
+		Tooltip: "[c/AAAAAA:ランダムな加工宝石をクラフトする。アンブラの樹のソケットにはめると、有益な効果を得る]"
 	}
 
-	InstrumentsOfHarm: {
-		Tooltip: 敵が[c/AAAAFF:20%]の確率で凶悪化し、ダメージが[c/AAAAFF:50%]増加
-		Name: 害の器
-	}
-
-	DoomConflux: {
-		Tooltip:
-			'''
-			敵は[c/AAAAFF:10]ドゥームごとに[c/AAAAFF:+1%]の確率で呪いを付与
-			呪いは被ダメージを50%増加させるデバフ
-			'''
-		Name: 呪いの連鎖
-	}
-
-	DoomBeacon: {
-		Tooltip: "[c/AAAAFF:5]ドゥームごとに出現率が[c/AAAAFF:1%]増加"
-		Name: 呪いの灯火
-	}
-
-	Comorbidity: {
-		Tooltip:
-			'''
-			毒状態のプレイヤーは同時に猛毒状態になる
-			猛毒状態のプレイヤーは同時に毒状態になる
-			'''
-		Name: 合併症
-	}
-
-	HardmodeDoubleChance: {
-		Tooltip: 敵がペアで出現する確率が[c/AAAAFF:+5%]
-		Name: 双子の出現率
-	}
-
-	HardmodeStrengthPerDoom: {
-		Tooltip:
-			'''
-			敵のダメージが[c/AAAAFF:20]ドゥームごとに[c/AAAAFF:1%]増加
-			敵のHPが[c/AAAAFF:10]ドゥームごとに[c/AAAAFF:+1]増加
-			'''
-		Name: 呪われた体
-	}
-
-	HardmodeEnemyVenom: {
-		Tooltip: 敵が[c/AAAAFF:+2%]の確率で猛毒を付与
-		Name: 敵の猛毒付与率
-	}
-
-	HardmodeEnemyPoision: {
-		Tooltip: 敵が[c/AAAAFF:+10%]の確率で毒を付与
-		Name: 敵の毒付与率
-	}
-
-	HardmodeStrength: {
-		Tooltip:
-			'''
-			ボス以外の敵が受けるダメージが[c/AAAAFF:2%]減少
-			ボス以外の敵のダメージが[c/AAAAFF:5%]増加
-			'''
-		Name: 通常敵の強化
-	}
-
-	SpawnRate: {
-		Tooltip: 出現率が[c/AAAAFF:5%]増加
-		Name: 出現率上昇
-	}
-
-	StrengthPerDoom: {
-		Tooltip:
-			'''
-			敵のダメージが[c/AAAAFF:30]ドゥームごとに[c/AAAAFF:1%]増加
-			敵のHPが[c/AAAAFF:20]ドゥームごとに[c/AAAAFF:+1]増加
-			'''
-		Name: 呪われた体
-	}
-
-	BossStrength: {
-		Tooltip:
-			'''
-			ボスが受けるダメージが[c/AAAAFF:2%]減少
-			ボスのダメージが[c/AAAAFF:5%]増加
-			'''
-		Name: ボス強化
-	}
-
-	VitalityVortex: {
-		Tooltip:
-			'''
-			プレイヤーの周囲（[c/AAAAFF:10]ブロック以内）の敵は毎秒[c/AAAAFF:+20]ライフ回復
-			プレイヤーは周囲に敵がいるとライフ自然回復が[c/AAAAFF:25%]低下
-			'''
-		Name: 活力の渦
-	}
-
-	ElongatedEngagements: {
-		Tooltip:
-			'''
-			ボスのHPが[c/AAAAFF:50%]増加
-			追加でトレジャーバッグをドロップ
-			'''
-		Name: 長引く戦闘
-	}
-
-	DeadlyDuels: {
-		Tooltip:
-			'''
-			ボスのダメージが[c/AAAAFF:30%]増加
-			追加でトレジャーバッグをドロップ
-			'''
-		Name: 死の決闘
-	}
-
-	HardmodeGate: {
-		Tooltip:
-			'''
-			地獄の肉を捧げることでのみ満たされる
-			このノードを通るには[c/FF7766:ハードモード]に突入せよ
-			'''
-		Name: 肉のるつぼ
-	}
-
-	EnemySurvival: {
-		Tooltip:
-			'''
-			敵のHPが[c/AAAAFF:+25]
-			敵の防御が[c/AAAAFF:+1]
-			'''
-		Name: 敵の生存力
-	}
-
-	EnemyPoision: {
-		Tooltip: 敵が[c/AAAAFF:+5%]の確率で毒を付与
-		Name: 敵の毒付与率
-	}
-
-	MoreEnemyDamage: {
-		Tooltip: 敵のダメージが[c/AAAAFF:5%]増加
-		Name: 敵ダメージ増加
-	}
-
-	UndeniableFoes: {
-		Tooltip: 敵がノックバックを受けない
-		Name: 押し返せぬ敵
-	}
-
-	BurningBlood: {
-		Tooltip: 出血中のプレイヤーは常に燃焼状態になる
-		Name: 燃え上がる血
-	}
-
-	EnemyEndurance: {
-		Tooltip: 敵が受けるダメージが[c/AAAAFF:2%]減少
-		Name: 敵耐久力
-	}
-
-	EnemyDefense: {
-		Tooltip: 敵の防御力が[c/AAAAFF:+1]
-		Name: 敵防御力
-	}
-
-	EnemyRegen: {
-		Tooltip: 敵のライフ自然回復が毎秒[c/AAAAFF:+1]
-		Name: 敵ライフ回復
-	}
-
-	EnemyLife: {
-		Tooltip: 敵のHPが[c/AAAAFF:3%]増加
-		Name: 敵ライフ
-	}
-
-	EnemyBleed: {
-		Tooltip: 敵が[c/AAAAFF:+5%]の確率で出血を付与
-		Name: 敵の出血付与率
-	}
-
-	PlayerWither: {
-		Tooltip: プレイヤーのライフ自然回復が[c/AAAAFF:5%]減少
-		Name: 回復力低下
-	}
-
-	StartPoint: {
-		Tooltip: これはアンブラの樹だ。アンブラポイントを使ってゲームを難しくしつつ報酬も増やせる。点滅しているノードを左クリックで取得、他のノードに依存していないノードは右クリックで解除し、アンブラポイントの半分を返還できる。
-		Name: アンブラの樹
-	}
-
-	EnemyDamage: {
-		Tooltip: 敵のダメージが[c/AAAAFF:+1]
-		Name: 敵ダメージ
+	LargeGemDropPlaceholder: {
+		DisplayName: ランダムな大粒の宝石
+		Tooltip: "[c/AAAAAA:効果を変更できないランダムな宝石。アンブラの樹のソケットにはめると、強力な効果を得る]"
 	}
 }
 
 GUI: {
-	InventoryButton: {
-		Description:
-			'''
-			これをクリックするとアンブラの樹が開く
-			アンブラポイントを消費してゲームの難易度を上げることができる
-
-			[c/AAAAFF:{0}] / [c/AAAAFF:{1}] 撃破で次のポイント獲得
-			'''
-		Title: アンブラの樹（未使用のアンブラ [c/CC88FF:{0}]）
-	}
-
-	Node: {
-		Refund: 払い戻し: [c/BB88FF:{0} アンブラ]
-		Cost: コスト: [c/BB88FF:{0} アンブラ]
-		Doom: 呪い: [c/FFAAAA:{0} ドゥーム]
-	}
-
 	Tree: {
-		FullscreenButton: フルスクリーン切替
-		CloseButton: 閉じる
-		EditModeTooltip:
+		Umbra: アンブラ
+		UmbraTooltipTitle: "残りアンブラポイント：{0}"
+		UmbraTooltipDesc:
 			'''
-			編集モード操作説明:
-			左クリックで選択、グリッドに左クリックで追加
-			ノードを左クリックで選択、右クリックで削除
-			Shift＋左クリックで選択中のノードと接続
-			Shift＋右クリックで接続を解除
-			選択肢を右クリックでそのノードに選択変更
+			アンブラポイントはアンブラの樹でノードを取得するために使用
+			呪いが高いほどアンブラを得る確率が上昇
+			現在、敵を倒したときにアンブラポイントをドロップする確率は[c/AAAAFF:{0}%]
+			'''
+		Doom: 呪い
+		DoomTooltipTitle: "呪い：{0}"
+		DoomTooltipDescDefault:
+			'''
+			呪いはアンブラの樹がゲームの難易度に与える影響の概算
+			さらに以下の恩恵を得る:
+
+			[c/FFDD88:ゴールド]: [c/AAAAFF:{0}%] ゴールド獲得量増加
+			[c/99FF99:運]: [c/AAAAFF:+{1}] 運
+			[c/FF9999:ドロップ]: [c/AAAAFF:{2}%] ダブルドロップ率
+			[c/DDAAFF:アンブラ]: [c/AAAAFF:+{3}%] アンブラドロップ率
 			'''
 		DoomTooltipDescInverted:
 			'''
 			呪いはアンブラの樹がゲームの難易度に与える影響の概算
-
 			現在「運命のいたずら」を選択しているため、以下のペナルティを受ける:
 
 			[c/FFDD88:ゴールド]: [c/AAAAFF:{0}%] ゴールド獲得量減少
@@ -426,52 +133,620 @@ GUI: {
 
 			[c/DDAAFF:アンブラ]: [c/AAAAFF:+{2}%] アンブラドロップ率
 			'''
-		DoomTooltipDescDefault:
+		EditModeTooltip:
 			'''
-			呪いはアンブラの樹がゲームの難易度に与える影響の概算
+			編集モード操作説明:
+			左クリックで選択、グリッドに左クリックで追加
+			ノードを左クリックで選択、右クリックで削除
+			Shift＋左クリックで選択中のノードと接続
+			Shift＋右クリックで接続を解除
+			選択肢を右クリックでそのノードに選択変更
+			'''
+		CloseButton: 閉じる
+		FullscreenButton: フルスクリーン切替
+		StatButton: 効果一覧の表示切替
+		ExportButton: アンブラの樹をエクスポート
+		EditButton: カスタムツリーを有効化・編集
+		EditButtonDesc:
+			'''
+			このワールドのアンブラの樹を、配置を自由に編集できるカスタムツリーに変更する。独自の設定で遊ぶサーバーにも使える！
 
-			さらに以下の恩恵を得る:
+			[c/FF4444: 警告：この変更は元に戻せない！]
+			'''
+		MaxOne: 最大1
+		CostEditName: コスト
+		CostEditDesc: 選択中のノードを取得するためのコスト
+		Export: エクスポート先：{0}
+	}
 
-			[c/FFDD88:ゴールド]: [c/AAAAFF:{0}%] ゴールド獲得量増加
-			[c/99FF99:運]: [c/AAAAFF:+{1}] 運
-			[c/FF9999:ドロップ]: [c/AAAAFF:{2}%] ダブルドロップ率
-			[c/DDAAFF:アンブラ]: [c/AAAAFF:+{3}%] アンブラドロップ率
+	Node: {
+		Doom: 呪い: [c/FFAAAA:{0}]
+		Cost: コスト: [c/BB88FF:{0} アンブラ]
+		Refund: 払い戻し: [c/BB88FF:{0} アンブラ]
+	}
+
+	InventoryButton: {
+		Title: アンブラの樹（未使用のアンブラ [c/CC88FF:{0}]）
+		Description:
 			'''
-		DoomTooltipTitle: "{0} の呪い"
-		Doom: 呪い
-		UmbraTooltipDesc:
+			これをクリックするとアンブラの樹が開く。アンブラポイントを消費してゲームの難易度を上げることができる
+
+			[c/AAAAFF:{0}] / [c/AAAAFF:{1}] 撃破で次のポイント獲得
 			'''
-			アンブラポイントはアンブラの樹でノードを取得するために使用
-			ドゥームポイントが高いほどアンブラを得る確率が上昇
-			現在のアンブラドロップ確率は[c/AAAAFF:{0}%]
+	}
+
+	Notification: {
+		ResetMessageName: "[c/CC88FF:アンブラの樹をリセット]"
+		ResetMessageBody:
 			'''
-		UmbraTooltipTitle: "残りアンブラポイント：{0}"
-		Umbra: アンブラ
+			アンブラの樹が変更されたため、すべてのノードが解除された。消費したアンブラは払い戻されたので、新しい樹に自由に割り振り直せる！
+
+			[c/bbbbbb:この通知をクリックすると閉じる。]
+			'''
+		CustomErrorMessageName: "[c/CC88FF:アンブラの樹をリセット]"
+		CustomErrorMessageBody:
+			'''
+			カスタムツリーの読み込み中にエラーが発生したか、ツリーのデータが破損していた。アンブラの樹はデフォルトに戻り、消費したポイントは払い戻された。
+
+			[c/bbbbbb:この通知をクリックすると閉じる。]
+			'''
+	}
+
+	WorldSelect.Custom: カスタム
+}
+
+UmbraPassives: {
+	EnemyDamage: {
+		Name: 敵ダメージ
+		Tooltip: 敵のダメージが[c/AAAAFF:+1]
+	}
+
+	StartPoint: {
+		Name: アンブラの樹
+		Tooltip: これはアンブラの樹だ。アンブラポイントを使ってゲームを難しくしつつ報酬も増やせる。点滅しているノードは、表示されたコストを支払って左クリックで取得できる。ほかのノードの前提になっていないノードは右クリックで解除し、アンブラポイントの半分を取り戻せる。
+	}
+
+	PlayerWither: {
+		Name: 回復力低下
+		Tooltip: プレイヤーのライフ自然回復が[c/AAAAFF:5%]減少
+	}
+
+	EnemyBleed: {
+		Name: 敵の出血付与率
+		Tooltip: 敵が[c/AAAAFF:+5%]の確率で出血を付与
+	}
+
+	EnemyLife: {
+		Name: 敵ライフ
+		Tooltip: 敵のHPが[c/AAAAFF:3%]増加
+	}
+
+	EnemyRegen: {
+		Name: 敵ライフ回復
+		Tooltip: 敵のライフ自然回復が毎秒[c/AAAAFF:+1]
+	}
+
+	EnemyDefense: {
+		Name: 敵防御力
+		Tooltip: 敵の防御力が[c/AAAAFF:+1]
+	}
+
+	EnemyEndurance: {
+		Name: 敵耐久力
+		Tooltip: 敵が受けるダメージが[c/AAAAFF:2%]減少
+	}
+
+	BurningBlood: {
+		Name: 燃え上がる血
+		Tooltip: 出血中のプレイヤーは常に「燃えている！」状態になる
+	}
+
+	UndeniableFoes: {
+		Name: 押し返せぬ敵
+		Tooltip: 敵がノックバックを受けない
+	}
+
+	MoreEnemyDamage: {
+		Name: 敵ダメージ増加
+		Tooltip: 敵のダメージが[c/AAAAFF:1.05倍]
+	}
+
+	EnemyPoision: {
+		Name: 敵の毒付与率
+		Tooltip: 敵が[c/AAAAFF:+5%]の確率で毒を付与
+	}
+
+	EnemySurvival: {
+		Name: 敵の生存力
+		Tooltip:
+			'''
+			敵のHPが[c/AAAAFF:+25]
+			敵の防御が[c/AAAAFF:+1]
+			'''
+	}
+
+	HardmodeGate: {
+		Name: 肉のるつぼ
+		Tooltip:
+			'''
+			地獄の肉を捧げることでのみ満たされる
+			このノードを通るには[c/FF7766:ハードモード]に突入せよ
+			'''
+	}
+
+	DeadlyDuels: {
+		Name: 死の決闘
+		Tooltip:
+			'''
+			ボスのダメージが[c/AAAAFF:1.3倍]
+			ボスが追加でトレジャーバッグを[c/AAAAFF:+1]個ドロップ
+			'''
+	}
+
+	ElongatedEngagements: {
+		Name: 長引く戦闘
+		Tooltip:
+			'''
+			ボスのHPが[c/AAAAFF:1.5倍]
+			ボスが追加でトレジャーバッグを[c/AAAAFF:+1]個ドロップ
+			'''
+	}
+
+	VitalityVortex: {
+		Name: 活力の渦
+		Tooltip:
+			'''
+			プレイヤーの周囲（[c/FFFFAA:10]ブロック以内）の敵は毎秒[c/AAAAFF:+20]ライフ回復
+			プレイヤーは周囲（[c/FFFFAA:10]ブロック以内）に敵がいるとライフ自然回復が[c/AAAAFF:25%]低下
+			'''
+	}
+
+	BossStrength: {
+		Name: ボス強化
+		Tooltip:
+			'''
+			ボスが受けるダメージが[c/AAAAFF:2%]減少
+			ボスのダメージが[c/AAAAFF:5%]増加
+			'''
+	}
+
+	StrengthPerDoom: {
+		Name: 呪われた体
+		Tooltip:
+			'''
+			敵は[c/FFFFAA:150]の呪いごとに防御力を[c/AAAAFF:+1]無視
+			敵のHPが[c/FFFFAA:50]の呪いごとに[c/AAAAFF:+1]増加
+			'''
+	}
+
+	SpawnRate: {
+		Name: 出現率上昇
+		Tooltip: "出現率が[c/AAAAFF:5%]増加"
+	}
+
+	HardmodeStrength: {
+		Name: 通常敵の強化
+		Tooltip:
+			'''
+			ボス以外の敵が受けるダメージが[c/AAAAFF:2%]減少
+			ボス以外の敵のダメージが[c/AAAAFF:5%]増加
+			'''
+	}
+
+	HardmodeEnemyPoision: {
+		Name: 敵の毒付与率
+		Tooltip: 敵が[c/AAAAFF:+10%]の確率で毒を付与
+	}
+
+	HardmodeEnemyVenom: {
+		Name: 敵の猛毒付与率
+		Tooltip: 敵が[c/AAAAFF:+2%]の確率で酸性毒を付与
+	}
+
+	HardmodeStrengthPerDoom: {
+		Name: 呪われた体
+		Tooltip:
+			'''
+			敵のダメージが[c/FFFFAA:150]の呪いごとに[c/AAAAFF:1%]増加
+			敵のHPが[c/FFFFAA:50]の呪いごとに[c/AAAAFF:+1]増加
+			'''
+	}
+
+	HardmodeDoubleChance: {
+		Name: 双子の出現率
+		Tooltip: "敵がペアで出現する確率が[c/AAAAFF:+5%]"
+	}
+
+	Comorbidity: {
+		Name: 合併症
+		Tooltip:
+			'''
+			毒状態のプレイヤーは同時に酸性毒状態になる
+			酸性毒状態のプレイヤーは同時に毒状態になる
+			'''
+	}
+
+	DoomBeacon: {
+		Name: 呪いの灯火
+		Tooltip: "[c/FFFFAA:5]の呪いごとに出現率が[c/AAAAFF:1%]増加"
+	}
+
+	DoomConflux: {
+		Name: 呪いの連鎖
+		Tooltip: 敵は[c/FFFFAA:10]の呪いごとに[c/AAAAFF:+1%]の確率で「呪われた」を付与 [c/999999:（「呪われた」は被ダメージが1.5倍になるデバフ）]
+	}
+
+	InstrumentsOfHarm: {
+		Name: 害の器
+		Tooltip: 敵が[c/AAAAFF:20%]の確率で凶悪化した状態で出現し、ダメージが1.5倍になる
+	}
+
+	SpontaneousGeneration: {
+		Name: 自然発生
+		Tooltip: 敵が死亡時に[c/AAAAFF:10%]の確率で2体に分裂する
+	}
+
+	VengefulShades: {
+		Name: 復讐の影
+		Tooltip:
+			'''
+			敵が死亡時に[c/AAAAFF:10%]の確率でレイスを召喚
+			レイスは必ず追加のアンブラをドロップ
+			'''
+	}
+
+	WormsInfluence: {
+		Name: ワームの影響
+		Tooltip:
+			'''
+			敵が受けるダメージが[c/AAAAFF:15%]減少
+			ワーム系の敵はさらに[c/AAAAFF:10%]減少
+			'''
+	}
+
+	StarlightRiverGate: {
+		Name: Mod制限：Starlight River
+		Tooltip: Starlight Riverが有効化されているときのみ取得可能
+	}
+
+	StarlightEnemyBarrier: {
+		Name: 敵バリア
+		Tooltip: 敵の最大バリアが[c/AAAAFF:+20]
+	}
+
+	CalamityGate: {
+		Name: Mod制限：Calamity
+		Tooltip: Calamityが有効化されているときのみ取得可能
+	}
+
+	CalamityDamage: {
+		Name: Calamity敵ダメージ
+		Tooltip: Calamityの敵のダメージが[c/AAAAFF:+1]
+	}
+
+	EnemyDodge: {
+		Name: 敵の回避率
+		Tooltip: 敵がダメージを回避する確率が[c/AAAAFF:+2%]
+	}
+
+	PotionSickness: {
+		Name: ポーション酔い延長
+		Tooltip: ポーション酔いの持続が[c/AAAAFF:5]秒延長
+	}
+
+	PotionHealing: {
+		Name: 回復量減少
+		Tooltip: 回復アイテムによるライフ回復量が[c/AAAAFF:-5]
+	}
+
+	SicklyPotions: {
+		Name: 不健康なポーション
+		Tooltip: 回復アイテムの効果が即時ではなく徐々に回復する
+	}
+
+	EnemyMoreLife: {
+		Name: 敵HP増加
+		Tooltip: 敵のHPが[c/AAAAFF:1.1倍]
+	}
+
+	HardmodeEndurance: {
+		Name: 敵耐久強化
+		Tooltip: 敵が受けるダメージが[c/AAAAFF:6%]減少
+	}
+
+	BadMedicine: {
+		Name: 悪い薬
+		Tooltip: 回復アイテムを使うと[c/AAAAFF:5]秒間呪われた状態になる [c/999999:（「呪われた」は被ダメージが1.5倍になるデバフ）]
+	}
+
+	Heartbreakers: {
+		Name: ハートブレイカー
+		Tooltip: 被ダメ時に最大HPが[c/AAAAFF:20]減少し、時間経過で回復
+	}
+
+	ManaTithe: {
+		Name: マナの重み
+		Tooltip: すべての武器の使用に[c/AAAAFF:+4]マナが必要
+	}
+
+	ManaCost: {
+		Name: マナ消費増加
+		Tooltip: すべての武器の使用に[c/AAAAFF:+1]マナが必要
+	}
+
+	ManaDamage: {
+		Name: マナ吸収
+		Tooltip: ダメージを受けると[c/AAAAFF:10]マナを失う
+	}
+
+	PiercePenalty: {
+		Name: ピアース低下
+		Tooltip: 敵に当たると[c/AAAAFF:+1]ピアースを消費
+	}
+
+	ManaFlux: {
+		Name: マナの乱流
+		Tooltip: 出血中のプレイヤーはマナを急速に失う
+	}
+
+	Mending: {
+		Name: 回復強化
+		Tooltip: 敵のライフ自然回復が[c/AAAAFF:50%]増進
+	}
+
+	PanicGuard: {
+		Name: パニックガード
+		Tooltip: HPが[c/FFFFAA:33%]未満の敵は[c/AAAAFF:+15]防御力を得る
+	}
+
+	TwistOfFate: {
+		Name: 運命のいたずら
+		Tooltip:
+			'''
+			呪いの有益な効果の多くを無効にする
+
+			[c/FF4444:警告]: [c/FFAAAA:有益な効果は一切ありません！]
+			'''
+	}
+
+	VampiricHorde: {
+		Name: 吸血の群れ
+		Tooltip: 敵が近接攻撃で[c/AAAAFF:100]ライフを回復
+	}
+
+	TemporalTrance: {
+		Name: 時の恍惚
+		Tooltip: 全ての動作が[c/AAAAFF:25%]高速化
+	}
+
+	Mundanity: {
+		Name: 平凡
+		Tooltip: 最初の[c/AAAAFF:2]つのアクセサリスロットが封印される
+	}
+
+	FlyingDaggers: {
+		Name: 飛び交う短剣
+		Tooltip: 敵が回避するとランダムな方向に短剣を投げる
+	}
+
+	Darkness: {
+		Name: 闇
+		Tooltip: "光量が[c/AAAAFF:0.5%]減少"
+	}
+
+	CreepingDarkness: {
+		Name: 忍び寄る闇
+		Tooltip: 暗闇にいる間は光が減少し、明るい場所に戻るとゆっくり回復
+	}
+
+	BloodMoonStrength: {
+		Name: ブラッドムーン敵強化
+		Tooltip:
+			'''
+			ブラッドムーン中に出現する敵は[c/AAAAFF:+1]のダメージ
+			ブラッドムーン中に出現する敵は[c/AAAAFF:+1]の防御力
+			'''
+	}
+
+	BloodMoonBleed: {
+		Name: ブラッドムーン敵出血率
+		Tooltip: ブラッドムーン中に出現する敵は[c/AAAAFF:+10%]の確率で出血を付与
+	}
+
+	Halfbloods: {
+		Name: ハーフブラッド
+		Tooltip: 夜の後半は常にブラッドムーンになる
+	}
+
+	EnemyFrostburn: {
+		Name: 敵の霜焼け付与率
+		Tooltip: 敵が[c/AAAAFF:+5%]の確率で霜焼けを付与
+	}
+
+	EnemySlow: {
+		Name: 敵の鈍化付与率
+		Tooltip: 敵が[c/AAAAFF:+10%]の確率で鈍化を付与
+	}
+
+	Sluggishness: {
+		Name: 動作の鈍り
+		Tooltip:
+			'''
+			プレイヤーのアイテム使用速度が[c/AAAAFF:10%]低下
+			鈍化中はプレイヤーのアイテム使用速度が[c/AAAAFF:20%]低下
+			'''
+	}
+
+	Snowflakes: {
+		Name: 雪の結晶
+		Tooltip: ボス以外の敵が[c/AAAAFF:10%]の確率で魔力を帯びた雪の結晶をまとって出現 [c/999999:（雪の結晶をまとった敵は死亡時に鋭い氷片を放つ）]
+	}
+
+	EnemyStrength: {
+		Name: 通常敵の強化
+		Tooltip:
+			'''
+			ボス以外の敵のライフが[c/AAAAFF:2%]増加
+			ボス以外の敵のダメージが[c/AAAAFF:2%]増加
+			'''
+	}
+
+	GalvanizedGrunts: {
+		Name: 守りを固める雑兵
+		Tooltip: ボス以外の敵はライフが半分になると、防御力を[c/AAAAFF:+50]するシールドを得る。シールドに攻撃を当てるたび、その防御力が[c/FFFFAA:5]低下
+	}
+
+	UnloadedPassive: {
+		Name: 封印されたノード
+		Tooltip:
+			'''
+			効果なし 
+			[c/777777:このノードの所属先のModが無効になっているか、ノードが削除されている。]
+			'''
+	}
+
+	Slot: {
+		Name: 宝石用ソケット
+		Tooltip: 宝石をはめ込める
+	}
+
+	DefenseWhilePotion: {
+		Name: ポーション酔いの防御低下
+		Tooltip: ポーション酔いの間、プレイヤーの防御力が[c/AAAAFF:-2]
+	}
+
+	CorrosiveConcoctions: {
+		Name: 腐食性の調合薬
+		Tooltip: 回復アイテムを使うと[c/AAAAFF:20]秒間セット効果破壊を受ける [c/999999:（セット効果破壊は防具のセット効果を無効にする）]
+	}
+
+	SetShatter: {
+		Name: セット効果破壊
+		Tooltip: ライフが半分未満の状態で攻撃を受けると、セット効果破壊を受ける [c/999999:（セット効果破壊は防具のセット効果を無効にする）]
+	}
+
+	WeaknessWhilePotion: {
+		Name: ポーション酔いの与ダメージ低下
+		Tooltip: ポーション酔いの間、プレイヤーの与ダメージが[c/AAAAFF:2%]減少
+	}
+
+	EnemyPenetrate: {
+		Name: 敵の防御貫通
+		Tooltip: 敵が防御力を[c/AAAAFF:+2]無視
 	}
 }
 
-Items: {
-	MundanityItem: {
-		Tooltip:
-			'''
-			[c/888888:効果なし]
-			[c/888888:取り外し不可]
-			'''
-		DisplayName: 平凡
+UmbraSlottableEffects: {
+	PlayerLifeEffect.Tooltip: プレイヤーの最大ライフが[c/AAAAFF:+{0}]
+	PlayerCritEffect.Tooltip: プレイヤーのクリティカル率が[c/AAAAFF:+{0}%]
+	PlayerDamageEffect.Tooltip: プレイヤーの与ダメージが[c/AAAAFF:{0}%]増加
+	PlayerDefenseEffect.Tooltip: プレイヤーの防御力が[c/AAAAFF:+{0}]
+	PlayerEnduranceEffect.Tooltip: プレイヤーの被ダメージが[c/AAAAFF:{0}%]減少
+	PlayerLifeRegenEffect.Tooltip: プレイヤーのライフ自然回復が毎秒[c/AAAAFF:+{0}]
+	PlayerManaEffect.Tooltip: プレイヤーの最大マナが[c/AAAAFF:+{0}]
+	PlayerManaRegenEffect.Tooltip: プレイヤーのマナ自然回復が毎秒[c/AAAAFF:+{0}]
+	PlayerSpeedEffect.Tooltip: プレイヤーの移動速度が[c/AAAAFF:{0}%]上昇
+	PlayerFlightEffect.Tooltip: プレイヤーの翼での飛行時間が[c/AAAAFF:+{0}]秒
+	PlayerKnockbackEffect.Tooltip: プレイヤーのノックバックが[c/AAAAFF:{0}%]増加
+	PlayerArmorPenetrateEffect.Tooltip: プレイヤーが敵の防御力を[c/AAAAFF:+{0}]無視
+	Flamebolts.Tooltip: "[i:75]プレイヤーが攻撃すると、敵を追尾する火炎弾を放つ"
+	HealThorns.Tooltip: "[i:75]プレイヤーが回復アイテムを使うと、強力な毒のトゲを放つ"
+	ExtraHeal.Tooltip: "[i:75]プレイヤーのポーション酔いの残り時間が[c/FFFFAA:30]秒のとき、ライフが追加で[c/FFFFAA:50]回復"
+	ShockingCrits.Tooltip: "[i:75]プレイヤーの攻撃がクリティカルになると、敵を連鎖する稲妻で攻撃する"
+	FrostShell.Tooltip: "[i:75]プレイヤーは再生する霜の外殻を得る。防御力と同じ値までダメージを吸収する"
+}
+
+Buffs: {
+	Doomed: {
+		DisplayName: 呪われた
+		Description: 被ダメージが50%増加
 	}
 
-	UmbraPickup: {
-		Tooltip: ""
-		DisplayName: アンブラポイント
+	SetShatterBuff: {
+		DisplayName: セット効果破壊
+		Description: 防具のセット効果が無効になる
 	}
 
-	DebugStick: {
-		Tooltip:
-			'''
-			アイテムのテンプレート
-			このツールチップは置き換える義務あり
-			富士山に雪が降っている
-			'''
-		DisplayName: デバッグスティック
+	FrostShellBuff: {
+		DisplayName: 霜の外殻
+		Description: 次に受ける攻撃のダメージの一部を霜の外殻が吸収する
+	}
+}
+
+Projectiles: {
+	DodgeDagger.DisplayName: ドッジ・ダガー
+	SnowflakeProjectile.DisplayName: 雪の結晶
+	SnowflakeShard.DisplayName: 雪の結晶の破片
+	Spawner.DisplayName: スポナー
+	Flamebolt.DisplayName: 火炎弾
+	HealThornProjectile.DisplayName: 回復時の毒のトゲ
+	ShockingCritsProjectile.DisplayName: クリティカル時の連鎖稲妻
+}
+
+Configs: {
+	UIConfig: {
+		DisplayName: UI設定
+
+		UmbraIconPosition: {
+			Label: アンブラアイコンの位置
+			Tooltip: ""
+		}
+
+		ShowCustomMode: {
+			Label: カスタムモードの設定を表示
+			Tooltip:
+				'''
+				シングルプレイでアンブラの樹をカスタムモードに切り替えられるようにします。 
+				ノードの配置を自由に編集できますが、一度切り替えると、そのワールドはカスタムモードに固定されます。
+				'''
+		}
+	}
+
+	CustomTreeConfig: {
+		DisplayName: カスタムツリー設定
+
+		customTreeJson: {
+			Label: カスタムツリーのJSON
+			Tooltip: ""
+		}
+	}
+}
+
+Misc: {
+	Motd:
+		'''
+		アンブラ {0} の先行リリースを遊んでくれてありがとう！ [i:Umbra/UmbraPickup]
+		反響を知り、不具合を見つけるために公開した、ごく初期の体験版だ。 
+		不具合を見つけたら、ぜひ [c/7799FF:https://discord.gg/KFpCz5p688] または [c/7799FF:https://github.com/ScalarVector1/Umbra/issues] まで知らせてほしい。
+		'''
+	UmbraGainPopup: アンブラ +1
+}
+
+Tiles.Shrine.MapEntry: アンブラの祠
+
+Achievements: {
+	FeatOfHaste: {
+		FriendlyName: 神速の偉業
+		Description: アンブラの樹で「時の恍惚」のノードを取得した状態でムーンロードを倒し、速さと身のこなしを証明する。
+	}
+
+	UmbralAcolyte: {
+		FriendlyName: アンブラの侍祭
+		Description: アンブラの樹で初めてノードを取得する。
+	}
+
+	UmbralAdept: {
+		FriendlyName: アンブラの熟練者
+		Description: アンブラの樹でノードを取得し、呪いを100にする。
+	}
+
+	UmbralMaster: {
+		FriendlyName: アンブラの達人
+		Description: アンブラの樹でノードを取得し、呪いを1000にする。健闘を祈る。
+	}
+
+	GlimmerOfHope: {
+		FriendlyName: かすかな希望
+		Description: 宝石を手に入れ、アンブラの樹のソケットにはめて、その強力な効果を得る。
 	}
 }

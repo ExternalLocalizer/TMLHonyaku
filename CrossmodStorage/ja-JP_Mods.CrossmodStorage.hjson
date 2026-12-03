@@ -220,7 +220,7 @@ Items: {
 	}
 
 	EternityUpgrade: {
-		DisplayName: エターナルストレージのストレージアップグレード
+		DisplayName: エターナルストレージアップグレード
 		Tooltip:
 			'''
 			ストレージユニットの容量を9999に増やす
@@ -235,7 +235,7 @@ Items: {
 
 	CombinedCalamityFurnitureItem: {
 		DisplayName: 統合家具作業台 (Calamity)
-		Tooltip: 複数の作業台の機能を一つの家具に統合
+		Tooltip: 家具製作用の作業台を一つに統合
 	}
 
 	CombinedRedemptionStationItem: {
@@ -268,7 +268,12 @@ Configs: {
 
 		EternalStorageSprite: {
 			Label: エターナルストレージの代替スプライト
-			Tooltip: オンにするとストレージの見た目が白色に変化します
+			Tooltip: オンにするとエターナルストレージの見た目が白色に変化します。
 		}
 	}
+}
+
+FilteringOption: {
+	Bard.Tooltip: 吟遊詩人向けアイテムでフィルタ
+	Healer.Tooltip: ヒーラー向けアイテムでフィルタ
 }

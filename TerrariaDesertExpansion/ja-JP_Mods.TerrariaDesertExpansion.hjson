@@ -17,7 +17,7 @@ Items: {
 		DisplayName: 蛇の毒杖
 		Tooltip:
 			'''
-			敵に『毒』を付与する貫通する唾を放つ
+			敵を貫通して『毒』を付与する唾を連射する
 			「毒舌な言葉を吐き出すんだ！」
 			'''
 	}
@@ -28,11 +28,12 @@ Items: {
 	}
 
 	SandShaker: {
-		DisplayName: サンドシェイカー
+		DisplayName: サボテンクラッシャー
 		Tooltip:
 			'''
-			飛行する敵を地面に叩きつける
-			地面にいる敵に追加ダメージの強力な一撃を与える
+			攻撃ボタン長押しでチャージ
+			最大チャージでダメージが増加
+			最大チャージ時に地上の敵に命中すると、ダメージを与える衝撃波を発生させる
 			'''
 	}
 
@@ -91,7 +92,7 @@ Items: {
 		DisplayName: アロエの杖
 		Tooltip:
 			'''
-			共に戦うアロエバブル
+			共に戦うアロエバブルを召喚する
 			攻撃時に対象へ棘を埋め込み、敵の防御力を5無視する
 			棘が刺さった敵を鞭で攻撃するとライフを吸収する
 			アロエバブルは一度に1体までしか召喚できない
@@ -130,6 +131,26 @@ Items: {
 	MegaCactusSlimeTreasureBag: {
 		DisplayName: トレジャーバッグ（メガサボテンスライム）
 		Tooltip: 右クリックで開く
+	}
+
+	AzureBrick: {
+		DisplayName: 紺碧のレンガ
+		Tooltip: ""
+	}
+
+	AzureBrickWall: {
+		DisplayName: 紺碧のレンガ壁
+		Tooltip: ""
+	}
+
+	AzureBrickPlatform: {
+		DisplayName: 紺碧のレンガの足場
+		Tooltip: ""
+	}
+
+	DustwindToken: {
+		DisplayName: 砂嵐の印章
+		Tooltip: 使用すると砂嵐の発生・停止を切り替える
 	}
 }
 
@@ -181,6 +202,8 @@ Projectiles: {
 	BotanicBombProj.DisplayName: Botanic Bomb Proj
 	BotanicBombShrapnel.DisplayName: Botanic Bomb Shrapnel
 	ArborArrowShrapnel.DisplayName: Arbor Arrow Shrapnel
+	CrasherShockwave.DisplayName: Crasher Shockwave
+	DustwindTokenProj.DisplayName: Dustwind Token Proj
 }
 
 Buffs: {
