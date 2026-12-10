@@ -1,201 +1,377 @@
-Configs: {
-	ServerConfig: {
-		GodNPCDebugMode: {
-			Tooltip: チャット上からタウンNPCのステータス更新が可能になります。通常はデバッグ目的で使用します
-			Label: "[i:1344] デバッグモード"
-		}
-
-		TownNPCReduceEnemyDamage: {
-			Tooltip:
-				'''
-				敵から受けるダメージ。 1で通常、0で無敵
-				この値を増やすとNPCに与える敵のダメージが増加します
-				'''
-			Label: "[i:1344] 敵から受けるNPCのダメージ"
-		}
-
-		TownNPCReduceBossDamage: {
-			Tooltip:
-				'''
-				対ボス戦で受けるダメージ。1で通常、0で無敵
-				この値を増やすとNPCに与えるボスダメージが増加します
-				'''
-			Label: "[i:1344] 対ボス戦で受けるNPCのダメージ"
-		}
-
-		TownNPCMultiDamage: {
-			Tooltip: ダメージ倍率。ベースと倍率のダメージを調整します
-			Label: "[i:18] NPC ダメージ倍率"
-		}
-
-		TownNPCScaleDamage: {
-			Tooltip:
-				'''
-				ボスごとのダメージ倍率。0で無効
-				マスターモード以外では効果が値から半減します
-				'''
-			Label: "[i:18] NPC ダメージ倍率"
-		}
-
-		TownNPCBaseDamage: {
-			Tooltip: 追加基本ダメージ。マスターモード以外では効果が値から半減します
-			Label: "[i:18] NPC 基本ダメージ"
-		}
-
-		TownNPCScaleArmor: {
-			Tooltip:
-				'''
-				ボスごとの防御力倍率。0で無効
-				マスターモード以外では効果が値から半減します
-				'''
-			Label: "[i:156] NPC 防御力倍率"
-		}
-
-		TownNPCBaseArmor: {
-			Tooltip: 追加基本防御力。マスターモード以外では効果が値から半減します
-			Label: "[i:156] NPC 基本防御力"
-		}
-
-		TownNPCResistKB: {
-			Tooltip: ノックバック耐性。0でノックバック無効
-			Label: "[i:936] NPC ノックバック耐性"
-		}
-
-		TownNPCAttackKB: {
-			Tooltip: 攻撃ノックバック。0ならNPCの攻撃にノックバックを与えません
-			Label: "[i:936] NPC 攻撃ノックバック"
-		}
-
-		TownNPCProjSpeed: {
-			Tooltip:
-				'''
-				発射速度。この値を大きくすることで、より速く弾丸を撃たせることができます
-				範囲攻撃を持つNPCにのみ影響する
-				'''
-			Label: "[i:16] NPC 発射速度"
-		}
-
-		TownNPCAttackSpeed: {
-			Tooltip: 武器の使用時間。より速く攻撃させたいならこの値を下げましょう（最大速度は1）
-			Label: "[i:16] NPC 攻撃速度"
-		}
-
-		TownNPCHealthRegen: {
-			Tooltip:
-				'''
-				ライフ自然回復倍率。0で無効
-				マスターモード以外では効果が値から半減します
-				'''
-			Label: "[i:58] NPC ライフ自然回復倍率"
-		}
-
-		TownNPCScaleHealth: {
-			Tooltip:
-				'''
-				ボスごとのライフ倍率。0で無効
-				マスターモード以外では効果が値から半減します
-				'''
-			Label: "[i:58] NPC ライフ倍率"
-		}
-
-		TownNPCMaxHealth: {
-			Tooltip: 基本ライフ。 マスターモード以外では効果が値から半減します
-			Label: "[i:58] NPC 基本ライフ"
-		}
-
-		TownNPCPetImmune: {
-			Tooltip: タウンペットはすべてのダメージソースに対して無敵になります
-			Label: "[i:1959] タウンペット無敵化"
-		}
-
-		TownNPCTrapImmune: {
-			Tooltip: タウンNPCがトラップに対して無敵になります
-			Label: "[i:539] 味方/タウンNPCの罠対策ライフハック"
-		}
-
-		TownNPCLavaImmune: {
-			Tooltip: タウンNPCが溶岩に対して無敵になります
-			Label: "[i:207] 味方/タウンNPCの溶岩免疫"
-		}
-
-		TownNPCImmortal: {
-			Tooltip: 敵がタウンNPCを攻撃しなくなります
-			Label: "[i:43] 味方/タウンNPCが敵に狙われない"
-		}
-
-		DisplayName: GodNPC 設定
-	}
-}
-
 Configuration: {
-	GodNPCDebugModeTooltip: チャット上からタウンNPCのステータス更新が可能になります。通常はデバッグ目的で使用します
-	GodNPCDebugMode: "[i:1344] デバッグモード"
-	TownNPCReduceEnemyDamageTooltip:
+	InteractionHeader: 味方NPCと敵／ワールドの交流
+	TownNPCImmortal: "[i:43] 味方/タウンNPCが敵に狙われない"
+	TownNPCImmortalTooltip: 敵がタウンNPCを攻撃しなくなります
+	TownNPCLavaImmune: "[i:207] 味方/タウンNPC　溶岩免疫"
+	TownNPCLavaImmuneTooltip: タウンNPCが溶岩に対して無敵になります
+	TownNPCTrapImmune: "[i:539] 味方/タウンNPCのトラップ無効"
+	TownNPCTrapImmuneTooltip: タウンNPCがトラップに対して無敵になります
+	TownNPCPetImmune: "[i:1959] タウンペット 無敵"
+	TownNPCPetImmuneTooltip: タウンペットがすべてのダメージソースに対して無敵になります
+	TownNPCDoorSafety: "[i:25] 敵が近いと味方/タウンNPCがドアを開けない"
+	TownNPCDoorSafetyTooltip:
 		'''
-		敵から受けるダメージ 1で通常、0で無敵
-		この値を増やすとNPCに与える敵のダメージが増加します
+		有効にすると、ドアから30タイル以内に敵がいる間、タウンNPCは部屋の外へ通じるドアを開けなくなります。
+		部屋同士をつなぐドアは開けられ、外にいるNPCも入室できます。ドアはいつでも閉められます。
 		'''
-	TownNPCReduceEnemyDamage: "[i:1344] 敵から受けるNPCのダメージ"
-	Extras: エクストラ
-	TownNPCReduceBossDamageTooltip:
+	TownNPCMaxHappiness: "[i:2352] 味方/タウンNPCの幸福度を最大化"
+	TownNPCMaxHappinessTooltip:
 		'''
-		対ボス戦で受けるダメージ。1で通常、0で無敵
-		この値を増やすとNPCに与えるボスダメージが増加します
+		有効にすると、すべてのタウンNPCの幸福度が最大になります。
+		ショップの価格が最も有利になり、対応するバイオームではパイロンが販売され、釣り人の報酬も良くなります。
 		'''
-	TownNPCReduceBossDamage: "[i:1344] 対ボス戦で受けるNPCのダメージ"
-	TownNPCMultiDamageTooltip: ダメージ倍率。ベースとスケーリングのダメージを調整します
-	TownNPCMultiDamage: "[i:18] NPC ダメージ倍率"
-	TownNPCScaleDamageTooltip:
+	TownNPCVoodooImmune: "[i:267] 味方/タウンNPCのブードゥー人形無効"
+	TownNPCVoodooImmuneTooltip:
 		'''
-		ボスごとのダメージ倍率。0で無効
-		マスターモード以外では効果が値から半減します
+		有効にすると、ブードゥー人形でタウンNPCが死亡しなくなります。
+		ガイドのブードゥー人形を地下世界の溶岩に投げ込むと、ウォールオブフレッシュは召喚されますが、ガイドは生き残ります。
+		ブードゥー人形を装備したプレイヤーも、ガイドや仕立屋にダメージを与えられなくなります。
 		'''
-	TownNPCScaleDamage: "[i:18] NPC ダメージ倍率"
-	TownNPCBaseDamageTooltip: 追加基本ダメージ。 マスターモード以外では効果が値から半減します
-	TownNPCBaseDamage: "[i:18] NPC 基本ダメージ"
-	TownNPCScaleArmorTooltip:
+	AnglerUnlimitedQuests: "[i:2367] 釣り人のクエスト回数制限を解除"
+	AnglerUnlimitedQuestsTooltip:
 		'''
-		ボスごとの防御力倍率。0で無効
-		マスターモード以外では効果が値から半減します
+		有効にすると、1日1回の制限がなくなり、釣り人に魚を渡した直後に次のクエストを受けられます。
+		マルチプレイでは、クエストの魚が全プレイヤーで切り替わります。
 		'''
-	TownNPCScaleArmor: "[i:156] NPC 防御力倍率"
-	TownNPCBaseArmorTooltip: 追加基本防御力。 マスターモード以外では効果が値から半減します
-	TownNPCBaseArmor: "[i:156] NPC 基本防御力"
-	TownNPCResistKBTooltip: ノックバック耐性。0でノックバック無効
-	TownNPCResistKB: "[i:936] NPC ノックバック耐性"
-	TownNPCAttackKBTooltip: 攻撃ノックバック。0はNPCの攻撃にノックバックを与えません
-	TownNPCAttackKB: "[i:936] NPC 攻撃ノックバック"
-	TownNPCProjSpeedTooltip:
+	DisableShopConditions: "[i:73] ショップの販売条件を無効化"
+	DisableShopConditionsTooltip:
 		'''
-		発射速度。この値を大きくすることで、より速く弾丸を撃たせることができます
-		範囲攻撃を持つNPCにのみ影響する
+		有効にすると、進行度やバイオーム、時間帯などの条件に関係なく、タウンNPCがショップの全商品を販売します。
+		パイロンの販売には引き続き、対応するバイオームと幸福度の条件を満たす必要があります。ショップの40枠に収まらない商品は表示されません。
 		'''
-	TownNPCProjSpeed: "[i:16] NPC 発射速度"
-	TownNPCAttackSpeedTooltip: 武器の使用時間。より速く攻撃させたいならこの値を下げましょう（最大速度は1）
-	TownNPCAttackSpeed: "[i:16] NPC 攻撃速度"
-	TownNPCHealthRegenTooltip:
+	DailyTravelingMerchant: "[i:2222] 旅商人が毎日訪れる"
+	DailyTravelingMerchantTooltip:
 		'''
-		ライフ自然回復倍率。0で無効
-		マスターモード以外では効果が値から半減します
+		有効にすると、毎朝午前4時30分に旅商人がやって来ます。
+		バニラと同じく、ほかのタウンNPCが2人以上（うち1人には住居が必要）いて、日食や襲撃が発生していないことが条件です。
 		'''
-	TownNPCHealthRegen: "[i:58] NPC ライフ自然回復倍率"
+	TownNPCDrownImmune: "[i:291] 味方/タウンNPCが溺れない"
+	TownNPCDrownImmuneTooltip:
+		'''
+		有効にすると、タウンNPCは水中で息切れしなくなります。
+		バージョン1.9.0より前は「味方/タウンNPCのトラップ無効」に含まれていました。
+		'''
+	TownNPCHomeguard: "[i:50] 味方/タウンNPCが住居に直接出現"
+	TownNPCHomeguardTooltip:
+		'''
+		有効にすると、新たにやって来たタウンNPCに住居が割り当てられている場合、
+		画面外から歩いて来る代わりに、その住居へ直接テレポートします。
+		'''
+	TownNPCRespawn: "[i:29] 味方/タウンNPCの復活"
+	TownNPCRespawnTooltip:
+		'''
+		有効にすると、死亡したタウンNPCが次の夜明け（午前4時30分）に復活します。
+		元の住居が引き続き有効で空いていればそこに復活し、条件を満たさない場合は住居のない状態でワールドの初期スポーン地点に復活します。
+		老人、旅商人、骸骨の商人には適用されません。
+		'''
+	TownNPCCombatBookFollow: "[i:4382] 高度な戦闘テクニック：NPCの追従"
+	TownNPCCombatBookFollowTooltip:
+		'''
+		有効にすると、「高度な戦闘テクニック」を1冊読んだあと、別の1冊を使ってタウンNPCを連れ歩けます。
+		近くのタウンNPCにカーソルを合わせて本を使うと追従し、もう一度使うと追従をやめます。
+		追従に使う本は消費されず、ブラッドムーンの間は引き続き釣りで入手できます。
+		'''
+	TownNPCImmunityFrames: "[i:554] NPC 被弾後の無敵時間"
+	TownNPCImmunityFramesTooltip:
+		'''
+		味方NPCが被弾してからダメージを受けなくなる時間をフレーム数で設定します（60フレーム＝1秒）。
+		0にするとバニラの挙動になります。
+		'''
+	FriendlyNPCHeader: 味方NPCのステータス
+	TownNPCMaxHealth: "[i:58] NPC 基本ライフ"
+	TownNPCMaxHealthTooltip: 基本ライフ。 マスターモード以外では効果が値から半減します
+	TownNPCScaleHealth: "[i:58] NPC ライフ倍率"
 	TownNPCScaleHealthTooltip:
 		'''
 		ボスごとのライフ倍率。0で無効。
 		マスターモード以外では効果が値から半減します
 		'''
-	TownNPCScaleHealth: "[i:58] NPC ライフ倍率"
-	TownNPCMaxHealthTooltip: 基本ライフ。 マスターモード以外では効果が値から半減します
-	TownNPCMaxHealth: "[i:58] NPC 基本ライフ"
-	FriendlyNPCHeader: Friendly NPC 統計情報
-	TownNPCPetImmuneTooltip: タウンペットがすべてのダメージソースに対して無敵になります
-	TownNPCPetImmune: "[i:1959] タウンペット 無敵"
-	TownNPCTrapImmuneTooltip: タウンNPCがトラップに対して無敵になります
-	TownNPCTrapImmune: "[i:539] 味方/タウンNPCの罠対策ライフハック"
-	TownNPCLavaImmuneTooltip: タウンNPCが溶岩に対して無敵になります
-	TownNPCLavaImmune: "[i:207] 味方/タウンNPC　溶岩免疫"
-	TownNPCImmortalTooltip: 敵がタウンNPCを攻撃しなくなります
-	TownNPCImmortal: "[i:43] 味方/タウンNPCが敵に狙われない"
-	InteractionHeader: 味方NPCと敵／ワールドの交流
+	TownNPCHealthRegen: "[i:58] NPC ライフ自然回復倍率"
+	TownNPCHealthRegenTooltip:
+		'''
+		ライフ自然回復倍率。0で無効
+		マスターモード以外では効果が値から半減します
+		'''
+	TownNPCAttackSpeed: "[i:16] NPC 攻撃間隔"
+	TownNPCAttackSpeedTooltip: 武器の使用時間を設定します。この値が小さいほど攻撃が速くなります（1で最速）。
+	TownNPCProjSpeed: "[i:16] NPC 発射速度"
+	TownNPCProjSpeedTooltip:
+		'''
+		発射物の速度を設定します。この値が大きいほど、発射物が速くなります。
+		遠距離攻撃を行うNPCにのみ適用されます。
+		'''
+	TownNPCAttackKB: "[i:936] NPC 攻撃ノックバック"
+	TownNPCAttackKBTooltip: 攻撃に追加するノックバックを設定します。0では標準のノックバックが適用されます。
+	TownNPCResistKB: "[i:936] NPC ノックバック耐性"
+	TownNPCResistKBTooltip: ノックバック耐性。0でノックバック無効
+	TownNPCBaseArmor: "[i:156] NPC 基本防御力"
+	TownNPCBaseArmorTooltip: 追加基本防御力。 マスターモード以外では効果が値から半減します
+	TownNPCScaleArmor: "[i:156] NPC 防御力倍率"
+	TownNPCScaleArmorTooltip:
+		'''
+		ボスごとの防御力倍率。0で無効。
+		マスターモード以外では効果が値から半減します。
+		'''
+	TownNPCBaseDamage: "[i:18] NPC 基本ダメージ"
+	TownNPCBaseDamageTooltip: 追加基本ダメージ。 マスターモード以外では効果が値から半減します
+	TownNPCScaleDamage: "[i:18] NPC ボスごとのダメージ倍率"
+	TownNPCScaleDamageTooltip:
+		'''
+		ボスごとのダメージ倍率。0で無効。
+		マスターモード以外では効果が値から半減します。
+		'''
+	TownNPCMultiDamage: "[i:18] NPC ダメージ倍率"
+	TownNPCMultiDamageTooltip: ダメージ倍率。ベースとスケーリングのダメージを調整します
+	TownNPCReduceBossDamage: "[i:1344] 対ボス戦で受けるNPCのダメージ"
+	TownNPCReduceBossDamageTooltip:
+		'''
+		対ボス戦で受けるダメージ。1で通常、0で無敵。
+		この値を増やすとNPCに与えるボスダメージが増加します。
+		'''
+	Extras: エクストラ
+	TownNPCReduceEnemyDamage: "[i:1344] 敵から受けるNPCのダメージ"
+	TownNPCReduceEnemyDamageTooltip:
+		'''
+		敵から受けるダメージ 1で通常、0で無敵。
+		この値を増やすとNPCに与える敵のダメージが増加します。
+		'''
+	GodNPCDebugMode: "[i:1344] デバッグモード"
+	GodNPCDebugModeTooltip: チャット上からタウンNPCのステータス更新が可能になります。通常はデバッグ目的で使用します
 }
 
+Follow: {
+	Started: "{0}がついてくるようになりました。"
+	Stopped: "{0}がついてこなくなりました。"
+	NoTarget: 追従させるには、15タイル以内にいる戦闘可能なタウンNPCにカーソルを合わせてください。
+}
+
+Configs: {
+	ServerConfig: {
+		DisplayName: GodNPC 設定
+
+		TownNPCImmortal: {
+			Label: "[i:43] 味方/タウンNPCが敵に狙われない"
+			Tooltip: 敵がタウンNPCを攻撃しなくなります
+		}
+
+		TownNPCLavaImmune: {
+			Label: "[i:207] 味方/タウンNPCの溶岩免疫"
+			Tooltip: タウンNPCが溶岩に対して無敵になります
+		}
+
+		TownNPCTrapImmune: {
+			Label: "[i:539] 味方/タウンNPCのトラップ無効"
+			Tooltip: タウンNPCがトラップに対して無敵になります
+		}
+
+		TownNPCPetImmune: {
+			Label: "[i:1959] タウンペット無敵化"
+			Tooltip: タウンペットはすべてのダメージソースに対して無敵になります
+		}
+
+		TownNPCDoorSafety: {
+			Label: "[i:25] 敵が近いと味方/タウンNPCがドアを開けない"
+			Tooltip:
+				'''
+				有効にすると、ドアから30タイル以内に敵がいる間、タウンNPCは部屋の外へ通じるドアを開けなくなります。
+				部屋同士をつなぐドアは開けられ、外にいるNPCも入室できます。ドアはいつでも閉められます。
+				'''
+		}
+
+		TownNPCMaxHappiness: {
+			Label: "[i:2352] 味方/タウンNPCの幸福度を最大化"
+			Tooltip:
+				'''
+				有効にすると、すべてのタウンNPCの幸福度が最大になります。
+				ショップの価格が最も有利になり、対応するバイオームではパイロンが販売され、釣り人の報酬も良くなります。
+				'''
+		}
+
+		TownNPCVoodooImmune: {
+			Label: "[i:267] 味方/タウンNPCのブードゥー人形無効"
+			Tooltip:
+				'''
+				有効にすると、ブードゥー人形でタウンNPCが死亡しなくなります。
+				ガイドのブードゥー人形を地下世界の溶岩に投げ込むと、ウォールオブフレッシュは召喚されますが、ガイドは生き残ります。
+				ブードゥー人形を装備したプレイヤーも、ガイドや仕立屋にダメージを与えられなくなります。
+				'''
+		}
+
+		AnglerUnlimitedQuests: {
+			Label: "[i:2367] 釣り人のクエスト回数制限を解除"
+			Tooltip:
+				'''
+				有効にすると、1日1回の制限がなくなり、釣り人に魚を渡した直後に次のクエストを受けられます。
+				マルチプレイでは、クエストの魚が全プレイヤーで切り替わります。
+				'''
+		}
+
+		DisableShopConditions: {
+			Label: "[i:73] ショップの販売条件を無効化"
+			Tooltip:
+				'''
+				有効にすると、進行度やバイオーム、時間帯などの条件に関係なく、タウンNPCがショップの全商品を販売します。
+				パイロンの販売には引き続き、対応するバイオームと幸福度の条件を満たす必要があります。ショップの40枠に収まらない商品は表示されません。
+				'''
+		}
+
+		DailyTravelingMerchant: {
+			Label: "[i:2222] 旅商人が毎日訪れる"
+			Tooltip:
+				'''
+				有効にすると、毎朝午前4時30分に旅商人がやって来ます。
+				バニラと同じく、ほかのタウンNPCが2人以上（うち1人には住居が必要）いて、日食や襲撃が発生していないことが条件です。
+				'''
+		}
+
+		TownNPCDrownImmune: {
+			Label: "[i:291] 味方/タウンNPCが溺れない"
+			Tooltip:
+				'''
+				有効にすると、タウンNPCは水中で息切れしなくなります。
+				バージョン1.9.0より前は「味方/タウンNPCのトラップ無効」に含まれていました。
+				'''
+		}
+
+		TownNPCHomeguard: {
+			Label: "[i:50] 味方/タウンNPCが住居に直接出現"
+			Tooltip:
+				'''
+				有効にすると、新たにやって来たタウンNPCに住居が割り当てられている場合、
+				画面外から歩いて来る代わりに、その住居へ直接テレポートします。
+				'''
+		}
+
+		TownNPCRespawn: {
+			Label: "[i:29] 味方/タウンNPCの復活"
+			Tooltip:
+				'''
+				有効にすると、死亡したタウンNPCが次の夜明け（午前4時30分）に復活します。
+				元の住居が引き続き有効で空いていればそこに復活し、条件を満たさない場合は住居のない状態でワールドの初期スポーン地点に復活します。
+				老人、旅商人、骸骨の商人には適用されません。
+				'''
+		}
+
+		TownNPCCombatBookFollow: {
+			Label: "[i:4382] 高度な戦闘テクニック：NPCの追従"
+			Tooltip:
+				'''
+				有効にすると、「高度な戦闘テクニック」を1冊読んだあと、別の1冊を使ってタウンNPCを連れ歩けます。
+				近くのタウンNPCにカーソルを合わせて本を使うと追従し、もう一度使うと追従をやめます。
+				追従に使う本は消費されず、ブラッドムーンの間は引き続き釣りで入手できます。
+				'''
+		}
+
+		TownNPCImmunityFrames: {
+			Label: "[i:554] NPC 被弾後の無敵時間"
+			Tooltip:
+				'''
+				味方NPCが被弾してからダメージを受けなくなる時間をフレーム数で設定します（60フレーム＝1秒）。
+				0にするとバニラの挙動になります。
+				'''
+		}
+
+		TownNPCMaxHealth: {
+			Label: "[i:58] NPC 基本ライフ"
+			Tooltip: 基本ライフ。 マスターモード以外では効果が値から半減します
+		}
+
+		TownNPCScaleHealth: {
+			Label: "[i:58] NPC ライフ倍率"
+			Tooltip:
+				'''
+				ボスごとのライフ倍率。0で無効
+				マスターモード以外では効果が値から半減します
+				'''
+		}
+
+		TownNPCHealthRegen: {
+			Label: "[i:58] NPC ライフ自然回復倍率"
+			Tooltip:
+				'''
+				ライフ自然回復倍率。0で無効
+				マスターモード以外では効果が値から半減します
+				'''
+		}
+
+		TownNPCAttackSpeed: {
+			Label: "[i:16] NPC 攻撃間隔"
+			Tooltip: 武器の使用時間を設定します。この値が小さいほど攻撃が速くなります（1で最速）。
+		}
+
+		TownNPCProjSpeed: {
+			Label: "[i:16] NPC 発射速度"
+			Tooltip:
+				'''
+				発射物の速度を設定します。この値が大きいほど、発射物が速くなります。
+				遠距離攻撃を行うNPCにのみ適用されます。
+				'''
+		}
+
+		TownNPCAttackKB: {
+			Label: "[i:936] NPC 攻撃ノックバック"
+			Tooltip: 攻撃に追加するノックバックを設定します。0では標準のノックバックが適用されます。
+		}
+
+		TownNPCResistKB: {
+			Label: "[i:936] NPC ノックバック耐性"
+			Tooltip: ノックバック耐性。0でノックバック無効
+		}
+
+		TownNPCBaseArmor: {
+			Label: "[i:156] NPC 基本防御力"
+			Tooltip: 追加基本防御力。マスターモード以外では効果が値から半減します
+		}
+
+		TownNPCScaleArmor: {
+			Label: "[i:156] NPC 防御力倍率"
+			Tooltip:
+				'''
+				ボスごとの防御力倍率。0で無効
+				マスターモード以外では効果が値から半減します
+				'''
+		}
+
+		TownNPCBaseDamage: {
+			Label: "[i:18] NPC 基本ダメージ"
+			Tooltip: 追加基本ダメージ。マスターモード以外では効果が値から半減します
+		}
+
+		TownNPCScaleDamage: {
+			Label: "[i:18] NPC ボスごとのダメージ倍率"
+			Tooltip:
+				'''
+				ボスごとのダメージ倍率。0で無効
+				マスターモード以外では効果が値から半減します
+				'''
+		}
+
+		TownNPCMultiDamage: {
+			Label: "[i:18] NPC ダメージ倍率"
+			Tooltip: ダメージ倍率。ベースと倍率のダメージを調整します
+		}
+
+		TownNPCReduceBossDamage: {
+			Label: "[i:1344] 対ボス戦で受けるNPCのダメージ"
+			Tooltip:
+				'''
+				対ボス戦で受けるダメージ。1で通常、0で無敵
+				この値を増やすとNPCに与えるボスダメージが増加します
+				'''
+		}
+
+		TownNPCReduceEnemyDamage: {
+			Label: "[i:1344] 敵から受けるNPCのダメージ"
+			Tooltip:
+				'''
+				敵から受けるダメージ。 1で通常、0で無敵
+				この値を増やすとNPCに与える敵のダメージが増加します
+				'''
+		}
+
+		GodNPCDebugMode: {
+			Label: "[i:1344] デバッグモード"
+			Tooltip: チャット上からタウンNPCのステータス更新が可能になります。通常はデバッグ目的で使用します
+		}
+	}
+}

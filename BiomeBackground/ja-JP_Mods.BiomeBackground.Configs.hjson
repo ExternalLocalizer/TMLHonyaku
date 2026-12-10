@@ -1,7 +1,7 @@
 BackgroundMode: {
 	Copy: {
 		Label: ワールドのコピー
-		Tooltip: 
+		Tooltip:
 			'''
 			ワールド内の実際のブロック、木、植物をもとに、位置をずらして
 			少し配置を変えた背景を生成します。
@@ -33,7 +33,7 @@ LayerDistanceMode: {
 
 	Far: {
 		Label: 遠い
-		Tooltip: 
+		Tooltip:
 			'''
 			デフォルトの設定です。ブロックが小さく、
 			ゆっくりと動くため、落ち着いた見た目になります。
@@ -42,7 +42,7 @@ LayerDistanceMode: {
 
 	VeryFar: {
 		Label: 非常に遠い
-		Tooltip: 
+		Tooltip:
 			'''
 			ブロックがさらに小さくなり、通常のTerrariaの背景と同程度の
 			ゆっくりした動きになります。最も落ち着いた表示方法です。
@@ -105,7 +105,7 @@ BackgroundConfig: {
 
 	SmoothCliffs: {
 		Label: 崖を滑らかにする
-		Tooltip: 
+		Tooltip:
 			'''
 			背景にある急な垂直の壁を険しい斜面に変換し、
 			不自然に切り取られたような見た目を防ぎます。
@@ -150,7 +150,7 @@ BackgroundConfig: {
 
 	DepthShadow: {
 		Label: 地下の暗さ
-		Tooltip: 
+		Tooltip:
 			'''
 			地面や巨大樹の内部がどの程度暗くなるかを、
 			最も近い空間からの距離に応じて設定します。
@@ -172,7 +172,7 @@ BackgroundConfig: {
 
 	HeightScale: {
 		Label: 丘の高さ
-		Tooltip: 
+		Tooltip:
 			'''
 			背景の丘や谷の起伏を調整します。
 			1未満では平坦になり、1を超えると起伏が急になります。
@@ -181,7 +181,7 @@ BackgroundConfig: {
 
 	VerticalOffset: {
 		Label: 垂直方向のオフセット
-		Tooltip: 
+		Tooltip:
 			'''
 			すべてのレイヤーを上下に移動します。
 			マイナスの値で上、プラスの値で下に移動します。
@@ -223,16 +223,46 @@ BackgroundConfig: {
 
 	FogStrength: {
 		Label: 霧の濃さ
-		Tooltip: 
+		Tooltip:
 			'''
 			遠くのレイヤーが空に溶け込む度合いを設定します。
 			0 = 霧なし、1 = デフォルト、2 = 非常に霧が濃くなります。
 			'''
 	}
 
+VanillaFog: {
+		Label: バニラ背景への霧の追加
+		Tooltip:
+			'''
+			ゲーム標準の環境背景（World Echoの背後に描かれる山や森林など）に、
+			World Echoと同じ色の霧を追加します。空には影響せず、画面下部ほど霧が濃くなります。
+			0 = 霧なし（デフォルト）、1 = 最も濃い霧。
+			'''
+	}
+
+	NoFogInDarkBiomes: {
+		Label: 暗い環境で霧を非表示にする
+		Tooltip:
+			'''
+			Calamityのアストラル感染など、他Modの非常に暗い環境に入ると霧が徐々に消え、
+			そこから離れると再び霧が現れます。背景そのものは非表示になりません。
+			暗い環境で明るい霧が浮いて見えるのを防ぎます。
+			'''
+	}
+
+	DarkBiomeBrightness: {
+		Label: 暗い環境での背景の明るさ
+		Tooltip:
+			'''
+			Calamityのアストラル感染など、他Modの非常に暗い環境でのWorld Echoの背景の明るさを設定します。
+			背景の地面が明るく浮いて見える場合は、値を下げてください。
+			1 = 通常の明るさ、0 = 真っ暗。環境への出入りに合わせて明るさが徐々に変化します。
+			'''
+	}
+
 	LayerSpacing: {
 		Label: レイヤーの間隔
-		Tooltip: 
+		Tooltip:
 			'''
 			レイヤー間の高さの差を設定します。
 			0 = すべて同じ高さ、1 = デフォルト
@@ -263,7 +293,7 @@ BackgroundConfig: {
 
 	ForestElevation: {
 		Label: 森林の標高
-		Tooltip: 
+		Tooltip:
 			'''
 			森林の背景を上下に調整します。
 			プラスの値で高く、マイナスの値で低くなります。
@@ -273,7 +303,7 @@ BackgroundConfig: {
 
 	SnowElevation: {
 		Label: 雪原の標高
-		Tooltip: 
+		Tooltip:
 			'''
 			雪原の背景を上下に調整します。
 			プラスの値で高く、マイナスの値で低くなります。
@@ -284,7 +314,7 @@ BackgroundConfig: {
 
 	DesertElevation: {
 		Label: 砂漠の標高
-		Tooltip: 
+		Tooltip:
 			'''
 			砂漠の背景を上下に調整します。
 			プラスの値で高く、マイナスの値で低くなります。
@@ -294,7 +324,7 @@ BackgroundConfig: {
 
 	JungleElevation: {
 		Label: ジャングルの標高
-		Tooltip: 
+		Tooltip:
 			'''
 			ジャングルの背景を上下に調整します。
 			プラスの値で高く、マイナスの値で低くなります。
@@ -304,7 +334,7 @@ BackgroundConfig: {
 
 	CorruptionElevation: {
 		Label: 不浄の標高
-		Tooltip: 
+		Tooltip:
 			'''
 			不浄の背景を上下に調整します。
 			プラスの値で高く、マイナスの値で低くなります。
@@ -314,7 +344,7 @@ BackgroundConfig: {
 
 	CrimsonElevation: {
 		Label: 真紅の標高
-		Tooltip: 
+		Tooltip:
 			'''
 			真紅の背景を上下に調整します。
 			プラスの値で高く、マイナスの値で低くなります。
@@ -324,7 +354,7 @@ BackgroundConfig: {
 
 	HallowElevation: {
 		Label: 聖域の標高
-		Tooltip: 
+		Tooltip:
 			'''
 			聖域の背景を上下に調整します。
 			プラスの値で高く、マイナスの値で低くなります。
@@ -334,7 +364,7 @@ BackgroundConfig: {
 
 	MushroomElevation: {
 		Label: キノコバイオームの標高
-		Tooltip: 
+		Tooltip:
 			'''
 			キノコバイオームの背景を上下に調整します。
 			プラスの値で高く、マイナスの値で低くなります。
@@ -344,7 +374,7 @@ BackgroundConfig: {
 
 	BeachElevation: {
 		Label: 砂浜の標高
-		Tooltip: 
+		Tooltip:
 			'''
 			砂浜付近の背景を上下に調整します。
 			プラスの値で高く、マイナスの値で低くなります。
@@ -392,7 +422,7 @@ BackgroundConfig: {
 
 	ShowSurfaceLine: {
 		Label: 地表ラインを表示
-		Tooltip: 
+		Tooltip:
 			'''
 			現在のワールドに対して地表の追跡処理を実行し、その結果を表示します。
 			赤 = 追跡した経路、黄 = 各列の最高地点、緑 = 開始地点です。

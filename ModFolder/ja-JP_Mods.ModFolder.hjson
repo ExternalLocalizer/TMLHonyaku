@@ -1,97 +1,153 @@
 Changelog:
 	'''
+	[c/00ff00:v0.7.3.2]
+	[c/999999:- 小さいアイコンが使われない問題を修正]
+	- 読み込み済みのModのツールチップに、収録コンテンツの件数を表示
+
+	[c/00ff00:v0.7.3.1]
+	[c/999999:- IMEによる入力に対応]
+	[c/999999:- 検索欄に収まりきらない文字を非表示に変更]
+
+	[c/00ff00:v0.7.3]
+	[c/999999:- tModLoader 1.4.5に対応]
+	[c/999999:- リスト表示の更新マークを、タイル表示と同じくアイコン上の赤い×印に変更]
+
+	[c/00ff00:v0.7.2]
+	[c/ff0000:- 「戻る」「進む」ボタンと関連ショートカットを追加 (Mouse X1/X2 / Alt + ←/→/↑)]
+	[c/999999:- 「戻る」「進む」ボタンの表示を設定できるように変更]
+	[c/999999:- 上の階層へ移動する「..」フォルダの表示を設定できるように変更]
+
+	[c/00ff00:v0.7.1]
+	[c/ff0000:- 「まとめてサブスクライブ」と「ダウンロード状況を表示」ボタンを追加]
+	- リスト表示で小さいアイコンを使うか設定できるように変更
+	[c/ffff00:- Ctrl + Xで切り取り]
+	[c/999999:- 複数Modのサブスクライブ解除を並列処理して高速化。処理中の負荷も増えるため、設定で切り替え可能]
+	[c/999999:- コピーと貼り付けの設定が機能しない問題を修正]
+
+	[c/00ff00:v0.7.0]
+	[c/ff0000:- フォルダのインポート・エクスポート機能を「コピー＆貼り付け」ボタンに変更。Ctrl + C/Vや旧形式のデータにも対応]
+	- Ctrl + Aですべて選択
+	[c/999999:- フォルダの絞り込み方法を設定できるように変更]
+	[c/999999:- デフォルトの並べ替え順を設定できるように変更]
+	- フォルダパスに有効化状態を表示（設定で切り替え可能）
+	[c/999999:- 検索欄を選択しているときだけ入力できるように変更]
+	[c/999999:- 有効化状態の集計時に、同じModを重複して数えないように修正]
+
+	[c/00ff00:v0.6.1]
+	- フィルタの条件を満たす項目がないフォルダを非表示に変更
+
+	[c/00ff00:v0.6.0.4]
+	[c/999999:- tModLoaderの更新に対応]
+
+	[c/00ff00:v0.6.0.3]
+	[c/999999:- tModLoaderの更新に対応]
+
+	[c/00ff00:v0.6.0.2]
+	[c/999999:- 完全にリロードしない場合に、メモリ使用量バーが表示範囲からはみ出すことがある問題を修正]
+
+	[c/00ff00:v0.6.0.1]
+	[c/999999:- 項目の移動時に致命的なエラーが発生することがある問題を修正]
+
+	[c/00ff00:v0.6.0]
+	[c/ff0000:- リスト表示とタイル表示を切り替えられるように変更]
+
+	[c/00ff00:v0.5.0]
+	[c/ff0000:- ドラッグに使うボタンを右クリックから左クリックに変更]
+	[c/ff0000:- 複数選択に対応。Ctrl＋左クリックで選択状態を反転し、Shift＋左クリックで範囲選択。選択項目はドラッグや「有効化＆無効化」ボタンで一括操作可能]
+	[c/999999:- Modを繰り返しクリックした際にダブルクリックが誤作動する問題を修正]
+
 	[c/00ff00:v0.4.0]
-	[c/ff0000:- allow import and export folders via clipboard, the "Import Folder" button is in "More Buttons"]
-	[c/999999:- the mod item is a bit taller, make icon_small not compressed (30px -> 32px)]
-	[c/999999:- fix the rename input field of folder keeps existing when not actually renamed]
-	- "Update Mods" button now gives the tip when no mods need to update
-	[c/ffff00:- When showing all mods, the unloaded mods are also shown]
-	- folders and not loaded mods can also be sorted by last modified
-	[c/ff0000:- add popup infos, in some cases (such as import and export) a popup info would be shown at the bottom right]
-	[c/999999:- fix the big icon somethings not show up when hovering over the icon]
+	[c/ff0000:- クリップボード経由でフォルダのインポートとエクスポートが可能に。「フォルダをインポート」ボタンは「次のページ」に配置]
+	[c/999999:- Modの項目を少し高くし、小さいアイコンが縮小されないように調整 (30px -> 32px)]
+	[c/999999:- フォルダ名を変更しなかった場合に、名前の入力欄が残る問題を修正]
+	- 更新対象がない場合に「Modを更新」ボタンから通知を表示
+	[c/ffff00:- すべてのModを表示する際に、未読み込みのModも表示]
+	- フォルダと未読み込みのModも最終変更日時順に並べ替え可能に変更
+	[c/ff0000:- インポートやエクスポートなどの操作時に、画面右下に通知を表示]
+	[c/999999:- アイコンにカーソルを合わせても大きいアイコンが表示されないことがある問題を修正]
 
 	[c/00ff00:v0.3.2]
-	[c/ff0000:- add an "Update Mods" button (in "More Buttons"), to directly check and update mods]
-	[c/999999:- configure whether to totally reload the folder system when entering again]
-	[c/999999:- seperate the configuration of folder's enable status into a single page]
+	[c/ff0000:- 「次のページ」に「Modを更新」ボタンを追加し、その場でModの更新確認と更新ができるように変更]
+	[c/999999:- フォルダシステムを開き直す際に、完全にリロードするか設定できるように変更]
+	[c/999999:- フォルダの有効化状態に関する設定を独立したページに移動]
 
 	[c/00ff00:v0.3.1]
-	[c/999999:- configure whether to delete redundant data]
-	- left click to enter folder system by default rather than right click
-	- for mods that are enabled or in a mod pack, delete button would fade out and give tooltips for not deletable
-	[c/999999:- when showing all mods (not using folder system), the sort button of folders and mods becomes gray rather than just disappears]
+	[c/999999:- 不要なデータを削除するか設定できるように変更]
+	- デフォルトのフォルダシステムの開き方を右クリックから左クリックに変更
+	- 有効なModやModパック内のModでは、削除ボタンを薄く表示し、削除できない理由をツールチップに表示
+	[c/999999:- 全Modの表示中は、フォルダとModの表示順ボタンをグレー表示に変更]
 
 	[c/00ff00:v0.3.0.4]
-	[c/999999:- fix filters' wrong behavior on unloaded mods]
+	[c/999999:- 未読み込みのModに対してフィルタが正しく機能しない問題を修正]
 
 	[c/00ff00:v0.3.0.3]
-	[c/999999:- when entering a folder, reset the list position to the top]
+	[c/999999:- フォルダを開くとリストが先頭に戻るように変更]
 
 	[c/00ff00:v0.3.0.2]
-	[c/999999:- fix the line break issue of Chinese changelog]
+	[c/999999:- 中国語版のアップデートログの改行を修正]
 
 	[c/00ff00:v0.3.0.1]
-	- set alias for unloaded mod
-	[c/999999:- download status background would not blink]
-	- Esc now would now prioritize exiting the confirmation pop-up window
-	[c/999999:- fix the order of special alias]
-	[c/ff0000:-] [c/ff6600:t][c/ff9900:h][c/ffcc00:e] [c/ccff00:c][c/99ff00:h][c/66ff00:a][c/33ff00:n][c/00ff00:g][c/00ff33:e][c/00ff66:l][c/00ff99:o][c/00ffcc:g] [c/00ccff:b][c/0099ff:e][c/0066ff:c][c/0033ff:o][c/0000ff:m][c/3300ff:e] [c/9900ff:c][c/cc00ff:o][c/ff00ff:l][c/ff00cc:o][c/ff0099:r][c/ff0066:f][c/ff0033:u][c/ff0000:l]
+	- 未読み込みのModにもエイリアスを設定できるように変更
+	[c/999999:- ダウンロード状況の背景が点滅しないように修正]
+	- Escキーで確認ダイアログを優先して閉じるように変更
+	[c/999999:- 特殊なエイリアスの並び順を修正]
+	[c/ff0000:-] [c/ff6600:さ][c/ff9900:て][c/ffcc00:、] [c/ccff00:更][c/99ff00:新][c/66ff00:履][c/33ff00:歴][c/00ff00:も][c/00ff33:い][c/00ff66:よ][c/00ff99:い][c/00ffcc:よ] [c/00ccff:色][c/0099ff:と][c/0066ff:り][c/0033ff:ど][c/0000ff:り][c/3300ff:に] [c/9900ff:な][c/cc00ff:り][c/ff00ff:ま][c/ff00cc:し][c/ff0099:た][c/ff0066:よ][c/ff0033:ね][c/ff0000:！]
 
 	[c/00ff00:v0.3.0]
-	[c/ff0000:- resubscribe mods that is deleted but keep in directory]
-	- make Esc behave the same as Back button
-	- disallow enable mods that miss references
+	[c/ff0000:- サブスクライブを解除してもフォルダに残っているModを、再サブスクライブできるように変更]
+	- Escキーを「戻る」ボタンと同じ動作に変更
+	- 参照先のModが不足している場合は有効化できないように変更
 
 	[c/00ff00:v0.2.2.2]
-	[c/ffff00:- add page up and page down support]
-	[c/999999:- fix version upgrade hints to more reliably detect and inform when a mod is preview only]
+	[c/ffff00:- Page UpキーとPage Downキーに対応]
+	[c/999999:- バージョン更新の案内を修正し、プレビュー版専用のModをより正確に判定して通知]
 
 	[c/00ff00:v0.2.2.1]
-	- mods show alias even when not loaded yet
+	- 未読み込みのModにもエイリアスを表示
 
 	[c/00ff00:v0.2.2]
-	[c/ff0000:- mod alias]
-	- icon changed
-	[c/999999:- update status background would not blink]
-	[c/ffff00:- configure whether to show mod version]
+	[c/ff0000:- Modにエイリアスを付ける機能を追加]
+	- アイコンを変更
+	[c/999999:- 更新状況の背景が点滅しないように修正]
+	[c/ffff00:- Modバージョンの表示を設定できるように変更]
 
 	[c/00ff00:v0.2.1.1 & v0.2.1.2]
-	[c/999999:- fix the occasional mistake of folder's enable status]
+	[c/999999:- フォルダの有効化状態がまれに正しく表示されない問題を修正]
 
 	[c/00ff00:v0.2.1]
-	[c/ff0000:- folder's enable status (highly configurable)]
+	[c/ff0000:- フォルダ内のModの有効化状態を表示する機能を追加（表示は細かく設定可能）]
 
 	[c/00ff00:v0.2.0.1]
-	[c/999999:- fix the occasional problem when canceling the mod loading]
+	[c/999999:- Modの読み込みを中止した際に、まれに発生する問題を修正]
 
 	[c/00ff00:v0.2.0]
-	- optimize the loading time when entering the interface (load textures and dependencies asynchronously)
-	[c/ff0000:- delete folder when pressing Alt to put the content to the current folder]
-	[c/ff0000:- double click to disable a mod when pressing Shift to disable the redundant dependencies at the same time, and the "Enable & Disable" button also allow to disable redundant dependencies]
-	[c/ff0000:- more buttons: copy all enabled mods to the current folder; disable redundant dependencies]
-	[c/ffff00:- save more frequently (save when changed, configurable)]
-	[c/ffff00:- configure whether need confirm when deleting a folder (unsubscribe all always need to conform)]
-	[c/ffff00:- configure whether to move list when dragging]
-	[c/ffff00:- configure the save path of data]
-	[c/999999:- bugfix: "Enable & Disable" button now handles dependencies]
+	- テクスチャや依存関係を非同期で読み込み、画面を開く際の待ち時間を短縮
+	[c/ff0000:- Altキーを押しながらフォルダを削除すると、中身を現在のフォルダに移動]
+	[c/ff0000:- Shiftキーを押しながらModをダブルクリックすると、不要な依存Modも同時に無効化。「有効化＆無効化」ボタンでも不要な依存Modを無効化可能]
+	[c/ff0000:- 「次のページ」に、すべての有効なModを現在のフォルダへコピーするボタンと、不要な依存関係を無効化するボタンを追加]
+	[c/ffff00:- 変更時にデータを保存する設定を追加]
+	[c/ffff00:- フォルダ削除時の確認の有無を設定できるように変更（一括サブスクライブ解除時は常に確認）]
+	[c/ffff00:- ドラッグ中にリストを自動で移動するか設定できるように変更]
+	[c/ffff00:- データの保存先を設定できるように変更]
+	[c/999999:- 「有効化＆無効化」ボタンが依存関係を処理するように修正]
 
 	[c/00ff00:v0.1.2.1]
-	[c/999999:- fix the misalignment when renaming a folder]
+	[c/999999:- フォルダ名を変更する際に表示がずれる問題を修正]
 
 	[c/00ff00:v0.1.2]
-	[c/ffff00:- add a button to show memory estimates]
-	[c/ffff00:- show mod location (workshop / local / modpack), configurable]
+	[c/ffff00:- メモリ使用量の目安を表示するボタンを追加]
+	[c/ffff00:- Modの場所（ワークショップ、ローカル、Modパック）を表示する設定を追加]
 
 	[c/00ff00:v0.1.1]
-	- add changelog
-	[c/ffff00:- configure whether to use leftclick to enter the folder system (default rightclick)]
-	- unloaded mods show display name instead of inner name
-	- resolve the lags when unsubscribing mods
-	[c/999999:- fill the description]
-	[c/999999:- fix the misalignment when there're duplicated mods in the same folder]
+	- アップデートログを追加
+	[c/ffff00:- 左クリックでフォルダシステムを開くか設定できるように変更（デフォルトは右クリック）]
+	- 未読み込みのModには内部名の代わりに表示名を表示
+	- Modのサブスクライブを解除する際の動作の重さを改善
+	[c/999999:- 説明文を追加]
+	[c/999999:- 同じフォルダに同一のModが複数ある場合に表示がずれる問題を修正]
 
 	[c/00ff00:v0.1.0]
-	- publish
+	- 初版を公開
 	'''
 
 UI: {
@@ -101,34 +157,34 @@ UI: {
 			DescriptionWhenLeftClick: 右クリックでオリジナルのUIを開く。
 		}
 
-		CreateFolder: {
-			DisplayName: フォルダを作成
-		}
+		PathBack.Tooltip: 戻る (Mouse X1 / Alt + ←)
+		PathForward.Tooltip: 進む (Mouse X2 / Alt + →)
+		CreateFolder.DisplayName: フォルダを作成
 
 		AllMods: {
 			DisplayName: 有効化＆無効化
 			Tooltip:
 				'''
-				左クリックでMODを有効、右クリックで無効にします
-				ミドルクリックをすると、Modを以前有効だった状態にリセットします。
-				Modは通常、現在のフォルダから読み込まれます。
-				Altキーを押しながら操作すると、サブフォルダも含めて検索します。
-				Shiftキーを押しながら操作すると、すべてのModが対象になります。
-				Ctrlキーを押しながら操作すると、お気に入りのModを無視せず処理します。
-				ただし、Ctrlキーを押しながら右クリックをすると、通常の右クリックとして扱われ、不要な依存Modが自動的に解除されます。
-				（お気に入りのModはデフォルトで無効化されません）)
+				左クリックでModを有効化します。
+				右クリックでModを無効化します。
+				ミドルクリックでModの有効化状態を操作前に戻します。
+				通常は現在のフォルダが対象です。選択中のModやフォルダがあれば、そちらが対象になります。
+				Altキーを押すとサブフォルダも対象になります。
+				Shiftキーを押すとすべてのModが対象になります。
+				Ctrlキーを押すとお気に入りのModも対象になります。
+				Ctrl＋右クリックはCtrlを押さない右クリックと同様に処理し、不要な依存Modも無効化します。
+				Ctrl＋ミドルクリックはCtrl＋右クリックと同様に処理し、不要な依存Modも無効化します。
+				（通常、お気に入りのModは無効化されません）
 				'''
 		}
 
-		Back: {
-			Tooltip:
-				'''
-				ディレクトリを1つ上の階層に変更します（デフォルト）
-				ルートディレクトリの場合、メインメニューに戻ります。
-				Shiftキーを押すと直接メインメニューに移動します。
-				Ctrlキーを押しながらメインメニューに戻るとModを強制的に再読み込みします。
-				'''
-		}
+		Back.Tooltip:
+			'''
+			ディレクトリを1つ上の階層に変更します（デフォルト）
+			ルートディレクトリの場合、メインメニューに戻ります。
+			Shiftキーを押すと直接メインメニューに移動します。
+			Ctrlキーを押しながらメインメニューに戻るとModを強制的に再読み込みします。
+			'''
 
 		ToggleShowButtons: {
 			TooltipOn:
@@ -143,9 +199,7 @@ UI: {
 				'''
 		}
 
-		More: {
-			DisplayName: 次のページ
-		}
+		More.DisplayName: 次のページ
 
 		CopyEnabled: {
 			DisplayName: 有効Modのコピー
@@ -162,13 +216,15 @@ UI: {
 			DisplayName: 不要な依存関係の無効化
 			Tooltip:
 				'''
-				不要な依存Mod（依存先が有効になっていないMod）を無効にします
-				デフォルトでは現在のフォルダ内のModを対象とします。
-				Altキーを押しながら操作するとサブフォルダも対象に含めます。
+				有効なModから参照されていない依存Modを無効化します。
+				通常は現在のフォルダ内のModが対象です。
+				Altキーを押すとサブフォルダも対象になります。
 				Shiftキーを押すとすべてのModが対象になります。
-				Ctrlキーを押すとお気に入りのModも無効化の対象に含めます。
-				左クリックでブロックがあるModを無効化し、右クリックでブロックがあるModを無効化します
-				（依存関係と依存先の両方を持つMod（例: Calamity）は、右クリック時に依存先がない場合に無効化されます）
+				Ctrlキーを押すとお気に入りのModも対象になります。
+				左クリックでは、他のModを参照しているModは無効化しません。
+				右クリックでは、他のModを参照しているModも無効化の対象にします。
+				（Calamityのように、他のModを参照し、かつ他のModからも参照されるModは、
+				有効なModから参照されていなければ、右クリックで無効化されます）
 				'''
 		}
 
@@ -183,8 +239,8 @@ UI: {
 
 		Delete: {
 			Tooltips: {
-				CantDeleteEnabled: 有効なModは削除できません
-				CantDeleteInModPack: Modパック内のModは削除できません
+				CantDeleteEnabled: 有効なModはサブスクライブ解除できません
+				CantDeleteInModPack: Modパック内のModはサブスクライブ解除できません
 			}
 		}
 
@@ -198,83 +254,73 @@ UI: {
 			NoModsToUpdate: 更新できるModがありません。
 		}
 
-		Export: {
+		Export.Tooltip:
+			'''
+			クリップボードにエクスポートします。
+			Shiftキーを押しながら操作すると表示名をエクスポートしません。
+			Ctrlキーを押しながら操作するとエイリアスをエクスポートします。
+			Altキーを押しながら操作するとお気に入り状態をエクスポートします。
+			'''
+
+		CopyPaste: {
+			DisplayName: コピー＆貼り付け
 			Tooltip:
 				'''
-				クリップボードにエクスポートします。
-				Shiftキーを押しながら操作すると表示名をエクスポートしません。
-				Ctrlキーを押しながら操作するとエイリアスをエクスポートします。
-				Altキーを押しながら操作するとお気に入り状態をエクスポートします。
+				左クリックでコピー (Ctrl + C)
+				右クリックで貼り付け (Ctrl + V)
+				ミドルクリックで切り取り (Ctrl + X)
+				全Modの表示中は使用できません
+				選択中の項目があればその項目を、なければ現在のフォルダ内の全項目をコピーします
 				'''
 		}
 
-		Import: {
-			DisplayName: フォルダをインポート
+		SubscribeAll: {
+			DisplayName: まとめてサブスクライブ
 			Tooltip:
 				'''
-				クリップボードから現在のフォルダにフォルダをインポートします
-				Shiftキーを押しながら操作すると既存の表示名やエイリアスを置き換えます
-				Altキーを押しながら操作するとお気に入り状態をインポートします
+				このフォルダ内の未サブスクライブのModをまとめてサブスクライブします。選択中の項目があれば、そちらが対象になります
+				Altキーを押すとサブフォルダも対象になります
+				Shiftキーを押すとすべてのModが対象になります
 				'''
+			SearchingForMods: サブスクライブするModを検索中...
+			NoModsToSubscribe: サブスクライブできるModがありません。
+			DialogText: 以下のModをサブスクライブしてもよろしいですか？
+		}
+
+		ShowDownloading: {
+			DisplayName: ダウンロード状況を表示
+			Tooltip: ""
+			DialogText: ダウンロード中のMod
 		}
 	}
 
 	SortButtons: {
-		Custom: {
-			Tooltip: カスタム順序
+		FolderModSortModes: {
+			Custom.Tooltip: フォルダとModのカスタム順序
+			FolderFirst.Tooltip: フォルダを先に表示
+			ModFirst.Tooltip: Modを先に表示
 		}
 
-		ReverseRecently: {
-			Tooltip: 変更が古い順に並べ替え
+		FolderMenuSortModes: {
+			Custom.Tooltip: フォルダとModのカスタム順序
+			RecentlyUpdated.Tooltip: 変更が新しい順に並べ替え
+			OldlyUpdated.Tooltip: 変更が古い順に並べ替え
+			DisplayNameAtoZ.Tooltip: Mod名をアルファベット順に並べ替え
+			DisplayNameZtoA.Tooltip: Mod名をアルファベットの逆順に並べ替え
 		}
 
-		CustomFM: {
-			Tooltip: フォルダとModのカスタム順序
-		}
-
-		FolderFirst: {
-			Tooltip: フォルダを先に表示
-		}
-
-		ModFirst: {
-			Tooltip: Modを先に表示
-		}
-
-		ToBeEnabled: {
-			Tooltip: 有効化予定のModのみ表示
-		}
-
-		ToBeDisabled: {
-			Tooltip: 無効化予定のModのみ表示
-		}
-
-		ToBeToggled: {
-			Tooltip: 切り替え予定のModのみ表示
-		}
-
-		WouldBeEnabled: {
-			Tooltip: 有効になる予定のModのみ表示
-		}
-
-		WouldBeDisabled: {
-			Tooltip: 無効になる予定のModのみ表示
-		}
-
-		FolderSystem: {
-			Tooltip: フォルダシステムを使用
-		}
-
-		AllMods: {
-			Tooltip: すべてのModを表示
-		}
-
-		Loaded: {
-			Tooltip: 読み込み済みのModを表示
-		}
-
-		Unloaded: {
-			Tooltip: 未読み込みのModを表示
-		}
+		ToBeEnabled.Tooltip: 有効化予定のModのみ表示
+		ToBeDisabled.Tooltip: 無効化予定のModのみ表示
+		ToBeToggled.Tooltip: 切り替え予定のModのみ表示
+		WouldBeEnabled.Tooltip: 有効になる予定のModのみ表示
+		WouldBeDisabled.Tooltip: 無効になる予定のModのみ表示
+		FolderSystem.Tooltip: フォルダシステムを使用
+		AllMods.Tooltip: すべてのModを表示
+		Loaded.Tooltip: 読み込み済みのModを表示
+		Unloaded.Tooltip: 未読み込みのModを表示
+		StripeLayout.Tooltip: リスト表示
+		BlockLayout.Tooltip: タイル表示
+		BlockWithNameLayout.Tooltip: 名前付きタイル表示
 	}
 
 	NewFolderDefaultName: 新規フォルダ
@@ -289,7 +335,7 @@ UI: {
 		'''
 		フォルダを削除してもよろしいですか？
 		Shiftキーを押すとインデックスを削除します
- 		Ctrlキーを押すとフォルダ内のすべてのModを購読解除します
+		Ctrlキーを押すとフォルダ内のすべてのModを購読解除します
 		Altキーを押すとインデックスを削除し、内容を現在のフォルダに移動します
 		'''
 	DeleteFolderDoubleConfirmText: フォルダ内のすべてのModをサブスクライブ解除してもよろしいですか？
@@ -299,13 +345,7 @@ UI: {
 		内容はまだ読み込まれていないため、インデックスのみ削除されます
 		Altキーを押すと内容を現在のフォルダに移動します
 		'''
-
-	ConfigButtons: {
-		OpenFolder: {
-			Tooltip: フォルダを開く...
-		}
-	}
-
+	ConfigButtons.OpenFolder.Tooltip: フォルダを開く...
 	Rename: 名前変更
 	FolderEnableStatus:
 		'''
@@ -320,6 +360,7 @@ UI: {
 		[c/999999:{0}]
 		'''
 	FilteredByLoaded: "{0} 個のModが読み込みフィルタによって絞り込まれました。"
+	FilteredByContent: "{0} 個のフォルダが内容フィルタによって絞り込まれました。"
 
 	PopupInfos: {
 		CantSubscribeForMissingPublishId: サブスクライブできません！Mod情報が保存されていません！
@@ -328,11 +369,27 @@ UI: {
 		CantSubscribeWhenLoading: 読み込み中はサブスクライブできません！完了するまでお待ちください！
 		Exported: フォルダ内容がクリップボードにエクスポートされました！
 		ImportNotAllowedWhenShowingAllMods: 全Modを表示中はインポートできません。フォルダシステムを使用してください！
+		CopyPasteNotAllowedWhenShowingAllMods: 全Modを表示中はコピーや貼り付けができません。フォルダシステムを使用してください！
+		NotAnyItemCopied: コピーできる項目がありません。
+		NotAnyItemCut: 切り取れる項目がありません。
+		Imported: クリップボードの内容を現在のフォルダに貼り付けました。
 		ImportClipboardInvalid: クリップボードの内容が無効です！
-		Imported: フォルダがクリップボードから現在のフォルダにインポートされました！
+		ImportVersionNotImplemented: このバージョンのデータのインポートには対応していません！
+		ImportInvalidVersion: JSONデータの「Version」が無効です！
+		CutPasted: 切り取った項目を現在のフォルダに貼り付けました。
+		SameCutPasteTarget: 切り取り元と貼り付け先が同じです！
+		CutPasteToSubFolder: 切り取ったフォルダは、そのサブフォルダに貼り付けられません！
+		SelectedItemsCopied: 選択した項目をクリップボードにコピーしました。
+		AllItemsInTheFolderCopied: フォルダ内のすべての項目をクリップボードにコピーしました。
+		SelectedItemsCut: 選択した項目を切り取り、クリップボードに保存しました。
+		AllItemsInTheFolderCut: フォルダ内のすべての項目を切り取り、クリップボードに保存しました。
 		SteamNotAvailable: Steamが利用できません！
 		DownloadModError: Modのダウンロードエラー！詳細はログを確認してください。
 		CantFindModInWorkshop: ワークショップでModが見つかりません: {0} ({1})
+		CantFindModInWorkshopWithoutDisplayName: ワークショップでModが見つかりません: {0}
+		NoPublishIdStored: Modの公開IDが保存されていません: {0} ({1})
+		NoPublishIdStoredWithoutDisplayName: Modの公開IDが保存されていません: {0}
+		DownloadModSucceed: Modのダウンロードが完了しました: {0} ({1})
 		EnableNotAllowedWhenLoading: 読み込み中はModを有効化できません！
 		DisableNotAllowedWhenLoading: 読み込み中はModを無効化できません！
 		ResetNotAllowedWhenLoading: 読み込み中はModをリセットできません！
@@ -347,27 +404,31 @@ Configs: {
 			Label: フォルダシステムに入るには左クリック
 			Tooltip:
 				'''
-				有効にすると、右クリックで元のModマネージャに入る
-				無効にすると、右クリックでフォルダシステムに入る
+				有効にすると、右クリックで元のModマネージャに入ります。
+				無効にすると、右クリックでフォルダシステムに入ります。
 				'''
 		}
 
 		ShowModLocation: {
 			Label: Modの場所を表示
-			Tooltip: ModがSteamワークショップ、ローカル、またはModパックからのものであるかを表示する
+			Tooltip: 
+				'''
+				ModがSteamワークショップ、ローカル、
+				またはModパックからのものであるかを表示します。
+				'''
 		}
 
 		SaveWhenChanged: {
 			Label: 変更時に保存
-			Tooltip: 無効の場合、データは戻るときのみ保存される
+			Tooltip: 無効の場合、データは戻るときのみ保存されます。
 		}
 
 		AlwaysNeedConfirmWhenDeletingFolder: {
 			Label: フォルダ削除時に常に確認
 			Tooltip:
 				'''
-				無効にすると、ShiftまたはAltを押しながら削除ボタンをクリックするとフォルダのインデックスが直接削除されるが、
-				Ctrlを押すと、すべての購読解除を確認する必要がある
+				無効にすると、ShiftまたはAltを押しながら削除ボタンをクリックするとフォルダのインデックスが直接削除されますが、
+				Ctrlを押すと、すべてのサブスクライブの解除を確認する必要があります。
 				'''
 		}
 
@@ -380,8 +441,8 @@ Configs: {
 			Label: データ保存パス
 			Tooltip:
 				'''
-				データは「ModFolderData.json」として指定されたパスに保存される
-				空の場合、データはModフォルダ（tmlがModを配置する場所）に保存される
+				データは「ModFolderData.json」として指定されたパスに保存されます。
+				空の場合、データはModフォルダ（tmlがModを配置する場所）に保存されます。
 				'''
 		}
 
@@ -397,7 +458,7 @@ Configs: {
 
 		RemoveRedundantData: {
 			Label: 重複データを削除
-			Tooltip: 購読されていないか、フォルダシステムに含まれないModのデータを削除
+			Tooltip: サブスクライブしておらず、フォルダシステムにも登録されていないModのデータを削除します。
 		}
 
 		TotallyReload: {
@@ -407,12 +468,75 @@ Configs: {
 
 		LogModLoading: {
 			Label: Mod読み込みログ
-			Tooltip: 有効にすると、Modの読み込み時にラグが発生する可能性がある
+			Tooltip: 有効にすると、Modの読み込み時にラグが発生する可能性があります。
 		}
 
 		SeeChangelog: {
 			Label: アップデートログを見る
 			Tooltip: ""
+		}
+
+		DefaultLayout: {
+			Label: デフォルトのレイアウト
+			Tooltip: ""
+		}
+
+		ScrollingName: {
+			Label: 名前をスクロール
+			Tooltip: ""
+		}
+
+		ShowAllModsByDefault: {
+			Label: 最初にすべてのModを表示
+			Tooltip: 無効にすると、最初にフォルダシステムを表示します。
+		}
+
+		FolderFilterMode: {
+			Label: フォルダの絞り込み方法
+			Tooltip: フィルタ適用時にどのフォルダを表示するかを設定します。
+		}
+
+		DefaultFolderModSortMode: {
+			Label: フォルダとModの表示順
+			Tooltip: ""
+		}
+
+		DefaultSortMode: {
+			Label: デフォルトの並べ替え順
+			Tooltip: ""
+		}
+
+		ButtonCopyPasteConfig: {
+			Label: コピーと貼り付けの設定
+			Tooltip: ""
+		}
+
+		ShowSmallIcon: {
+			Label: 小さいアイコンを表示
+			Tooltip: リスト表示で小さいアイコンが利用できる場合は、それを表示します。
+		}
+
+		RapidDelete: {
+			Label: サブスクライブ解除を高速化
+			Tooltip:
+				'''
+				複数のModのサブスクライブ解除が速くなりますが、処理中に動作が重くなりやすくなります。
+				（解除するModごとに1つのタスクを実行します）
+				'''
+		}
+
+		UseDoubleDotFolder: {
+			Label: '''「..」フォルダ'''
+			Tooltip: ルート以外の場所に、上の階層へ移動する「..」フォルダを表示します。
+		}
+
+		UsePathMoveButtons: {
+			Label: 「戻る」「進む」ボタンを表示
+			Tooltip:
+				'''
+				フォルダパスの左にボタンを表示します。
+				ボタンを非表示にしても、ショートカットは使用できます。
+				'''
 		}
 	}
 
@@ -431,10 +555,26 @@ Configs: {
 		Headers: {
 			Background: 背景
 			Text: テキスト
+			Tooltip: ツールチップ
 		}
 
 		ShowBackground: {
 			Label: 背景を表示
+			Tooltip: ""
+		}
+
+		ShowBackgroundForPath: {
+			Label: フォルダパスの背景を表示
+			Tooltip: ""
+		}
+
+		ShowTooltip: {
+			Label: ツールチップを表示
+			Tooltip: ""
+		}
+
+		ShowTooltipForPath: {
+			Label: フォルダパスのツールチップを表示
 			Tooltip: ""
 		}
 
@@ -504,15 +644,137 @@ Configs: {
 
 		Never: {
 			Label: 決して表示しない
+			Tooltip: ""
 		}
 
 		WhenNotZero: {
 			Label: ゼロでない時表示
+			Tooltip: ""
 		}
 
 		Always: {
 			Label: 常に表示
+			Tooltip: ""
+		}
+	}
+
+	LayoutTypes: {
+		Tooltip: ""
+
+		Stripe: {
+			Label: リスト表示
+			Tooltip: ""
+		}
+
+		Block: {
+			Label: タイル表示
+			Tooltip: ""
+		}
+
+		BlockWithName: {
+			Label: 名前付きタイル表示
+			Tooltip: ""
+		}
+	}
+
+	FolderFilterModes: {
+		Tooltip: ""
+
+		DoNotFilter: {
+			Label: 絞り込まない
+			Tooltip: フィルタの条件にかかわらず、すべてのフォルダを表示します。
+		}
+
+		FilterName: {
+			Label: 名前で絞り込む
+			Tooltip: 名前がフィルタの条件に合わないフォルダを非表示にします。
+		}
+
+		FilterContent: {
+			Label: 内容で絞り込む
+			Tooltip: フィルタの条件に合う項目が一つもないフォルダを非表示にします。
+		}
+
+		FilterNameAndContent: {
+			Label: 名前と内容で絞り込む
+			Tooltip: 名前が条件に合わず、条件に合う項目も一つもないフォルダを非表示にします。
+		}
+	}
+
+	FolderModSortModes: {
+		Tooltip: ""
+
+		Custom: {
+			Label: カスタム順序
+			Tooltip: フォルダとModを任意の順序で表示します。
+		}
+
+		FolderFirst: {
+			Label: フォルダを先に表示
+			Tooltip: Modより先にフォルダを表示します。
+		}
+
+		ModFirst: {
+			Label: Modを先に表示
+			Tooltip: フォルダより先にModを表示します。
+		}
+	}
+
+	FolderMenuSortModes: {
+		Tooltip: ""
+
+		Custom: {
+			Label: カスタム順序
+			Tooltip: フォルダとModを任意の順序で表示します。
+		}
+
+		RecentlyUpdated: {
+			Label: 変更が新しい順
+			Tooltip: 最終変更日時が新しい順に並べ替えます。
+		}
+
+		OldlyUpdated: {
+			Label: 変更が古い順
+			Tooltip: 最終変更日時が古い順に並べ替えます。
+		}
+
+		DisplayNameAtoZ: {
+			Label: アルファベット順
+			Tooltip: Mod名をアルファベット順に並べ替えます。
+		}
+
+		DisplayNameZtoA: {
+			Label: アルファベットの逆順
+			Tooltip: Mod名をアルファベットの逆順に並べ替えます。
+		}
+	}
+
+	ButtonCopyPasteConfigClass: {
+		Tooltip: ""
+
+		CopyDisplayName: {
+			Label: 表示名をコピー
+			Tooltip: Modの表示名をコピーします。
+		}
+
+		CopyAlias: {
+			Label: エイリアスをコピー
+			Tooltip: Modのエイリアスをコピーします。
+		}
+
+		CopyFavorite: {
+			Label: お気に入り状態をコピー
+			Tooltip: Modがお気に入りに登録されているかどうかをコピーします。
+		}
+
+		PasteReplace: {
+			Label: 貼り付け時に上書き
+			Tooltip: 既存の表示名とエイリアスを上書きできるようにします。
+		}
+
+		PasteFavorite: {
+			Label: お気に入り状態を貼り付け
+			Tooltip: コピーしたお気に入り状態を貼り付けられるようにします。
 		}
 	}
 }
-

@@ -20507,12 +20507,12 @@ ProjectileName: {
 
 tModLoader: {
 	PatreonSupport: "支援よろしくお願いします！： "
-	MenuModBrowser: Modブラウザー
+	MenuModBrowser: Modブラウザ
 	MenuDownloadMods: Modをダウンロード
 	MenuDownloadModsDescription: ゲーム内のModブラウザで、Modの検索、ダウンロード、アップデートができます。
 	MenuMods: Mod
 	MenuManageMods: Modの管理
-	MenuManageModsDescription: 使いたいModの管理や削除、Modパックの設定ができます。
+	MenuManageModsDescription: 有効なModの管理、Modの削除、Modパックの設定を行います。
 	MenuModSources: Modのソース
 	MenuDevelopMods: Modの開発
 	MenuDevelopModsDescription: 自作のMODソースコードを使用して、他の人が使用できるMODを開発し、公開できます。
@@ -20534,7 +20534,7 @@ tModLoader: {
 		'''
 		tModLoaderへようこそ。
 
-		tModLoaderのインストールが完了しました。ワークショップメニューからtModLoaderのMOD関連機能にアクセスできます。
+		tModLoaderのインストールが完了しました。workshopメニューからtModLoaderのMOD関連機能にアクセスできます。
 
 		本日以前に1.3でプレイしていた場合、Steamで1.3-legacy beta branchに切り替えることで元に戻すことができます。遊ぼうと思っていたMODが見つからない場合は、今のところ1.3にしか存在しないかもしれません。
 		'''
@@ -20545,7 +20545,7 @@ tModLoader: {
 		'''
 	ShowNewUpdatedModsInfoMessage:
 		'''
-		前回のローンチ以降、以下のMODがワークショップから追加または更新されました（このメッセージは設定で無効にできます）：
+		前回の起動時以降、以下のMODがworkshopから追加または更新されました（このメッセージは設定で無効にできます）：
 
 		'''
 	ShowNewUpdatedModsInfoMessageNewMods:
@@ -20590,12 +20590,12 @@ tModLoader: {
 		このMODは自動的に更新されました
 		前回のバージョン：{0}
 		'''
-	ModAddedSinceLastLaunchMessage: このMODは前回のローンチ以降に追加されたものです。
+	ModAddedSinceLastLaunchMessage: このMODは前回の起動時以降に追加されたものです。
 	ViewOnGitHub: GitHubで表示
 	tModLoaderSettings: tModLoaderの設定
 	ModMenuSwap: テーマを切り替え
-	MenuModsEnabled: "{0} {^0:Mod;Mod} が有効"
-	MenuModUpdatesAvailable: ({0} {^0:アップデート;アップデート} が利用可能！)
+	MenuModsEnabled: "{0} 個のModが有効"
+	MenuModUpdatesAvailable: （{0} 個のアップデートが利用可能！）
 	AudioNotSupported: オーディオハードウェアが見つかりません。すべてのオーディオを無効にします。
 	SwitchVersionInfoButton: tModLoaderのバージョンを切り替える
 	SwitchVersionInstructions: 切り替えたいバージョンを選択してください。ゲームは自動的に終了し、Steamが対象バージョンをダウンロードします。ダウンロード完了後、もう一度ゲームを起動してください。
@@ -20634,7 +20634,7 @@ tModLoader: {
 	ModsOpenModsFoldersTooltip:
 		'''
 		My GamesのModsフォルダは手動でインストールしたMods用のフォルダです。
-		ワークショップのフォルダはSteamによって管理されます。
+		workshopのフォルダはSteamによって管理されます。
 		'''
 	OpenModPackFolder: Modパックのフォルダを開く
 	DeactivateModPack: Modパックを無効化
@@ -20674,7 +20674,7 @@ tModLoader: {
 	ModDescriptionMissing: ファイル {0} が存在しません。Modの有効な説明を作成してください。
 	ModDescriptionLengthTooShort: Modの説明が短すぎます。{0} を修正して有効な説明を作成してください。
 	ModDescriptionInvalid: Modの説明がテンプレートと一致、または酷似しています。{0} を変更して正しい説明文を作成してください。
-	ModWorkshopDescriptionInvalid: ワークショップ説明文がテンプレートと一致、または酷似しています。{0} を修正して適切な説明を作成してください。また、{0} を削除することで {1} をワークショップページの説明として利用できます。
+	ModWorkshopDescriptionInvalid: workshop説明文がテンプレートと一致、または酷似しています。{0} を修正して適切な説明を作成してください。また、{0} を削除することで {1} をworkshopページの説明として利用できます。
 	ModWorkshopIconResizeWarning: "{0} から {1} にリサイズされます。"
 	ModUsesDefaultIcon: Modのカスタムアイコンを作成してください。{0} を修正することで作成できます。
 	OutdatedModCantPublishError: 古いバージョンのtModLoaderで作成したModは公開できません。
@@ -20698,15 +20698,43 @@ tModLoader: {
 	ModsShowAllMods: すべてのModを表示
 	ModsShowEnabledMods: 有効なModのみ表示
 	ModsShowDisabledMods: 無効なModのみ表示
+	ModsShowAllLibraryTypes: すべてのModを表示
+	ModsShowLibraryMods: ライブラリModのみ表示
+	ModsShowNonLibraryMods: ライブラリ以外のModのみ表示
 	ModsXModsFilteredByEnabled: "{0}個のModが有効・無効のフィルターによって非表示になっています。"
-	ModsXModsFilteredByModSide: "{0}個のModがModサイドフィルターによって非表示になっています。"
+	ModsXModsFilteredByModSide: "{0}個のModがModの動作環境フィルターによって非表示になっています。"
 	ModsXModsFilteredBySearch: "{0}個のModが検索フィルターによって非表示になっています。"
+	ModsXModsFilteredByModLibrary: "{0}個のModがライブラリModフィルターによって非表示になっています。"
 	ModsXItems: "{0} {^0:アイテム;アイテム}"
 	ModsXNPCs: "{0} {^0:NPC;NPC}"
-	ModsXTiles: "{0} {^0:ブロック;ブロック}"
+	ModsXTiles: "{0} タイル"
 	ModsXWalls: "{0} {^0:壁;壁}"
 	ModsXBuffs: "{0} {^0:バフ;バフ}"
 	ModsXMounts: "{0} {^0:マウント;マウント}"
+ModDownloadedFromInternet: インターネットからダウンロード済み
+	ModDownloadedFromInternetWarning:
+		'''
+		このModはインターネットからダウンロードされたものです。
+
+		Modには、パスワードを盗んだりウイルスをインストールしたりする[c/FF0000:悪意のある]コードが含まれている場合があります。特に、Steam workshopから直接ダウンロードしていないModには注意してください。
+
+		このModの送り主を信頼できる場合にのみ、有効にしてください。
+		'''
+	ModDownloadedFromInternetTrustFile: ファイルを信頼する
+	ModDownloadedFromInternetDoNotTrustFile: ファイルを信頼しない
+	ModDownloadedFromInternetTooltip:
+		'''
+		このファイルはインターネットからダウンロードされたもので、使用には非常に高いリスクがあります。
+		{0}
+		'''
+	ModDownloadedFromInternetLoadAttemptExceptionMessage:
+		'''
+		{0}はインターネット（{1}）からダウンロードされたもので、まだ信頼されていません。
+
+		Modには、パスワードを盗んだりウイルスをインストールしたりする[c/FF0000:悪意のある]コードが含まれている場合があります。特に、Steam workshopから直接ダウンロードしていないModには注意してください。
+
+		「Modの管理」メニューから、このファイルを信頼する設定にできます。
+		'''
 	ModsReloadAndReturn: 再読み込みしてワールドメニューに戻る
 	ModsNotFoundServer:
 		'''
@@ -20770,29 +20798,29 @@ tModLoader: {
 	AchievementsResetConfirmTooltip: 実績をリセットすると元に戻せません。続行してもよろしいですか？
 	AchievementsOnlyShowModded: Mod実績のみ表示
 	WorkshopDisclaimer: このアイテムを提出すると、tModLoaderの利用規約に同意したことになります。
-	NonModOwnerPublishWarning: 「{0}」という名前のModは他のMod開発者によってすでにワークショップに公開されています。このModの開発者でない場合、公開が失敗します。これはあなたのModの場合、正しいSteamアカウントでログインしているか確認してください。すべてのModは一意の内部名を持っている必要があります。
-	SteamPublishingLimit: エラー: Steam tModLoaderの所有者のみがゲーム内からワークショップに公開できます。
-	ModWasBuiltForDebugging: エラー：Workshopにアップロードできるのは「Release」ビルドのModのみです。ゲーム内の「ビルド＋再読み込み」を使えば、すぐにReleaseビルドを作成できます。
+	NonModOwnerPublishWarning: 「{0}」という名前のModは他のMod開発者によってすでにworkshopに公開されています。このModの開発者でない場合、公開が失敗します。これはあなたのModの場合、正しいSteamアカウントでログインしているか確認してください。すべてのModは一意の内部名を持っている必要があります。
+	SteamPublishingLimit: エラー: Steam tModLoaderの所有者のみがゲーム内からworkshopに公開できます。
+	ModWasBuiltForDebugging: エラー：Workshopにアップロードできるのは「Release」ビルドのModのみです。ゲーム内の「ビルド＋リロード」を使えば、すぐにReleaseビルドを作成できます。
 	NoWorkshopAccess:
 		'''
-		エラー: Steamワークショップにアクセスできません。
+		エラー: Steam workshopにアクセスできません。
 
 		ゲーム内のModブラウザを使用するには、有効なSteamインストールがシステムに必要です。
 
 		注意: GoGユーザーの場合、Steamをインストールするとゲーム内のModブラウザを使用してModをダウンロードできます。
 		'''
-	ModAlreadyUploaded: エラー: このModはすでにワークショップに存在します！
+	ModAlreadyUploaded: エラー: このModはすでにworkshopに存在します！
 	ModVersionTooSmall:
 		'''
 		エラー: Modバージョンはアップデート前に増加させる必要があります。
 
-		現在のバージョン (v{0}) は、すでにワークショップにあるバージョン (v{1}) より大きくする必要があります。
+		現在のバージョン (v{0}) は、すでにworkshopにあるバージョン (v{1}) より大きくする必要があります。
 		'''
 	ModVersionLargerThanFutureVersions:
 		'''
 		エラー: Modバージョンは、tModLoaderの新しいリリースで公開されたバージョンを超えることはできません。
 
-		現在のバージョン (v{0}) は、ワークショップ上の新しいtModLoaderリリース用に公開された既存バージョン (tModLoader v{2} 上で公開された v{1}) より小さいか同等である必要があります。
+		現在のバージョン (v{0}) は、workshop上の新しいtModLoaderリリース用に公開された既存バージョン (tModLoader v{2} 上で公開された v{1}) より小さいか同等である必要があります。
 
 		現在のバージョンをこのリリースで使用したい場合は、tModLoader v{2} 上でさらに大きなバージョンを公開した後、このtModLoaderリリースでv{0}を公開するという回避策があります。
 		'''
@@ -20803,8 +20831,8 @@ tModLoader: {
 		再インストールしようとしている場合は、Steamの挙動の問題であるため、ゲームを再起動してください。
 		再起動しても解決しない場合は、以下の手順を実行してください:
 		1) Steamクライアントを開く
-		2) tModLoaderワークショップでModを見つける
-		3) 実際のワークショップで「購読解除」と「再購読」を行う。
+		2) tModLoaderworkshopでModを見つける
+		3) 実際のworkshopで「購読解除」と「再購読」を行う。
 		これらの手順は、Steamが購読解除を正しく処理しない場合に必要です。
 		'''
 	BrowserRejectWarning: ダウンロードできません。クリックして詳細を確認してください。
@@ -20817,7 +20845,7 @@ tModLoader: {
 	PublishUpdateButton: 既存のアイテムを更新
 	PublishNewButton: 新しいアイテムを公開
 	DownloadProgress: ダウンロード完了: {0}%
-	DescriptionLengthExceedLimit: このModの（ワークショップの）説明文はSteamの上限{0}バイトを{1}バイト超えています。
+	DescriptionLengthExceedLimit: このModの（workshopの）説明文はSteamの上限{0}バイトを{1}バイト超えています。
 	TitleLengthExceedLimit: Mod名がSteamの制限（128バイト）を超えています
 	CommandLinePublishNeedsSteam: コマンドライン公開を行うにはSteamを読み込む必要があります（-steamオプション）
 	CommandLinePublishOnlyUsableWithServerSideMods: 現在、コマンドライン公開はサーバーサイドModのみ対応しています
@@ -20831,7 +20859,7 @@ tModLoader: {
 	LoadErrorDisabled: このModとその依存関係にあるModは自動的に無効化されました。
 	LoadErrorCulpritUnknown: 原因となるModが不明のため、tModLoaderを再起動する必要があります。
 	LoadErrorContentType: このエラーは「{0}」クラスによって引き起こされました。
-	LoadErrorMissingModQualifier: アセットパス「{0}」にModの識別子がありません。アセットパスはMod名または「Terraria」で始まり、スラッシュ ("/") が続く必要があります。
+	LoadErrorMissingModQualifier: アセットパス「{0}」にModの識別子がありません。アセットパスはMod名または「Terraria」で始まり、スラッシュ (/) が続く必要があります。
 	LoadErrorModNotFoundDuringAsset: 「{0}」という名前のModが、パス「{1}」のアセットを読み込もうとしたときに見つかりませんでした。パスが正しいMod名で始まっているか確認してください。
 	LoadErrorVersionMessage:
 		'''
@@ -20841,11 +20869,11 @@ tModLoader: {
 	LoadErrorLikelyOutdated:
 		'''
 		このModは現在のtModLoaderバージョンに合わせて更新する必要があるか、他に導入しているModの一部とバージョンの互換性がない可能性があります。
-		詳しくは「{$tModLoader.OpenWebHelp}」ボタンをクリックしてください。
+		詳しくは「ウェブヘルプを開く」ボタンをクリックしてください。
 		'''
 	LoadErrorDotNet45Required: Modを使用するには.NET Framework 4.5以上が必要です。最新の.NET Frameworkをダウンロードしてください。
 	LoadErrorDependencyMissing: 必要なModがありません: {0} (必要とするMod: {1})
-	LoadErrorDependencySideIncompatible: "{0}（Modサイド: {1}）は{2}（Modサイド: {3}）を必要としますが、{4}では読み込まれません。弱参照への変更を検討してください。"
+	LoadErrorDependencySideIncompatible: "{0}（動作環境: {1}）は{2}（動作環境: {3}）を必要としますが、{4}では読み込まれません。弱参照への変更を検討してください。"
 	LoadErrorErrorReadingModFile: Modファイル {0} の読み込み中にエラーが発生しました。
 	LoadErrorHashMismatchCorrupted: ハッシュが一致しません。データが変更または破損しています。
 	LoadErrorHashMismatchCorruptedWithModName: "{0} の整合性を確認できません: ハッシュが一致しません。データが変更または破損しています。"
@@ -20853,7 +20881,7 @@ tModLoader: {
 	LoadErrorMajorVersionMismatch: 「{0}」は「{2}」バージョン{1}を対象としていますが、現在のメジャーバージョン({3})は互換性がない可能性があります。「{0}」を更新する必要があります。
 	LoadErrorRecentlyBuiltLocalModWithLowerVersionWorkshop:
 		'''
-		{0} v{1}は最近ビルドされましたが、ワークショップのコピー(v{2})が新しいためロードされませんでした。
+		{0} v{1}は最近ビルドされましたが、workshopのコピー(v{2})が新しいためロードされませんでした。
 		build.txtを更新してModを再ビルドするか、一時的にModを購読解除してください。
 		'''
 	LoadErrorRecentlyBuiltLocalModWithLowerVersionModpack:
@@ -20921,7 +20949,7 @@ tModLoader: {
 	ModInfoNoDescriptionAvailable: 説明が利用できません。
 	ModInfoProblemTryAgain: 問題が発生しました。やり直してください。
 	ModInfoDisableModToDelete: Modを削除するには無効化してください。
-	ModInfoVisitSteampage: Steamワークショップページ
+	ModInfoVisitSteampage: Steam workshopページ
 	ModInfoExtractLocalization: ローカライズを抽出
 	ModInfoExtracted: 抽出されました。
 	ModInfoEnableModToExtractLocalizationFiles: ローカライズファイルを抽出するにはModを有効化してください。
@@ -20933,13 +20961,13 @@ tModLoader: {
 	ModPackEnableThisListDesc:
 		'''
 		このModパックに含まれるすべてのModを有効化し、
-		Steamワークショップ上の最新バージョンを使用します。
+		Steam workshop上の最新バージョンを使用します。
 		'''
 	ModPackEnableOnlyThisList: このリストのみを有効化
 	ModPackEnableOnlyThisListDesc:
 		'''
 		すべてのModを無効化し、このModパックを有効化します。
-		ワークショップで見つかった最新バージョンを使用します。
+		workshopで見つかった最新バージョンを使用します。
 		'''
 	ModPackUpdateListWithEnabled: 現在有効なModでリストを更新
 	ModPackUpdateListWithEnabledDesc:
@@ -20985,7 +21013,7 @@ tModLoader: {
 	InstallPackLocalDesc:
 		'''
 		すべてのModを無効化し、
-		Modパック内の、バージョンを固定して保存したModを有効化します。
+		Modパック内に固定保存されたバージョンのModを有効化します。
 		'''
 	ModPackMismatch: 最後に使用したModパック: {0}
 	ModPackDelete: Modパックを削除
@@ -20996,11 +21024,11 @@ tModLoader: {
 	MPServerModsCantDownloadReasonAutomaticDownloadDisabled: 自動Modダウンロードを無効化しているため、
 	MPServerModsCantDownloadChangeSettingsHint: 設定を変更するか、サーバー管理者からModを取得する必要があります。
 	MPServerModsDownloadFromServerWarning: Modには不正なコードが含まれる可能性があります。信頼できるサーバーからのみダウンロードしてください。
-	MPServerModAvailableOnWorkshop: ワークショップで入手可能
+	MPServerModAvailableOnWorkshop: workshopで入手可能
 	MPServerModAvailableOnWorkshopLowSubscriberCount: 利用者が少ないModです。サーバーホストを信頼できますか？
-	MPServerModBannedOnWorkshop: このModはワークショップで削除（BAN）されており、危険である可能性が高いです。
-	MPServerModCustomBuild: このModはワークショップに公開されていないカスタムビルドです。サーバーホストを信頼できますか？
-	MPServerModUnableToVerify: このModの確認に失敗しました。Steamワークショップに接続できません。
+	MPServerModBannedOnWorkshop: このModはworkshopで削除（BAN）されており、危険である可能性が高いです。
+	MPServerModCustomBuild: このModはworkshopに公開されていないカスタムビルドです。サーバーホストを信頼できますか？
+	MPServerModUnableToVerify: このModの確認に失敗しました。Steam workshopに接続できません。
 	MPShowServerConsoleYes: サーバーコンソールを表示: オン
 	MPShowServerConsoleNo: サーバーコンソールを表示: オフ
 	MPErrorModHashMismatch: ハッシュの不一致
@@ -21044,7 +21072,7 @@ tModLoader: {
 		'''
 	ReloadRequiredExplanationSwitchVersionUpgrade:
 		'''
-		[c/{0}:切り替え] v{1} へ
+		[c/{0}:切り替え中：] v{1} へ
 		(v{2} からアップグレード)
 		'''
 	ReloadRequiredExplanationEnable: "[c/{0}:有効化]"
@@ -21085,7 +21113,7 @@ tModLoader: {
 	MBSortByRelevance: テキストの関連性で並べ替え
 	MBShowAllMods: すべてのModを表示
 	MBShowNotInstalledUpdates: 未インストールのModと更新を表示
-	MBShowUpdates: 更新のみを表示
+	MBShowUpdates: 更新のみ表示
 	MBShowInstalled: インストール済みModを表示
 	MBShowMSAll: すべてのModを表示
 	MBShowMSBoth: 両方で利用可能なModを表示
@@ -21093,7 +21121,7 @@ tModLoader: {
 	MBShowMSServer: サーバー専用のModを表示
 	MBShowMSNoSync: 同期なしのModを表示
 	MBTagsSelected: タグ:
-	MBTagsCategories: カテゴリー: {0}
+	MBTagsCategories: カテゴリ: {0}
 	MBTagsLanguage: 言語: {0}
 	MBTagsClear: すべてのタグ選択をクリア
 	MBClearSpecialFilter: 特殊フィルターをクリア: {0}
@@ -21128,8 +21156,8 @@ tModLoader: {
 	XYearsAgo: "{0} {^0:年;年}前"
 	Today: 今日
 	OneWeek: 1週間
-	ThreeMonths: 3か月
-	SixMonths: 6か月
+	ThreeMonths: 3ヶ月
+	SixMonths: 6ヶ月
 	OneYear: 1年
 	AllTime: すべての期間
 	MBServerReturnToMenu: ワールドメニューに戻る
@@ -21152,7 +21180,7 @@ tModLoader: {
 	SettingsPublicityUnlistedDescription:
 		'''
 		アイテムは購読されない限り一般検索に表示されません。
-		ワークショップページで表示設定をいつでも調整できます。
+		workshopページで表示設定をいつでも調整できます。
 		'''
 	DownloadFromServersYes: サーバーからModをダウンロード: オン
 	DownloadFromServersNo: サーバーからModをダウンロード: オフ
@@ -21167,16 +21195,16 @@ tModLoader: {
 	RemoveForcedMinimumZoomYes: 最小ズーム制限を解除: オン
 	RemoveForcedMinimumZoomNo: 最小ズーム制限を解除: オフ
 	AttackSpeedScalingTooltipVisibility0: 攻撃速度効果のツールチップ: すべて表示
-	AttackSpeedScalingTooltipVisibility1: 攻撃速度効果のツールチップ: 調整後の効果のみ表示
+	AttackSpeedScalingTooltipVisibility1: 攻撃速度効果のツールチップ: 調整後の効果を表示
 	AttackSpeedScalingTooltipVisibility2: 攻撃速度効果のツールチップ: 非表示
 	AllowGreaterResolutionsYes: 高解像度を許可: オン
 	AllowGreaterResolutionsNo: 高解像度を許可: オフ
 	ShowMemoryEstimatesYes: Modのメモリ推定を表示: オン
 	ShowMemoryEstimatesNo: Modのメモリ推定を表示: オフ
-	ShowModMenuNotificationsYes: 新しいメインメニューテーマが追加されたときに通知: する
-	ShowModMenuNotificationsNo: 新しいメインメニューテーマが追加されたときに通知: しない
-	ShowNewUpdatedModsInfoYes: 最後の起動以降に更新されたワークショップModを表示: オン
-	ShowNewUpdatedModsInfoNo: 最後の起動以降に更新されたワークショップModを表示: オフ
+	ShowModMenuNotificationsYes: 新しいメインメニューテーマが追加されたときに通知: オン
+	ShowModMenuNotificationsNo: 新しいメインメニューテーマが追加されたときに通知: オフ
+	ShowNewUpdatedModsInfoYes: 最後の起動以降に更新されたworkshopModを表示: オン
+	ShowNewUpdatedModsInfoNo: 最後の起動以降に更新されたworkshopModを表示: オフ
 	ClearMBCredentials: Modブラウザ認証情報をクリア
 	AutomaticallyEnableNewlyDownloadedModsYes: 新しくダウンロードしたModを自動的に有効化: オン
 	AutomaticallyEnableNewlyDownloadedModsNo: 新しくダウンロードしたModを自動的に有効化: オフ
@@ -21345,14 +21373,14 @@ tModLoader: {
 	CompilationResult: コンパイルが終了しました。エラー数: {0}, 警告数: {1}
 	LoadingPrecompiled: 事前コンパイル済みの {0} を {1} から読み込み中
 	EnabledEAC: 編集と継続（Edit and Continue）のパス: {0}
-	Packaging: パッケージ中: {0}
+	Packaging: パッケージング中: {0}
 	MSFinding: Modを検索中...
 	MSInstantiating: Modを構築中...
 	MSSandboxing: サンドボックス化中: {0}
 	MSLoading: コンテンツを追加中: {0}
 	MSResizing: サイズ変更中...
 	MSSetupContent: コンテンツを設定中: {0}
-	MSPostSetupContent: コンテンツを最終設定中: {0}
+	MSPostSetupContent: コンテンツを最終処理中: {0}
 	MSUnloading: 無効化中: {0}
 	MSFinishingResourceLoading: リソースの読み込みを終了中
 	MSAddingRecipes: レシピを追加中...
@@ -21442,7 +21470,7 @@ tModLoader: {
 
 		このバージョンのtModLoaderはTerraria {1} と一緒にインストールされることを期待しています。Terrariaが最近更新された場合、GOG Galaxyでこの以前のバージョンにダウングレードする必要があるかもしれません。
 
-		実行ファイルを修正した場合、元の実行ファイルのコピーを作成し、"{2}" と名前を付けてください。
+		実行ファイルを修正した場合、元の実行ファイルのコピーを作成し、「{2}」と名前を付けてください。
 		'''
 	DefaultExtraMessage: Terrariaインストールを復元してから、SteamでtModLoaderをインストールするか、README.txtの指示に従って手動でインストールしてください。
 	LogPathHint:
@@ -21504,7 +21532,7 @@ tModLoader: {
 	TagsLanguage_PolishDescription: この言語向けに対応
 	TagsRating_AdultsOnly: 成人向け
 	TagsRating_AdultsOnlyDescription: 性的に露骨な内容やグラフィックを含み、成人向けです。ユーザーはコンテンツを閲覧する前に18歳以上であることを確認する必要があります。
-	TagsRating_Gore: 過激なグロテスク表現
+	TagsRating_Gore: 過激なグロテスク
 	TagsRating_GoreDescription: 過激な暴力やグロテスクな内容を含みます。
 	TagsRating_QuestionableContent: 問題のあるコンテンツ
 	TagsRating_QuestionableContentDescription: すべての視聴者に適さない可能性のある大人向けのトピックを含みます。

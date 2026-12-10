@@ -1,64 +1,81 @@
+EmptyHand: 手ぶら
+
+Projectiles: {
+	CIVESword: {
+		DisplayName: C.I.V.E. ソード
+		Failed:
+			'''
+			近接改造に失敗しました。自動で開く武器グループマネージャーで、この武器が属するグループの攻撃シーケンスを再設定してください。
+			近接改造レベルが変わったことが原因と考えられます。一部のシーケンスは特定のレベルでは使用できません。
+			'''
+	}
+}
+
+Keybinds: {
+	ModifyActive.DisplayName: デフォルトグループの近接改造を切り替え
+	ConfigSaveLoaderActive.DisplayName: 設定セーブローダーを開く
+	GroupManagerActive.DisplayName: 武器グループマネージャーを開く
+}
+
+ModernConfig.ModernConfigTitle: Mods.CoolerItemVisualEffect.ModernConfig.ModernConfigTitle
+
 ConfigSaveLoader: {
-	Title: 設定セーブローダー
-	Save: 保存
-	Default: デフォルトに戻す
-	Revert: 元に戻す
-	Create: 新しい設定を作成
-	Failed: /読み込み失敗\
-	Succeed: \読み込み成功/!!
-	NotFinishYet: このページは現在作業中……
+	Refresh: 更新
+	TooManySameName: "///失敗/// デフォルト名のファイルが多すぎます。名前を変更してください。"
+	SameDefault: "///注意/// すべてデフォルト名だったため識別用に連番を付与しました。早めにファイル名を整理してください。"
+	SavedAs: 現在の設定を次のファイルに保存しました：
+	DefaultName: ユーザー定義設定
+	LoadThisConfig: この設定を現在の構成に適用
+	Path: ファイルパス:
 
 	RenameTip: {
-		Illegal: 使用不可の文字が含まれています。\\, /, :, *, ?, \", <, >, |
-		TooLong: ファイル名は40文字以内にしてください。
 		Exists: 同名のファイルがすでに存在します。
+		TooLong: ファイル名は40文字以内にしてください。
+		Illegal: 使用不可の文字が含まれています。\\, /, :, *, ?, \", <, >, |
 	}
 
-	Path: ファイルパス:
-	LoadThisConfig: この設定を現在の構成に適用
-	DefaultName: ユーザー定義設定
-	SavedAs: 現在の設定を保存
-	SameDefault: "///注意/// すべてデフォルト名だったため識別用に連番を付与しました。"
-	TooManySameName: "///失敗/// デフォルト名のファイルが多すぎます。名前を変更してください。"
-	Refresh: 更新
+	NotFinishYet: このページは現在作成中です……
+	Succeed: \読み込み成功/!!
+	Failed: /読み込み失敗\
+	Create: 新しい設定を作成
+	Revert: 元に戻す
+	Default: デフォルトに戻す
+	Save: 保存
+	Title: 設定セーブローダー
 
 	Help: {
-		EditHint: {
-			Tooltip: 新しい編集UI 特に説明はない
-			DisplayName: 編集パネル
+		Help: ヘルプ - 設定セーブローダー
+
+		HelpPanel: {
+			DisplayName: ヘルプパネル
+			Tooltip:
+				'''
+				各要素の使い方を確認するためのパネル
+				詳細はコンポーネントにカーソルを合わせる
+				'''
 		}
 
-		Back: {
-			Tooltip: メニューに戻る
-			DisplayName: 戻るボタン
+		TitleHint: {
+			DisplayName: タイトル
+			Tooltip:
+				'''
+				これが設定セーブローダー
+				以前保存した設定を読み込み、編集できる
+				'''
 		}
 
-		Revert: {
-			Tooltip: 変更を取り消す
-			DisplayName: 元に戻すボタン
-		}
-
-		Save: {
-			Tooltip: ファイルを保存
-			DisplayName: 保存ボタン
-		}
-
-		CreateNew: {
-			Tooltip: 現在の近接設定をローカルファイルとして保存
-			DisplayName: 新規作成ボタン
-		}
-
-		HelpPanelOpener: {
-			Tooltip: 開き方のヒントを追加するべきかも？
-			DisplayName: ヘルプパネルを開く
-		}
-
-		OpenFolder: {
-			Tooltip: 設定ファイルのローカルフォルダを開く
-			DisplayName: フォルダを開く
+		Close: {
+			DisplayName: 閉じるボタン
+			Tooltip:
+				'''
+				UIを閉じる
+				開いた方法と同じ操作でも閉じられる
+				念のため
+				'''
 		}
 
 		ConfigList: {
+			DisplayName: 設定一覧
 			Tooltip:
 				'''
 				名前をクリックしてリネームできる
@@ -66,412 +83,611 @@ ConfigSaveLoader: {
 				白いペンで内容を編集
 				右クリックで現在の近接設定に適用
 				'''
-			DisplayName: 設定一覧
+		}
+
+		OpenFolder: {
+			DisplayName: フォルダを開く
+			Tooltip: 設定ファイルのローカルフォルダを開く
+		}
+
+		HelpPanelOpener: {
+			DisplayName: ヘルプパネルを開く
+			Tooltip: 開き方のヒントを追加するべきかも？
+		}
+
+		CreateNew: {
+			DisplayName: 新規作成ボタン
+			Tooltip: 現在の近接設定をローカルファイルとして保存
+		}
+
+		Save: {
+			DisplayName: 保存ボタン
+			Tooltip: ファイルを保存
+		}
+
+		Revert: {
+			DisplayName: 元に戻すボタン
+			Tooltip: 変更を取り消す
+		}
+
+		Back: {
+			DisplayName: 戻るボタン
+			Tooltip: メニューに戻る
+		}
+
+		EditHint: {
+			DisplayName: 編集パネル
+			Tooltip: 新しい編集UI 特に説明はない
+		}
+	}
+}
+
+ModernConfig: {
+	AboutPage: {
+		Label: 近接改造について
+		Content: ぐるぐる回る超クールな巨大ブレード!!!!
+		Tooltip: すごくクール(?)
+	}
+
+	MeleeConfig: {
+		Label: 近接ビジュアル設定
+		Tooltip: もはや単なる見た目変更ではない
+	}
+
+	RenderingConfig: {
+		Label: レンダリング設定
+		Tooltip:
+			'''
+			プレビューに対応
+			プレビューアニメーション付きの
+			とても見やすい設定UI
+			'''
+	}
+
+	EffectConfig: {
+		Label: 特殊効果設定
+		Tooltip:
+			'''
+			目がやられる…
+			そしてグラボが燃える！
+			'''
+	}
+
+	MiscConfig: {
+		Label: その他の設定
+		Tooltip:
+			'''
+			なんだこれ
+			まあ分かると思うけど
+			名前は「CoolerItemVisualEffect」でも
+			中身は大剣改造が中心だよね？
+			'''
+	}
+}
+
+WeaponGroup: {
+	BasedOnDefaultCondition.Label: デフォルトグループを基準にする
+	WhiteList.Label: ホワイトリストモードを使用
+
+	BindConfigName: {
+		Label: このグループの設定
+		$parentVal: Mods.CoolerItemVisualEffect.WeaponGroup.BindConfigName.$parentVal
+	}
+
+	WeaponList.Label: 武器リスト
+	Create: 優先度が最も高いグループを新規作成
+	DefaultName: ユーザー定義グループ
+	CurrentConfig: 現在の近接設定
+	Title: 武器グループマネージャー
+	TooManySameName: "///失敗/// デフォルト名のファイルが多すぎます。名前を変更してください。"
+	SameDefault: "///注意/// すべてデフォルト名だったため識別用に連番を付与しました。早めにファイル名を整理してください。"
+	EmptyName: 名前を付けて
+	SavedAs: 新しいグループを次のファイルに保存しました：
+
+	RenameTip: {
+		Exists: 同名のファイルがすでに存在します。
+		TooLong: ファイル名は40文字以内にしてください。
+		Illegal: 使用不可の文字が含まれています。 \\, /, :, *, ?, \", <, >, |
+	}
+
+	DefaultGroup: デフォルトグループ
+	CurrentGroupName: この武器が属するグループ:{0}
+	DefaultConfig: 現在の近接設定を使用
+	IsModifyActive.Label: 近接改造を使用
+	SwooshActionStyle.Label: 実行シーケンス
+
+	Help: {
+		Help: ヘルプ - 武器グループマネージャー
+
+		HelpPanel: {
+			DisplayName: ヘルプパネル
+			Tooltip:
+				'''
+				各要素の使い方を確認するためのパネル
+				詳細はコンポーネントにカーソルを合わせる
+				'''
+		}
+
+		TitleHint: {
+			DisplayName: タイトル
+			Tooltip:
+				'''
+				これが武器グループマネージャー
+				武器が属するグループを手動で管理できる
+				'''
 		}
 
 		Close: {
+			DisplayName: 閉じるボタン
 			Tooltip:
 				'''
 				UIを閉じる
 				開いた方法と同じ操作でも閉じられる
 				念のため
 				'''
-			DisplayName: 閉じるボタン
 		}
 
-		TitleHint: {
+		GroupList: {
+			DisplayName: グループ一覧
 			Tooltip:
 				'''
-				これが設定セーブローダー
-				以前保存した設定を読み込み、編集できる
+				名前をクリックしてリネームできる
+				白い三角ボタンで優先度を変更。上にあるグループほど優先される
+				灰色のゴミ箱で不要なグループを削除
+				白いペンで内容を編集
+
+				三角ボタンの左のスイッチでグループの有効・無効を切り替える
+				無効なグループはカードが灰色になる
 				'''
-			DisplayName: タイトル
 		}
 
-		HelpPanel: {
+		OpenFolder: {
+			DisplayName: フォルダを開く
 			Tooltip:
 				'''
-				各要素の使い方を確認するためのパネル
-				詳細はコンポーネントにカーソルを合わせる
+				グループファイルのローカルフォルダを開く
+				ここで.jsonファイルを追加・削除した場合は、indexTable.txtも更新する
+				優先度はindexTable.txtを編集して調整できる
 				'''
-			DisplayName: ヘルプパネル
 		}
 
-		Help: ヘルプ - 設定セーブローダー
+		HelpPanelOpener: {
+			DisplayName: ヘルプパネルを開く
+			Tooltip: 開き方のヒントを追加するべきかも？
+		}
+
+		CreateNew: {
+			DisplayName: 新規作成ボタン
+			Tooltip: 空のグループを作成
+		}
+
+		Save: {
+			DisplayName: 保存ボタン
+			Tooltip: ファイルを保存
+		}
+
+		Revert: {
+			DisplayName: 元に戻すボタン
+			Tooltip: 変更を取り消す
+		}
+
+		Back: {
+			DisplayName: 戻るボタン
+			Tooltip: メニューに戻る
+		}
+
+		EditHint: {
+			DisplayName: 編集パネル
+			Tooltip:
+				'''
+				全4モード
+				デフォルトグループを基準にするかどうかと、ホワイトリスト・ブラックリストの組み合わせ
+				- デフォルト不使用＋ホワイトリスト：指定した武器のみ
+				- デフォルト使用＋ホワイトリスト：デフォルトグループに指定した武器を追加
+				- デフォルト不使用＋ブラックリスト：指定した武器を除くすべて
+				- デフォルト使用＋ブラックリスト：デフォルトグループから指定した武器を除外
+				武器をカーソルに持って武器リストをクリックすると追加
+				カーソルに何も持たずにクリックすると追加した武器を外せる
+				別の武器をカーソルに持ってクリックすると既存の武器と入れ替えられる
+
+				ローカル設定を指定できる。
+				空欄の場合は現在の近接設定を使用する
+				'''
+		}
+	}
+}
+
+Items: {
+	ConfigSaveLoader: {
+		DisplayName: 設定セーブローダー
+		Tooltip: UIを表示して選択、編集する
+	}
+
+	WeaponGroupManager: {
+		DisplayName: 武器グループマネージャー
+		Tooltip: UIを表示して武器グループを管理
 	}
 }
 
 Configs: {
-	ColorInfo: {
-		Position: {
-			Tooltip: ""
-			Label: 位置
-		}
-
-		Color: {
-			Tooltip: ""
-			Label: 色
-		}
-
-		Tooltip: ""
-	}
-
-	DesignateHeatMapData: {
-		Colors: {
-			Tooltip: ""
-			Label: 色
-		}
-
-		Tooltip: ""
-	}
-
-	CosineGenerateHeatMapData_HSL: {
-		LineColors: {
-			Tooltip: ""
-			Label: 線の色
-		}
-
-		LineColorMethods: {
-			Tooltip: ""
-			Label: 線色の決定方法
-		}
-
-		Cosines: {
-			Tooltip: ""
-			Label: コサイン波
-		}
-
-		Luminosity: {
-			Tooltip: ""
-			Label: 輝度
-		}
-
-		Saturation: {
-			Tooltip: ""
-			Label: 彩度
-		}
-
-		Hue: {
-			Tooltip: ""
-			Label: 色相
-		}
-
-		Tooltip: ""
-	}
-
-	CosineInfo: {
-		Phase: {
-			Tooltip: ""
-			Label: 位相
-		}
-
-		Frequency: {
-			Tooltip: ""
-			Label: 周波数
-		}
-
-		Amplitude: {
-			Tooltip: ""
-			Label: 振幅
-		}
-
-		Offset: {
-			Tooltip: ""
-			Label: オフセット
-		}
-
-		Tooltip: ""
-	}
-
-	CosineGenerateHeatMapData_RGB: {
-		LineColorMethods: {
-			Tooltip: ""
-			Label: 線色の決定方法
-		}
-
-		LineColors: {
-			Tooltip: ""
-			Label: 線の色
-		}
-
-		Cosines: {
-			Tooltip: ""
-			Label: コサイン波
-		}
-
-		Global: {
-			Tooltip: ""
-			Label: グローバル
-		}
-
-		Blue: {
-			Tooltip: ""
-			Label: 青
-		}
-
-		Green: {
-			Tooltip: ""
-			Label: 緑
-		}
-
-		Red: {
-			Tooltip: ""
-			Label: 赤
-		}
-
-		Tooltip: ""
-	}
-
-	LuminosityInfo: {
-		Offset: {
-			Tooltip: ""
-			Label: オフセット
-		}
-
-		Range: {
-			Tooltip: ""
-			Label: 範囲
-		}
-
-		Scalar: {
-			Tooltip: ""
-			Label: 係数
-		}
-
-		Tooltip: ""
-	}
-
-	SaturationInfo: {
-		Offset: {
-			Tooltip: ""
-			Label: オフセット
-		}
-
-		Range: {
-			Tooltip: ""
-			Label: 範囲
-		}
-
-		Scalar: {
-			Tooltip: ""
-			Label: 係数
-		}
-
-		Tooltip: ""
-	}
-
-	HueInfo: {
-		Offset: {
-			Tooltip: ""
-			Label: オフセット
-		}
-
-		Range: {
-			Tooltip: ""
-			Label: 範囲
-		}
-
-		Tooltip: ""
-	}
-
-	ByFuncHeatMapData: {
-		Luminosity: {
-			Tooltip: ""
-			Label: L
-		}
-
-		Saturation: {
-			Tooltip: ""
-			Label: S
-		}
-
-		Hue: {
-			Tooltip: ""
-			Label: H
-		}
-
-		Tooltip: ""
-	}
-
-	MeleeModifyLevel: {
-		StandardOnly: {
-			Tooltip: ""
-			Label: 標準要素のみ
-		}
-
-		ServerProvide: {
-			Tooltip: ""
-			Label: サーバー提供
-		}
-
-		PresetOnly: {
-			Tooltip: ""
-			Label: プリセットのみ
-		}
-
-		Overhaul: {
-			Tooltip: ""
-			Label: 全面改変
-		}
-
-		VisualOnly: {
-			Tooltip: ""
-			Label: 見た目のみ
-		}
-
-		Vanilla: {
-			Tooltip: ""
-			Label: バニラ
-		}
-
-		Tooltip: ""
-	}
-
-	HeatMapFactorStyle: {
-		SmoothFloor: {
-			Tooltip: ""
-			Label: スムーズ床
-		}
-
-		SquareRoot: {
-			Tooltip: ""
-			Label: 平方根
-		}
-
-		Quadratic: {
-			Tooltip: ""
-			Label: 二次式
-		}
-
-		Floor: {
-			Tooltip: ""
-			Label: 切り捨て
-		}
-
-		Linear: {
-			Tooltip: ""
-			Label: 線形
-		}
-
-		Tooltip: ""
-	}
-
-	HeatMapCreateStyle: {
-		CosineGenerate_HSL: {
-			Tooltip: ""
-			Label: コサイン生成_HSL
-		}
-
-		CosineGenerate_RGB: {
-			Tooltip: ""
-			Label: コサイン生成_RGB
-		}
-
-		CosineGenerate: {
-			Label: コサイン生成
-		}
-
-		Designate: {
-			Tooltip: ""
-			Label: 指定
-		}
-
-		FromTexturePixel: {
-			Tooltip: ""
-			Label: テクスチャピクセルから
-		}
-
-		ByFunction: {
-			Tooltip: ""
-			Label: 関数から
-		}
-
-		Tooltip: ""
-	}
-
 	ColorVector: {
-		Tooltip: ""
-
-		Normalize: {
-			Tooltip: 有効時は内積((1,1,1),ColorVector)が1になる
-			Label: 正規化
-		}
-
-		HeatMapAlpha: {
-			Tooltip: ヒートマップの係数
-			Label: ヒートマップ
+		MapColorAlpha: {
+			Label: グラデーション
+			Tooltip: グラデーションの係数
 		}
 
 		WeaponColorAlpha: {
-			Tooltip: 武器の斜線色の係数
-			Label: 斜線
+			Label: 武器の対角線の色
+			Tooltip: 武器の対角線の色の係数
 		}
 
-		MapColorAlpha: {
-			Tooltip: グラデーションの係数
-			Label: グラデーション
+		HeatMapAlpha: {
+			Label: ヒートマップ
+			Tooltip: ヒートマップの係数
+		}
+
+		Normalize: {
+			Label: 正規化
+			Tooltip: 有効時は内積((1,1,1),ColorVector)が1になる
+		}
+
+		Tooltip: ""
+	}
+
+	ColorInfo: {
+		Tooltip: ""
+
+		Color: {
+			Label: 色
+			Tooltip: ""
+		}
+
+		Position: {
+			Label: 位置
+			Tooltip: ""
+		}
+	}
+
+	HeatMapCreateStyle: {
+		Tooltip: ""
+
+		ByFunction: {
+			Label: 関数から
+			Tooltip: ""
+		}
+
+		FromTexturePixel: {
+			Label: テクスチャピクセルから
+			Tooltip: ""
+		}
+
+		Designate: {
+			Label: 指定
+			Tooltip: ""
+		}
+
+		CosineGenerate.Label: コサイン生成
+
+		CosineGenerate_RGB: {
+			Label: コサイン生成_RGB
+			Tooltip: ""
+		}
+
+		CosineGenerate_HSL: {
+			Label: コサイン生成_HSL
+			Tooltip: ""
+		}
+	}
+
+	HeatMapFactorStyle: {
+		Tooltip: ""
+
+		Linear: {
+			Label: 線形
+			Tooltip: ""
+		}
+
+		Floor: {
+			Label: 切り捨て
+			Tooltip: ""
+		}
+
+		Quadratic: {
+			Label: 二次式
+			Tooltip: ""
+		}
+
+		SquareRoot: {
+			Label: 平方根
+			Tooltip: ""
+		}
+
+		SmoothFloor: {
+			Label: なめらかな切り捨て
+			Tooltip: ""
+		}
+	}
+
+	MeleeModifyLevel: {
+		Tooltip: ""
+
+		Vanilla: {
+			Label: バニラ
+			Tooltip: ""
+		}
+
+		VisualOnly: {
+			Label: 見た目のみ
+			Tooltip: ""
+		}
+
+		Overhaul: {
+			Label: 制限なし
+			Tooltip: ""
+		}
+
+		PresetOnly: {
+			Label: プリセットのみ
+			Tooltip: ""
+		}
+
+		ServerProvide: {
+			Label: サーバー提供
+			Tooltip: ""
+		}
+
+		StandardOnly: {
+			Label: 標準・拡張要素のみ
+			Tooltip: ""
+		}
+	}
+
+	ByFuncHeatMapData: {
+		Tooltip: ""
+
+		Hue: {
+			Label: H
+			Tooltip: ""
+		}
+
+		Saturation: {
+			Label: S
+			Tooltip: ""
+		}
+
+		Luminosity: {
+			Label: L
+			Tooltip: ""
+		}
+	}
+
+	HueInfo: {
+		Tooltip: ""
+
+		Range: {
+			Label: 範囲
+			Tooltip: ""
+		}
+
+		Offset: {
+			Label: オフセット
+			Tooltip: ""
+		}
+	}
+
+	SaturationInfo: {
+		Tooltip: ""
+
+		Scalar: {
+			Label: 係数
+			Tooltip: ""
+		}
+
+		Range: {
+			Label: 範囲
+			Tooltip: ""
+		}
+
+		Offset: {
+			Label: オフセット
+			Tooltip: ""
+		}
+	}
+
+	LuminosityInfo: {
+		Tooltip: ""
+
+		Scalar: {
+			Label: 係数
+			Tooltip: ""
+		}
+
+		Range: {
+			Label: 範囲
+			Tooltip: ""
+		}
+
+		Offset: {
+			Label: オフセット
+			Tooltip: ""
+		}
+	}
+
+	CosineGenerateHeatMapData_RGB: {
+		Tooltip: ""
+
+		Red: {
+			Label: 赤
+			Tooltip: ""
+		}
+
+		Green: {
+			Label: 緑
+			Tooltip: ""
+		}
+
+		Blue: {
+			Label: 青
+			Tooltip: ""
+		}
+
+		Global: {
+			Label: グローバル
+			Tooltip: ""
+		}
+
+		Cosines: {
+			Label: コサイン波
+			Tooltip: ""
+		}
+
+		LineColors: {
+			Label: 線の色
+			Tooltip: ""
+		}
+
+		LineColorMethods: {
+			Label: 線色の決定方法
+			Tooltip: ""
+		}
+	}
+
+	CosineInfo: {
+		Tooltip: ""
+
+		Offset: {
+			Label: オフセット
+			Tooltip: ""
+		}
+
+		Amplitude: {
+			Label: 振幅
+			Tooltip: ""
+		}
+
+		Frequency: {
+			Label: 周波数
+			Tooltip: ""
+		}
+
+		Phase: {
+			Label: 位相
+			Tooltip: ""
+		}
+	}
+
+	CosineGenerateHeatMapData_HSL: {
+		Tooltip: ""
+
+		Hue: {
+			Label: 色相
+			Tooltip: ""
+		}
+
+		Saturation: {
+			Label: 彩度
+			Tooltip: ""
+		}
+
+		Luminosity: {
+			Label: 輝度
+			Tooltip: ""
+		}
+
+		Cosines: {
+			Label: コサイン波
+			Tooltip: ""
+		}
+
+		LineColorMethods: {
+			Label: 線色の決定方法
+			Tooltip: ""
+		}
+
+		LineColors: {
+			Label: 線の色
+			Tooltip: ""
+		}
+	}
+
+	DesignateHeatMapData: {
+		Tooltip: ""
+
+		Colors: {
+			Label: 色
+			Tooltip: ""
 		}
 	}
 
 	MiscConfig: {
-		ShowEntryUI: {
-			Tooltip: ""
-			Label: 管理UIのエントリーボタンを表示
-		}
+		DisplayName: その他の設定
 
-		TeleportEffectActive: {
+		UsePreview: {
+			Label: プレビューを使用
 			Tooltip: ""
-			Label: テレポート追加エフェクトを有効化
-		}
-
-		VanillaProjectileDrawModifyActive: {
-			Tooltip: ""
-			Label: プロジェクタイル描画の追加効果を有効化
-		}
-
-		ItemInventoryEffectActive: {
-			Tooltip: ""
-			Label: インベントリ内アイテムに発光効果を追加
-		}
-
-		ItemDropEffectActive: {
-			Tooltip: ""
-			Label: 地面に落ちたアイテムに発光効果を追加
-		}
-
-		weaponScale: {
-			Tooltip: ""
-			Label: 武器の表示サイズ
-		}
-
-		firstWeaponDisplay: {
-			Tooltip: ""
-			Label: プレイヤー画面での武器表示
 		}
 
 		useWeaponDisplay: {
+			Label: 武器を背中に表示
 			Tooltip: ""
-			Label: 武器表示の有効化
 		}
 
-		UsePreview: {
+		firstWeaponDisplay: {
+			Label: キャラクター選択画面で武器を背中に表示
 			Tooltip: ""
-			Label: プレビューを使用
 		}
 
-		DisplayName: その他の設定
+		weaponScale: {
+			Label: 武器の表示サイズ
+			Tooltip: ""
+		}
+
+		ItemDropEffectActive: {
+			Label: 地面に落ちたアイテムに発光効果を追加
+			Tooltip: ""
+		}
+
+		ItemInventoryEffectActive: {
+			Label: インベントリ内アイテムに発光効果を追加
+			Tooltip: ""
+		}
+
+		VanillaProjectileDrawModifyActive: {
+			Label: プロジェクタイル描画の追加効果を有効化
+			Tooltip: ""
+		}
+
+		TeleportEffectActive: {
+			Label: テレポート追加エフェクトを有効化
+			Tooltip: ""
+		}
+
+		ShowEntryUI: {
+			Label: 管理画面を開くボタンを表示
+			Tooltip: ""
+		}
 	}
 
 	ServerConfig: {
-		UseItemManager: {
-			Tooltip: ""
-			Label: ConfigSaveLoaderとGroupManagerアイテムを読み込む
+		DisplayName: サーバー設定
+
+		meleeModifyLevel: {
+			Label: 近接改造レベル
+			Tooltip:
+				'''
+				派手なエフェクトを求める人がいるのは分かっている
+				しかしバランスも維持したい
+				そこで改造レベルを選択できるようにした
+				ホストが改造レベルを設定でき
+				各プレイヤーは自分の近接設定で使用可否を選べる
+				'''
 		}
 
 		AutoBalanceData: {
+			Label: ダメージ自動バランス
 			Tooltip:
 				'''
-				「全面改変」の近接改造レベルが必要
+				近接改造レベルを「制限なし」にする必要があります。
 				ホスト側で処理され
 				過剰な改造を防ぐ
 
@@ -486,26 +702,221 @@ Configs: {
 				    / max(1,pow(KnockBackScaler,0.25)) 
 				    / (1 + 0.01 * CirtAdd + 0.2 * CirtMult)
 				'''
-			Label: ダメージ自動バランス
 		}
 
-		meleeModifyLevel: {
-			Tooltip:
-				'''
-				派手なエフェクトを求める人がいるのは分かっている
-				しかしバランスも維持したい
-				そこで改造レベルを選択できるようにした
-				ホストが改造レベルを設定でき
-				各プレイヤーは自分の近接設定で使用可否を選べる
-				'''
-			Label: 近接改造レベル
+		UseItemManager: {
+			Label: 「設定セーブローダー」と「武器グループマネージャー」を読み込む
+			Tooltip: ""
 		}
-
-		DisplayName: サーバー設定
 	}
 
 	MeleeConfig: {
+		DisplayName: 近接ビジュアル設定
+
+		Headers: {
+			MeleeModifyPart: "[i:1199]近接武器視覚効果設定"
+			RenderingPart: "[i:2012]レンダリング設定"
+			EffectPart: "[i:3541]特殊効果設定"
+			MiscPart: "[i:1344]その他の設定"
+		}
+
+		UsePreview: {
+			Label: プレビューを使用
+			Tooltip: ""
+		}
+
+		SwordModifyActive: {
+			Label: 近接武器改造を有効化
+			Tooltip: ""
+		}
+
+		swooshActionStyle: {
+			Label: 実行シーケンス
+			Tooltip: ""
+		}
+
+		baseIndexSwoosh: {
+			Label: 斬撃の形状テクスチャスタイル
+			Tooltip: ""
+		}
+
+		animateIndexSwoosh: {
+			Label: 斬撃アニメーションのテクスチャスタイル
+			Tooltip: ""
+		}
+
+		baseIndexStab: {
+			Label: 突きの形状テクスチャスタイル
+			Tooltip: ""
+		}
+
+		animateIndexStab: {
+			Label: 突きアニメーションのテクスチャスタイル
+			Tooltip: ""
+		}
+
+		swooshTimeLeft: {
+			Label: 斬撃エフェクトの持続時間
+			Tooltip: ""
+		}
+
+		shake: {
+			Label: 画面揺れの強さ
+			Tooltip: ""
+		}
+
+		swingAttackTime: {
+			Label: 斬撃の最大時間（現在未使用）
+			Tooltip: ""
+		}
+
+		glowLight: {
+			Label: Minecraftのエンチャント風発光
+			Tooltip: ""
+		}
+
+		dustQuantity: {
+			Label: 粒子の量
+			Tooltip: ""
+		}
+
+		weaponExtraLight: {
+			Label: 武器の追加発光
+			Tooltip: ""
+		}
+
+		colorVector: {
+			Label: 色の係数ベクトル
+			Tooltip: ""
+		}
+
+		alphaFactor: {
+			Label: 透明度の係数
+			Tooltip: ""
+		}
+
+		isLighterDecider: {
+			Label: 明るい武器の基準
+			Tooltip: ""
+		}
+
+		itemAdditive: {
+			Label: 武器および斬撃エフェクトを半透明・強調表示
+			Tooltip: ""
+		}
+
+		heatMapCreateStyle: {
+			Label: ヒートマップ生成スタイル
+			Tooltip: ""
+		}
+
+		heatMapFactorStyle: {
+			Label: ヒートマップ係数のスタイル
+			Tooltip: ""
+		}
+
+		hueOffsetRange: {
+			Label: 色相のオフセット範囲
+			Tooltip: ""
+		}
+
+		hueOffsetValue: {
+			Label: 元の色相のオフセット値[i:2870]
+			Tooltip: ""
+		}
+
+		saturationScalar: {
+			Label: 彩度の係数
+			Tooltip: ""
+		}
+
+		saturationRange: {
+			Label: 元の彩度のオフセット範囲
+			Tooltip: ""
+		}
+
+		saturationOffsetValue: {
+			Label: 元の彩度のオフセット値
+			Tooltip: ""
+		}
+
+		luminosityScalar: {
+			Label: 輝度の係数
+			Tooltip: ""
+		}
+
+		luminosityRange: {
+			Label: 元の輝度のオフセット範囲
+			Tooltip: ""
+		}
+
+		luminosityOffsetValue: {
+			Label: 元の輝度のオフセット値
+			Tooltip: ""
+		}
+
+		directOfHeatMap: {
+			Label: カラーバーのオフセット角度
+			Tooltip: ""
+		}
+
+		heatMapColors: {
+			Label: 指定ヒートマップの色リスト
+			Tooltip: ""
+		}
+
+		showHeatMap: {
+			Label: ヒートマップを表示
+			Tooltip: ""
+		}
+
+		distortConfigs: {
+			Label: 空気ゆがみエフェクト
+			Tooltip: ""
+		}
+
+		bloomConfigs: {
+			Label: ブルームエフェクト
+			Tooltip: ""
+		}
+
+		maskConfigs: {
+			Label: 星空マスクエフェクト
+			Tooltip: ""
+		}
+
+		dyeConfigs: {
+			Label: 染色エフェクト
+			Tooltip: 今日の色合いはどれにする？
+		}
+
+		useRenderEffectPVInOtherConfig: {
+			Label: 他のプレビューにも特殊効果を適用
+			Tooltip: ""
+		}
+
+		byFuncData: {
+			Label: 関数指定データ
+			Tooltip: ""
+		}
+
+		rgbData: {
+			Label: RGBデータ
+			Tooltip: ""
+		}
+
+		hslData: {
+			Label: HSLデータ
+			Tooltip: ""
+		}
+
+		designateData: {
+			Label: 指定データ
+			Tooltip: ""
+		}
+
 		AnnouncementForRelocation: {
+			Label: 設定変更のお知らせ
 			Tooltip:
 				'''
 				この設定の名称は「近接ビジュアル設定」に変更された
@@ -518,454 +929,65 @@ Configs: {
 				キー割り当てを作成するか
 				インベントリ右側の青いアイコンをクリックして
 				武器グループマネージャー（W.G.M.）を開く
-				W.G.M.下部の本アイコンをクリックすると詳細を確認できる
+				W.G.M.下部の本のアイコンをクリックすると、詳しい操作方法を確認できます。
+
+				[c/0099FF:--重要--]
+				新バージョンで武器が使えない場合は、サーバー設定の「近接改造レベル」を確認してください。
+				武器グループマネージャーで、デフォルトグループにシーケンスを設定してください。
+				「なし」と表示される場合は、シーケンスを割り当て直してください。
+
+				新版の各レベルについては、次のお知らせを参照してください。
 				'''
-			Label: 設定変更のお知らせ
 		}
 
-		designateData: {
-			Tooltip: ""
-			Label: 指定データ
-		}
-
-		hslData: {
-			Tooltip: ""
-			Label: HSLデータ
-		}
-
-		rgbData: {
-			Tooltip: ""
-			Label: RGBデータ
-		}
-
-		byFuncData: {
-			Tooltip: ""
-			Label: 関数指定データ
-		}
-
-		useRenderEffectPVInOtherConfig: {
-			Tooltip: ""
-			Label: 他のプレビューにも特殊効果を適用
-		}
-
-		dyeConfigs: {
-			Tooltip: 今日の色合いはどれにする？
-			Label: 染色エフェクト
-		}
-
-		maskConfigs: {
-			Tooltip: ""
-			Label: 星空マスクエフェクト
-		}
-
-		bloomConfigs: {
-			Tooltip: ""
-			Label: ブルームエフェクト
-		}
-
-		distortConfigs: {
-			Tooltip: ""
-			Label: 空気ゆがみエフェクト
-		}
-
-		showHeatMap: {
-			Tooltip: ""
-			Label: ヒートマップを表示
-		}
-
-		heatMapColors: {
-			Tooltip: ""
-			Label: 指定ヒートマップの色リスト
-		}
-
-		directOfHeatMap: {
-			Tooltip: ""
-			Label: カラーバーのオフセット角度
-		}
-
-		luminosityOffsetValue: {
-			Tooltip: ""
-			Label: 元の輝度のオフセット値
-		}
-
-		luminosityRange: {
-			Tooltip: ""
-			Label: 元の輝度のオフセット範囲
-		}
-
-		luminosityScalar: {
-			Tooltip: ""
-			Label: 輝度の係数
-		}
-
-		saturationOffsetValue: {
-			Tooltip: ""
-			Label: 元の彩度のオフセット値
-		}
-
-		saturationRange: {
-			Tooltip: ""
-			Label: 元の彩度のオフセット範囲
-		}
-
-		saturationScalar: {
-			Tooltip: ""
-			Label: 彩度の係数
-		}
-
-		hueOffsetValue: {
-			Tooltip: ""
-			Label: 元の色相のオフセット値[i:2870]
-		}
-
-		hueOffsetRange: {
-			Tooltip: ""
-			Label: 色相のオフセット範囲
-		}
-
-		heatMapFactorStyle: {
-			Tooltip: ""
-			Label: ヒートマップ係数のスタイル
-		}
-
-		heatMapCreateStyle: {
-			Tooltip: ""
-			Label: ヒートマップ生成スタイル
-		}
-
-		itemAdditive: {
-			Tooltip: ""
-			Label: 武器および斬撃エフェクトを半透明・強調表示
-		}
-
-		isLighterDecider: {
-			Tooltip: ""
-			Label: 明るい武器の基準
-		}
-
-		alphaFactor: {
-			Tooltip: ""
-			Label: 透明度の係数
-		}
-
-		colorVector: {
-			Tooltip: ""
-			Label: 色の係数ベクトル
-		}
-
-		weaponExtraLight: {
-			Tooltip: ""
-			Label: 武器の追加発光
-		}
-
-		dustQuantity: {
-			Tooltip: ""
-			Label: 粒子の量
-		}
-
-		glowLight: {
-			Tooltip: ""
-			Label: Minecraftのエンチャント風発光
-		}
-
-		swingAttackTime: {
-			Tooltip: ""
-			Label: 斬撃の最大時間（現在未使用）
-		}
-
-		shake: {
-			Tooltip: ""
-			Label: 画面揺れの強さ
-		}
-
-		swooshTimeLeft: {
-			Tooltip: ""
-			Label: 残りスラッシュ時間
-		}
-
-		animateIndexStab: {
-			Tooltip: ""
-			Label: 突きアニメーションのテクスチャスタイル
-		}
-
-		baseIndexStab: {
-			Tooltip: ""
-			Label: 突きの形状テクスチャスタイル
-		}
-
-		animateIndexSwoosh: {
-			Tooltip: ""
-			Label: 斬撃アニメーションのテクスチャスタイル
-		}
-
-		baseIndexSwoosh: {
-			Tooltip: ""
-			Label: 斬撃の形状テクスチャスタイル
-		}
-
-		swooshActionStyle: {
-			Tooltip: ""
-			Label: 実行シーケンス
-		}
-
-		SwordModifyActive: {
-			Tooltip: ""
-			Label: 近接武器改造を有効化
-		}
-
-		UsePreview: {
-			Tooltip: ""
-			Label: プレビューを使用
-		}
-
-		Headers: {
-			MiscPart: "[i:1344]その他の設定"
-			EffectPart: "[i:3541]特殊効果設定"
-			RenderingPart: "[i:2012]レンダリング設定"
-			MeleeModifyPart: "[i:1199]近接武器視覚効果設定"
-		}
-
-		DisplayName: 近接武器設定
-	}
-}
-
-WeaponGroup: {
-	Help: {
-		EditHint: {
+AnnouncementForMeleeModifyLevel: {
+			Label: 「近接改造レベル」の詳細
 			Tooltip:
 				'''
-				全4モード
-				デフォルト使用有無とホワイト ブラックの組み合わせ
-				- デフォルト不使用＋ホワイト 指定武器のみ
-				- デフォルト使用＋ホワイト デフォルト＋指定武器
-				- デフォルト不使用＋ブラック 指定以外すべて
-				- デフォルト使用＋ブラック デフォルトから指定を除外
-				武器リストは所持中の武器でクリックして追加
-				何も持たずにクリックすると追加済みを解除
-				リスト内で武器の入れ替えも可能
+				バニラ：通常の近接攻撃から変更を加えません。
 
-				ローカル設定を指定でき
-				空欄の場合は現在の設定を使用する
+				見た目のみ：攻撃判定はバニラのまま、斬撃エフェクトのみを追加します。
+
+				プリセットのみ：このModに用意されたプリセットのみ使用できます（今後変更される場合があります）。
+				編集パネルでプリセットを確認できますが、実際の攻撃にはMod内蔵のプリセットが使われます。
+
+				サーバー提供：シングルプレイヤーでは自作のシーケンスを使用できます。
+				マルチプレイヤーでは、サーバーが提供するシーケンスのみ使用できます。
+
+				マルチプレイヤーではホストが作成したシーケンスが適用されます。サーバーから退出してシングルプレイヤーに戻ると、
+				シーケンスの割り当てが「なし」に戻ることがあります。その場合は手動で再設定してください。
+
+				リモートサーバーを利用する場合は、シーケンスのXMLファイルをサーバー側のフォルダにコピーしてください。
+
+				標準・拡張要素のみ：標準要素と拡張要素を使用できます。
+				「バニラ風」カテゴリのゼニス要素など、それ以外を含むシーケンスは使用できません。
+				ゲームバランスを維持しながら、ある程度自由なカスタマイズが可能です。
+
+				制限なし：マルチプレイヤーでも、各プレイヤーが自由に自作のシーケンスを使用できます。
+				シーケンスの対象ModはLogSpiralLibraryまたはC.I.V.Eに設定してください。
+				（旧名称は「オーバーホール」です）
+
+				[c/FFFF00:使い勝手の良い「制限なし」モードをおすすめします。]
+				[c/FFFF00:Modのアップデートに伴い、設定が「プリセットのみ」に変わる場合があります。]
+				[c/FFFF00:お手数ですが、その場合は手動で「制限なし」に戻してください。]
+				[c/FF99CC:マルチプレイヤーでゲームバランスを重視する場合、ホストは]
+				[c/FF99CC:「プリセットのみ」または「サーバー提供」に設定することで、他のプレイヤーによる極端な攻撃の改変を防げます。]
 				'''
-			DisplayName: 編集パネル
 		}
-
-		Back: {
-			Tooltip: メニューに戻る
-			DisplayName: 戻るボタン
-		}
-
-		Revert: {
-			Tooltip: 変更を取り消す
-			DisplayName: 元に戻すボタン
-		}
-
-		Save: {
-			Tooltip: ファイルを保存
-			DisplayName: 保存ボタン
-		}
-
-		CreateNew: {
-			Tooltip: 空のグループを作成
-			DisplayName: 新規作成ボタン
-		}
-
-		HelpPanelOpener: {
-			Tooltip: 開き方のヒントを追加するべきかも？
-			DisplayName: ヘルプパネルを開く
-		}
-
-		OpenFolder: {
-			Tooltip:
-				'''
-				グループファイルのローカルフォルダを開く
-				ここで.jsonを追加削除した場合は
-				indexTable.txtを編集して優先度を調整する
-				'''
-			DisplayName: フォルダを開く
-		}
-
-		GroupList: {
-			Tooltip:
-				'''
-				名前をクリックしてリネームできる
-				白い三角で優先度を変更 上にあるほど高い
-				灰色のゴミ箱で不要なグループを削除
-				白いペンで内容を編集
-
-				三角の左のトグルでグループの有効無効を切り替える
-				無効なグループはカードが灰色になる
-				'''
-			DisplayName: グループ一覧
-		}
-
-		Close: {
-			Tooltip:
-				'''
-				UIを閉じる
-				開いた方法と同じ操作でも閉じられる
-				念のため
-				'''
-			DisplayName: 閉じるボタン
-		}
-
-		TitleHint: {
-			Tooltip:
-				'''
-				これが武器グループマネージャー
-				武器が属するグループを手動で管理できる
-				'''
-			DisplayName: タイトル
-		}
-
-		HelpPanel: {
-			Tooltip:
-				'''
-				各要素の使い方を確認するためのパネル
-				詳細はコンポーネントにカーソルを合わせる
-				'''
-			DisplayName: ヘルプパネル
-		}
-
-		Help: ヘルプ - 武器グループマネージャー
-	}
-
-	SwooshActionStyle: {
-		Label: 実行シーケンス
-	}
-
-	IsModifyActive: {
-		Label: 近接改造を使用
-	}
-
-	DefaultConfig: 現在の近接設定を使用
-	CurrentGroupName: この武器が属するグループ:{0}
-	DefaultGroup: デフォルトグループ
-
-	RenameTip: {
-		Illegal: 使用不可の文字が含まれています。 \\, /, :, *, ?, \", <, >, |
-		TooLong: ファイル名は40文字以内にしてください。
-		Exists: 同名のファイルがすでに存在します。
-	}
-
-	SavedAs: 新しいグループを保存
-	EmptyName: 名前を付けて
-	SameDefault: "///注意/// すべてデフォルト名だったため識別用に連番を付与しました。"
-	TooManySameName: "///失敗/// デフォルト名のファイルが多すぎます。名前を変更してください。"
-	Title: 武器グループマネージャー
-	CurrentConfig: 現在の近接設定
-	DefaultName: ユーザー定義グループ
-	Create: 最優先で新しいグループを作成
-
-	WeaponList: {
-		Label: 武器リスト
-	}
-
-	BindConfigName: {
-		$parentVal: ローカル設定と併用:{0}
-		Label: このグループの設定
-	}
-
-	WhiteList: {
-		Label: ホワイトリストモードを使用
-	}
-
-	BasedOnDefaultCondition: {
-		Label: デフォルトグループを基準にする
 	}
 }
 
 Misc: {
-	UnavailableConfig:
-		'''
-		この値は現在無効
-		他の設定（ヒートマップモードなど）の影響
-		'''
+	MeleeModifyActive: デフォルトグループの近接改造を有効にしました
+	MeleeModifyDeactive: デフォルトグループの近接改造を無効にしました
 	UselessConfig:
 		'''
 		申し訳ない
 		この値は現在使用されていない ;P
 		'''
-	MeleeModifyDeactive: 近接エフェクト無効
-	MeleeModifyActive: 近接エフェクト有効
+	UnavailableConfig:
+		'''
+		他の設定（ヒートマップモードなど）の影響で、
+		この設定値は現在使用されません。
+		'''
 }
-
-Items: {
-	WeaponGroupManager: {
-		Tooltip: UIを表示して武器グループを管理
-		DisplayName: 武器グループマネージャー
-	}
-
-	ConfigSaveLoader: {
-		Tooltip: UIを表示して選択、編集する
-		DisplayName: 設定セーブローダー
-	}
-}
-
-ModernConfig: {
-	ModernConfigTitle: Mods.CoolerItemVisualEffect.ModernConfig.ModernConfigTitle
-
-	MiscConfig: {
-		Tooltip:
-			'''
-			なんだこれ
-			まあ分かると思うけど
-			名前は「CoolerItemVisualEffect」でも
-			中身は大剣改造が中心だよね？
-			'''
-		Label: その他の設定
-	}
-
-	EffectConfig: {
-		Tooltip:
-			'''
-			目がやられる…
-			そしてグラボが燃える！
-			'''
-		Label: 特殊効果設定
-	}
-
-	RenderingConfig: {
-		Tooltip:
-			'''
-			プレビューに対応
-			プレビューアニメーション付きの
-			とても見やすい設定UI
-			'''
-		Label: レンダリング設定
-	}
-
-	MeleeConfig: {
-		Tooltip: もはや単なる見た目変更ではない
-		Label: 近接ビジュアル設定
-	}
-
-	AboutPage: {
-		Tooltip: すごくクール(?)
-		Content: とてもクールな回転する巨大ブレード!!!!
-		Label: 近接改造について
-	}
-}
-
-Keybinds: {
-	GroupManagerActive: {
-		DisplayName: グループマネージャーを開く
-	}
-
-	ConfigSaveLoaderActive: {
-		DisplayName: 設定セーブローダーを開く
-	}
-
-	ModifyActive: {
-		DisplayName: 近接エフェクトの即時オン／オフ
-	}
-}
-
-Projectiles: {
-	CIVESword: {
-		DisplayName: C.I.V.E. ソード
-	}
-}
-
-EmptyHand: 手ぶら
-
