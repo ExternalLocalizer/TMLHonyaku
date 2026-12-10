@@ -1,23 +1,19 @@
 ClickEffect: {
 	WildMagicNew: {
-		Name: "{$Mods.ClickerClass.ClickEffect.WildMagic.Name}"
-		Description: "{$Mods.ClickerClass.ClickEffect.WildMagic.Description}"
+		Name: ワイルドマジック
+		Description: いずれかのクリック効果をランダムで発動する
 	}
 
 	ManiaNew: {
-		Name: "{$Mods.ClickerClass.ClickEffect.Mania.Name}"
-		Description: "{$Mods.ClickerClass.ClickEffect.Mania.Description}"
+		Name: マニア
+		Description: 下位のクリック効果がランダムで発動する
 	}
 }
-
 
 Configs: {
 	ClickerAPIConfig: {
 		DisplayName: Clicker Extra API 設定
-
-		Headers: {
-			Debug: デバッグ設定
-		}
+		Headers.Debug: デバッグ設定
 
 		OneClickClickerEffect: {
 			Label: ワンクリックでクリック効果を発動
@@ -26,3 +22,9 @@ Configs: {
 	}
 }
 
+Items: {
+	HeavenlyChipReseter: {
+		DisplayName: 天国のチップリセッター
+		Tooltip: ""
+	}
+}

@@ -1,11 +1,9 @@
-# hazamax405様より
-
 Bestiary: {
 	Alchemist: 様々なユーティリティポーション、植物、キノコ、その他様々なものを販売します。''Lore-wise''は醸造屋の古い友人であり、恋敵でもある。現在は離婚している
 	Brewer: 様々なバフポーションを販売します。''Lore-wise''は錬金術師の旧友であり、恋敵でもある。現在は離婚している
 	Jeweler: 様々な宝石を無限に売ることができる。また、研磨やボス戦のためのアリーナを設置するための物品を提供しますこともできる。''Lore-wise''は商人の双子の兄弟と考えるべきだろう
 	Musician: ある程度進むと、さまざまなオルゴールが販売される。現在のところ、本当の伝承は存在しない
-	Operator: (Expert+でプレイしている場合）様々なクラフト材料や宝物袋を提供します。人間ではありません
+	Operator: （Expert+でプレイしている場合）様々なクラフト材料や宝物袋を提供します。人間ではありません
 	Architect: さまざまな建築ブロックやクラフティングステーションを提供。デコレーションのエキスパート
 	Tinkerer: 進行度によってアンロックされる様々なアクセサリーを提供します。''Lore-wise''はスチームパンカーの弟分である
 	YoungBrewer: 様々なポーションの組み合わせとフラスコを販売します。''Lore-wise''は錬金術師と醸造屋の息子
@@ -20,149 +18,150 @@ Common: {
 	RainStopped: 雨が止んだ
 }
 
+#This is what displays during all of an NPC's happiness levels. Note that the localization key for these should always be "TownNPCMood.*NPCName*.*Mood*" or else it won't display properly.
 TownNPCMood: {
 	Alchemist: {
-		Content: いい感じだよ!
-		NoHome: 予備の住居はありますか?頭上に屋根がないと、ポーションを作るのが本当に不安なんだ
-		LoveSpace: 平和で静かであるということは、私が生き生きと暮らせるということだ!
-		FarFromHome: 私の家もそうだったと思うんだけど......どこか連れてってくれるなら別だけど?
-		DislikeCrowded: 多ければ多いほどいいんだけど、ちょっと過密な感じがするんだ
-		HateCrowded: 誰かにぶつからずに足を蹴り出してリラックスすることができないんだ...
-		LikeBiome: 暖かくて平和で、ポーション作りにこれ以上適したものがあるだろうか?
-		LoveBiome: この場所は、私が友人と練習していた昔を思い出させてくれる
-		DislikeBiome: ここは寒すぎる...。手が凍えそうだ
-		HateBiome: 別の場所で暮らしたい!これはひどい
-		LikeNPC: "{NPCName} は努力の大切さを理解している。彼女がいてくれてよかった"
-		LikeNPC_Princess: いつかまた {NPCName} を訪ねなきゃ、僕を理解してくれる女の子がいるんだ!
-		LoveNPC: "{NPCName} がここにいる!誰の息子?"
-		DislikeNPC: "{NPCName} が近くにいると集中できないんだ。彼女は私をからかうのを止められない"
-		HateNPC: ここだけの話ですが {NPCName} 見つけた場所に投げ返すことを考えたことはあるかい?
+		Content: いい気分だよ!
+		NoHome: どこかに空き家はありませんか？屋根もない所でポーションを作るのはどうにも落ち着かないからさ。
+		LoveSpace: 静かで平穏なら、思う存分生活を楽しめるよ！
+		FarFromHome: 家はあっちだと思うんだけど...どこかに連れていくつもり？
+		DislikeCrowded: 人が多いほど楽しいとは言うけど、ちょっと窮屈になってきたね。
+		HateCrowded: 誰かにぶつからずに足を伸ばしてくつろぐこともできないよ...
+		LikeBiome: この暖かさに、この静けさ！ポーションを調合するには最高の場所じゃないか！
+		LoveBiome: 懐かしいなぁ...友人と肩を並べて修行していた日々を思い出すよ。
+		DislikeBiome: うぅ、寒すぎる！これじゃ手がかじかんでしまうよ...
+		HateBiome: 頼むから別の場所に住まわせてくれ！もうここにはうんざりだ！
+		LikeNPC: "{NPCName}は努力を惜しまない人だ。そういう人が近くにいてくれるのは嬉しいんだ。"
+		LikeNPC_Princess: 近いうちにまた{NPCName}のところへ遊びに行こうかな。あの子とは本当に気が合うんだ！
+		LoveNPC: "{NPCName}だ！パパのかわいい子はどこかな～？"
+		DislikeNPC: "{NPCName} が近くにいると集中できないよ。僕をからかわずにはいられないなしい。"
+		HateNPC: ここだけの話、{NPCName}を拾ってきた場所に返してやろうと思ったことはない？
 	}
 
 	Brewer: {
-		Content: いい感じだよ!
-		NoHome: 予備の住居はありますか?頭上に屋根がないと、ポーションを作るのが本当に不安なんだ
-		LoveSpace: 平和で静かであるということは、私が生き生きと暮らせるということだ!
-		FarFromHome: 私の家もそうだったと思うんだけど......どこか連れてってくれるなら別だけど?
-		DislikeCrowded: 多ければ多いほどいいんだけど、ちょっと過密な感じがするんだ
-		HateCrowded: 誰かにぶつからずに足を蹴り出してリラックスすることができないんだ...
-		LikeBiome: ここはちょっと暑すぎるが、空気は完璧だ
+		Content: いい気分だよ!
+		NoHome: どこかに空き家はありませんか？屋根もない所でポーションを作るのはどうにも落ち着かないからさ。
+		LoveSpace: 静かで平穏なら、思う存分生活を楽しめるよ！
+		FarFromHome: 家はあっちだと思うんだけど...どこかに連れていくつもり？
+		DislikeCrowded: 人が多いほど楽しいとは言うけど、ちょっと窮屈になってきたね。
+		HateCrowded: 誰かにぶつからずに足を伸ばしてくつろぐこともできないよ...
+		LikeBiome: ちょっと暑いけど、いい空気ね！
 		LoveBiome: 暖かく、穏やかで、私が望んでいた通りだ!
-		DislikeBiome: ここは寒すぎる...。手が凍えそうだ
-		HateBiome: 別の場所で暮らしたい!これはひどい
-		LikeNPC: "{NPCName} はいじめるのがとても簡単なんだ!どうしようもない..."
-		LikeNPC_Princess: いつかまた {NPCName} を訪ねなきゃ、僕を理解してくれる女の子がいるんだ!
-		LoveNPC: "{NPCName} がここにいる!誰の息子?"
-		DislikeNPC: "{NPCName} がしきりに警告してうっとうしい。我慢できないよ"
-		HateNPC: ここだけの話ですが {NPCName} 見つけた場所に投げ返すことを考えたことはあるかい?
+		DislikeBiome: うぅ、寒すぎる！これじゃ手がかじかんでしまうよ...
+		HateBiome: 頼むから別の場所に住まわせてくれ！もうここにはうんざりだ！
+		LikeNPC: "{NPCName}はからかいがいがあるのよ！どうしてもやめられない..."
+		LikeNPC_Princess: 近いうちにまた{NPCName}のところへ遊びに行こうかな。あの子とは本当に気が合うんだ！
+		LoveNPC: "{NPCName}だ！パパのかわいい子はどこかな～？"
+		DislikeNPC: "{NPCName}は口を開けば注意ばかり！まったく、付き合いきれないわ。"
+		HateNPC: ここだけの話、{NPCName}を拾ってきた場所に返してやろうと思ったことはない？
 	}
 
 	Jeweler: {
-		Content: いい感じだよ!
-		NoHome: 予備の住居はありますか?屋根のないところで宝石を作るのは本当に不安です
-		LoveSpace: 平和で静かであるということは、私が生き生きと暮らせるということだ!
-		FarFromHome: 私の家もそうだったと思うんだけど......どこか連れてってくれるなら別だけど?
-		DislikeCrowded: 多ければ多いほどいいんだけど、ちょっと過密な感じがするんだ
-		HateCrowded: 誰かにぶつからずに足を蹴り出してリラックスすることができないんだ...
-		LikeBiome: ここはちょっと暑すぎるが、空気は完璧だ
+		Content: いい気分だよ!
+		NoHome: どこかに空き家はありませんか？屋根のないところで宝石を作るのは本当に不安です
+		LoveSpace: 静かで平穏なら、思う存分生活を楽しめるよ！
+		FarFromHome: 家はあっちだと思うんだけど...どこかに連れていくつもり？
+		DislikeCrowded: 人が多いほど楽しいとは言うけど、ちょっと窮屈になってきたね。
+		HateCrowded: 誰かにぶつからずに足を伸ばしてくつろぐこともできないよ...
+		LikeBiome: ちょっと暑いけど、いい空気ね！
 		LoveBiome: 暖かく、穏やかで、私が望んでいた通りだ!
-		DislikeBiome: ここは寒すぎる...。手が凍えそうだ
-		HateBiome: 別の場所で暮らしたい!これはひどい
-		LikeNPC: "{NPCName} には金銭感覚がある。ちょっと貪欲すぎるけど、すごく共感できる"
-		LikeNPC_Princess: いつかまた {NPCName} を訪ねなきゃ、僕を理解してくれる女の子がいるんだ!
-		LoveNPC: "{NPCName} がここにいる! 私たちはほとんど同じだとはっきりわかりますね。ヒゲは生やしたくないけどね"
-		DislikeNPC: "{NPCName} のような女の子は耐えられない。彼女は完全に私の集中力をそぐ"
-		HateNPC: ここだけの話ですが {NPCName} 見つけた場所に投げ返すことを考えたことはあるかい?
+		DislikeBiome: うぅ、寒すぎる！これじゃ手がかじかんでしまうよ...
+		HateBiome: 頼むから別の場所に住まわせてくれ！もうここにはうんざりだ！
+		LikeNPC: "{NPCName}は金儲けのセンスがあるね。ちょっと欲張りすぎるけど、その気持ちはよく分かるよ。"
+		LikeNPC_Princess: 近いうちにまた{NPCName}のところへ遊びに行こうかな。あの子とは本当に気が合うんだ！
+		LoveNPC: "{NPCName}がいるね！ 僕たちが似た者同士なのは一目瞭然だよね。もっとも、ヒゲまで真似する気はないけど。"
+		DislikeNPC: "{NPCName}みたいな女の子は苦手なんだ。あの子がいると全然集中できないよ。"
+		HateNPC: ここだけの話、{NPCName}を拾ってきた場所に返してやろうと思ったことはない？
 	}
 
 	Musician: {
-		Content: いい感じだよ!
-		NoHome: 予備の住居はありますか?屋根がないのに音楽ができるわけがない
-		LoveSpace: 平和で静かであるということは、私が生き生きと暮らせるということだ!
-		FarFromHome: 私の家もそうだったと思うんだけど......どこか連れてってくれるなら別だけど?
-		DislikeCrowded: 多ければ多いほどいいんだけど、ちょっと過密な感じがするんだ
-		HateCrowded: 誰かにぶつからずに足を蹴り出してリラックスすることができないんだ...
-		LikeBiome: 静寂と平和、それ以外に音楽制作に必要なものがあるだろうか?それにここの音響は素晴らしい!
-		LoveBiome: ピカピカで明るいところがいい。パーティーにも最適
-		DislikeBiome: ここは寒すぎる...。手が凍えそうだ
-		HateBiome: 別の場所で暮らしたい!これはひどい
-		LikeNPC: "{NPCName} はオルゴールが足りないときに便利なんだ。作るのがどれだけ大変か知ってる?"
-		LikeNPC_Princess: いつかまた {NPCName} を訪ねなきゃ、僕を理解してくれる女の子がいるんだ!
-		LoveNPC: "{NPCName} も私と同じように音楽が好きなんだ!彼女となら一日中一緒にいられる"
-		DislikeNPC: このケチな {NPCName} がうっとうしい。どっか連れてってくれない?
-		HateNPC: ここだけの話ですが {NPCName} 見つけた場所に投げ返すことを考えたことはあるかい?
+		Content: おう、いい気分だぜ！
+		NoHome: どこかに空き家はないか？屋根もないんじゃ、まともに音楽活動なんてできないぜ！
+		LoveSpace: 静かで平和って最高だよな！思う存分、好きなことを楽しめるぜ！
+		FarFromHome: 俺の家はあっちだったと思うんだけど…おいおい、どこに連れていく気だ？
+		DislikeCrowded: 人が多いほど盛り上がるってもんだけどさ、ちょっと窮屈になってきたな。
+		HateCrowded: おいおい、これじゃ誰かにぶつからずに足を伸ばしてくつろぐこともできないぜ…
+		LikeBiome: 静けさと安らぎ！曲作りにはこれさえあれば十分だぜ。それに、ここの音の響きも最高なんだ！
+		LoveBiome: キラキラしてて明るい場所って最高だよな！パーティーにもピッタリだぜ！
+		DislikeBiome: うぅ、寒すぎだろ！これじゃ手がかじかんじまうよ…
+		HateBiome: 頼むから別の場所に住まわせてくれよ！もうこんな所はうんざりだぜ！
+		LikeNPC: "{NPCName}はオルゴールを切らした時に頼りになるんだ！あれを作るのがどんだけ大変か知ってるか？"
+		LikeNPC_Princess: 近いうちにまた{NPCName}のところへ遊びに行こうかな！あの子とはめっちゃ気が合うんだよな！
+		LoveNPC: "{NPCName}も俺と同じ音楽好きなんだぜ！あの子となら一日中遊んでられるよ！"
+		DislikeNPC: あのケチな{NPCName}にはマジでうんざりだぜ。どっか別の場所に引っ越させてくれないか？
+		HateNPC: ここだけの話だけどさ、{NPCName}を拾ってきた場所に返してやろうって思ったことないか？
 	}
 
 	Operator: {
-		Content: いい感じだよ!
+		Content: いい気分だよ!
 		NoHome: シェルターが必要なんだ。屋根がないと嫌なんだ
-		LoveSpace: 平和で静かであるということは、私が生き生きと暮らせるということだ!
-		FarFromHome: 私の家もそうだったと思うんだけど......どこか連れてってくれるなら別だけど?
-		DislikeCrowded: 多ければ多いほどいいんだけど、ちょっと過密な感じがするんだ
-		HateCrowded: 誰かにぶつからずに足を蹴り出してリラックスすることができないんだ...
+		LoveSpace: 静かで平穏なら、思う存分生活を楽しめるよ！
+		FarFromHome: 家はあっちだと思うんだけど...どこかに連れていくつもり？
+		DislikeCrowded: 人が多いほど楽しいとは言うけど、ちょっと窮屈になってきたね。
+		HateCrowded: 誰かにぶつからずに足を伸ばしてくつろぐこともできないよ...
 		LikeBiome: 海。私が見たかったものだ。ありがとう
 		LoveBiome: 私の回路はここで完璧に機能している。驚いたことに。私は雪が好きだ
 		DislikeBiome: 地下は嫌いだ。知ってるでしょ?
-		HateBiome: 別の場所で暮らしたい!これはひどい
+		HateBiome: 頼むから別の場所に住まわせてくれ！もうここにはうんざりだ！
 		LikeNPC: "{NPCName} は、私がその技術について話すことができる多くの人物の一人です"
-		LikeNPC_Princess: いつかまた {NPCName} を訪ねなきゃ、僕を理解してくれる女の子がいるんだ!
+		LikeNPC_Princess: 近いうちにまた{NPCName}のところへ遊びに行こうかな。あの子とは本当に気が合うんだ！
 		LoveNPC: "{NPCName} は、私がサイボーグであることを理解できる唯一の人でしょう。"
 		DislikeNPC: "{NPCName} は私を恐れているようだ。なぜだろう。しかし、彼の恐怖は私をいささか悩ませる"
-		HateNPC: ここだけの話ですが {NPCName} 見つけた場所に投げ返すことを考えたことはあるかい?
+		HateNPC: ここだけの話、{NPCName}を拾ってきた場所に返してやろうと思ったことはない？
 	}
 
 	Architect: {
-		Content: いい感じだよ!
+		Content: いい気分だよ!
 		NoHome: 建築家である私は、家を持たないことが特に好きではない
-		LoveSpace: 平和で静かであるということは、私が生き生きと暮らせるということだ!
-		FarFromHome: 私の家もそうだったと思うんだけど......どこか連れてってくれるなら別だけど?
-		DislikeCrowded: 多ければ多いほどいいんだけど、ちょっと過密な感じがするんだ
-		HateCrowded: 誰かにぶつからずに足を蹴り出してリラックスすることができないんだ...
+		LoveSpace: 静かで平穏なら、思う存分生活を楽しめるよ！
+		FarFromHome: 家はあっちだと思うんだけど...どこかに連れていくつもり？
+		DislikeCrowded: 人が多いほど楽しいとは言うけど、ちょっと窮屈になってきたね。
+		HateCrowded: 誰かにぶつからずに足を伸ばしてくつろぐこともできないよ...
 		LikeBiome: とても落ち着く場所だ。気に入ったよ
 		LoveBiome: たくさんの色、たくさんの建材。完璧だ
 		DislikeBiome: 寒いのは嫌いだ。もっと暖かい場所が欲しい
-		HateBiome: 別の場所で暮らしたい!これはひどい
+		HateBiome: 頼むから別の場所に住まわせてくれ！もうここにはうんざりだ！
 		LikeNPC: "{NPCName} はただの迷惑なゴブリンかもしれないが、彼は組み立て方を理解している。尊敬するよ"
-		LikeNPC_Princess: いつかまた {NPCName} を訪ねなきゃ、僕を理解してくれる女の子がいるんだ!
+		LikeNPC_Princess: 近いうちにまた{NPCName}のところへ遊びに行こうかな。あの子とは本当に気が合うんだ！
 		LoveNPC: "{NPCName} はすべての色の作り方を知っている。それは素晴らしいことだ"
 		DislikeNPC: "{NPCName} はとても不機嫌で、色を嫌います。彼をハロに住まわせるのは楽しいだろうね"
-		HateNPC: ここだけの話ですが {NPCName} 見つけた場所に投げ返すことを考えたことはあるかい?
+		HateNPC: ここだけの話、{NPCName}を拾ってきた場所に返してやろうと思ったことはない？
 	}
 
 	Tinkerer: {
-		Content: いい感じだよ!
-		NoHome:  アクセサリー作りには忍耐が必要だ。それに、家がなければできないことだ
-		LoveSpace: 平和で静かであるということは、私が生き生きと暮らせるということだ!
-		FarFromHome: 私の家もそうだったと思うんだけど......どこか連れてってくれるなら別だけど?
-		DislikeCrowded: 多ければ多いほどいいんだけど、ちょっと過密な感じがするんだ
-		HateCrowded: 誰かにぶつからずに足を蹴り出してリラックスすることができないんだ...
+		Content: いい気分だよ!
+		NoHome: アクセサリー作りには忍耐が必要だ。それに、家がなければできないことだ
+		LoveSpace: 静かで平穏なら、思う存分生活を楽しめるよ！
+		FarFromHome: 家はあっちだと思うんだけど...どこかに連れていくつもり？
+		DislikeCrowded: 人が多いほど楽しいとは言うけど、ちょっと窮屈になってきたね。
+		HateCrowded: 誰かにぶつからずに足を伸ばしてくつろぐこともできないよ...
 		LikeBiome: ちょっと暗いけど、ここでなら全然暮らせる
 		LoveBiome: 僕と妹は寒いところに住むのに慣れているから、全然大丈夫だよ
 		DislikeBiome: 私は暑いのと砂が嫌いだから、ここには住まない
-		HateBiome: 別の場所で暮らしたい!これはひどい
+		HateBiome: 頼むから別の場所に住まわせてくれ！もうここにはうんざりだ！
 		LikeNPC: "{NPCName} }はとても親切で賢い。尊敬します"
-		LikeNPC_Princess: いつかまた {NPCName} を訪ねなきゃ、僕を理解してくれる女の子がいるんだ!
+		LikeNPC_Princess: 近いうちにまた{NPCName}のところへ遊びに行こうかな。あの子とは本当に気が合うんだ！
 		LoveNPC: "{NPCName} がついに来たか。お姉ちゃん、話すことがいっぱいあるんだ!"
 		DislikeNPC: "{NPCName} を私の周りに近づけるな。彼の服から出る砂がいつも私のメカを詰まらせる"
-		HateNPC: ここだけの話ですが {NPCName} 見つけた場所に投げ返すことを考えたことはあるかい?
+		HateNPC: ここだけの話、{NPCName}を拾ってきた場所に返してやろうと思ったことはない？
 	}
 
 	YoungBrewer: {
-		Content: いい感じだよ!
+		Content: いい気分だよ!
 		NoHome: 長時間外にいるのは好きじゃない。自分の部屋が必要なんだ
-		LoveSpace: 平和で静かであるということは、私が生き生きと暮らせるということだ!
-		FarFromHome: 私の家もそうだったと思うんだけど......どこか連れてってくれるなら別だけど?
-		DislikeCrowded: 多ければ多いほどいいんだけど、ちょっと過密な感じがするんだ
-		HateCrowded: 誰かにぶつからずに足を蹴り出してリラックスすることができないんだ...
+		LoveSpace: 静かで平穏なら、思う存分生活を楽しめるよ！
+		FarFromHome: 家はあっちだと思うんだけど...どこかに連れていくつもり？
+		DislikeCrowded: 人が多いほど楽しいとは言うけど、ちょっと窮屈になってきたね。
+		HateCrowded: 誰かにぶつからずに足を伸ばしてくつろぐこともできないよ...
 		LikeBiome: 多少暖かくても生きていけるから、それでいいんだ
 		LoveBiome: 森が好きだ!新鮮な空気と緑。他に必要なものはありますか?
 		DislikeBiome: こんなのは嫌だ。もっと暖かいところに住みたい
-		HateBiome: 別の場所で暮らしたい!これはひどい
+		HateBiome: 頼むから別の場所に住まわせてくれ！もうここにはうんざりだ！
 		LikeNPC: パパもいるの?パパは時々おバカさんだけど、ママはテレポーターのポーションでパパを尊敬しているの。彼女はどうやっても再現できなかった
 		LikeNPC_Princess: "{NPCName} に会いに行かなきゃ。彼女は本当に私と遊ぶのが好きなんだ。私もよ"
 		LoveNPC: ママはここにいるの?最高だよ!パパは好きだけど、ママは...。彼女のポーションはほとんど何でもできるし、一番役に立つ!
 		DislikeNPC: "{NPCName} はとても不機嫌です。何度かおもちゃを作らないかって誘ったんだけど、いつも時間がないって言うんだ"
-		HateNPC: ここだけの話ですが {NPCName} 見つけた場所に投げ返すことを考えたことはあるかい?
+		HateNPC: ここだけの話、{NPCName}を拾ってきた場所に返してやろうと思ったことはない？
 	}
 }
 
@@ -209,10 +208,7 @@ Buffs: {
 
 	ExplorerComb: {
 		DisplayName: 探検家の複合ポーション
-		Description:
-			'''
-			探検家、危険察知、狩人、掘削、暗視、輝き、エラ、水中歩行ポーションと足ヒレの効果を併せ持つ
-			'''
+		Description: 探検家、危険察知、狩人、掘削、暗視、輝き、エラ、水中歩行ポーションと足ヒレの効果を併せ持つ
 	}
 
 	FishingComb: {
@@ -362,7 +358,7 @@ Items: {
 
 	Dopamine: {
 		DisplayName: ドーパミン
-		Tooltip: 
+		Tooltip:
 			'''
 			幸せな気持ちでいっぱいだ...
 			非Calamity系バフポーション
@@ -545,7 +541,7 @@ Items: {
 
 	MorePotionsCombination: {
 		DisplayName: たくさんの複合ポーション
-		Tooltip:色々なポーションからバフを得る
+		Tooltip: 色々なポーションからバフを得る
 	}
 
 	NatureBlessingPotion: {
@@ -709,7 +705,7 @@ Items: {
 
 	ThoriumCombination: {
 		DisplayName: Thoriumの複合ポーション
-		Tooltip:Thorium Modのバフを得る (暗殺者、血、怒り、光る、聖なる、創造性、イヤーワーム、ひらめき、水分補給のポーションの効果)
+		Tooltip: Thorium Modのバフを得る (暗殺者、血、怒り、光る、聖なる、創造性、イヤーワーム、ひらめき、水分補給のポーションの効果)
 	}
 
 	TitanSkinPotion: {
@@ -724,7 +720,7 @@ Items: {
 
 	TrapsPotion: {
 		DisplayName: 罠師のポーション
-		Tooltip: 
+		Tooltip:
 			'''
 			全ての罠を強化する
 			非Calamity系バフポーション
@@ -766,6 +762,11 @@ Items: {
 		DisplayName: マテリアトランスミューテーターMK-2
 		Tooltip: ほとんどの作業台の効果を併せ持ち、これにはドラエドンの鍛冶場も含まれる
 	}
+
+	SingleUseCellphone: {
+		Tooltip: Calls for Travelling Merchant. Can only be used during day time.
+		DisplayName: Single Use Cellphone
+	}
 }
 
 NPCs: {
@@ -773,1008 +774,586 @@ NPCs: {
 		DisplayName: 錬金術師
 
 		TownNPCMood: {
-			Content: "{$Mods.AlchemistNPCLite.TownNPCMood.Alchemist.Content}"
-			NoHome: "{$Mods.AlchemistNPCLite.TownNPCMood.Alchemist.NoHome}"
-			FarFromHome: "{$Mods.AlchemistNPCLite.TownNPCMood.Alchemist.FarFromHome}"
-			LoveSpace: "{$Mods.AlchemistNPCLite.TownNPCMood.Alchemist.LoveSpace}"
-			DislikeCrowded: "{$Mods.AlchemistNPCLite.TownNPCMood.Alchemist.DislikeCrowded}"
-			HateCrowded: "{$Mods.AlchemistNPCLite.TownNPCMood.Alchemist.HateCrowded}"
-			LoveBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.Alchemist.LoveBiome}"
-			LikeBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.Alchemist.LikeBiome}"
-			DislikeBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.Alchemist.DislikeBiome}"
-			LoveNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.Alchemist.LoveNPC}"
-			LikeNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.Alchemist.LikeNPC}"
-			DislikeNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.Alchemist.DislikeNPC}"
-			LikeNPC_Princess: "{$Mods.AlchemistNPCLite.TownNPCMood.Alchemist.LikeNPC_Princess}"
-			Princess_LovesNPC: 私は、{NPCName}　が好きだ
+			Content: いい気分だぞ！
+			NoHome: どこかに空き家はないかい？屋根もない所でポーションを作るのは、どうにも落ち着かなくてさ。
+			FarFromHome: 俺の家はあっちだったと思うんだけど…どこかに連れていくつもりかい？
+			LoveSpace: 静かで平穏なら、思う存分暮らしを楽しめるってもんだ！
+			DislikeCrowded: 人が多いほど楽しいとは言うけど、さすがに少し窮屈になってきたな。
+			HateCrowded: これじゃ誰かにぶつからずに足を伸ばしてくつろぐこともできないぞ…
+			LoveBiome: ここにいると、昔、友人と一緒に修行していた頃を思い出すよ。
+			LikeBiome: この暖かさに、この静けさ！ポーションを調合するには最高の場所じゃないか！
+			DislikeBiome: うぅ、寒すぎるぞ！これじゃ手がかじかんでしまうよ…
+			LoveNPC: "{NPCName}じゃないか！パパのかわいい子はどこかな～？"
+			LikeNPC: "{NPCName}は努力を惜しまない人だ。そういう人がそばにいてくれるのは嬉しいもんだよ。"
+			DislikeNPC: "{NPCName}が近くにいると集中できないんだ。どうにも俺をからかわずにはいられないらしい。"
+			LikeNPC_Princess: 近いうちにまた{NPCName}のところへ遊びに行こうかな。あの子とは本当に気が合うんだ！
+			Princess_LovesNPC: 私は、{NPCName}が好きだよ！
 		}
 
-		Census: {
-			SpawnCondition: クトゥルフの目を倒す
-		}
+		Census.SpawnCondition: クトゥルフの目を倒す
 	}
 
 	Architect: {
 		DisplayName: 建築家
 
 		TownNPCMood: {
-			Content: "{$Mods.AlchemistNPCLite.TownNPCMood.Architect.Content}"
-			NoHome: "{$Mods.AlchemistNPCLite.TownNPCMood.Architect.NoHome}"
-			FarFromHome: "{$Mods.AlchemistNPCLite.TownNPCMood.Architect.FarFromHome}"
-			LoveSpace: "{$Mods.AlchemistNPCLite.TownNPCMood.Architect.LoveSpace}"
-			DislikeCrowded: "{$Mods.AlchemistNPCLite.TownNPCMood.Architect.DislikeCrowded}"
-			HateCrowded: "{$Mods.AlchemistNPCLite.TownNPCMood.Architect.HateCrowded}"
-			LoveBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.Architect.LoveBiome}"
-			LikeBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.Architect.LikeBiome}"
-			DislikeBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.Architect.DislikeBiome}"
-			LoveNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.Architect.LoveNPC}"
-			LikeNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.Architect.LikeNPC}"
-			DislikeNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.Architect.DislikeNPC}"
-			LikeNPC_Princess: "{$Mods.AlchemistNPCLite.TownNPCMood.Architect.LikeNPC_Princess}"
-			Princess_LovesNPC: 私は、{NPCName}　が好きだ
+			Content: ああ、実にいい気分だよ！
+			NoHome: 建築家である私が家を持たないとはね。実に笑えない話だよ。
+			FarFromHome: 私の家はあちらだったはずだが…君は私をどこへ連れていくつもりなのかね？
+			LoveSpace: 静寂と平穏…ああ、実に素晴らしい。存分に暮らしを楽しめそうだよ！
+			DislikeCrowded: 人が多いほど楽しいとは言うがね…少々窮屈になってきたよ。
+			HateCrowded: 足を伸ばしてくつろぐことすら許されないとはね…誰かにぶつかってしまうじゃないか。
+			LoveBiome: 豊富な色彩に、数々の建材…ああ、完璧だ。
+			LikeBiome: 実に心が落ち着く場所だね。気に入ったよ。
+			DislikeBiome: 寒さはどうにも好かないね。もう少し暖かい場所を用意してくれたまえ。
+			LoveNPC: "{NPCName}はあらゆる色の作り方を心得ているんだ。実に素晴らしいじゃないか。"
+			LikeNPC: "{NPCName}はただの厄介なゴブリンかもしれないが、物を組み立てるということをよく理解している。その点は敬意を表するよ。"
+			DislikeNPC: "{NPCName}は随分と不機嫌で、色彩を嫌っているらしいね。聖なる地にでも住まわせてみたら、さぞ愉快だろうね。"
+			LikeNPC_Princess: 近いうちにまた{NPCName}のところへ遊びに行こうかね。あの子とは不思議なほど気が合うんだよ！
+			Princess_LovesNPC: 私は、{NPCName}が好きだよ！
 		}
 
-		Census: {
-			SpawnCondition: 3人以上のNPCがいる
-		}
+		Census.SpawnCondition: 3人以上のNPCがいる
 	}
 
 	Brewer: {
 		DisplayName: 醸造屋
 
 		TownNPCMood: {
-			Content: "{$Mods.AlchemistNPCLite.TownNPCMood.Brewer.Content}"
-			NoHome: "{$Mods.AlchemistNPCLite.TownNPCMood.Brewer.NoHome}"
-			FarFromHome: "{$Mods.AlchemistNPCLite.TownNPCMood.Brewer.FarFromHome}"
-			LoveSpace: "{$Mods.AlchemistNPCLite.TownNPCMood.Brewer.LoveSpace}"
-			DislikeCrowded: "{$Mods.AlchemistNPCLite.TownNPCMood.Brewer.DislikeCrowded}"
-			HateCrowded: "{$Mods.AlchemistNPCLite.TownNPCMood.Brewer.HateCrowded}"
-			LoveBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.Brewer.LoveBiome}"
-			LikeBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.Brewer.LikeBiome}"
-			DislikeBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.Brewer.DislikeBiome}"
-			LoveNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.Brewer.LoveNPC}"
-			LikeNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.Brewer.LikeNPC}"
-			DislikeNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.Brewer.DislikeNPC}"
-			LikeNPC_Princess: "{$Mods.AlchemistNPCLite.TownNPCMood.Brewer.LikeNPC_Princess}"
-			Princess_LovesNPC: 私は、{NPCName}　が好きだ
+			Content: うん、いい気分だよ！
+			NoHome: どこかに空き家はないかしら？屋根もない所じゃ、落ち着いてポーションを作れないのよね。
+			FarFromHome: 私の家はあっちだったと思うんだけど…ねえ、どこに連れていくつもり？
+			LoveSpace: 静かで平和って最高ね！思う存分、好きなことができるもの！
+			DislikeCrowded: 人が多いほど楽しいとは言うけど、ちょっと窮屈になってきちゃった。
+			HateCrowded: もう！誰かにぶつからずに足を伸ばしてくつろぐこともできないじゃない…
+			LoveBiome: 暖かくて穏やかで…うん、まさに私が求めていた場所ね！
+			LikeBiome: ちょっと暑いけど、ここの空気は気持ちいいね！
+			DislikeBiome: うぅ、寒すぎるよ！これじゃ手がかじかんじゃう…
+			LoveNPC: "{NPCName}だ！ママのかわいい子はどこかな～？"
+			LikeNPC: "{NPCName}って、ほんとにからかいがいがあるのよ！いたずらしたくなっちゃうんだよね…"
+			DislikeNPC: "{NPCName}は口を開けばお小言ばっかり！もう、付き合いきれないわ！"
+			LikeNPC_Princess: 近いうちにまた{NPCName}のところへ遊びに行こうかな！あの子とは本当に気が合うのよ！
+			Princess_LovesNPC: 私は、{NPCName}が好きだよ！
 		}
 
-		Census: {
-			SpawnCondition: クトゥルフの目を倒す
-		}
+		Census.SpawnCondition: クトゥルフの目を倒す
 	}
 
 	Jeweler: {
 		DisplayName: 宝石屋
 
 		TownNPCMood: {
-			Content: "{$Mods.AlchemistNPCLite.TownNPCMood.Jeweler.Content}"
-			NoHome: "{$Mods.AlchemistNPCLite.TownNPCMood.Jeweler.NoHome}"
-			FarFromHome: "{$Mods.AlchemistNPCLite.TownNPCMood.Jeweler.FarFromHome}"
-			LoveSpace: "{$Mods.AlchemistNPCLite.TownNPCMood.Jeweler.LoveSpace}"
-			DislikeCrowded: "{$Mods.AlchemistNPCLite.TownNPCMood.Jeweler.DislikeCrowded}"
-			HateCrowded: "{$Mods.AlchemistNPCLite.TownNPCMood.Jeweler.HateCrowded}"
-			LoveBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.Jeweler.LoveBiome}"
-			LikeBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.Jeweler.LikeBiome}"
-			DislikeBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.Jeweler.DislikeBiome}"
-			LoveNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.Jeweler.LoveNPC}"
-			LikeNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.Jeweler.LikeNPC}"
-			DislikeNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.Jeweler.DislikeNPC}"
-			LikeNPC_Princess: "{$Mods.AlchemistNPCLite.TownNPCMood.Jeweler.LikeNPC_Princess}"
-			Princess_LovesNPC: 私は、{NPCName}　が好きだ
+			Content: うん、いい気分だよ！
+			NoHome: どこかに空き家はないかい？屋根もない所じゃ、落ち着いて宝石の加工なんてできないからね。
+			FarFromHome: 僕の家はあっちだったと思うんだけど…どこかに連れていくつもりかい？
+			LoveSpace: 静かで平穏な環境はいいね。自分の好きなことに没頭できるからさ！
+			DislikeCrowded: 人が多いほど楽しいとは言うけど、僕には少し窮屈に感じるね。
+			HateCrowded: 誰かにぶつからずに足を伸ばしてくつろぐことすらできないなんて…これじゃ困るよ。
+			LoveBiome: 暖かくて穏やかだね。まさに僕が求めていた環境だよ！
+			LikeBiome: 少し暑いけど、ここの空気は悪くないね！
+			DislikeBiome: うぅ、寒すぎるよ！これじゃ手がかじかんで、細かな作業ができないじゃないか…
+			LoveNPC: "{NPCName}じゃないか！僕たちが似た者同士なのは一目瞭然だね。もっとも、ヒゲまで真似するつもりはないけどさ。"
+			LikeNPC: "{NPCName}は商売のセンスがあるね。少々欲張りすぎるとは思うけど、その気持ちは僕にもよく分かるよ。"
+			DislikeNPC: "{NPCName}みたいな女の子はどうにも苦手なんだ。あの子がそばにいると、仕事に集中できなくてね。"
+			LikeNPC_Princess: 近いうちにまた{NPCName}のところへ遊びに行こうかな。あの子とは不思議なくらい気が合うんだよ！
+			Princess_LovesNPC: 私は、{NPCName}が好きだよ！
 		}
 
-		Census: {
-			SpawnCondition: クトゥルフの目を倒す
-		}
+		Census.SpawnCondition: クトゥルフの目を倒す
 	}
 
 	Musician: {
 		DisplayName: 音楽家
 
 		TownNPCMood: {
-			Content: "{$Mods.AlchemistNPCLite.TownNPCMood.Musician.Content}"
-			NoHome: "{$Mods.AlchemistNPCLite.TownNPCMood.Musician.NoHome}"
-			FarFromHome: "{$Mods.AlchemistNPCLite.TownNPCMood.Musician.FarFromHome}"
-			LoveSpace: "{$Mods.AlchemistNPCLite.TownNPCMood.Musician.LoveSpace}"
-			DislikeCrowded: "{$Mods.AlchemistNPCLite.TownNPCMood.Musician.DislikeCrowded}"
-			HateCrowded: "{$Mods.AlchemistNPCLite.TownNPCMood.Musician.HateCrowded}"
-			LoveBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.Musician.LoveBiome}"
-			LikeBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.Musician.LikeBiome}"
-			DislikeBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.Musician.DislikeBiome}"
-			LoveNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.Musician.LoveNPC}"
-			LikeNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.Musician.LikeNPC}"
-			DislikeNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.Musician.DislikeNPC}"
-			LikeNPC_Princess: "{$Mods.AlchemistNPCLite.TownNPCMood.Musician.LikeNPC_Princess}"
+			Content: いい気分だよ!
+			NoHome: どこかに空き家はありませんか？屋根がないのに音楽ができるわけがない
+			FarFromHome: 家はあっちだと思うんだけど...どこかに連れていくつもり？
+			LoveSpace: 静かで平穏なら、思う存分生活を楽しめるよ！
+			DislikeCrowded: 人が多いほど楽しいとは言うけど、ちょっと窮屈になってきたね。
+			HateCrowded: 誰かにぶつからずに足を伸ばしてくつろぐこともできないよ...
+			LoveBiome: ピカピカで明るいところがいい。パーティーにも最適
+			LikeBiome: 静寂と安らぎ、曲作りにはこれさえあれば十分さ。それに、ここは音の響きも素晴らしいんだ！
+			DislikeBiome: うぅ、寒すぎる！これじゃ手がかじかんでしまうよ...
+			LoveNPC: "{NPCName}も同じ音楽好きなんだ！あの子となら一日中遊んでいられるね。"
+			LikeNPC: "{NPCName}はオルゴールを切らした時に頼りになるんだ。あれを作るのがどれだけ大変か知ってるかい？"
+			DislikeNPC: ケチな{NPCName}には本当にうんざりだよ。どこか別の場所に引っ越させてくれないかい？
+			LikeNPC_Princess: 近いうちにまた{NPCName}のところへ遊びに行こうかな。あの子とは本当に気が合うんだ！
 			Princess_LovesNPC: 私は、{NPCName}　が好きだ
 		}
 
-		Census: {
-			SpawnCondition: スケルトロンを倒す
-		}
+		Census.SpawnCondition: スケルトロンを倒す
 	}
 
 	Operator: {
 		DisplayName: オペレーター
 
 		TownNPCMood: {
-			Content: "{$Mods.AlchemistNPCLite.TownNPCMood.Operator.Content}"
-			NoHome: "{$Mods.AlchemistNPCLite.TownNPCMood.Operator.NoHome}"
-			FarFromHome: "{$Mods.AlchemistNPCLite.TownNPCMood.Operator.FarFromHome}"
-			LoveSpace: "{$Mods.AlchemistNPCLite.TownNPCMood.Operator.LoveSpace}"
-			DislikeCrowded: "{$Mods.AlchemistNPCLite.TownNPCMood.Operator.DislikeCrowded}"
-			HateCrowded: "{$Mods.AlchemistNPCLite.TownNPCMood.Operator.HateCrowded}"
-			LoveBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.Operator.LoveBiome}"
-			LikeBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.Operator.LikeBiome}"
-			DislikeBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.Operator.DislikeBiome}"
-			LoveNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.Operator.LoveNPC}"
-			LikeNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.Operator.LikeNPC}"
-			DislikeNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.Operator.DislikeNPC}"
-			LikeNPC_Princess: "{$Mods.AlchemistNPCLite.TownNPCMood.Operator.LikeNPC_Princess}"
-			Princess_LovesNPC: 私は、{NPCName}　が好きだ
+			Content: ええ、気分は良好です。
+			NoHome: 住居を用意していただけますか、管理人？屋根のない環境は、あまり好ましくありませんので。
+			FarFromHome: 私の住居はあちらだったはずですが…どちらへ向かうおつもりですか？
+			LoveSpace: 静かで平穏な環境は好ましいですね。私も心穏やかに過ごすことができます。
+			DislikeCrowded: 人が多いほど楽しいとは聞きますが…私には少々窮屈に感じられますね。
+			HateCrowded: 誰かにぶつからずに足を伸ばすことすらできません。もう少しゆとりのある環境が望ましいですね。
+			LoveBiome: 意外なことに、この環境では私の回路が極めて良好に機能しています。どうやら、私は雪が好きなようですね。
+			LikeBiome: 海…一度、この目で見てみたいと思っていました。ありがとうございます。
+			DislikeBiome: 地下で過ごすことは好みません。管理人もご存じでしょう？
+			LoveNPC: "{NPCName}は、私がサイボーグであることを理解してくれる唯一の人物かもしれませんね。"
+			LikeNPC: "{NPCName}は、技術について意見を交わすことのできる人物の一人です。"
+			DislikeNPC: "{NPCName}は私を恐れているようですね。その理由は分かりかねますが…彼にそう思われていることは、少々気掛かりです。"
+			LikeNPC_Princess: 近いうちに、また{NPCName}のもとを訪ねてみましょうか。彼女とは不思議なほど気が合うのです。
+			Princess_LovesNPC: 私は、{NPCName}が好きだよ！
 		}
 
-		Census: {
-			SpawnCondition: イーターオブワールドまたはクトゥルフの脳を倒す
-		}
+		Census.SpawnCondition: イーターオブワールドまたはクトゥルフの脳を倒す
 	}
 
 	Tinkerer: {
 		DisplayName: 修理屋
 
 		TownNPCMood: {
-			Content: "{$Mods.AlchemistNPCLite.TownNPCMood.Tinkerer.Content}"
-			NoHome: "{$Mods.AlchemistNPCLite.TownNPCMood.Tinkerer.NoHome}"
-			FarFromHome: "{$Mods.AlchemistNPCLite.TownNPCMood.Tinkerer.FarFromHome}"
-			LoveSpace: "{$Mods.AlchemistNPCLite.TownNPCMood.Tinkerer.LoveSpace}"
-			DislikeCrowded: "{$Mods.AlchemistNPCLite.TownNPCMood.Tinkerer.DislikeCrowded}"
-			HateCrowded: "{$Mods.AlchemistNPCLite.TownNPCMood.Tinkerer.HateCrowded}"
-			LoveBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.Tinkerer.LoveBiome}"
-			LikeBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.Tinkerer.LikeBiome}"
-			DislikeBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.Tinkerer.DislikeBiome}"
-			LoveNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.Tinkerer.LoveNPC}"
-			LikeNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.Tinkerer.LikeNPC}"
-			DislikeNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.Tinkerer.DislikeNPC}"
-			LikeNPC_Princess: "{$Mods.AlchemistNPCLite.TownNPCMood.Tinkerer.LikeNPC_Princess}"
-			Princess_LovesNPC: 私は、{NPCName}　が好きだ
+			Content: いや～、いい気分だよ！
+			NoHome: アクセサリー作りには根気が必要なのさ。まずは落ち着いて作業できる家が欲しいところだね！
+			FarFromHome: 私の家はあっちだったと思うんだけど…どこかに連れていくつもりかい？
+			LoveSpace: 静かで平穏なのはいいね！思う存分、好きなことを楽しめるってもんさ！
+			DislikeCrowded: 人が多いほど賑やかで楽しいけどさ、ちょっと窮屈になってきたね。
+			HateCrowded: おいおい、これじゃ誰かにぶつからずに足を伸ばしてくつろぐこともできないよ…
+			LoveBiome: 私も姉さんも寒い場所での暮らしには慣れているからね！ここなら何の問題もないよ！
+			LikeBiome: ちょっと薄暗いけどね。まあ、ここなら十分暮らしていけるさ！
+			DislikeBiome: 暑さも砂も苦手でね。悪いけど、ここに住むのは勘弁してほしいな。
+			LoveNPC: "おっ、ようやく{NPCName}が来たね！姉さん、話したいことが山ほどあるんだよ！"
+			LikeNPC: "{NPCName}は親切で頭もいいんだ。いや～、本当に尊敬するよ！"
+			DislikeNPC: "頼むから{NPCName}を私に近づけないでくれよ。あの人の服から落ちる砂で、いつも機械が詰まっちゃうんだ。"
+			LikeNPC_Princess: 近いうちにまた{NPCName}のところへ遊びに行こうかな！あの子とは本当に気が合うんだよ！
+			Princess_LovesNPC: 私は、{NPCName}が好きだよ！
 		}
 
-		Census: {
-			SpawnCondition: クトゥルフの目を倒す
-		}
+		Census.SpawnCondition: クトゥルフの目を倒す
 	}
 
 	YoungBrewer: {
 		DisplayName: 若い醸造屋
 
 		TownNPCMood: {
-			Content: "{$Mods.AlchemistNPCLite.TownNPCMood.YoungBrewer.Content}"
-			NoHome: "{$Mods.AlchemistNPCLite.TownNPCMood.YoungBrewer.NoHome}"
-			FarFromHome: "{$Mods.AlchemistNPCLite.TownNPCMood.YoungBrewer.FarFromHome}"
-			LoveSpace: "{$Mods.AlchemistNPCLite.TownNPCMood.YoungBrewer.LoveSpace}"
-			DislikeCrowded: "{$Mods.AlchemistNPCLite.TownNPCMood.YoungBrewer.DislikeCrowded}"
-			HateCrowded: "{$Mods.AlchemistNPCLite.TownNPCMood.YoungBrewer.HateCrowded}"
-			LoveBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.YoungBrewer.LoveBiome}"
-			LikeBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.YoungBrewer.LikeBiome}"
-			DislikeBiome: "{$Mods.AlchemistNPCLite.TownNPCMood.YoungBrewer.DislikeBiome}"
-			LoveNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.YoungBrewer.LoveNPC}"
-			LikeNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.YoungBrewer.LikeNPC}"
-			DislikeNPC: "{$Mods.AlchemistNPCLite.TownNPCMood.YoungBrewer.DislikeNPC}"
-			LikeNPC_Princess: "{$Mods.AlchemistNPCLite.TownNPCMood.YoungBrewer.LikeNPC_Princess}"
-			Princess_LovesNPC: 私は、{NPCName}　が好きだ
+			Content: うん、いい気分だよ！
+			NoHome: ずっと外にいるのは好きじゃないんだ。そろそろ僕にも自分の部屋が欲しいな。
+			FarFromHome: 僕の家はあっちだったと思うんだけど…どこかに連れていくつもりかい？
+			LoveSpace: 静かで平和っていいよね！思う存分、好きなことを楽しめるよ！
+			DislikeCrowded: 人が多いと賑やかで楽しいけど、ちょっと窮屈になってきたね。
+			HateCrowded: うわぁ、これじゃ誰かにぶつからずに足を伸ばしてくつろぐこともできないよ…
+			LoveBiome: 僕は森が大好きなんだ！新鮮な空気に豊かな緑！これ以上何が必要だっていうんだい？
+			LikeBiome: ちょっと暑いけど、これくらいなら平気だよ！
+			DislikeBiome: うぅ、ここは嫌だなぁ。もっと暖かい場所に住みたいよ。
+			LoveNPC: 母さんがここにいるの？やったぁ！父さんも好きだけど、やっぱり母さんはすごいんだよ！母さんのポーションなら、ほとんど何でもできちゃうし、本当に役に立つんだ！
+			LikeNPC: 父さんもいるの？父さんは時々おバカなことをするけど、テレポートポーションに関しては母さんも尊敬してるんだよ！あの母さんでさえ、どうしても再現できなかったんだからね！
+			DislikeNPC: "{NPCName}って、いつも不機嫌なんだよね。何度か一緒におもちゃを作ろうって誘ったんだけど、いつも時間がないって断られちゃうんだ。"
+			LikeNPC_Princess: "そろそろ{NPCName}に会いに行かなきゃ！あの子は僕と遊ぶのが大好きなんだ。もちろん、僕もだよ！"
+			Princess_LovesNPC: 私は、{NPCName}が好きだよ！
 		}
 
-		Census: {
-			SpawnCondition: ワールドをハードモードにする
-		}
+		Census.SpawnCondition: ワールドをハードモードにする
 	}
 }
 
 Projectiles: {
-	CorrosiveFlask: {
-		DisplayName: Corrosive Flask
-	}
-
-	CorrosiveFlaskCloud: {
-		DisplayName: Corrosive Flask Cloud
-	}
-
-	Gemstone: {
-		DisplayName: Gemstone
-	}
-
-	LocatorProjectile: {
-		DisplayName: Locator Projectile
-	}
+	CorrosiveFlask.DisplayName: Corrosive Flask
+	CorrosiveFlaskCloud.DisplayName: Corrosive Flask Cloud
+	Gemstone.DisplayName: Gemstone
+	LocatorProjectile.DisplayName: Locator Projectile
 }
 
 DiscordBuffTeleportation: Discord Buff Teleportation
-
 evilBossMask: Corruption/Crimson boss mask
-
 cultist: Cultist mask/hood
-
 tier3HardmodeBar: tier 3 Hardmode Bar
-
 hardmodeComponent: Hardmode component
-
 evilBar: Crimson/Corruption bar
-
 evilMushroom: evil mushroom
-
 evilComponent: evil component
-
 evilDrop: evil drop
-
 tier2anvil: tier 2 anvil
-
 tier2forge: tier 2 forge
-
 tier1anvil: tier 1 anvil
-
 CelestialWings: Celestial Wings
-
 LunarHamaxe: Lunar Hamaxe
-
 tier3Watch: tier 3 Watch
-
 tier3PreHmOre: tier 3 Pre-hardmode ore
-
 KingSlime: King Slime Treasure Bag
-
 EyeofCthulhu: Eye of Cthulhu Treasure Bag
-
 EaterOfWorlds: Eater Of Worlds Treasure Bag
-
 BrainOfCthulhu: Brain Of Cthulhu Treasure Bag
-
 QueenBee: Queen Bee Treasure Bag
-
 Skeletron: Skeletron Treasure Bag
-
 Deerclops: Deerclops Treasure Bag
-
 WallOfFlesh: Wall Of Flesh Treasure Bag
-
 QueenSlime: Queen Slime Treasure Bag
-
 Destroyer: Destroyer Treasure Bag
-
 Twins: Twins Treasure Bag
-
 SkeletronPrime: Skeletron Prime Treasure Bag
-
 Plantera: Plantera Treasure Bag
-
 EmpressOfLight: Empress of Light Treasure Bag
-
 Golem: Golem Treasure Bag
-
 Betsy: Betsy Treasure Bag
-
 DukeFishron: Duke Fishron Treasure Bag
-
 MoonLord: Moon Lord Treasure Bag
-
 DesertScourge: Desert Scourge Treasure Bag
-
 Crabulon: Crabulon Treasure Bag
-
 HiveMind: The Hive Mind Treasure Bag
-
 Perforator: The Perforators Treasure Bag
-
 SlimeGod: The Slime God Treasure Bag
-
 Cryogen: Cryogen Treasure Bag
-
 BrimstoneElemental: Brimstone Elemental Treasure Bag
-
 AquaticScourge: Aquatic Scourge Treasure Bag
-
 Calamitas: Calamitas Doppelganger Treasure Bag
-
 AstrageldonSlime: Astrum Aureus Treasure Bag
-
 AstrumDeus: Astrum Deus Treasure Bag
-
 Leviathan: The Leviathan Treasure Bag
-
 PlaguebringerGoliath: The Plaguebringer Goliath Treasure Bag
-
 Ravager: Ravager Treasure Bag
-
 Providence: Providence, the Profaned Goddess Treasure Bag
-
 StormWeaver: Storm Weaver Treasure Bag
-
 CeaselessVoid: Ceaseless Void Treasure Bag
-
 Signus: Signus, Envoy of the Devourer Treasure Bag
-
 Polterghast: Polterghast Treasure Bag
-
 OldDuke: The Old Duke Treasure Bag
-
 DevourerofGods: The Devourer of Gods Treasure Bag
-
 Bumblebirb: The Dragonfolly Treasure Bag
-
 Yharon: Jungle Dragon, Yharon Treasure Bag
-
 ExoMechs: Exo Mechs Treasure Bag
-
 SupremeCalamitas: Supreme Calamitas Treasure Bag
-
 DarkMage: Dark Mage Treasure Bag
-
 Ogre: Ogre Treasure Bag
-
 ThunderBird: The Great Thunder Bird Treasure Bag
-
 QueenJellyfish: The Queen Jellyfish Treasure Bag
-
 CountEcho: Count Echo Treasure Bag
-
 GraniteEnergyStorm: Granite Energy Storm Treasure Bag
-
 TheBuriedChampion: The Buried Champion Treasure Bag
-
 TheStarScouter: The Star Scouter Treasure Bag
-
 BoreanStrider: Borean Strider Treasure Bag
-
 CoznixTheFallenBeholder: Coznix, The Fallen Beholder Treasure Bag
-
 TheLich: The Lich Treasure Bag
-
 AbyssionTheForgottenOne: Abyssion, The Forgotten One Treasure Bag
-
 TheRagnarok: The Ragnarok Treasure Bag
-
 KingChicken: The Mighty King Chicken Treasure Bag
-
 ThornBane: Thorn, Bane of the Forest Treasure Bag
-
 TheKeeper: The Keeper Treasure Bag
-
 XenoCrystal: Xenomite Crystal Treasure Bag
-
 IEye: Infected Eye Treasure Bag
-
 KingSlayer: King Slayer III Treasure Bag
-
 V1: Vlitch Cleaver Treasure Bag
-
 V2: Vlitch Gigipede Treasure Bag
-
 V3: Omega Obliterator Treasure Bag
-
 PZ: Patient Zero Treasure Bag
-
 ThornRematch: Thorn, Bane of the Forest Rematch Treasure Bag
-
 Nebuleus: Nebuleus, Angel of the Cosmos Treasure Bag
-
 Wasteland: Wasteland Treasure Bag
-
 Infernace: Infernace Treasure Bag
-
 ScourgeFighter: Scourge Fighter Treasure Bag
-
 Regaroth: Regaroth Treasure Bag
-
 TheCelestials: The Celestials Treasure Bag
-
 Permafrost: Permafrost Treasure Bag
-
 Obsidious: Obsidious Treasure Bag
-
 Aqueous: Aqueous Treasure Bag
-
 TempleKeepers: The Temple Keepers Treasure Bag
-
 Guardian: The Guardian Treasure Bag
-
 Volcanox: Volcanox Treasure Bag
-
 VoidLevi: Void Leviathan Treasure Bag
-
 Azana: Azana Treasure Bag
-
 Ancients: The Ancients Treasure Bag
-
 Decree: The Decree Treasure Bag
-
 FlamingPumpkin: The Flaming Pumpkin Treasure Bag
-
 Jensen: Jensen, the Grand Harpy Treasure Bag
-
 Araneas: Araneas Treasure Bag
-
 Raynare: Harpy Queen, Raynare Treasure Bag
-
 Primordia: Primordia Treasure Bag
-
 Abaddon: Abaddon, the Emissary of Nightmares Treasure Bag
-
 Araghur: Araghur, the Flare Serpent Treasure Bag
-
 Lunarians: The Lunarians Treasure Bag
-
 Challenger: Erazor Treasure Bag
-
 Spookboi: Nihilus Treasure Bag
-
 Scarabeus: Scarabeus Treasure Bag
-
 Bane: Vinewrath Bane Treasure Bag
-
 Flier: Ancient Flier Treasure Bag
-
 Raider: Starplate Raider Treasure Bag
-
 Infernon: Infernon Treasure Bag
-
 Dusking: Dusking Treasure Bag
-
 EtherialUmbra: Etherial Umbra Treasure Bag
-
 IlluminantMaster: Illuminant Master Treasure Bag
-
 Atlas: Atlas Treasure Bag
-
 Overseer: Overseer Treasure Bag
-
 Sharkron: Dune Sharkron Treasure Bag
-
 Hypothema: Hypothema Treasure Bag
-
 Ragnar: Ragnar Treasure Bag
-
 AnDio: Andesia & Dioritus Treasure Bag
-
 Annihilator: The Annihilator Treasure Bag
-
 Slybertron: Slybertron Treasure Bag
-
 SteamTrain: Steam Train Treasure Bag
-
 SunlightTrader: Sunlight Trader Treasure Bag
-
 THOFC: The Heart of the Cavern Treasure Bag
-
 MythrilSlime: Mythril Slime Treasure Bag
-
 Valdaris: Valdaris Treasure Bag
-
 Gatekeeper: The Gatekeeper Treasure Bag
-
 Monarch: Mushroom Monarch Treasure Bag
-
 Grips: Grips of Chaos Treasure Bag
-
 Broodmother: Broodmother Treasure Bag
-
 Hydra: Hydra Treasure Bag
-
 Serpent: Subzero Serpent Treasure Bag
-
 Djinn: Desert Djinn Treasure Bag
-
 Retriever: Retriever Treasure Bag
-
 RaiderU: Raider Ultima Treasure Bag
-
 Orthrus: Orthrus X Treasure Bag
-
 EFish: Emperor Fishron Treasure Bag
-
 Nightcrawler: Nightcrawler Treasure Bag
-
 Daybringer: Daybringer Treasure Bag
-
 Yamata: Yamata Treasure Bag
-
 Akuma: Akuma Treasure Bag
-
 Zero: Zero Treasure Bag
-
 Shen: Shen Doragon Treasure Cache
-
 ShenGrips: Shen Doragon Grips Treasure Bag
-
 PlantsShop: 植物ショップ
-
 GetCharm: チャームをもらう
-
-Edward: Edward
-
-Severus: Severus
-
-Horace: Horace
-
-Tilyorn: Tilyorn
-
-Nicolas: Nicolas
-
-Gregg: Gregg
-
-EntryA1: My Healing potions will cure your deepest wounds.
-
-EntryA2: My Mana potions will restore your magic power.
-
-EntryA3: Restoration potions... I'm not sure if I trust them...
-
-EntryA4: There's a legendary yoyo known as the Sasscade.
-
-EntryA5: The Strange Brew I bought from the Skeleton Merchant smells awful, but its Mana Restoration effect is awesome!
-
-EntryA6: Hi, *cough*... That definitely wasn't a Teleporation potion.
-
-EntryA7: Have you seen any Mechanical Skulls around?
-
-EntryA8: Have you ever heard of Ultra Mushroom? If you find one, I do believe I got some stuff to aid you in boosting that thing.
-
-EntryA9: "I asked "
-
-EntryA10: " if I could buy the recipe for the Potent Extract. He said no because, and I quote, ''Even an idiot would figure it out.''"
-
-EntryA11: And to think, she's getting the potions and not me... but I can't argue there.
-
-EntryA12: "What is his name? "
-
-EntryA13: ? So... Teacher's here? Better step up my game!
-
-EntryA14: Thank goodness I got those pieces from Skeletron. Want to check it out?
-
-EntryA15: "Can you please ask "
-
-EntryA16: " to stop mocking me? I know my potions can't make you stronger, but at least they aren't as dangerous to drink."
-
-EntryA17: These goblins are so annoying... Thankfully, they cannot stay here for too long.
-
-EntryA18: You better deal with Pirates as fast, as you can. I can't wait to talk with Captain! Haven't seen him for years!
-
-EntryA19: I hope that you will not let them into my house, will you?
-
-EntryA20: Perhaps there are better things for you to do, rather than talking to me, at the moment. I don't know... maybe defend us?!
-
-EntryA21: ...My friend, the best thing to do in this case is not bother me during this time.
-
-EntryA22: I have an explosive flask. You do NOT want to know what it tastes like.
-
-EntryA23: "How can "
-
-EntryA24: " stay calm in a time like this? I want to know, NOW."
-
-EntryA25: "Don't let the dark one that came from the Jungle fool you with charming wisdom. Me and "
-
-EntryA26: " were once his apprentices. I quit when his lessons turned too dark but "
-
-EntryA27: " interest in occult Alchemy did nothing but grow."
-
-Joe: Joe
-
-Mark: Mark
-
-Walter: Walter
-
-Archer: Archer
-
-Frido: Frido
-
-Li: Li
-
-A1: "If this dastardly "
-
-A2: " isn't going to shut up, I'm letting "
-
-A3: " bite her."
-
-A4: KILL THE ZOMBIES! KILL THE BUNNIES! IN THE NAME OF THE BLOO- oh sorry I didn't notice you here.
-
-A5: Why hello there I'm just getting some blood buckets for a lake I'm making pleasedontaskanymorequestions
-
-A6: I like it when there is a gigantic horde of zombies behind our doors. But I HATE WHEN THEY BREAK MY DOORS!
-
-A7: Ah, the feeling that I'm not safe, the paranoia is embraced the moment the bloodmoon rises up in the sky.
-
-A8: Are you interested in my religion? It invloves sacrifices to the bloody moon.
-
-A9: Do you know why I hate these goblins? They are mildly annoying.
-
-A10: Hooray to pirates! They supply me with my golden furniture!
-
-A11: Ah! Finally some proper plating to have my roof done!
-
-A12: "No explosives please, "
-
-A13: " is already annoying me enough."
-
-A14: BUILDER POTIONS FREE FOR EVERYONE but you.
-
-A15: What? Where I got my architect degree? There's an architect degree?
-
-A16: Did'ja know that wood somehow doesn't burn? Though under certain circumstances it does. Weird...
-
-A17: No, I am not the guy. I'm the dude.
-
-A18: Well, the one you recently made was ALMOST impressive. (not really)
-
-A19: So, you say that chests are furniture too. I reply: Screw you.
-
-A20: I saw your buildings but I am still not impressed
-
-A21: Have you heard 'bout that FuryForged guy? I taught him all he knows!
-
-A22: I was once hired by a certain company to build a supermassive hi-tech, hi-security installation. Lemme tell ya its my magnum opus in terms of security and containment.
-
+Edward: エドワード
+Severus: セブルス
+Horace: ホレス
+Tilyorn: ティリオーン
+Nicolas: ニコラス
+Gregg: グレッグ
+EntryA1: 俺のライフポーションなら、どんなに深い傷でも治せるぞ。
+EntryA2: 俺のマナポーションなら、君の魔力を回復できるぞ。
+EntryA3: リストレーションポーションか…あれはどうも信用できないんだよな…
+EntryA4: サスケードっていう伝説のヨーヨーがあるんだ。
+EntryA5: 骸骨の商人から買った奇妙な醸造酒はひどい臭いがするけど、マナの回復効果は抜群なんだ！
+EntryA6: やあ、ゴホッゴホッ…今のは間違いなくテレポートポーションじゃなかったな。
+EntryA7: この辺りで機械のドクロを見かけなかったか？
+EntryA8: ウルトラキノコって聞いたことはあるかい？もし見つけたら、その効果を高めるのに役立つものを持っているはずだ。
+EntryA9: "この前、"
+EntryA10: "に強力な抽出液のレシピを売ってくれないかと頼んだんだ。そしたら「バカでも作り方くらい分かる」って断られたよ。実際にそう言われたんだぞ。"
+EntryA11: それにしても、俺じゃなくて彼女がポーションを手に入れるなんてな…まあ、文句は言えないけどさ。
+EntryA12: "彼の名前は何ていうんだい？ "
+EntryA13: ？ ということは…先生がここにいるのか？ これはもっと腕を磨かないとな！
+EntryA14: スケルトロンからあの破片を手に入れられて本当によかったよ。見てみるかい？
+EntryA15: "悪いんだけど、"
+EntryA16: "に俺をからかうのはやめてくれって言ってくれないか？ 俺のポーションじゃ君を強くできないのは分かってるけど、少なくとも飲むのにあれほどの危険はないぞ。"
+EntryA17: ゴブリンどもには本当に困ったもんだ…幸い、そう長くは居座れないだろうけどな。
+EntryA18: 海賊たちはできるだけ早く片付けてくれよ。早く船長と話がしたいんだ！ もう何年も会ってないからな！
+EntryA19: まさか、あいつらを俺の家に入れたりはしないよな？
+EntryA20: 今は俺と話しているより、もっとやるべきことがあるんじゃないか？ そうだな…例えば、俺たちを守るとかさ！？
+EntryA21: …なあ、友よ。こういう時は、そっとしておいてくれるのが一番ありがたいんだ。
+EntryA22: 爆発するフラスコを持っているんだ。どんな味がするかなんて、絶対に知らない方がいいぞ。
+EntryA23: "こんな状況で、どうして"
+EntryA24: "は平然としていられるんだ？ 今すぐ教えてほしいよ。"
+EntryA25: "ジャングルから来たあの闇の者の、魅力的な知恵に惑わされちゃいけないぞ。俺と"
+EntryA26: "は、かつてあいつの弟子だったんだ。教えがあまりにも闇に染まっていったから、俺は弟子を辞めたんだけど、"
+EntryA27: "の禁断の錬金術への関心は深まる一方だったんだ。"
+Joe: ジョー
+Mark: マーク
+Walter: ウォルター
+Archer: アーチャー
+Frido: フリド
+Li: リー
+A1: "あの忌々しい"
+A2: "が黙らないというのなら、"
+A3: "に噛みつかせてやろう。"
+A4: ゾンビを殺せ！ウサギを殺せ！血の名のもとに――おや、すまない。君がいたとは気づかなかったよ。
+A5: やあ、どうも。ちょっと湖を造るために血のバケツを集めているだけさ。これ以上は何も聞かないでくれたまえ。
+A6: 扉の向こうにゾンビの大群が押し寄せているのは実に愉快だ。だが、私の扉を壊すのだけは絶対に許さん！
+A7: ああ、身の安全が脅かされるこの感覚…ブラッドムーンが空に昇る瞬間、私は得体の知れない不安に包まれるのさ。
+A8: 私の信仰に興味があるのかい？血に染まった月に生贄を捧げるんだ。
+A9: 私がなぜゴブリンを嫌っているか分かるかい？ちょっと鬱陶しいからさ。
+A10: 海賊万歳！私に黄金の家具を届けてくれるんだからね！
+A11: ああ！ようやく屋根を仕上げるのにふさわしい金属板が手に入るぞ！
+A12: "爆発物は勘弁してくれたまえ。"
+A13: "だけでも十分に頭を悩ませているんだからね。"
+A14: 建築ポーションを全員に無料で配ろう！…君以外にはね。
+A15: 何だって？どこで建築士の資格を取ったのかって？そもそもそんな資格があるのかい？
+A16: 木材がなぜか燃えないって知っていたかい？もっとも、ある条件下では燃えるんだけどね。不思議なものだ…
+A17: いや、私はただの男じゃない。例の男さ。
+A18: そうだね、君が最近造ったあれは、あと少しで感心するところだったよ。（まあ、嘘だけどね）
+A19: ほう、宝箱も家具の一種だと言うのかい。ならば私からも一言。くたばれ。
+A20: 君の建築物は拝見したよ。相変わらず感心しないね。
+A21: FuryForgedという男を知っているかい？彼の持つ知識はすべて私が教えたものさ！
+A22: かつて、とある企業に雇われてね。最先端の技術と厳重な警備を備えた超巨大施設を建設したことがあるんだ。警備と収容という観点では、あれこそ私の最高傑作だよ。
 AS1: 1st shop (基本ブロック)
-
 AS2: 2nd shop (建築ブロック)
-
 AS3: 3rd shop (基本的な家具)
-
 AS4: 4th shop (高度な家具)
-
 AS5: 5th shop (たいまつ)
-
 AS6: 6th shop (蝋燭)
-
 AS7: 7th shop (ランプ)
-
 AS8: 8th shop (ランタン)
-
 AS9: 9th shop (シャンデリア)
-
 AS10: 10th shop (燭台)
-
 ShopsChanger: ショップ切り替え
-
 Combinations: 複合ポーション
-
 Flasks: フラスコ
-
 ShopB1: 1st shop (バニラ)
-
 ShopB2: 2nd shop (Mod/Calamity)
-
 ShopB3: 3rd shop (Thorium/RG)
-
 ShopB4: 4th shop (Atheria)
-
 ShopB5: 5th shop (UnuBattleRods/Tacklebox)
-
 ShopB6: 6th shop (Spirit)
-
-Lillian: Lillian
-
-Lucy: Lucy
-
-Alice: Alice
-
-Rocksahn: Rocksahn
-
-Agness: Agness
-
-Mary: Mary
-
-EntryB1: Care to try this potion? It's supposed to grant wings.
-
-EntryB2: I don't think that was a Spelunker potion...
-
-EntryB3: I got my degrees in Riddle University.
-
-EntryB4: There's a legendary yoyo known as the Sasscade.
-
-EntryB5: Aww, bread crumbs and beaver spit!
-
-EntryB6: Hi, *cough* that wasn't an Inferno potion!
-
-EntryB7: Have you seen two mechanical eyes around?
-
-EntryB8: "That silly goose "
-
-EntryB9: " is too afraid of using occult powers in Alchemy. And so his potions are just some useless water."
-
-EntryB10: *sneezes* Eww... I always sneeze while these Goblins are around!
-
-EntryB11: Just don't let them in my house... There are so many needed supplies and instruments.
-
-EntryB12: Is this a Martians Invasion? Are they going to enslave us all? Or they want to destroy us all? No one knows the answer...
-
-EntryB13: Is it Blood Moon in the sky? I love it! It is so beautiful!
-
-EntryB14: I was born under the light of Blood Moon. I am always so excited when IT appears!
-
-EntryB15: Yeah, I can understand why the other girls are annoyed, but that's not stopping me!
-
-EntryB16: As happy as I am, I'm not giving discounts - I'm not dumb.
-
-EntryB17: "Normally I'm confused with how "
-
-EntryB18: " is just as calm as I am, but then I remember "
-
-EntryB19: I once traveled far away from Terraria to learn more about Alchemy. In my travels I met a ''scientist of magic'' called Azanor. He showed me the secrets of something called ''thaumaturgy''.
-
+Lillian: リリアン
+Lucy: ルーシー
+Alice: アリス
+Rocksahn: ロクサーン
+Agness: アグネス
+Mary: メアリー
+EntryB1: このポーション、試してみない？翼が生えるはずなんだけどね！
+EntryB2: うーん、今のは探検家のポーションじゃなかったみたい…
+EntryB3: 私、リドル大学で学位をいくつか取ったのよ。
+EntryB4: サスケードっていう伝説のヨーヨーがあるんだって！
+EntryB5: あーもう！パンくずとビーバーのよだれめ！
+EntryB6: やっほー、ゴホッゴホッ…今のは獄炎のポーションじゃなかったわ！
+EntryB7: この辺りでメカニカルアイを二つ見かけなかった？
+EntryB8: "あのおバカさんの"
+EntryB9: "は、錬金術に秘術の力を使うのが怖くて仕方ないのよ。だから、あいつのポーションなんて何の役にも立たないただの水ね！"
+EntryB10: ハックシュン！うぅ…ゴブリンたちが近くにいると、いつもくしゃみが出ちゃうのよ！
+EntryB11: とにかく、あいつらを私の家には入れないでね…大切な材料や実験器具がたくさんあるんだから。
+EntryB12: これって火星人の侵略かしら？私たち全員を奴隷にするつもり？それとも皆殺しにするつもりなのかな？答えは誰にも分からないね…
+EntryB13: あれってブラッドムーンじゃない？大好きなの！とっても綺麗よね！
+EntryB14: 私はブラッドムーンの光の下で生まれたの。だから、あの月が現れるといつもワクワクしちゃうんだ！
+EntryB15: まあ、他の女の子たちが嫌がる理由も分かるけどね。だからってやめるつもりはないよ！
+EntryB16: いくら機嫌がいいからって、値引きはしないよ？私だってそこまでおバカじゃないんだから。
+EntryB17: "いつも不思議に思うんだけど、どうして"
+EntryB18: "は私と同じくらい平然としていられるのかしら。でも、思い出したの。"
+EntryB19: 昔、錬金術をもっと学ぶために、ここより遠く離れた場所まで旅をしたことがあるの。その旅の途中で、アザナーっていう「魔法の科学者」に出会ってね。「魔術」と呼ばれるものの秘密を教えてもらったの！
 ArenaShop: バトルアリーナショップ
-
-Carl: Carl
-
-John: John
-
-JanMare: JanMare
-
-LuiFransua: LuiFransua
-
-Daniel: Daniel
-
-Charley: Charley
-
-EntryJ1: I found some gems for selling. Would you check them?
-
-EntryJ2: Magic rings are not as powerful as Legendary Emblems, but still can give you some advantage against powerful creatures.
-
-EntryJ3: Ouch... what do you want, my friend?
-
-EntryJ4: I can make a Diamond Ring for you.
-
-EntryJ5: No, don't think that I somehow related to Skeleton Merchant.
-
-EntryJ6: If you somehow find all Magic Rings,then you could make the Omniring.
-
-EntryJ7: Have you seen Mechanical Creatures?
-
-EntryJ8: "Did you notice that "
-
-EntryJ9: " and I looks almost the same? It's because we're twin brothers."
-
-EntryJ10: Should you find enought of those torn notes, bring the to me and ill decipher them for you. Dont ask me why, just know that they hold a value for me.
-
+Carl: カール
+John: ジョン
+JanMare: ジャン・マレ
+LuiFransua: ルイ・フランソワ
+Daniel: ダニエル
+Charley: チャーリー
+EntryJ1: 売り物になりそうな宝石をいくつか見つけたんだ。君も見てみないかい？
+EntryJ2: 魔法の指輪は伝説の紋章ほど強力じゃないけど、強敵を相手にするなら十分に役立つはずだよ。
+EntryJ3: いたた…おや、どうしたんだい？
+EntryJ4: 君のためにダイヤモンドの指輪を作ってあげられるよ。
+EntryJ5: いやいや、骸骨の商人と僕に何か関係があるなんて思わないでくれよ。
+EntryJ6: もし魔法の指輪をすべて集められたなら、オムニリングを作ることができるよ。
+EntryJ7: 機械仕掛けの怪物たちを見かけなかったかい？
+EntryJ8: "僕と"
+EntryJ9: "の見た目がそっくりなことに気づいたかい？僕たちは双子の兄弟だからね。"
+EntryJ10: あの破れたメモが十分に集まったら、僕のところへ持ってきてくれ。解読してあげるよ。理由は聞かないでほしい。ただ、僕にとっては価値のあるものなんだ。
 Shop1: バニラのオルゴール
-
 Shop2: バニラのオルゴール #2
-
 Shop3: その他のオルゴール
-
 Shop4: Modのオルゴール (Calamity)
-
 Shop5: Modのオルゴール (Calamity/Thorium)
-
 ShopChanger: ショップ切り替え
-
-Beethoven: Beethoven
-
-Bach: Bach
-
-Johan: Johan
-
-Edison: Edison
-
-Scott: Scott
-
-Lloyd: Lloyd
-
-Gamma: Gamma
-
-EntryM1: I would wear headphones, but I'm not sure if Terrarians even have ears...
-
-EntryM2: I have to wonder why Boss 1 and Boss 2 didn't get better names in the OST. Those names are soooo bland.
-
-EntryM3: Look, the Cyborg may have my name, but I've still got the better job here.
-
-EntryM4: Shhhhh! You'll ruin my recording!
-
-EntryM5: I swear, if one more person asks me to sell them a ''Megalovania'' music box....
-
-EntryM6: Look, your enthusiasm is awesome, but could you maybe record the next boss track yourself? I don't really want to risk my life for some tunes.
-
-EntryM7: Ah, I see you were able to save the Explorer! Well done! Perhaps my next song is going to be about your triumph.
-
-EntryM8: "You know, "
-
-EntryM9: " has been really helpful while I've been setting up this sound system. Wires are key!"
-
-EntryM10: "If you run into "
-
-EntryM11: ", let him know he still owes me for those music boxes I sold him."
-
-EntryM12: "I'll be honest, I'm not sure if I trust "
-
-EntryM13: . He claims to not be possessed, and yet he still is using skulls to fight... I'm getting mixed messages here.
-
-EntryM14: Man, my mixtape is so much better than this, but I can't sell you that due to copyright.
-
-EntryM15: No, I don't have an ''All Star'' music box. Code it in yourself.
-
-EntryM16: Wait, NPC? I thought I was the protagonist!
-
-EntryM17: Never thought I'd be selling a music box with lyrics... DM DOKURO, you're a madman and I love it!
-
-EntryM18: A whole music based class? That sounds amazing! Too bad I don't have any gear for that, huh?
-
-EntryM19: This is your fault. GET. OUT.
-
-EntryM20: Ah, this takes me back! I remember when this song used to play in the dungeon and the underworld... good times!
-
-EntryM21: Is there a name for the fear of being spied by a cake?
-
-EntryM22: You are hurting my ears! Turn it down!
-
+Beethoven: ベートーヴェン
+Bach: バッハ
+Johan: ヨハン
+Edison: エジソン
+Scott: スコット
+Lloyd: ロイド
+Gamma: ガンマ
+EntryM1: ヘッドホンをつけたいところなんだけどさ、そもそもテラリアの住人って耳があるのか…？
+EntryM2: サントラの「Boss 1」と「Boss 2」って、もっといい曲名にできなかったのかな？あまりにも味気なさすぎるだろ！
+EntryM3: サイボーグの奴は俺と同じ名前だけどさ、仕事のカッコよさなら断然俺の勝ちだぜ！
+EntryM4: シーッ！録音が台無しになっちまうだろ！
+EntryM5: ったく、これ以上「Megalovania」のオルゴールを売ってくれって奴が現れたら…
+EntryM6: お前の熱意は最高なんだけどさ、次のボス戦の曲は自分で録音してくれないか？さすがに音楽のために命まで懸けたくないんだよ。
+EntryM7: おっ、エクスプローラーを助け出せたんだな！やるじゃん！次の曲はお前の大活躍をテーマにしてみようかな！
+EntryM8: "いや～、"
+EntryM9: "にはこの音響システムを組むのにすっげぇ世話になったんだ！やっぱり配線がキモだよな！"
+EntryM10: "もし"
+EntryM11: "に会ったら、この前売ったオルゴールの代金がまだだって伝えといてくれよ。"
+EntryM12: "ぶっちゃけ、"
+EntryM13: のことはどうも信用できないんだよな。取り憑かれてないって言ってるくせに、今もドクロを使って戦ってるんだぜ…言ってることとやってることが違わないか？
+EntryM14: いや～、俺のミックステープの方が断然イケてるんだけどさ、著作権の関係で売れないんだよね。
+EntryM15: いや、「All Star」のオルゴールなんて持ってないぜ。自分でコードを書いて追加してくれよ。
+EntryM16: えっ、NPC？俺が主人公じゃなかったのか！？
+EntryM17: まさか歌詞付きのオルゴールを売る日が来るとはな…DM DOKURO、あんたイカれてるぜ！そういうところが最高なんだけどな！
+EntryM18: 音楽をメインにした職業があるって？めっちゃ最高じゃん！残念ながら、俺はその職業向けの装備を持ってないんだけどな！
+EntryM19: 全部お前のせいだ。今すぐ出ていけ！！
+EntryM20: うわ～、懐かしいな！昔はダンジョンや地底世界でこの曲が流れてたんだよな…あの頃はよかったぜ！
+EntryM21: ケーキに監視されることへの恐怖症って、何か名前がついてたりするのか？
+EntryM22: 耳が痛ぇよ！もっと音量下げてくれ！
 BossDropsShop: ボスドロップ & 素材ショップ
-
 BossDropsModsShop: Mod用ボスドロップ & 素材ショップ
-
 VanillaTreasureBagsShop: バニラトレジャーバッグショップ
-
 ModdedTreasureBagsShop: Mod用トレジャーバッグショップ
-
 ModdedTreasureBagsShop2: Mod用トレジャーバッグショップ #2
-
 ModdedTreasureBagsShop3: Mod用トレジャーバッグショップ #3
-
-Angela: Angela
-
-Carmen: Carmen
-
-EntryO1: How is your day, Manager? Can I help you?
-
-EntryO2: That 'The Great Thunder Bird' doesn't seems so dangerous. I am only hoping that it isn't a part of Apocalypse Bird...
-
-EntryO3: Hello, Manager! Isn't this day silent, is it?
-
-EntryO4: Do you want anything special, Manager?
-
-EntryO5: Eater of Worlds is an Abnormality with risk class TETH. And now it is contained. Do you need something from it?
-
-EntryO6: If you manage to supress Ragnarok, then you could do everything imaginable.
-
-EntryO7: Eye of Cthulhu is a pretty strange creature. It seems like it is just a small part of something really dangerous. It would be better for us if it never escapes.
-
-EntryO8: Brain of Cthulhu may look horrifying, but without its minions it can't do anything.
-
-EntryO9: Something changed in this world, Manager. Evil is spreading even wider, but at the same time, my sensor system caught the birth of new biome, called Hallow.
-
-EntryO10: All these Mechanical Bosses... They definitely could have Trauma origin. What classification numbers will they get? I think they would be started as T-05-...
-
-EntryO11: Goblins... Such a pathetic creatures. And the only useful things from them are just Spiky Balls and Harpoons.
-
-EntryO12: Pretty strange Abnormal event... They all look as living creatures, but their 'Flying Dutchman' is definetly a ghost with HE risk class.
-
-EntryO13: Martians came again. Last time they were here, several big towns were destroyed. But we could say as an excuse that we weren't as ready, as we were now.
-
-EntryO14: Blood Moon? Shouldn't it happen once in 666 years?
-
-EntryO15: All these strange cratures just keep coming and coming to this 'Beacon'... Hope we all will survive until Dawn.
-
-EntryO16: Anyway, there are some reasons for optimism. Blood Moon attracts some creatures, which cannot be seen in normal conditions.
-
-EntryO17: I read a few manuscripts about creature, named Slime God. They say that he is one of the first creatures in this world.
-
-EntryO18: Yharim... I am pretty sure I heard that name before. But my memory data is corrupted. Try asking Calamitas about him...
-
-EntryO19: This carnivorous plant was really dangerous... Looks like it was at least HE Risk Class. Glad to see you again in one piece after all.
-
-EntryO20: This ancient machine was holding celestial powers inside. With its death, world can change forever...
-
-EntryO21: An insect the size of the Queen Bee defies current methods of classification. I propose insects of this size be given a new classification MI-XX. It is a wonder that nobody has used them for their own means, let us be the first.
-
-EntryO22: It appears I was wrong about the queen bees. Their memory storage contains the ramblings of a scientist who was blinded by ambition and cruelly introduced the plague to them. Let us classify them as MP-0X.
-
-EntryO23: According to my notes, this Coznix you speak of was a lesser Void Observer, classified as OB-V-01. There are greater threats waiting beyond the veil of reality.
-
-EntryO24: This flying scouter..... curious. From the memory banks stored in the wreckage, this looks to have been a scouting ship for the Martians, to determine how hospitable Terraria is. I fear the pilot's last moments have been transmitted to the main Martian command centre.
-
-EntryO25: Turning a mages' power in on himself and trapping him within it is no easy task, but to observe cruelty of such magnitude..... Permafrost, former lord of the Ice Castle, may you see peace.
-
-EntryO26: The Starplate raider is a Genius Stardust Centipede, or a G-S-C3, popular with the Martian elite as lifelong companions and raiding partners. It must have wandered far from home, judging from the transmitter memory banks I recovered.
-
-EntryO27: I took the time to analyze the remains of this incredible creature. Every time it attacked, the entire planet seemed to resonate against its will. I can do nothing but to worry about the consequences of its death. At least, you saved Terraria of certain doom..........again.
-
-EntryO28: Such an ancient presence is worth documenting - the material of its plates can withstand temperatures equal to the core of the Terrarian Sun! This will revolutionize containment procedures for ARS-0N prisoners if we can make materials half as resistant to heat!
-
-EntryO29: Whoever made the Ravager deserves to be put in HI-MAX containment. All those tortured souls....... Well, at least you put them out of their misery.
-
-EntryO30: Interesting... those Bumblebirbs were actually meant to be clones of Yharon. I’m glad that experiment was a failure!
-
-EntryO31: You were lucky that thing got complacent and didn't open a portal to the Sun on our heads. The sheer strength and intelligence it exhibited means I need to make a whole new category for the classification of Worms.
-
-EntryO32: I have my theories about the origin of this being, frightening more than his soul (if he even has one)... Irradiates negative energy, experimentation shown how in darkness this ''oblivion energy'', irradiated light but in light places irradiated shadow. I don't know where he came from but I know that whatever it is, it must be contained at any cost!
-
-EntryO33: Supreme Calamitas has been defeated but she speaks of a being even stronger than herself. We must hope that he hasn't taken notice of us yet.
-
-EntryO34: I’m honestly not sure why giant spinning skulls are the key to everything, but somehow they seem to contain the power of celestial beings within them...
-
-EntryO35: Yeah, I know that we are the ones capturing and farming horrifying eldritch entities. But who the hell thought It was a good idea to put loot bags inside a giant monster?!?!
-
-EntryO36: Кemember Manager, Treasure Bags are valuable but not everything comes inside them. That mutant man can help you get a boss's most elusive drops.
-
-Alexander: Alexander
-
-Peter: Peter
-
+Angela: アンジェラ
+Carmen: カルメン
+EntryO1: 本日のご気分はいかがですか、管理人？何かお手伝いできることはありますか？
+EntryO2: あの「グレートサンダーバード」は、それほど危険な存在ではないようですね。ただ、終末鳥の一部でないことを願います…
+EntryO3: こんにちは、管理人。今日は随分と静かな一日ですね。
+EntryO4: 何か特別なものをお求めですか、管理人？
+EntryO5: イーターオブワールドは、危険度TETHに該当するアブノーマリティです。現在は収容されていますが、何か必要なものでもありますか？
+EntryO6: ラグナロクの鎮圧に成功したのであれば、あなたにできないことなど、もはやないのかもしれませんね。
+EntryO7: クトゥルフの目玉は、実に奇妙な生命体です。何か極めて危険な存在の、ごく一部に過ぎないのでしょう。私たちのためにも、脱走しないことが望ましいですね。
+EntryO8: クトゥルフの脳みそは恐ろしい外見をしていますが、配下の存在なしでは何もできません。
+EntryO9: 管理人、この世界に変化が生じています。邪悪な環境がさらに拡大する一方で、私のセンサーは「ハロウ」と呼ばれる新たな環境の誕生を検知しました。
+EntryO10: これらのメカニカルボス…恐らく、トラウマに由来する存在でしょう。どのような識別番号を与えるべきでしょうか。T-05-…から始めるのが適切だと思います。
+EntryO11: ゴブリン…実に哀れな生き物ですね。彼らから得られる有用なものといえば、スパイクボールとハープーンくらいでしょうか。
+EntryO12: 実に奇妙な異常現象ですね…彼らは皆、生きた生命体に見えますが、あの「フライングダッチマン」は間違いなく危険度HEに該当する幽霊です。
+EntryO13: 火星人が再び襲来しました。前回の襲来では、いくつもの大都市が壊滅しましたね。もっとも、当時は今ほど準備が整っていなかった、と言い訳することもできますが。
+EntryO14: ブラッドムーンですか？確か、666年に一度しか発生しない現象ではありませんでしたか？
+EntryO15: 奇妙な生命体が、次々とこの「ビーコン」に引き寄せられています…全員が無事に夜明けを迎えられるといいのですが。
+EntryO16: もっとも、悲観することばかりではありません。ブラッドムーンは、通常では観測できない生命体を引き寄せますからね。
+EntryO17: スライムゴッドと呼ばれる生命体について、いくつかの文献を拝読しました。それによれば、この世界に最初に誕生した生命体の一つだそうです。
+EntryO18: ヤーリム…確かに聞き覚えのある名前です。しかし、該当する記憶データが破損しています。彼については、カラミタスに尋ねてみてはいかがでしょうか。
+EntryO19: あの食肉植物は、実に危険な存在でしたね…少なくとも、危険度HEに相当するでしょう。何はともあれ、ご無事で何よりです。
+EntryO20: あの古代機械の内部には、天体の力が宿っていました。その消滅によって、この世界は二度と元には戻らないほど変化するかもしれませんね…
+EntryO21: クイーンビーほどの大きさを持つ昆虫は、現行の分類方式では対応できません。この規模の昆虫には、新たな分類番号MI-XXを与えることを提案します。これほど有用な存在を、今まで誰も利用しようとしなかったとは不思議ですね。私たちが最初の利用者となりましょう。
+EntryO22: どうやら、クイーンビーに関する私の認識には誤りがあったようです。彼女たちの記憶領域には、野心に目がくらみ、残酷にも疫病を植え付けた科学者の戯言が残されていました。分類番号はMP-0Xとしましょう。
+EntryO23: 私の記録によれば、あなたのおっしゃるコズニックスは下位の虚無観測者であり、OB-V-01に分類されています。現実というヴェールの向こう側には、さらに恐ろしい脅威が待ち受けているのです。
+EntryO24: この飛行型偵察機…興味深いですね。残骸から回収した記憶装置によれば、テラリアが居住に適した環境であるかを調査するため、火星人が派遣した偵察船のようです。残念ながら、操縦者の最期の記録は既に火星人の中央司令部へ送信されているかもしれません。
+EntryO25: 魔術師自身の力を逆流させ、その力の中に本人を封じ込めることは容易ではありません。しかし、これほどまでに残酷な行為を目にすることになるとは…氷の城のかつての主、パーマフロスト。どうか安らぎを得られますように。
+EntryO26: スタープレートレイダーは、ジーニアス・スターダスト・センチピード、識別番号G-S-C3に該当します。火星人の上流階級では、生涯を共にする伴侶や襲撃時の相棒として好まれているようです。回収した通信装置の記憶データから察するに、随分と遠くまで迷い込んでしまったようですね。
+EntryO27: この驚異的な生命体の残骸を、時間をかけて分析しました。攻撃のたびに、惑星全体が強制的に共鳴させられていたようです。その死がもたらす影響については、懸念を抱かずにはいられません。少なくとも、あなたはテラリアを確実な破滅から救いましたね…今回も。
+EntryO28: これほど古くから存在する生命体であれば、記録に残す価値は十分にありますね。その装甲を構成する物質は、テラリアの太陽の核に匹敵する温度にも耐えられるようです。その半分ほどの耐熱性を持つ素材でも製造できれば、ARS-0N収容対象の収容手順に革命をもたらすことでしょう。
+EntryO29: ラヴェジャーを造り出した者には、HI-MAX収容措置こそが相応しいでしょう。あれほど多くの魂に苦痛を与えるとは…少なくとも、あなたは彼らをその苦しみから解放してくださったのですね。
+EntryO30: 興味深いですね…あのバンブルバードたちは、本来ヤーロンのクローンとして造られる予定だったようです。その実験が失敗に終わったことは、喜ばしいことですね。
+EntryO31: あの生命体が油断し、私たちの頭上に太陽へと通じるポータルを開かなかったことは、幸運でしたね。あれほどの力と知性を有しているのであれば、ワーム型生命体の分類には、全く新しい区分を設ける必要がありそうです。
+EntryO32: この存在の起源については、いくつかの仮説を立てています。その魂そのものよりも恐ろしい仮説ですが…そもそも、魂が存在するのでしょうか。実験の結果、放出される負のエネルギー、いわゆる「忘却のエネルギー」は、暗所では光を、明所では影を放つことが判明しました。どこから来たのかは分かりませんが、確かなことが一つあります。あの存在は、いかなる犠牲を払ってでも収容しなければなりません。
+EntryO33: スプリームカラミタスは鎮圧されました。しかし、彼女は自身よりも強大な存在について言及していますね。その存在が、まだ私たちに関心を抱いていないことを願いましょう。
+EntryO34: 巨大な回転するドクロが、なぜあらゆる物事の鍵となるのか…正直なところ、私にも理解しかねます。ただ、その内部には天上の存在が有する力が宿っているようですね。
+EntryO35: 恐ろしい異界の存在を捕獲し、繰り返し資源を採取しているのが私たちであることは承知しています。しかし、巨大な怪物の体内に戦利品の袋を入れるなど…一体どなたが、それを名案だとお考えになったのでしょうか？
+EntryO36: 覚えておいてください、管理人。トレジャーバッグは貴重なものですが、あらゆる戦利品が入っているわけではありません。あのミュータントという男性であれば、ボスからの極めて希少なドロップ品の入手にも力を貸してくれるでしょう。
+Alexander: アレクサンダー
+Peter: ピーター
 TinkererButton1: 移動系/その他
-
 TinkererButton2: 戦闘系
-
-EntryT1: Do you need something special? Just say if so...
-
-EntryT2: Have you seen my elder sister yet? She is more Steampunker than Tinkerer...
-
-EntryT3: If you seen Paper Tube somewhere, bring it to me and I will unlock it for you.
-
-EntryT4: As you will progress through the world, you may found more valueable things. Counting blueprints for creating rarer accessories.
-
-EntryT5: You never know where you may get really rare or valueable things. So explore every possible corner with patience.
-
-Harold: Harold
-
-Charles: Charles
-
-Monty: Monty
-
-Lucas: Lucas
-
-Porky: Porky
-
-Leeland: Leeland
-
-Atreus: Atreus
-
-Entry1: I'm trading potions which were made by my parents.
-
-Entry2: I have some potions I can sell to you.
-
-Entry3: Although, the Battle Combination was my idea.
-
-Entry4: There's a legendary yoyo known as the Sasscade.
-
-Entry5: Strange Brew from Skeleton Merchant smells really terrible, but Mana Restoration effect is awesome.
-
-Entry6: Hi, *cough*.. That definetly wasn't a lemonade.
-
-Entry7: Have you seen a Mechanical Worm around?
-
-Entry8: "My mom, "
-
-Entry9: ", is the coolest brewer ever, isn't she? She can brew the hardest potions with ease."
-
-Entry10: Certain combinations can only be brewed if certain types of magic are present in the world.
-
+EntryT1: 何か特別な品をお探しかい？それなら遠慮なく言ってくれよ！
+EntryT2: うちの姉さんにはもう会ったかい？あの人は修繕屋っていうより、スチームパンカーに近いんだけどね…
+EntryT3: どこかで紙筒を見つけたら、私のところへ持ってきてくれよ！中身を取り出してあげるからさ。
+EntryT4: 冒険を進めていけば、もっと価値のある品が見つかるはずさ。珍しいアクセサリーを作るための設計図なんかもね！
+EntryT5: 本当に珍しい品や価値のある品が、どこで手に入るかなんて分からないものさ。焦らずじっくり、隅々まで探索してみるといいよ！
+Harold: ハロルド
+Charles: チャールズ
+Monty: モンティ
+Lucas: ルーカス
+Porky: ポーキー
+Leeland: リーランド
+Atreus: アトレウス
+Entry1: 僕は父さんと母さんが作ったポーションを売ってるんだ！
+Entry2: いくつかポーションを用意してるよ！買っていかないかい？
+Entry3: ちなみに、戦闘用複合ポーションは僕が考えたんだよ！
+Entry4: サスケードっていう伝説のヨーヨーがあるんだって！
+Entry5: 骸骨の商人が売ってる奇妙な醸造酒はものすごく臭いけど、マナの回復効果は抜群なんだよ！
+Entry6: やあ、ゴホッゴホッ…うん、今のは絶対にレモネードじゃなかったね。
+Entry7: この辺りでメカニカルワームを見かけなかったかい？
+Entry8: "僕の母さん、"
+Entry9: "は最高のポーション職人だと思わない？どんなに難しいポーションだって、簡単に作っちゃうんだよ！"
+Entry10: 複合ポーションの中には、特定の種類の魔力がこの世界に存在しないと調合できないものもあるんだ。
 Excavation1: 採掘能力が大幅に向上した
-
-Excavation2: 採掘範囲を設定: 
-
+Excavation2: 採掘範囲を設定:
 Excavation3: CTRL+右クリックでバフを削除
+FishingComb1: 鎮静効果が有効になりました。
+FishingComb2: 鎮静効果が無効になりました。
 
 Tiles: {
-	HMCraftPound: {
-		MapEntry: Superb Crafting Pound
-	}
-
-	MateriaTransmutator: {
-		MapEntry: Materia Transmutator
-	}
-
-	MateriaTransmutatorMK2: {
-		MapEntry: Materia Transmutator MK2
-	}
-
-	PreHMPenny: {
-		MapEntry: Simple Crafting Penny
-	}
-
-	SpecCraftPoint: {
-		MapEntry: Special Crafting Point
-	}
+	HMCraftPound.MapEntry: Superb Crafting Pound
+	MateriaTransmutator.MapEntry: Materia Transmutator
+	MateriaTransmutatorMK2.MapEntry: Materia Transmutator MK2
+	PreHMPenny.MapEntry: Simple Crafting Penny
+	SpecCraftPoint.MapEntry: Special Crafting Point
 }
 
-Keybinds: {
-	"Discord Buff Teleportation": {
-		DisplayName: ディスコードバフテレポート
-	}
-}
+"Keybinds.Discord Buff Teleportation.DisplayName": ディスコードバフテレポート
 
 Configs: {
 	ModConfiguration: {
@@ -1816,6 +1395,11 @@ Configs: {
 		CatchNPC: {
 			Tooltip: ModのタウンNPCを捕獲可能にします。デフォルトはオン
 			Label: ModのNPC捕獲の切り替え
+		}
+
+		ModItems: {
+			Tooltip: MODによるカスタムアイテム、ポーション(例：残像のポーションなど)の有無を切り替えます。デフォルトはオン(これを変更すると再読み込みが必要になります)
+			Label: MODのカスタムアイテムの切り替え
 		}
 
 		RevPrices: {
@@ -1878,12 +1462,8 @@ Configs: {
 			Label: 錬金術師スポーンの切り替え
 		}
 
-		ModItems: {
-			Tooltip: MODによるカスタムアイテム、ポーション(例：残像のポーションなど)の有無を切り替えます。デフォルトはオン(これを変更すると再読み込みが必要になります)
-			Label: MODのカスタムアイテムの切り替え
-		}
-
 		DisplayName: Mod設定
+
 		LifeformAnalyzerAlt: {
 			Label: ライフフォームアナライザーの代替テクスチャ
 			Tooltip: ライフフォームアナライザーの代替テクスチャを使用する。デフォルトはオフ
