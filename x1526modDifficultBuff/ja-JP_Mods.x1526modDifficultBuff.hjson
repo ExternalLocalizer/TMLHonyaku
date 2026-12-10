@@ -1,51 +1,23 @@
 Common: {
 	AllMobsParameters: "[i:3043]全敵のパラメーター"
-	EnableCommon: 設定有効化
-	EnableCommonDesc:
-		'''
-		オン：設定を有効に
-		オフ：設定を無効に
-		'''
-	EnableMobsOnly: モブへの適用
-	EnableMobsOnlyDesc:
-		'''
-		オン：ボス以外のすべての敵に値が適用されます
-		オフ：ボス以外の敵に値が適用されません
-		'''
-	EnableBossesOnly: ボスへの適用
-	EnableBossesOnlyDesc:
-		'''
-		オン：すべてのボスに値が適用されます
-		オフ：ボスに値が適用されません
-		'''
-	EnableProj: すべての発射物への適用
-	EnableProjDesc:
-		'''
-		オン：すべての発射物に値が適用されます
-		オフ：発射物に値が適用されません
-		'''
-	EnableNPCs: NPCへの適用
-	EnableNPCsDesc:
-		'''
-		オン：すべてのNPCに値が適用されます
-		オフ：NPCに値が適用されません
-		'''
-	HPDesc: "体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * 体力"
+	HPDesc: 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * 体力
 	HPM1: "[i:58]体力 乗数 1"
 	HPM2: "[i:58]体力 乗数 2:"
 	HPD1: "[i:58]体力 除数1"
 	HPD2: "[i:58]体力 除数2:"
-	DamDesc: "ダメージ = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ダメージ"
+	DamDesc: ダメージ = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ダメージ
 	DamM1: "[i:3514]ダメージ 乗数 1"
 	DamM2: "[i:3514]ダメージ 乗数 2:"
 	DamD1: "[i:3514]ダメージ 除数1"
 	DamD2: "[i:3514]ダメージ 除数2:"
-	DefDesc: "防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * 防護力"
+	DefDesc: 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * 防御力
 	DefM1: "[i:156]防御力 乗数 1"
 	DefM2: "[i:156]防御力 乗数 2:"
 	DefD1: "[i:156]防御力 除数1"
 	DefD2: "[i:156]防御力 除数2:"
-	ProjDam: "[i:40]投射物によるダメージ"
+	ProjDam: "[i:40]敵対投射物の対プレイヤーダメージ"
+	HostileProjectileDamageDesc: 敵対投射物がプレイヤーに与える、防御力による軽減後の最終ダメージに倍率を掛けます。命中するたびに適用され、味方の投射物が敵に与えるダメージには影響しません。倍率 = (乗数 1 * 乗数 2) / (除数 1 * 除数 2)。
+	TownAttackDamageDesc: タウンNPCが選んだ攻撃のダメージに、通常のワールド進行度補正が掛かる前に倍率を適用します。NPCの接触ダメージは基礎値に使いません。倍率 = (乗数 1 * 乗数 2) / (除数 1 * 除数 2)。
 	NPCsParameters: "[i:2222]NPCs"
 	KS: "[i:2493]キングスライム"
 	EoC: "[i:2112]クトゥルフの目"
@@ -58,7 +30,7 @@ Common: {
 	QS: "[i:4959]クイーンスライム"
 	T: "[i:2106]ツインズ"
 	D: "[i:2113]デストロイヤー"
-	SP: "[i:2107]スケルトロン・プライム"
+	SP: "[i:2107]スケルトロンプライム"
 	P: "[i:2109]プランテラ"
 	G: "[i:2110]ゴーレム"
 	EoL: "[i:4784]エンプレスオブライト"
@@ -68,135 +40,135 @@ Common: {
 	GA: "[i:361]ゴブリン軍団"
 	PI: "[i:1315]海賊の襲来"
 	MM: "[i:2749]火星の侵攻"
-	MSLifeDesc: "火星の侵攻 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * 火星の侵攻 体力"
-	MSLifeM1: "[i:58]火星の侵攻 体力 乗数 1"
-	MSLifeM2: "[i:58]火星の侵攻 体力 乗数 2:"
-	MSLifeD1: "[i:58]火星の侵攻 体力 除数 1"
-	MSLifeD2: "[i:58]火星の侵攻 体力 除数 2:"
-	MSDamDesc: "火星の侵攻 ダメージ = （乗数 1 * 乗数 2） / （除数1 * 除数2） * 火星の侵攻 ダメージ"
-	MSDamM1: "[i:3514]火星の侵攻 ダメージ 乗数 1"
-	MSDamM2: "[i:3514]火星の侵攻 ダメージ 乗数 2:"
-	MSDamD1: "[i:3514]火星の侵攻 ダメージ 除数 1"
-	MSDamD2: "[i:3514]火星の侵攻 ダメージ 除数 2:"
-	MSDefDesc: "火星の侵攻 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * 火星の侵攻 防御力"
-	MSDefM1: "[i:156]火星の侵攻 防御力 乗数 1"
-	MSDefM2: "[i:156]火星の侵攻 防御力 乗数 2:"
-	MSDefD1: "[i:156]火星の侵攻 防御力 除数 1"
-	MSDefD2: "[i:156]火星の侵攻 防御力 除数 2:"
-	MMLifeDesc: "火星人 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * 火星人 体力"
+	MSLifeDesc: マーズソーサー 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * マーズソーサー 体力
+	MSLifeM1: "[i:58]マーズソーサー 体力 乗数 1"
+	MSLifeM2: "[i:58]マーズソーサー 体力 乗数 2:"
+	MSLifeD1: "[i:58]マーズソーサー 体力 除数 1"
+	MSLifeD2: "[i:58]マーズソーサー 体力 除数 2:"
+	MSDamDesc: マーズソーサー ダメージ = （乗数 1 * 乗数 2） / （除数1 * 除数2） * マーズソーサー ダメージ
+	MSDamM1: "[i:3514]マーズソーサー ダメージ 乗数 1"
+	MSDamM2: "[i:3514]マーズソーサー ダメージ 乗数 2:"
+	MSDamD1: "[i:3514]マーズソーサー ダメージ 除数 1"
+	MSDamD2: "[i:3514]マーズソーサー ダメージ 除数 2:"
+	MSDefDesc: マーズソーサー 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * マーズソーサー 防御力
+	MSDefM1: "[i:156]マーズソーサー 防御力 乗数 1"
+	MSDefM2: "[i:156]マーズソーサー 防御力 乗数 2:"
+	MSDefD1: "[i:156]マーズソーサー 防御力 除数 1"
+	MSDefD2: "[i:156]マーズソーサー 防御力 除数 2:"
+	MMLifeDesc: 火星人 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * 火星人 体力
 	MMLifeM1: "[i:58]火星人 体力 乗数 1"
 	MMLifeM2: "[i:58]火星人 体力 乗数 2:"
 	MMLifeD1: "[i:58]火星人 体力 除数 1"
 	MMLifeD2: "[i:58]火星人 体力 除数 2:"
-	MMDamDesc: "火星人 ダメージ = （乗数 1 * 乗数 2） / （除数1 * 除数2） * 火星人 ダメージ"
+	MMDamDesc: 火星人 ダメージ = （乗数 1 * 乗数 2） / （除数1 * 除数2） * 火星人 ダメージ
 	MMDamM1: "[i:3514]火星人 ダメージ 乗数 1"
 	MMDamM2: "[i:3514]火星人 ダメージ 乗数 2:"
 	MMDamD1: "[i:3514]火星人 ダメージ 除数 1"
 	MMDamD2: "[i:3514]火星人 ダメージ 除数 2:"
-	MMDefDesc: "火星人 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * 火星人 防御力"
+	MMDefDesc: 火星人 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * 火星人 防御力
 	MMDefM1: "[i:156]火星人 防御力 乗数 1"
 	MMDefM2: "[i:156]火星人 防御力 乗数 2:"
 	MMDefD1: "[i:156]火星人 防御力 除数 1"
 	MMDefD2: "[i:156]火星人 防御力 除数 2:"
-	DD: "[i:3828]Old One's Army"
-	DDCLifeDesc: "エターニアの水晶 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * エターニアの水晶 体力"
+	DD: "[i:3828]オールドワンズ・アーミー"
+	DDCLifeDesc: エターニアの水晶 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * エターニアの水晶 体力
 	DDCLifeM1: "[i:58]エターニアの水晶 体力 乗数 1"
 	DDCLifeM2: "[i:58]エターニアの水晶 体力 乗数 2:"
 	DDCLifeD1: "[i:58]エターニアの水晶 体力 除数 1"
 	DDCLifeD2: "[i:58]エターニアの水晶 体力 除数 2:"
-	DDCDefDesc: "エターニアの水晶 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * エターニアの水晶 防御力"
+	DDCDefDesc: エターニアの水晶 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * エターニアの水晶 防御力
 	DDCDefM1: "[i:156]エターニアの水晶 防御力 乗数 1"
 	DDCDefM2: "[i:156]エターニアの水晶 防御力 乗数 2:"
 	DDCDefD1: "[i:156]エターニアの水晶 防御力 除数 1"
 	DDCDefD2: "[i:156]エターニアの水晶 防御力 除数 2:"
 	DDDM: "[i:3864]ダークメイジ"
 	DDO: "[i:3865]オーガ"
-	DDB: "[i:3863]ベスティ"
-	DDLifeDesc: "神殿 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * 神殿 体力"
-	DDLifeM1: "[i:58]神殿 体力 乗数 1"
-	DDLifeM2: "[i:58]神殿 体力 乗数 2:"
-	DDLifeD1: "[i:58]神殿 体力 除数 1"
-	DDLifeD2: "[i:58]神殿 体力 除数 2:"
-	DDDamDesc: "神殿 ダメージ = （乗数 1 * 乗数 2） / （除数1 * 除数2） * 神殿 ダメージ"
-	DDDamM1: "[i:3514]神殿 ダメージ 乗数 1"
-	DDDamM2: "[i:3514]神殿 ダメージ 乗数 2:"
-	DDDamD1: "[i:3514]神殿 ダメージ 除数 1"
-	DDDamD2: "[i:3514]神殿 ダメージ 除数 2:"
-	DDDefDesc: "神殿 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * 神殿 防御力"
-	DDDefM1: "[i:156]神殿 防御力 乗数 1"
-	DDDefM2: "[i:156]神殿 防御力 乗数 2:"
-	DDDefD1: "[i:156]神殿 防御力 除数 1"
-	DDDefD2: "[i:156]神殿 防御力 除数 2:"
+	DDB: "[i:3863]ベッツィ"
+	DDLifeDesc: オールドワンズ・アーミーの敵 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * オールドワンズ・アーミーの敵 体力
+	DDLifeM1: "[i:58]オールドワンズ・アーミーの敵 体力 乗数 1"
+	DDLifeM2: "[i:58]オールドワンズ・アーミーの敵 体力 乗数 2:"
+	DDLifeD1: "[i:58]オールドワンズ・アーミーの敵 体力 除数 1"
+	DDLifeD2: "[i:58]オールドワンズ・アーミーの敵 体力 除数 2:"
+	DDDamDesc: オールドワンズ・アーミーの敵 ダメージ = （乗数 1 * 乗数 2） / （除数1 * 除数2） * オールドワンズ・アーミーの敵 ダメージ
+	DDDamM1: "[i:3514]オールドワンズ・アーミーの敵 ダメージ 乗数 1"
+	DDDamM2: "[i:3514]オールドワンズ・アーミーの敵 ダメージ 乗数 2:"
+	DDDamD1: "[i:3514]オールドワンズ・アーミーの敵 ダメージ 除数 1"
+	DDDamD2: "[i:3514]オールドワンズ・アーミーの敵 ダメージ 除数 2:"
+	DDDefDesc: オールドワンズ・アーミーの敵 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * オールドワンズ・アーミーの敵 防御力
+	DDDefM1: "[i:156]オールドワンズ・アーミーの敵 防御力 乗数 1"
+	DDDefM2: "[i:156]オールドワンズ・アーミーの敵 防御力 乗数 2:"
+	DDDefD1: "[i:156]オールドワンズ・アーミーの敵 防御力 除数 1"
+	DDDefD2: "[i:156]オールドワンズ・アーミーの敵 防御力 除数 2:"
 	SL: "[i:602]フロストレギオン"
 	CSP: "[i:3458]ソーラーピラー"
-	CSPPLifeDesc: "ソーラーピラー 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ソーラーピラー 体力"
+	CSPPLifeDesc: ソーラーピラー 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ソーラーピラー 体力
 	CSPPLifeM1: "[i:58]ソーラーピラー 体力 乗数 1"
 	CSPPLifeM2: "[i:58]ソーラーピラー 体力 乗数 2:"
 	CSPPLifeD1: "[i:58]ソーラーピラー 体力 除数 1"
 	CSPPLifeD2: "[i:58]ソーラーピラー 体力 除数 2:"
-	CSPPDefDesc: "ソーラーピラー 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ソーラーピラー 防御力"
+	CSPPDefDesc: ソーラーピラー 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ソーラーピラー 防御力
 	CSPPDefM1: "[i:156]ソーラーピラー 防御力 乗数 1"
 	CSPPDefM2: "[i:156]ソーラーピラー 防御力 乗数 2:"
 	CSPPDefD1: "[i:156]ソーラーピラー 防御力 除数 1"
 	CSPPDefD2: "[i:156]ソーラーピラー 防御力 除数 2:"
-	CSPLifeDesc: "ソーラーピラーの敵モブ 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ソーラーピラーの敵モブ 体力"
+	CSPLifeDesc: ソーラーピラーの敵モブ 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ソーラーピラーの敵モブ 体力
 	CSPLifeM1: "[i:58]ソーラーピラーの敵モブ 体力 乗数 1"
 	CSPLifeM2: "[i:58]ソーラーピラーの敵モブ 体力 乗数 2:"
 	CSPLifeD1: "[i:58]ソーラーピラーの敵モブ 体力 除数 1"
 	CSPLifeD2: "[i:58]ソーラーピラーの敵モブ 体力 除数 2:"
-	CSPDamDesc: "ソーラーピラーの敵モブ ダメージ = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ソーラーピラーの敵モブ ダメージ"
+	CSPDamDesc: ソーラーピラーの敵モブ ダメージ = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ソーラーピラーの敵モブ ダメージ
 	CSPDamM1: "[i:3514]ソーラーピラーの敵モブ ダメージ 乗数 1"
 	CSPDamM2: "[i:3514]ソーラーピラーの敵モブ ダメージ 乗数 2:"
 	CSPDamD1: "[i:3514]ソーラーピラーの敵モブ ダメージ 除数 1"
 	CSPDamD2: "[i:3514]ソーラーピラーの敵モブ ダメージ 除数 2:"
-	CSPDefDesc: "ソーラーピラーの敵モブ 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ソーラーピラーの敵モブ 防御力"
+	CSPDefDesc: ソーラーピラーの敵モブ 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ソーラーピラーの敵モブ 防御力
 	CSPDefM1: "[i:156]ソーラーピラーの敵モブ 防御力 乗数 1"
 	CSPDefM2: "[i:156]ソーラーピラーの敵モブ 防御力 乗数 2:"
 	CSPDefD1: "[i:156]ソーラーピラーの敵モブ 防御力 除数 1"
 	CSPDefD2: "[i:156]ソーラーピラーの敵モブ 防御力 除数 2:"
 	CNP: "[i:3457]ネビュラピラー"
-	CNPPLifeDesc: "ネビュラピラー 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ネビュラピラー 体力"
+	CNPPLifeDesc: ネビュラピラー 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ネビュラピラー 体力
 	CNPPLifeM1: "[i:58]ネビュラピラー 体力 乗数 1"
 	CNPPLifeM2: "[i:58]ネビュラピラー 体力 乗数 2:"
 	CNPPLifeD1: "[i:58]ネビュラピラー 体力 除数 1"
 	CNPPLifeD2: "[i:58]ネビュラピラー 体力 除数 2:"
-	CNPPDefDesc: "ネビュラピラー 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ネビュラピラー 防御力"
+	CNPPDefDesc: ネビュラピラー 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ネビュラピラー 防御力
 	CNPPDefM1: "[i:156]ネビュラピラー 防御力 乗数 1"
 	CNPPDefM2: "[i:156]ネビュラピラー 防御力 乗数 2:"
 	CNPPDefD1: "[i:156]ネビュラピラー 防御力 除数 1"
 	CNPPDefD2: "[i:156]ネビュラピラー 防御力 除数 2:"
-	CNPLifeDesc: "ネビュラピラーの敵モブ 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ネビュラピラーの敵モブ 体力"
+	CNPLifeDesc: ネビュラピラーの敵モブ 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ネビュラピラーの敵モブ 体力
 	CNPLifeM1: "[i:58]ネビュラピラーの敵モブ 体力 乗数 1"
 	CNPLifeM2: "[i:58]ネビュラピラーの敵モブ 体力 乗数 2:"
 	CNPLifeD1: "[i:58]ネビュラピラーの敵モブ 体力 除数 1"
 	CNPLifeD2: "[i:58]ネビュラピラーの敵モブ 体力 除数 2:"
-	CNPDamDesc: "ネビュラピラーの敵モブ ダメージ = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ネビュラピラーの敵モブ ダメージ"
+	CNPDamDesc: ネビュラピラーの敵モブ ダメージ = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ネビュラピラーの敵モブ ダメージ
 	CNPDamM1: "[i:3514]ネビュラピラーの敵モブ ダメージ 乗数 1"
 	CNPDamM2: "[i:3514]ネビュラピラーの敵モブ ダメージ 乗数 2:"
 	CNPDamD1: "[i:3514]ネビュラピラーの敵モブ ダメージ 除数 1"
 	CNPDamD2: "[i:3514]ネビュラピラーの敵モブ ダメージ 除数 2:"
-	CNPDefDesc: "ネビュラピラーの敵モブ 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ネビュラピラーの敵モブ 防御力"
+	CNPDefDesc: ネビュラピラーの敵モブ 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ネビュラピラーの敵モブ 防御力
 	CNPDefM1: "[i:156]ネビュラピラーの敵モブ 防御力 乗数 1"
 	CNPDefM2: "[i:156]ネビュラピラーの敵モブ 防御力 乗数 2:"
 	CNPDefD1: "[i:156]ネビュラピラーの敵モブ 防御力 除数 1"
 	CNPDefD2: "[i:156]ネビュラピラーの敵モブ 防御力 除数 2:"
 	CSDP: "[i:3459]スターダストピラー"
-	CSDPPLifeDesc: "スターダストピラー 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * スターダストピラー 体力"
+	CSDPPLifeDesc: スターダストピラー 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * スターダストピラー 体力
 	CSDPPLifeM1: "[i:58]スターダストピラー 体力 乗数 1"
 	CSDPPLifeM2: "[i:58]スターダストピラー 体力 乗数 2:"
 	CSDPPLifeD1: "[i:58]スターダストピラー 体力 除数 1"
 	CSDPPLifeD2: "[i:58]スターダストピラー 体力 除数 2:"
-	CSDPPDefDesc: "スターダストピラー 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * スターダストピラー 防御力"
+	CSDPPDefDesc: スターダストピラー 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * スターダストピラー 防御力
 	CSDPPDefM1: "[i:156]スターダストピラー 防御力 乗数 1"
 	CSDPPDefM2: "[i:156]スターダストピラー 防御力 乗数 2:"
 	CSDPPDefD1: "[i:156]スターダストピラー 防御力 除数 1"
 	CSDPPDefD2: "[i:156]スターダストピラー 防御力 除数 2:"
-	CSDPLifeDesc: "スターダストピラーの敵モブ 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * スターダストピラーの敵モブ 体力"
+	CSDPLifeDesc: スターダストピラーの敵モブ 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * スターダストピラーの敵モブ 体力
 	CSDPLifeM1: "[i:58]スターダストピラーの敵モブ 体力 乗数 1"
 	CSDPLifeM2: "[i:58]スターダストピラーの敵モブ 体力 乗数 2:"
 	CSDPLifeD1: "[i:58]スターダストピラーの敵モブ 体力 除数 1"
 	CSDPLifeD2: "[i:58]スターダストピラーの敵モブ 体力 除数 2:"
-	CSDPDamDesc: "スターダストピラーの敵モブ ダメージ = （乗数 1 * 乗数 2） / （除数1 * 除数2） * スターダストピラーの敵モブ ダメージ"
+	CSDPDamDesc: スターダストピラーの敵モブ ダメージ = （乗数 1 * 乗数 2） / （除数1 * 除数2） * スターダストピラーの敵モブ ダメージ
 	CSDPDamM1: "[i:3514]スターダストピラーの敵モブ ダメージ 乗数 1"
 	CSDPDamM2: "[i:3514]スターダストピラーの敵モブ ダメージ 乗数 2:"
 	CSDPDamD1: "[i:3514]スターダストピラーの敵モブ ダメージ 除数 1"
@@ -207,32 +179,32 @@ Common: {
 	CSDPDefD1: "[i:156]スターダストピラーの敵モブ 防御力 除数 1"
 	CSDPDefD2: "[i:156]スターダストピラーの敵モブ 防御力 除数 2:"
 	CVP: "[i:3456]ボルテックスピラー"
-	CVPPLifeDesc: "ボルテックスピラー 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ボルテックスピラー 体力"
+	CVPPLifeDesc: ボルテックスピラー 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ボルテックスピラー 体力
 	CVPPLifeM1: "[i:58]ボルテックスピラー 体力 乗数 1"
 	CVPPLifeM2: "[i:58]ボルテックスピラー 体力 乗数 2:"
 	CVPPLifeD1: "[i:58]ボルテックスピラー 体力 除数 1"
 	CVPPLifeD2: "[i:58]ボルテックスピラー 体力 除数 2:"
-	CVPPDefDesc: "ボルテックスピラー 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ボルテックスピラー 防御力"
+	CVPPDefDesc: ボルテックスピラー 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ボルテックスピラー 防御力
 	CVPPDefM1: "[i:156]ボルテックスピラー 防御力 乗数 1"
 	CVPPDefM2: "[i:156]ボルテックスピラー 防御力 乗数 2:"
 	CVPPDefD1: "[i:156]ボルテックスピラー 防御力 除数 1"
 	CVPPDefD2: "[i:156]ボルテックスピラー 防御力 除数 2:"
-	CVPLifeDesc: "ボルテックスピラーの敵モブ 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ボルテックスピラーの敵モブ 体力"
+	CVPLifeDesc: ボルテックスピラーの敵モブ 体力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ボルテックスピラーの敵モブ 体力
 	CVPLifeM1: "[i:58]ボルテックスピラーの敵モブ 体力 乗数 1"
 	CVPLifeM2: "[i:58]ボルテックスピラーの敵モブ 体力 乗数 2:"
 	CVPLifeD1: "[i:58]ボルテックスピラーの敵モブ 体力 除数 1"
 	CVPLifeD2: "[i:58]ボルテックスピラーの敵モブ 体力 除数 2:"
-	CVPDamDesc: "ボルテックスピラーの敵モブ ダメージ = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ボルテックスピラーの敵モブ ダメージ"
+	CVPDamDesc: ボルテックスピラーの敵モブ ダメージ = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ボルテックスピラーの敵モブ ダメージ
 	CVPDamM1: "[i:3514]ボルテックスピラーの敵モブ ダメージ 乗数 1"
 	CVPDamM2: "[i:3514]ボルテックスピラーの敵モブ ダメージ 乗数 2:"
 	CVPDamD1: "[i:3514]ボルテックスピラーの敵モブ ダメージ 除数 1"
 	CVPDamD2: "[i:3514]ボルテックスピラーの敵モブ ダメージ 除数 2:"
-	CVPDefDesc: "ボルテックスピラーの敵モブ 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ボルテックスピラーの敵モブ 防御力"
+	CVPDefDesc: ボルテックスピラーの敵モブ 防御力 = （乗数 1 * 乗数 2） / （除数1 * 除数2） * ボルテックスピラーの敵モブ 防御力
 	CVPDefM1: "[i:156]ボルテックスピラーの敵モブ 防御力 乗数 1"
 	CVPDefM2: "[i:156]ボルテックスピラーの敵モブ 防御力 乗数 2:"
 	CVPDefD1: "[i:156]ボルテックスピラーの敵モブ 防御力 除数 1"
 	CVPDefD2: "[i:156]ボルテックスピラーの敵モブ 防御力 除数 2:"
-	R: "[i:1244]レイン"
+	R: "[i:1244]雨"
 	SR: "[i:3090]スライムレイン"
 	SRBool: スライムの雨が降っていなくても適用されます
 	SRBoolDesc: スライムには常に値が適用されます
@@ -242,7 +214,8 @@ Common: {
 	BMBool2: 通常の夜の敵にのみ適用されます
 	BMBool2Desc:
 		'''
-		ブラッドムーンの間は、通常の夜にスポーンする敵にのみ値が適用されます
+		ブラッドムーンの間は、通常の夜にスポーンする
+		敵にのみ値が適用されます
 		'''
 	PM: "[i:1844]パンプキンムーン"
 	FM: "[i:1958]フロストムーン"
@@ -250,21 +223,786 @@ Common: {
 	SS: "[i:3783]砂嵐"
 }
 
+Keybinds.ToggleEditor.DisplayName: 難易度エディターを開く
+
+Editor: {
+	OpenEditor: 難易度エディターを開く
+	OpenEditorShortcut: 「{0}」を押すと開きます。
+	OpenEditorUnboundKey: キー未割り当て
+	CloseEditor: 難易度エディターを閉じる
+	LegacyMultipliersHint: 旧設定の値です。この段階で「継承」を選ぶと適用されます。
+	LegacyMultipliersExpanded: グループの旧倍率
+	LegacyMultipliersCollapsed: グループの旧倍率
+	GroupMembersHint: グループに属するNPCを表示します。NPCを選ぶとカタログの詳細が開きます。
+	GroupMembersUnavailable: このセクションにはNPCグループが設定されていません。
+	GroupMembersEmpty: 条件に一致するNPCが見つかりません。
+	GroupMembers: グループ内のNPC
+	FormulaCompactHealth: 初期体力（{0}）
+	FormulaCompactDamage: 初期ダメージ（{0}）
+	FormulaCompactGroupMultiplier: "{0}の倍率"
+	FormulaCompactGlobalMultiplier: 全体倍率
+	FormulaCompactExact: 固定値 ― {0}（{1}）
+	FormulaCompactDefense: 初期防御力（{0}）
+	FormulaCompactIndividualMultiplier: 個別倍率
+	FormulaCompactGlobal: 全体ルール
+	FormulaCompactResult: 計算結果（{0}）
+	FormulaCompactIndividual: 個別ルール
+	FormulaReplace: "{0}：現在の計算値を{1}に置き換えます。"
+	FormulaLimits: 最後に丸め処理と範囲制限を適用します。戦闘中の値は変化する場合があります。
+	FormulaInitial: 現在の難易度とプレイヤー数での初期値：{0}。
+	FormulaUnchanged: 該当するルールで値は変わりません。
+	FormulaMultiply: "{0}：現在の計算値に{1}を掛けます。"
+	FormulaNoContact: 接触ダメージは無効です。ダメージルールを適用しても有効にはなりません。
+	FormulaGroupHint: このグループの概要です。具体的な計算は、個別のNPCの詳細を開くと確認できます。
+	FormulaFinal: 最終値：{0}。
+	SequentialTotal: 一連の計算結果
+	SummaryDraft: 未保存の編集内容のプレビュー
+	SummaryCurrent: ルールの概要
+	SummaryInvalid: 有効な値を入力すると、プレビューを計算します。
+	SummaryOldGroup: このグループの旧設定
+	SummaryBase: 現在の計算値
+	RecognizedGroups: 検出されたイベント・襲撃
+	GroupSourceSlimeAi: スライムのAIとスライムレインの条件
+	GroupSourceNightCondition: ブラッドムーン中に出現する夜の敵
+	GroupSourceVanillaList: 難易度エディターのバニラNPCリスト
+	NoRecognizedGroups: 所属するイベントや襲撃を特定できません。
+	GroupSourceInvasionSet: tModLoaderの襲撃フラグ
+	LegacySettings: 旧設定
+	ModernSettingsUnavailable: このグループは新しい設定に未対応です。「旧設定」を使用してください。
+	BossChecklistOptional: 任意の連携Mod：Boss Checklist
+	BossChecklistOptionalHint: Boss Checklistを導入すると、登録済みのModボスやイベントが自動で追加されます。
+	BossChecklistUnavailable: Boss Checklistのデータを取得できません
+	BossChecklistLinked: Boss Checklistのグループ
+	BossChecklistGroupHint: Boss Checklistが提供するグループです。変更は新たに出現するNPCに適用されます。
+	InheritedBossGroups: 召喚時に継承するボスグループ
+	SummonedHelper: ボスによる召喚
+	SummonedHelperHint: このNPCが該当するボスに召喚されたとき、そのボスのグループ設定が適用されます。
+	ObservedHelpers: 検出済みの取り巻き
+	ObservedHelpersHint: ボスが取り巻きを召喚すると、このリストに表示されます。ワールドを退出すると、再検出が必要になります。
+	ModernGroupPriority: 全体から個別へ順にルールを適用します。倍率は現在の計算値に掛け、固定値は計算値を置き換えます。「継承」を選ぶと、この段階では旧設定を使用します。
+	LegacyTransitionNotice: 新バージョンに移行できるよう、旧設定が残されています。各段階で新ルールを設定すると、同じステータスの旧設定に優先します。
+	ModernSettingsHint: グループ全体に適用するステータスを選びます。変更は新たに出現するNPCに適用されます。
+	ModernSettings: 設定
+	RefreshPreviewHint: 次に出現するNPCのステータスを再計算します。他のModで難易度を変更したときなどに使えます。
+	EditDefenseHint: 防御力を編集
+	CatalogNavigationHint: カタログ
+	ClearInput: 入力を消去
+	ClipboardUnavailable: クリップボードにアクセスできませんでした。
+	EditHealthHint: 体力を編集
+	SettingsNavigationHint: 設定
+	BackNavigationHint: 前のセクションに戻ります。
+	EditDamageHint: ダメージを編集
+	ClearFilters: 絞り込みを解除
+	NavigateBack: 履歴を戻る
+	NavigationEntryCount: 閲覧履歴の件数
+	ScrollComparisonColumns: 比較表を横にスクロール
+	WorldDifficulty: ワールドの難易度
+	WorldDifficultyMode0: クラシック
+	WorldDifficultyMode1: エキスパート
+	WorldDifficultyMode2: マスター
+	WorldDifficultyMode3: ジャーニー
+	WorldDifficultyHint: ワールドの難易度を変更してワールドに保存します。すでに出現しているNPCは変更前のステータスを維持する場合があります。
+	WorldDifficultyDenied: 編集権限が必要です。ジャーニーでは、バニラの難易度スライダーの操作権限も必要です。
+	WorldDifficultyInvalid: この難易度は適用できません。ジャーニーのワールドと通常ワールドを切り替えることはできません。
+	WorldDifficultyStale: ワールドの状態が変わりました。難易度を選び直してください。
+	WorldDifficultySaved: ワールドの難易度を変更しました。
+	WorldDifficultyFailed: ワールドの難易度を変更できませんでした。詳細はModのログを確認してください。
+	SeedRules: 特殊シードのルール
+	ValueSort: 数値で並べ替え
+	ValueSortHint: ステータス、並び順、値の基準、出典Modを組み合わせます。検索やカテゴリでの絞り込みも引き続き適用されます。
+	ValueSortStat: ステータス
+	ValueSortDirection: 並び順
+	ValueSortBasis: 値の基準
+	ValueSortMod: NPCの出典
+	ValueSortAscending: 小さい順
+	ValueSortDescending: 大きい順
+	ValueSortReset: 選択をリセットして通常の並び順に戻す
+	ValueSortAllMods: TerrariaとすべてのMod
+	ValueSortChooseStat: 数値で並べ替えるステータスを選んでください。ステータスを選ばずにModで絞り込むこともできます。
+	ValueSortTieHint: 値が同じ場合は、名前・Mod・IDのいずれか現在の並び順に従います。
+	ValueSortLoadingHint: 並べ替えの設定を切り替えると、NPCの値の再計算に時間がかかる場合があります。
+	ValueSortProgress: 値を計算中：{0} / {1}。完了までは通常の並び順で表示します。
+	ValueSortUnknown: 単一の数値で表せないNPC：{0}体。これらは数値があるNPCの後に表示されます。
+	ValueBasisEffective: ルール適用後
+	ValueBasisBeforeRules: ルール適用前
+	ValueBasisReference: 参考値
+	ValueBasisHintEffective: 現在の難易度とプレイヤー数で、保存済みのエディターのルールを反映した値です。「エディターのルール適用後」と同じ値で、未保存の編集内容は含みません。
+	ValueBasisHintBeforeRules: 現在の難易度とプレイヤー数で、エディターのルールを適用する前の値です。「エディターのルール適用前」と同じ値です。
+	ValueBasisHintReference: ゲームデータにある元のステータスです。「参考値」と同じ値です。
+	SeedRulesClear: すべての特殊シードルールを無効にする
+	SeedRulesHint: ワールドを再生成せずにゲーム内のルールを変更し、ワールドに保存します。すでに出現しているNPCは変更前のステータスを維持する場合があります。
+	SeedRulesDenied: 特殊シードのルールを変更するには、ワールドの編集権限が必要です。
+	SeedRulesSaved: 特殊シードのルールを変更しました。
+	SeedRulesStale: ワールドのルールが変わりました。ルールを選び直してください。
+	SeedRulesFailed: 特殊シードのルールを変更できませんでした。詳細はModのログを確認してください。
+	SeedName0: For the Worthy
+	SeedName1: Drunk world
+	SeedName2: Not the bees
+	SeedName3: Celebrationmk10
+	SeedName4: The Constant
+	SeedName5: Don't dig up
+	SeedName6: No traps
+	SeedName7: Get fixed boi
+	SeedDescription0: 敵を強化し、ボスの行動を変えます。マスターと組み合わせると、レジェンダリー難易度になります。
+	SeedDescription1: 有効な邪悪バイオームが日ごとに切り替わり、祭壇を壊した際に生成される鉱石の種類や、一部のNPCの出現条件が変わります。既存のバイオームは作り直されません。
+	SeedDescription2: ハチミツで釣りをすると、半分の確率で通常の水と同じルールが適用されます。地形をジャングルやハチミツに変える処理はワールド生成時の機能です。
+	SeedDescription3: 店の品ぞろえ、一部のレアな遭遇や報酬の確率、特定のNPCの大きさが変わります。ワールドのお祝い仕様の配色は再現されません。
+	SeedDescription4: 空腹と完全な暗闇でのダメージが有効になります。『Don't Starve』を題材に、照明や一部の生き物、アイテムに関するルールも変わります。
+	SeedDescription5: 上下逆転ワールドのルールを有効にします。敵の出現、高度によるバイオーム判定、釣り、一部イベントの条件が変わります。ワールドの地層やスポーン地点は移動しません。
+	SeedDescription6: No trapsは主にワールド生成時にトラップを増やします。既存ワールドではシードのフラグが保存され、トラップの数や配置は変わりません。
+	SeedDescription7: 他の7つの設定と、Zenith固有のルールを有効にします。通常のメカボスの代わりにメカデューサが召喚されるようになります。他の設定を一つでも無効にすると全ルールの一括適用が解除され、残りの選択は維持されます。
+	ResetSettingDefault: デフォルト
+	ConfigEnabled: 有効
+	ConfigDisabled: 無効
+	HelpPrevious: 前のページ
+	HelpNext: 次のページ
+	NavigateForward: 履歴を進む
+	CatalogFilters: カタログの絞り込み
+	CloseHelp: 戻る
+	Help: ガイド
+	HelpCatalogText:
+		'''
+		NPCの名前、Mod名、または完全に一致するIDで検索できます。並べ替え欄の [deicon:FilterButton] じょうごを押すとカテゴリが開き、複数のカテゴリを選べます。「ModのNPC」でMod由来のNPCに絞れます。絞り込み欄の [deicon:TrashButton] ゴミ箱でカテゴリをリセットし、検索欄の隣の [deicon:ClearButton] クリアボタンで検索文字を消去します。
+
+		[deicon:SortAllEntriesButton]「すべての対象」のボタンで、個別ルールの絞り込みを切り替えます。[deicon:SortOwnRulesButton] 個別ルールあり、[deicon:HealthButton] 体力、[deicon:DamageButton] ダメージ、[deicon:DefenseButton] 防御力、[deicon:ProjectilesButton] 投射物ダメージの順です。隣のボタンで [deicon:SortNameButton] 名前、[deicon:SortModButton] Mod、[deicon:SortIDButton] IDの順に並べ替えます。どちらも左クリックで次、右クリックで前の設定に切り替えます。右側の [deicon:BunnyClassicButton] ワールドの難易度ボタンでは、通常ワールドならクラシック、エキスパート、マスターから選べます。ジャーニーでは横スライダーで0.5～3倍に調整できます。変更には編集権限が必要で、ワールドに保存されます。件数は検索やカテゴリで絞り込む前の値です。
+
+		難易度ボタンの左にある [deicon:SeedButton] 木のアイコンから特殊シードのルールを開けます。複数のルールを組み合わせられ、[deicon:TrashButton] ゴミ箱ですべて無効にできます。Get fixed boiは全ルールを有効にします。For the Worthyとマスターを組み合わせると、レジェンダリー難易度になります。ワールドを再生成せずにゲーム内のルールを変更できます。変更には編集権限が必要で、ワールドに保存されます。
+
+		絞り込みボタンの隣の [deicon:SortValueButton]「数値で並べ替え」では、体力・ダメージ・防御力のいずれかと、並び順、値の基準、出典Modを組み合わせられます。「ルール適用後」と「ルール適用前」は、NPCカードに表示される現在の難易度での値と同じです。「参考値」はゲームデータの値です。値は順次計算されます。単一の数値で表せないNPCは後ろに並び、同じ値のNPCは名前・Mod・IDのいずれか現在の並び順に従います。[deicon:TrashButton] ゴミ箱で並べ替えをリセットできます。検索とカテゴリの絞り込みは維持されます。
+
+		NPCカードを選ぶと、右側に画像と現在の難易度でのステータスが表示されます。ステータスのボタンを押すと編集できます。画像の下に [deicon:MoreInfoButton]「詳細」と [deicon:UpdateButton]「更新」があります。「詳細」では値の計算と、ワールド内で最も近くにいる同種のNPCの情報を確認できます。戦闘フェーズや他のModによって、戦闘中の値が変わる場合があります。
+		'''
+	HelpCatalogTitle: NPCカタログ
+	HelpDataText:
+		'''
+		ウィンドウ上部の [deicon:DataAndCopiesButton]「データとバックアップ」から、プリセットとバックアップを開けます。「新規プリセット」は保存済みの5つの設定すべてを保存します。未保存の編集は含みません。プリセットを選んだ時点では比較だけが表示されます。「適用」で選択中のセクションを変更します。「全セクション」で概要を確認でき、シングルプレイでは一括適用もできます。
+
+		名前の変更、複製、インポートなどは、それぞれ専用の画面で操作します。エクスポートしたプリセットは他のプレイヤーと共有できます。アーカイブには一覧から除いたプリセットや過去の版が入ります。[deicon:UpdateButton] 緑の矢印で一覧に戻せます。[deicon:TrashButton] 赤いゴミ箱では、確認後に完全に削除できます。一覧に戻しても設定は適用されません。
+
+		「前回のバックアップ」には、選んだセクションをこのエディターで直近に保存する前の設定が入ります。保存のたびに更新されます。「初回のバックアップ」は最初の保存前に一度だけ作成され、デフォルト値とは限りません。表には現在の値、項目、バックアップの値が表示されます。一覧の上にある緑の [deicon:UpdateButton] ボタンを押すと、確認後に表示中の内容を復元します。
+
+		マルチプレイでは、[deicon:AccessButton] 鍵のアイコンが [deicon:GuideButton] ガイドの本の左にあり、「編集権限」画面を開けます。ホストは他のプレイヤーに難易度の編集を許可できます。権限は対象プレイヤーの切断時、またはサーバーセッション終了時まで有効です。HEROsModを導入している場合は、その権限も適用されます。シングルプレイではすべての設定を編集できるため、鍵のアイコンは暗く表示され、操作できません。
+		'''
+	HelpDataTitle: データ・バックアップ・編集権限
+	HelpEditingText:
+		'''
+		カタログのNPCカードからステータスを選んで編集できます。編集画面では [deicon:HealthButton] 体力、[deicon:DamageButton] 攻撃ダメージ、[deicon:DefenseButton] 防御力、[deicon:ProjectilesButton] 投射物ダメージを切り替えられます。タウンNPCの攻撃ダメージと投射物ダメージは別々に設定します。
+
+		[deicon:InheritButton]「継承」では、選んだ段階で新ルールを追加せず、他のルールや該当する旧設定が適用されます。[deicon:MultiplierButton]「倍率」は現在の計算値に指定した倍率を掛けます。[deicon:ExactValueButton]「固定値」は計算値を指定した数値に置き換えます。計算順はルールの概要や「詳細」で確認できます。
+
+		数値欄と検索欄では、マウスや Shift + 矢印キーでの選択、Ctrl + A、コピー、切り取り、貼り付けが使えます。矢印キーはカーソルを移動し、Ctrl + 矢印キーは単語単位で移動します。[deicon:ClearButton] クリアボタンで入力欄を消去できます。難易度の設定は保存後に適用されます。
+
+		「項目を保存」を押して編集を適用するか、「編集を破棄」を押して保存済みの値に戻せます。別のページへ移動しても、編集中の内容は保持されます。上部の [deicon:PageUndoButton] [deicon:PageRedoButton] 矢印で閲覧履歴を移動できます。NPCルールは新たに出現するNPCに、投射物ルールは新たに発生する投射物に適用されます。マルチプレイではサーバーの確認を待ってください。
+		'''
+	HelpEditingTitle: ステータスの編集
+	HelpGroupsText:
+		'''
+		ウィンドウ上部の [deicon:SettingsButton]「設定」から、一般・ボス・イベント・襲撃の設定を開けます。左でグループ、右でステータスを選んで、グループのルールを編集します。NPCの個別ルールはグループルールの後に適用されます。
+
+		グループでも個別のNPCと同様に、[deicon:HealthButton] 体力、[deicon:DamageButton] ダメージ、[deicon:DefenseButton] 防御力、[deicon:ProjectilesButton] 投射物ダメージを設定できます。設定できない項目は暗く表示されます。タウンNPCの攻撃ダメージはタウンNPCグループで、ボスの部位が共有する体力は共有体力の管理元で設定します。
+
+		[deicon:GroupButton]「グループ内のNPC」で、グループに属するNPCを確認できます。Boss Checklistを導入している場合は、そのグループと進行順が自動で使われます。取り巻きは、プレイ中にボスが召喚するとリストに現れます。ワールドを退出すると、再検出が必要になります。
+
+		[deicon:ExpandButton]「グループの旧倍率」で旧設定の概要を開けます。編集するには [i:{0}]「旧設定」を開いてください。旧設定は移行用に残されています。同じ段階、同じステータスに新ルールを設定すると、その旧設定に優先します。旧設定の変更は「このタブを適用」で保存します。
+		'''
+	HelpGroupsTitle: グループと旧設定
+	RuleDetails: 詳細
+	RefreshSnapshot: 更新
+	RuleSnapshotHint: 最後に更新したときのルールです。
+	UpcomingRules: 次回の出現に適用されるルール
+	RulePolicyNote: 倍率は現在の計算値に掛け、固定値は計算値を置き換えます。最後に丸め処理と範囲制限を適用します。
+	CurrentNpcSnapshot: 最も近くにいるNPCの記録
+	FrozenAtSpawn: 出現時に確定したルール
+	SpawnPolicyHint: 設定を変更しても、出現済みのNPCのステータスは再計算されません。戦闘フェーズや他のModの影響で、現在値が変わることがあります。
+	SpawnSourceUnavailable: 出現時に適用されたルールの取得元を確認できません。
+	SharedPoolOwner: 共有体力の管理元
+	LegacyAtSpawn: 出現時の旧設定
+	LegacyRules: 旧設定
+	IndividualRule: 個別ルール
+	LegacyChain: 旧グループの適用順（参考）
+	CandidateSelected: 計算結果に反映
+	CandidateOverridden: 後続の固定値で上書き
+	CandidateInherit: 継承（新ルールの適用をスキップ）
+	CandidateMissing: 未設定
+	CandidateInvalid: 無効な値のためスキップ
+	RuleDetailsFailed: ルールを記録できませんでした。
+	UnsupportedRulePreview: このNPCは新しいモードに未対応です。実際のステータスは下で確認できます。
+	Back: 戻る
+	ModeInherit: モード：継承／旧設定
+	StatModeInherit: 継承
+	StatModeMultiplier: 倍率
+	StatModeExact: 固定値
+	StatMultiplierHint: それまでのルールで求めた値に倍率を掛けます。0以上の有限の数値を入力してください。
+	StatExactHint: 入力できる範囲は{0}から{1}までの整数です。
+	StatSelectMode: この値を編集するには、対応するモードを選んでください。
+	GroupStatScope: 部位や取り巻きを含むグループ全体に適用します。個別ルールはこのグループの後に適用されます。
+	GlobalEnemyScope: タウンNPCと小動物を除くすべての敵が対象です。Modで追加された敵も含みます。この計算値に後続のルールが適用されます。
+	GlobalTownScope: Modで追加されたものを含む、すべてのタウンNPCが対象です。タウンNPCの攻撃には専用の設定があります。
+	EditGroupStat: グループ全体に適用する新しいモードです。下の入力欄は旧設定です。
+	ModernGroupUnavailable: このセクションは新しいモードに未対応です。旧設定を使用してください。
+	GroupStatUnavailable: このグループではこの項目を設定できません。
+	DataRecovery: データとバックアップ
+	NpcRules: NPCルール
+	BackupPrevious: 前回のバックアップ
+	BackupInitial: 初回のバックアップ
+	RestoreBackup: 表示内容を復元
+	CancelPreview: プレビューを閉じる
+	DataLegacyLabel: 旧設定
+	DataHybridDifferences: 現在の設定との差分
+	DataHybridApply: 適用
+	DataSaveNewPreset: 現在の設定を保存
+	DataCreateName: 新しいプリセット名
+	DataRenameName: 選択中のプリセットの新しい名前
+	DataCopyName: 複製したプリセットの名前
+	DataImportName: インポートするプリセットの名前
+	DataCancelName: フォームを閉じる
+	DataCancelAction: 操作をキャンセル
+	DataNameDialogHint: 名前を入力して操作を確定してください。ゲームの設定は変わりません。
+	DataRestoreShort: 復元
+	DataRestoreConfirmHint: このセクションの現在の設定を、表示中のバックアップの値に置き換えますか？15秒以内に確定してください。
+	DataAccessIntro: サーバーでは、ホストが他のプレイヤーに難易度の編集を許可できます。権限はそのプレイヤーが退出するか、サーバーが閉じるまで有効です。
+	DataActionCancelled: 操作をキャンセルしました。設定と選択内容はそのままです。
+	DataDeletePermanent: 完全に削除
+	DataArchiveDeleted: アーカイブから削除したプリセット：
+	DataArchiveDeleteConfirm: このプリセットを完全に削除しますか？削除後はアーカイブから復元できません。15秒以内に「確定」を選んでください。
+	DataDifferenceCount: 選択中のセクションの差分数
+	DataPresetExplain: プリセットには全セクションの設定が保存されます。下には、選択したセクションと現在の設定との差分が表示されます。選ぶだけでは適用されません。
+	DataExchangeExplain: エクスポートすると、左で選んだプリセットをクリップボードにコピーします。クリップボードからインポートするには、新しい名前を入力してください。ゲームの設定は変わりません。
+	DataArchiveExplain: アーカイブには一覧から除いたプリセットや過去の版が入ります。選んだプリセットを一覧へ戻すか、完全に削除できます。一覧へ戻しても設定は適用されません。
+	DataInitialExplain: 初回のバックアップには、このエディターで初めて保存する前のセクションの設定が入ります。一度だけ作成され、復元されるのは初回保存前の設定値です。復元した場合の変更点を下に表示します。
+	DataPreviousExplain: 前回のバックアップには、このエディターで直近の保存を行う前のセクションの設定が入ります。保存のたびに更新されます。復元した場合の変更点を下に表示します。
+	DataRecoveryTab: バックアップ
+	DataSavedPresets: 保存済み
+	DataMoreActions: 操作
+	DataNewPreset: 新規プリセット
+	DataNewPresetHint: 新しい名前を入力して「保存」を選んでください。全セクションの保存済み設定がプリセットに含まれます。
+	DataNoPresets: 保存済みのプリセットはありません。「新規プリセット」から作成できます。
+	DataChoosePreset: プリセットを選択または作成
+	DataSelectedPreset: プリセット
+	DataPresetNameHint: 入力欄の上に表示された操作にこの名前を使います。入力を変えただけでは保存されません。
+	DataCurrentValue: 現在の値
+	DataParameter: 項目
+	DataPresetValue: プリセットの値
+	DataBackupValue: バックアップの値
+	DataRecoveryShort: バックアップを選び、復元する前に変更点を確認してください。
+	DataPresetShort: プリセットを選ぶか、名前を入力して現在の設定を保存してください。
+	DataExchangeShort: エクスポートするプリセットを選ぶか、クリップボードからインポートしてください。
+	DataArchiveShort: アーカイブから戻すプリセットを選んでください。
+	RecoveryScope: 復元すると、選んだ設定ファイル全体が、記録や追加データを含めて置き換わります。確定する前に、下の変更点を確認してください。既存の設定ファイルは前回のバックアップとして残り、NPCルールは新たに出現するNPCに適用されます。
+	RecoveryCancelled: プレビューを閉じました。設定はそのままです。再表示するにはバックアップを選んでください。
+	RecoveryPendingDrafts: 未保存の編集を先に保存するか破棄してから、復元をやり直してください。
+	RecoveryChoosePreview: 先に設定ファイルとバックアップを選んで、変更点を確認してください。
+	RecoveryStale: プレビュー後に設定または選択中のバックアップが変わりました。バックアップのボタンを押して一覧を更新してください。
+	RecoverySavedNew: バックアップから設定を復元しました。
+	RecoverySaved: 設定を復元しました。復元前の設定は前回のバックアップに保存されています。
+	RecoveryMissing: このバックアップはまだありません。エディターで既存の設定を保存すると作成されます。
+	RecoveryChanges: 復元による変更点
+	RuleMode: モード
+	AdditionalData: 追加データ
+	AbsentValue: なし
+	ServerHostOnly: ホスト、またはサーバー上で編集権限を付与されたプレイヤーが設定を保存できます。
+	ServerInvalidConfig: 無効な設定値が含まれるため、サーバーが要求を拒否しました。
+	ServerStaleConfig: サーバーの設定が変わりました。編集を破棄して現在の値を確認し、やり直してください。
+	ServerSaveFailed: サーバーで保存やバックアップの準備ができませんでした。サーバーのログを確認してください。
+	ServerWritePending: サーバーはこの設定の書き込みを続けています。この状態が続く場合は、セッションを再起動する前にサーバーのログを確認してください。
+	ServerBusy: この設定の要求はすでに処理中です。サーバーの応答を待ってください。
+	ServerAwaiting: 要求を送信しました。サーバーの確認待ちのため、この項目はまだ保存されていません。
+	ServerSaved: サーバーが保存を確認しました。
+	ServerTimeout: サーバーの応答がタイムアウトしました。変更が反映されている可能性があります。現在の値を確認して、編集中の内容を更新してからやり直してください。
+	ServerReplyMismatch: サーバーの応答が現在の設定状態と一致しません。編集中の内容は保持されています。現在の値を確認してください。
+	ServerCancelled: セッションが終了したため、要求はキャンセルされました。
+	ServerSessionUnavailable: エディターの5つの設定がまだサーバーと同期されていません。接続が完了するまで待ってください。続く場合は、サーバーとクライアントで同じModのビルドを使用しているか確認してください。
+	ServerEditHint: マルチプレイでは変更にサーバーの確認が必要です。ホストと編集権限を付与されたプレイヤーは保存でき、他のプレイヤーはデータを閲覧できます。応答を待っている項目は一時的に編集できません。
+	AccessManageDenied: 編集権限を付与できるのは、ホストまたはサーバーコンソールの操作者です。
+	AccessUiButton: 編集権限
+	AccessUiTitle: サーバー設定の編集権限
+	PerfStarted: NPC更新{0}回分の計測を開始しました。終了後に /difficultyperf report を実行してください。ゲームを一時停止すると、計測も停止します。
+	PerfBusy: 計測はすでに実行中です。report または stop を使用してください。
+	PerfMissing: 計測結果がありません。/difficultyperf start を実行してください。
+	PerfScope: TerrariaとすべてのModによるNPCの更新処理を計測します。一部のフック処理も含まれ、難易度エディター単体やフレーム全体の計測とは範囲が異なります。
+	PerfSamples: 更新回数：{0}/{1}、状態：{2}。
+	PerfRunning: 計測中
+	PerfComplete: 完了
+	PerfTime: 処理時間（ms）：平均 {0}、95パーセンタイル {1}、最大 {2}。
+	PerfAllocation: スレッドのメモリ割り当て：1更新あたり {0} KiB、アクティブなNPC：平均 {1}、最大 {2}。
+	AccessHeroRequired: HEROsModがサーバー設定の保存をブロックしています。ホストも含め、対象の権限グループで EditServerConfigs を有効にしてください。難易度エディターの編集権限も必要です。
+	AccessHeroBlockedShort: HEROsModにより保存不可
+	AccessGrantNeedsHero: 難易度エディターの編集権限は付与されましたが、HEROsModが引き続き保存をブロックしています。HEROsModの権限を変更した後、一覧を更新してください。
+	AccessOwnerHint: ホストが編集権限を管理します。この行の権限は切り替えられません。他のプレイヤーには個別に権限を付与します。
+	AccessOwnerAssigned: サーバーコンソールで割り当てられたエディターのホスト。スロット：
+	AccessUiScope: ホストは各プレイヤーの行にあるボタンで、難易度の編集権限を付与・取り消しできます。誰でも一覧を閲覧・更新できます。権限はそのプレイヤーが切断するか、サーバーセッションが終了するまで有効です。この画面からホストを変更することはできません。
+	AccessUiRefresh: 一覧を更新
+	AccessUiGrant: 編集権限を付与
+	AccessUiRevoke: 編集権限を取り消す
+	AccessUiSinglePlayer: シングルプレイでは、すべての設定を編集できます。権限の付与はサーバー上でのみ必要です。
+	AccessUiCanEdit: 設定を編集可能
+	AccessUiCannotEdit: 設定を編集不可
+	AccessUiListed: 一覧のプレイヤー：
+	AccessUiGranted: 編集権限を付与しました：
+	AccessUiRevoked: 編集権限を取り消しました：
+	AccessUiDenied: サーバーが操作を拒否しました。編集権限を管理できるのはホストです。
+	AccessUiStale: セッションが変わりました。同期を待ってから一覧を更新してください。
+	AccessUiTargetGone: プレイヤーが切断したか、接続が変わりました。一覧を更新してください。
+	AccessUiBusy: 少し待ってからやり直してください。
+	AccessUiTimeout: サーバーの応答がありません。現在の権限を確認するには一覧を更新してください。
+	AccessList: 接続中のプレイヤーです。grant と revoke にはスロット番号を指定してください。付与した権限はプレイヤーが切断するまで有効です。
+	AccessPlayer: スロット {0} ― {1}：{2}、権限の付与：{3}
+	AccessHost: ホスト
+	PresetLocalOnly: 現在、この操作はシングルプレイでワールドに入っている間だけ実行できます。
+	PresetList: 保存済みのプリセット：
+	Presets: プリセット
+	PresetPickerSearch: プリセット名で検索
+	PresetPickerTitle: プリセットを選択
+	PresetExchangeTab: 共有
+	PresetExportButton: エクスポート
+	PresetImportButton: インポート
+	PresetExportHint: 指定したプリセットをクリップボードにコピーし、他のプレイヤーと共有できます。現在の設定は変わりません。
+	PresetImportHint: クリップボードのテキストから、入力した名前でプリセットをこの端末に作成します。形式と5つの設定すべてを検証します。既存のプリセットは上書きせず、ゲームの設定にも適用しません。
+	PresetExchangeScope: エクスポートすると、プリセットをクリップボードにコピーします。取り込むには、新しい名前を入力して「インポート」を押してください。現在の設定は変わりません。
+	PresetExported: クリップボードにコピーしたプリセット：
+	PresetOverviewButton: 全セクション
+	PresetOverviewButtonHint: プリセットの全5セクションの差分を表示します。セクションを選ぶと詳細な比較が表示されます。設定は適用されません。
+	PresetOverviewTitle: プリセットの概要
+	PresetOverviewScope: 保存済みの5つの設定すべてと比較します。未保存の編集内容は含みません。セクションを選ぶと詳細を確認でき、シングルプレイでは一括適用もできます。
+	PresetOverviewInvalid: 無効なデータ
+	PresetOverviewSectionHint: このセクションの詳細な比較を開きます。表示前にデータを読み直します。
+	PresetOverviewTotal: 有効なセクションの差分合計
+	PresetOverviewInvalidCount: エラーのあるセクション
+	PresetBatchApply: プリセットを一括適用
+	PresetBatchApplyHint: 全5セクションを検証し、差分のあるセクションを適用します。元の設定は先に Before_ で始まる別のプリセットに保存します。未保存の編集がない場合に、シングルプレイで使用できます。
+	PresetBatchConfirm: プリセットを一括適用しますか？15秒以内に確定してください。元の設定はプリセットに保存されます。
+	PresetBatchLocalOnly: 一括適用はシングルプレイで利用できます。現在、マルチプレイで適用するにはセクションごとに操作が必要です。
+	PresetBatchInvalid: プリセットの一部のセクションにエラーがあります。修正してから概要を開き直してください。
+	PresetBatchSaved: プリセットを適用しました。変更したセクション：
+	PresetBatchCheckpoint: 元の設定を保存したプリセット：
+	PresetBatchRolledBack: 適用に失敗しました。変更されたセクションは元の設定に戻りました。
+	PresetBatchPartial: 適用に失敗しました。復元を確認できなかったセクション：
+	PresetCopied: 複製したプリセット：
+	PresetRenamed: 名前を変更したプリセット：
+	PresetImported: インポートしたプリセット：
+	PresetScopeNetworkShort: プリセットはこの端末に保存されます。適用にはサーバーの確認が必要で、上部のタブで選んだ設定だけが変更されます。
+	PresetNetworkHint: 保存すると、同期済みのサーバー設定をこの端末にプリセットとして保存します。ホストまたは編集権限を持つプレイヤーが適用でき、サーバーが権限と値を確認してバックアップを準備します。サーバーの応答を待ってください。名前の変更・複製・アーカイブへの移動は、現在シングルプレイで利用できます。
+	PresetApplyConfirmHint: 表示中の変更を適用するには、15秒以内にもう一度「確定」を押してください。残り4つの設定は変わりません。保存前にバックアップを準備します。
+	PresetRestoreExists: 同じ名前のプリセットが通常の一覧にあります。アーカイブから戻すには、先にプリセット一覧でその名前を変えてください。
+	PresetArchiveTab: アーカイブ
+	PresetRestoreFile: プリセットを一覧に戻す
+	PresetArchiveScope: 一覧から除いたプリセットや名前を変える前のプリセットがここに保存されます。一覧へ戻してもゲームの設定は適用されず、アーカイブ内にも元のプリセットが残ります。
+	PresetArchiveChoose: 円形の矢印で一覧に戻します。ゴミ箱のアイコンで完全に削除します。
+	PresetArchiveEmpty: アーカイブは空です。
+	PresetRestoreConfirm: このプリセットを通常の一覧に戻しますか？15秒以内にもう一度「確定」を押してください。現在の設定は変わりません：
+	PresetFileRestored: 一覧に戻したプリセット：
+	PresetCopyButton: 複製を作成
+	PresetCopyButtonHint: 選択したプリセットを複製する画面を開きます。現在のゲーム設定は複製の対象に含みません。
+	PresetCopyConfirmHint: このプリセットを複製しますか？15秒以内にもう一度「確定」を押してください。元のプリセットと現在の設定は変わりません：
+	PresetRenameButton: 名前を変更
+	PresetRenameButtonHint: 選択したプリセットの名前を変更する画面を開きます。
+	PresetRenameSelect: 先に左の一覧からプリセットを選んでください。
+	PresetRenameDifferent: 大文字・小文字の違い以外にも変更を加えてください。
+	PresetRenameConfirmHint: このプリセットの名前を変えますか？15秒以内にもう一度「確定」を押してください。プリセットの内容と現在の設定は変わりません：
+	PresetArchiveButton: アーカイブに移動
+	PresetArchiveButtonHint: 確定すると、選択したプリセットをアーカイブに移動します。
+	PresetArchiveConfirm: 確定
+	PresetArchiveConfirmHint: このプリセットを一覧から除きますか？15秒以内にもう一度「確定」を押してください。プリセットはアーカイブに保存され、現在の設定は変わりません：
+	PresetArchived: 一覧から除いてアーカイブに保存したプリセット：
+	PresetArchiveExpired: 確認の有効期限が切れたため、操作は実行されませんでした。
+	PresetName: プリセット名
+	PresetSaveButton: 保存
+	PresetChooseButton: 選択
+	PresetCompareButton: 比較
+	PresetApplyButton: 選んだセクションを適用
+	PresetSaveButtonHint: 保存済みの5つの設定すべてから新しいプリセットを作ります。未保存の編集は含まれません。現在の設定と既存のプリセットはそのままです。
+	PresetChooseButtonHint: 検索できるプリセット一覧を開きます。プリセットを選ぶと、設定を適用せずに上部のタブで選択中の設定と比較します。
+	PresetCompareButtonHint: 上部のタブで選んだ設定を、指定したプリセットと比較します。変更は適用されません。
+	PresetScopeShort: 保存すると、5つの設定からプリセットを作ります。適用すると、プレビュー後に上部のタブで選んだ設定だけが変わります。
+	PresetSelectHint: 新しい名前を入力してプリセットを保存するか、既存のプリセットを選んで「全セクション」を押してください。
+	PresetNameInvalid: プリセット名は1～40文字で、文字、数字、スペース、ハイフン、アンダースコアを使用できます。
+	PresetSaved: 現在の5つの設定を保存しました。未保存の編集は含まれません：
+	PresetPreview: 選んだプリセットの設定との差分：
+	PresetApplyHint: プレビューを表示しました。この設定を適用するには、同じセクション名とプリセット名を指定して apply を実行してください。残り4つの設定は変わりません。差分の詳細はログで確認できます。
+	PresetApplied: 選んだプリセットの設定を適用しました。他の設定は変わりません。
+	PresetDrafts: プリセットを適用できませんでした。先にエディターの未保存の編集を適用するか、破棄してください。
+	PresetStale: 先に同じセクション名とプリセット名を指定して preview を実行してください。その後に設定を変えた場合は、preview をやり直してください。
+	PresetFailed: プリセットの操作に失敗しました：
+	PresetMissingSection: プリセットにこの設定がありません。
+	PresetExists: 同名のプリセットがあるため、ファイルは上書きされませんでした。別の名前を選んでください。
+	PresetMissing: プリセットが見つかりません。/difficultypreset list で名前を確認してください。
+	LegacyRecoveryMergeHint: 旧設定を復元する際、仕様にない項目がバックアップにあれば、その値を使用します。バックアップにない項目は現在の値を保持します。適用前に比較画面ですべての変更点を確認できます。
+	CatalogAllTargets: すべての対象
+	CatalogSortName: 名前順
+	CatalogSortMod: Mod順
+	CatalogSortId: ID順
+	CatalogSortHint: 左クリックで「名前 → Mod → ID」の順に切り替えます。右クリックで逆順に切り替えます。
+	CatalogIndividualTargets: 個別ルールあり
+	CatalogIndividualHealth: 体力の個別ルールあり
+	CatalogIndividualDamage: ダメージの個別ルールあり
+	CatalogIndividualProjectileDamage: 投射物ダメージの個別ルールあり
+	CatalogProjectileMark: 弾
+	CatalogIndividualDefense: 防御力の個別ルールあり
+	CatalogIndividualHint: 左クリックで次の絞り込みへ、右クリックで前の絞り込みへ切り替えます。「すべての対象 → 個別ルールあり → 体力 → ダメージ → 防御力 → 投射物ダメージ」の順です。倍率1やダメージ・防御力の固定値0も、保存済みの個別ルールとして数えます。件数は検索やカテゴリでの絞り込み前の値です。グループ、旧設定、未保存の編集は対象外です。
+	CatalogIndividualLabel: 個別ルール
+	CatalogNoIndividualRules: なし
+	CatalogHealthMark: HP
+	CatalogDamageMark: 攻
+	CatalogDefenseMark: 防
+	ConflictReviewTitle: 編集中に設定が変わりました
+	ConflictOpenLocalOnly: この診断コマンドは、シングルプレイでワールドに入っている間のみ一般設定を開けます。ワールドから退出しないでください。
+	ConflictReviewHint: 競合した値を比較してください。選んだ内容は編集中の設定に反映されます。適用するには、その後に「保存」を押してください。
+	ConflictOriginal: 編集開始時の値
+	ConflictCurrent: 現在の保存値
+	ConflictProposed: 編集中の値
+	ConflictKeepMine: 編集中の値を残す
+	ConflictUseCurrent: 現在の保存値を使う
+	ConflictKeepMineHint: 競合している編集値を残し、表示中の保存値を新しい基準として取り込みます。他の編集も保持されます。確定するには保存してください。
+	ConflictUseCurrentHint: 競合している編集値だけを、表示中の保存値で置き換えます。他の編集は保持されます。確定するには保存してください。
+	ConflictBackHint: 競合を解消せずに編集に戻ります。編集中の内容は保持されます。
+	ConflictResolvedStaged: 選択内容を編集中の設定に反映しました。確認して「保存」を押すと、残りの編集が適用されます。
+	ConflictReviewStale: 値が再度変わったため、選択内容は反映されませんでした。もう一度「保存」を押して比較をやり直してください。
+	AccessLocal: シングルプレイ
+	AccessLocalHint: 設定はこの端末に保存されます。サーバーの権限は不要です。
+	AccessStatusHost: マルチプレイ ― ホスト
+	AccessStatusEditor: マルチプレイ ― 編集者
+	AccessStatusViewer: マルチプレイ ― 閲覧者
+	AccessStatusUnknown: 権限を確認中…
+	AccessStatusPendingHint: サーバーが編集権限をまだ確認していません。少し待ってください。編集中の内容は保持されます。
+	AccessStatusHint: ホストと編集権限を付与されたプレイヤーは設定を保存できます。閲覧者も編集内容を準備でき、保存するにはホストの許可が必要です。付与された権限は切断するまで有効です。
+	AccessEditor: 編集者
+	AccessViewer: 閲覧者
+	AccessPlayerUnavailable: プレイヤーがサーバーに入っていないか、切断しています。/difficultyaccess list でスロットを確認してください。
+	AccessGranted: プレイヤー {1}（スロット {0}）に、切断するまで難易度エディターの設定を保存する権限を付与しました。他のプレイヤーに編集権限を付与することはできません。
+	AccessRevoked: スロット {0} の編集権限を取り消しました。ホスト自身の権限は維持されます。
+	AccessCleared: 付与された編集権限をすべて取り消しました。ホスト自身の権限は維持されます。
+	FutureSchema: このファイルは新しい形式で作成されています。データの保護のため保存できません。
+	DataInvalid: 設定の検証に失敗しました。元のファイルは上書きされていません。
+	ConfigDiskChanged: エディターの外部で設定ファイルが変わりました。保存する前にModを再読み込みしてください。
+	ResetRule: ルールをリセット
+	ResetRuleHint: このステータスを「継承」に戻します。変更を適用するには保存してください。
+	RuleResetStaged: ルールを「継承」に戻しました。適用するにはこの項目を保存してください。変更を取り消すこともできます。
+	ResetLegacyGroup: 旧グループ設定をリセット
+	LegacyApplyScope: 適用とキャンセルは、開いている旧設定タブ全体に反映されます。新ルールは別に保存します。
+	ResetLegacyHint: 選んだ旧グループ設定だけをModの配布時のデフォルト値に戻します。倍率は必ずしも×1とは限りません。新ルールは変わりません。「このタブを適用」で保存します。
+	LegacyResetStaged: 旧グループ設定をデフォルト値に戻しました。「このタブを適用」でタブ全体を保存し、「編集を破棄」で保存済みの値に戻します。
+	PendingDraftsHint: 未保存の変更：
+	NoPendingDrafts: 未保存の編集はありません。
+	ModernPriorityHint: 適用順は「全体 → イベント → 襲撃 → 襲撃の個別グループ → ボス → 個別ルール」です。各段階で新ルールか旧倍率を適用します。同じ段階のグループはキーの順に適用します。
+	GroupMartianSaucer: "[i:3358]マーズソーサーとその部位"
+	GroupMartianMadness: "[i:2803]火星の侵攻の敵"
+	GroupDD2Crystal: "[i:3828]エターニアの水晶"
+	GroupDD2: "[i:3816]オールドワンズ・アーミーの敵"
+	GroupSolarPillar: "[i:3458]ソーラーピラー"
+	GroupSolarEnemies: "[i:2763]ソーラーピラーの敵"
+	GroupNebulaPillar: "[i:3457]ネビュラピラー"
+	GroupNebulaEnemies: "[i:2760]ネビュラピラーの敵"
+	GroupStardustPillar: "[i:3459]スターダストピラー"
+	GroupStardustEnemies: "[i:3381]スターダストピラーの敵"
+	GroupVortexPillar: "[i:3456]ボルテックスピラー"
+	GroupVortexEnemies: "[i:2757]ボルテックスピラーの敵"
+	IndividualStatScope: 選んだNPCの種類や亜種だけが対象です。新たに出現するNPCに適用されます。
+	BaseStatMultiplier: 現在値への倍率
+	ExactStatValue: 固定値
+	ApplyStat: 項目を保存
+	StatSaved: 保存しました。新たに出現するNPCに適用されます。
+	DamagePolicyHint: 新たに出現するNPCに適用されます。タウンNPCの攻撃と投射物には、それぞれ専用の設定があります。
+	TownAttackDamage: 攻撃ダメージ
+	ContactDamage: 接触ダメージ
+	HostileProjectiles: 敵対投射物
+	FriendlyProjectiles: 味方の投射物
+	LegacyFinalMultiplier: 防御力による軽減後の旧倍率
+	ChainProbeBusy: 診断中か、前回の診断からの待ち時間が終わっていません。
+	ChainProbeNeedGuide: ワールドに生きているガイドが必要です。
+	ChainProbeStarted: 連鎖診断を開始します。ダメージも当たり判定もない一時的な透明の投射物を3つ生成します。
+	ChainProbePassed: 成功：ガイド → 投射物 → 子 → 孫。発生元、連鎖の深さ、適用ルールが一致しました。
+	ChainProbeFailed: 失敗：連鎖診断が正常に完了しませんでした。詳細はログを確認してください。
+	TownAttackVaries: 武器によって変動
+	TownAttackScope: タウンNPCの次の攻撃に適用されます。基礎ダメージは選ばれた武器で決まります。
+	TownAttackPolicyHint: 選択中のタウンNPCの攻撃に適用する、ワールド進行度による補正前のダメージです。投射物の設定は別に適用されます。
+	ProjectilePolicyHint: このNPCやグループが新たに発生させる投射物に適用されます。防御力による軽減前のダメージで、命中時には難易度や対象の耐性も影響します。接触ダメージは別に設定します。
+	DefensePolicyHint: 新たに出現するNPCに適用されます。防御力には負の値も設定できます。
+	DamageInvalid: 0以上の有限の倍率か、0から2147483647までの整数を入力してください。
+	DefenseInvalid: 0以上の有限の倍率か、-2147483648から2147483647までの整数を入力してください。
+	EditHealth: 体力
+	IndividualHealthScope: 選んだNPCの種類や亜種だけが対象です。新たに出現するNPCに適用されます。
+	HealthMultiplier: 現在の体力への倍率
+	ExactHealth: 最大体力の固定値
+	ApplyHealth: 体力を保存
+	ModeLegacy: モード：旧設定
+	ModeMultiplier: モード：倍率
+	ModeExact: モード：固定値
+	HealthPolicyHint: 新たに出現するNPCに適用されます。ボスの共有体力は、その体力を管理するNPCで編集してください。
+	HealthInvalid: 0以上の有限の倍率か、1から2147483647までの整数で体力を入力してください。
+	HealthSaved: 保存しました。新たに出現するNPCに適用されます。
+	HealthUnsupported: このNPCは新しいステータス設定に未対応です。
+	HealthSharedOwner: この部位は体力を共有しています。頭部か、共有体力を管理するNPCを選んでください。
+	Settings: 設定
+	AllowedRange: 設定可能な範囲
+	Catalog: カタログ
+	Apply: このタブを適用
+	CancelChanges: 編集を破棄
+	Discarded: このタブの編集内容を破棄しました。
+	NoChanges: 保存する変更がありません。
+	SinglePlayerEdit: 現在、シングルプレイで編集できます。
+	Conflict: この項目の値が別の場所で変更されました。編集を破棄してやり直してください。
+	InvalidValue: この項目の値と設定可能な範囲を確認してください：
+	Saved: 設定を保存しました。
+	SaveFailed: 設定を保存できませんでした。
+	Unsaved: このタブに未保存の変更があります。
+	Unchanged: 未保存の変更はありません。
+	GroupScope: このルールは選択したグループ全体に適用されます。
+	ApplyTiming: NPCは出現時、タウンNPCの攻撃や投射物は攻撃時や命中時に適用されます。
+	Enabled: オン
+	Disabled: オフ
+	Title: 難易度エディター
+
+	Tooltips: {
+		Window: {
+			Centrize: ウィンドウを中央に配置
+			Centrized: ウィンドウは中央に配置されています
+			Config: ウィンドウ設定
+			Close: 閉じる
+			Resize: ドラッグしてウィンドウのサイズを変更
+		}
+	}
+
+	All: すべてのNPC
+	General: 一般
+	Bosses: ボス
+	Events: イベント
+	Invasions: 襲撃
+	Town: タウンNPC
+	Modded: ModのNPC
+	Close: 閉じる
+	Expand: ウィンドウを最大化
+	Restore: ウィンドウを元のサイズに戻す
+	Search: 名前やModで検索…
+	ClearSearch: 検索欄を消去
+	NpcList: NPC一覧
+	NoResults: 該当するNPCがいません
+	Details: 選択中のNPC
+	SelectNpc: 一覧からNPCを選択
+	NpcCurrentPreview: 現在の難易度でのプレビュー
+	RefreshPreview: ステータスを再計算
+	PreviewBeforeRules: エディターのルール適用前
+	PreviewAfterRules: エディターのルール適用後
+	PreviewPlayers: プレイヤー
+	DifficultyNormal: クラシック
+	DifficultyExpert: エキスパート
+	DifficultyMaster: マスター
+	PreviewOwnerHealth: 管理元の共有体力
+	NpcPreviewUnavailable: プレビューはまだ利用できません
+	PreviewBriefHint: 戦闘中のステータスは異なる場合があります。
+	NpcPreviewHint: 現在の難易度で新たに出現するNPCのステータスを計算した値です。戦闘中のステータスは異なる場合があります。
+	Sample: 参考値
+	SampleHint: ゲームデータにある元のステータスです。
+	Live: 最も近くにいる同種のNPC
+	NotSpawned: 現在は出現していません
+	Health: 体力
+	Damage: ダメージ
+	ProjectileDamage: 投射物ダメージ
+	Defense: 防御力
+	ReadOnly: ルールを編集するには、ウィンドウ上部の「設定」を使用してください。
+}
+
 Configs: {
-	AllMobsConfig: {
-		DisplayName: "[i:3043]一般的な難易度設定"
+	NpcHealthConfig: {
+		DisplayName: NPC個別パラメーター
+
+		Entries: {
+			Label: NPCの個別ルール
+			Tooltip: NPCの種類や亜種ごとにルールを設定します。新たに出現するNPCに適用されます。
+		}
+
+		Groups: {
+			Label: グループルール
+			Tooltip: 部位や取り巻きを含むNPCグループのルールです。個別ルールはグループルールの後に適用されます。
+		}
 	}
 
-	DifficultConfig: {
-		DisplayName: "[i:43]ボスパラメーター"
+	DifficultyEditorClientConfig: {
+		Headers: {
+			Interface: インターフェース
+			Window: ウィンドウ
+			OpenButton: エディターを開くボタン
+			Sounds: 効果音
+		}
+
+		EnableInterfaceSounds: {
+			Label: 操作音
+			Tooltip:
+				'''
+				難易度エディターのボタンを押したときや、
+				開閉時、変更を適用したときに効果音を鳴らします。
+				'''
+		}
+
+		InterfaceSoundVolumePercent: {
+			Label: 操作音の音量（%）
+			Tooltip:
+				'''
+				難易度エディターの効果音の音量を調整します。
+				ゲーム側の効果音の音量も適用されます。
+				0で無音、100で通常の音量になります。
+				'''
+		}
+
+		ShowOpenButton: {
+			Label: エディターを開くボタンを表示
+			Tooltip:
+				'''
+				プレイ中に画面左下へボタンを表示します。
+				エディターを開いている間は非表示になります。
+				オフにしても、割り当てたショートカットキー
+				（デフォルトではP）は引き続き使えます。
+				'''
+		}
+
+		OpenButtonOpacityPercent: {
+			Label: エディターを開くボタンの不透明度（%）
+			Tooltip:
+				'''
+				カーソルを合わせていないときのボタンの不透明度です。
+				100で不透明、0で非表示になります。
+				表示中のボタンにカーソルを合わせると不透明になります。
+				'''
+		}
+
+		RememberWindowGeometry: {
+			Label: ウィンドウのサイズと位置を記憶
+			Tooltip:
+				'''
+				ワールドを移動したりゲームを再起動したりしても、
+				ウィンドウのサイズと位置を記憶します。解像度を変えても
+				画面内に収まります。オフにすると、ウィンドウは
+				デフォルトのサイズで画面中央に開きます。
+				'''
+		}
+
+		ShowNavigationHistoryCounts: {
+			Label: 閲覧履歴の件数を表示
+			Tooltip:
+				'''
+				ウィンドウ上部の「戻る」「進む」に、移動できる
+				履歴の件数を表示します。オフにすると数字が非表示になり、
+				履歴の移動は引き続き使えます。
+				'''
+		}
+
+		ShowStatuses: {
+			Label: 状態を表示
+			Tooltip:
+				'''
+				表示中のページのボタンに緑の点を、
+				無効なボタンに赤の点を表示します。
+				「編集権限」画面ではチェックや×印を表示します。
+				オフにするとアイコンが非表示になります。
+				編集権限と利用できる操作は変わりません。
+				'''
+		}
+
+		InterfaceTextScalePercent: {
+			Label: テキストの拡大率（%）
+			Tooltip:
+				'''
+				ゲームのUIスケールとは別に、
+				難易度エディターの文字サイズを調整します。
+				'''
+		}
+
+		TooltipHoverDelaySeconds: {
+			Label: ツールチップの表示までの時間（秒）
+			Tooltip:
+				'''
+				カーソルを合わせてからツールチップが出るまでの時間です。
+				0にするとすぐに表示します。
+				'''
+		}
+
+		DisplayName: 難易度エディターの表示設定
+
+		PreserveWindowCenterWhileResizing: {
+			Label: サイズ変更時にウィンドウの中心を維持
+			Tooltip:
+				'''
+				ウィンドウの中心を基準にサイズを変更します。
+				オフにすると左上の位置を基準にします。
+				'''
+		}
 	}
 
-	EventDifficultyConfig: {
-		DisplayName: "[i:1931]イベントパラメーター"
+	AllMobsConfig.DisplayName: "[i:3043]一般的な難易度設定"
+	DifficultConfig.DisplayName: "[i:43]ボスパラメーター"
+	EventDifficultyConfig.DisplayName: "[i:1931]イベントパラメーター"
+	InvasionDifficultyConfig.DisplayName: "[i:672] 侵略 難易度設定"
+
+	NpcHealthSetting: {
+		Tooltip: NPCやグループの体力と戦闘ステータスのルールです。
+
+		Mode: {
+			Label: モード
+			Tooltip: このステータスの設定モードを選びます。
+		}
+
+		Multiplier: {
+			Label: 倍率
+			Tooltip: 現在の値に0以上の有限の数値を掛けます。
+		}
+
+		Exact: {
+			Label: 体力の固定値
+			Tooltip: 体力を1から2147483647までの整数で指定します。
+		}
+
+		Damage: {
+			Label: ダメージ
+			Tooltip: 接触ダメージの設定です。AIの状態によって接触ダメージが0になる場合はそのままです。
+		}
+
+		ProjectileDamage: {
+			Label: 投射物ダメージ
+			Tooltip: このNPCやグループの投射物ダメージを個別に設定します。
+		}
+
+		Defense: {
+			Label: 防御力
+			Tooltip: このNPCやグループの防御力を設定します。
+		}
 	}
 
-	InvasionDifficultyConfig: {
-		DisplayName: "[i:672] 侵略 難易度設定"
+	NpcHealthMode: {
+		Tooltip: このステータスの計算方法を選びます。
+
+		Legacy: {
+			Label: 継承
+			Tooltip: 次に該当するルールを使用します。新ルールを選んでいない場合は、旧設定で計算します。
+		}
+
+		Multiplier: {
+			Label: 倍率
+			Tooltip: 現在のステータスに指定した倍率を掛けます。
+		}
+
+		Exact: {
+			Label: 固定値
+			Tooltip: このステータスを指定した整数に設定します。
+		}
+	}
+
+	NpcCombatSetting: {
+		Tooltip: このNPCやグループのダメージまたは防御力を設定します。
+
+		Mode: {
+			Label: モード
+			Tooltip: このステータスの設定モードを選びます。
+		}
+
+		Multiplier: {
+			Label: 倍率
+			Tooltip: 現在の値に0以上の有限の数値を掛けます。
+		}
+
+		Exact: {
+			Label: 固定値
+			Tooltip: ダメージは0から2147483647まで、防御力は-2147483648から2147483647までの整数で指定します。
+		}
 	}
 }
 
+Projectiles.DifficultyChainProbeProjectile.DisplayName: 投射物連鎖の診断用投射物

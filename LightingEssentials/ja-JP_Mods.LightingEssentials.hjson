@@ -1,301 +1,1395 @@
 Configs: {
 	Config: {
+		DisplayName: 設定
+
+		ModEnabled: {
+			Label: Modを有効化
+			Tooltip: Lighting Essentialsのすべての発光効果を有効にします。
+		}
+
+		PlayerLight: {
+			Label: プレイヤーが光る
+			Tooltip: プレイヤーが放つ光の色です。
+		}
+
+		BossKingSlimeEffects: {
+			Label: キングスライム撃破後の発光
+			Tooltip: キングスライムを倒すと、地表の草や植物などのタイルの発光が明るくなります。
+		}
+
+		BossKingSlimeEffectsMultiplier: {
+			Label: キングスライム撃破後の明るさ倍率
+			Tooltip: キングスライム撃破後の発光効果に適用する明るさの倍率です。
+		}
+
+		BossEyeofCthulhuEffects: {
+			Label: クトゥルフの目撃破後の発光
+			Tooltip: クトゥルフの目を倒すと、草や植物の発光が明るくなります。
+		}
+
+		BossEyeofCthulhuEffectsMultiplier: {
+			Label: クトゥルフの目撃破後の明るさ倍率
+			Tooltip: クトゥルフの目撃破後の発光効果に適用する明るさの倍率です。
+		}
+
+		BossEvilBiomeEffects: {
+			Label: 邪悪なバイオームのボス撃破後の発光
+			Tooltip: 邪悪なバイオームのボスを倒すと、不浄と真紅のタイルの発光が明るくなります。
+		}
+
+		BossEvilBiomeEffectsMultiplier: {
+			Label: 邪悪なバイオームのボス撃破後の明るさ倍率
+			Tooltip: 邪悪なバイオームのボス撃破後の発光効果に適用する明るさの倍率です。
+		}
+
+		BossQueenBeeEffects: {
+			Label: 女王蜂撃破後の発光
+			Tooltip: 女王蜂を倒すと、ジャングルのタイルや珍しい植物の発光が明るくなります。
+		}
+
+		BossQueenBeeEffectsMultiplier: {
+			Label: 女王蜂撃破後の明るさ倍率
+			Tooltip: 女王蜂撃破後の発光効果に適用する明るさの倍率です。
+		}
+
+		BossSkeletronEffects: {
+			Label: スケルトロン撃破後の発光
+			Tooltip: スケルトロンを倒すと、地下世界の鉱石タイルの発光が明るくなります。
+		}
+
+		BossSkeletronEffectsMultiplier: {
+			Label: スケルトロン撃破後の明るさ倍率
+			Tooltip: スケルトロン撃破後の発光効果に適用する明るさの倍率です。
+		}
+
+		BossDeerclopsEffects: {
+			Label: ディアクロップス撃破後の発光
+			Tooltip: ディアクロップスを倒すと、雪のタイルの発光が明るくなります。
+		}
+
+		BossDeerclopsEffectsMultiplier: {
+			Label: ディアクロップス撃破後の明るさ倍率
+			Tooltip: ディアクロップス撃破後の発光効果に適用する明るさの倍率です。
+		}
+
+		BossWallOfFleshEffects: {
+			Label: ウォールオブフレッシュ撃破後の発光
+			Tooltip: ハードモードに入ると、地下世界の鉱石や灰の地に生える植物の発光が明るくなります。
+		}
+
+		BossWallOfFleshEffectsMultiplier: {
+			Label: ウォールオブフレッシュ撃破後の明るさ倍率
+			Tooltip: ウォールオブフレッシュ撃破後の発光効果に適用する明るさの倍率です。
+		}
+
+		BossQueenSlimeEffects: {
+			Label: クイーンスライム撃破後の発光
+			Tooltip: クイーンスライムを倒すと、ハードモードの進行で解禁される鉱石や聖域の植物の発光が明るくなります。
+		}
+
+		BossQueenSlimeEffectsMultiplier: {
+			Label: クイーンスライム撃破後の明るさ倍率
+			Tooltip: クイーンスライム撃破後の発光効果に適用する明るさの倍率です。
+		}
+
+		BossMechEffects: {
+			Label: メカニカルボス撃破後の発光
+			Tooltip: メカニカルボスを倒すと、ハードモードの鉱石タイルの発光が明るくなります。
+		}
+
+		BossMechEffectsMultiplier: {
+			Label: メカニカルボス撃破後の明るさ倍率
+			Tooltip: メカニカルボスを3体すべて倒したときの最終的な明るさの倍率です。
+		}
+
+		BossPlanteraEffects: {
+			Label: プランテラ撃破後の発光
+			Tooltip: プランテラを倒すと、ジャングルのタイルの発光が明るくなります。
+		}
+
+		BossPlanteraEffectsMultiplier: {
+			Label: プランテラ撃破後の明るさ倍率
+			Tooltip: プランテラ撃破後のジャングルの発光に適用する明るさの倍率です。
+		}
+
+		BossGolemEffects: {
+			Label: ゴーレム撃破後の発光
+			Tooltip: ゴーレムを倒すと、クロロファイトのタイルの発光が明るくなります。
+		}
+
+		BossGolemEffectsMultiplier: {
+			Label: ゴーレム撃破後の明るさ倍率
+			Tooltip: ゴーレム撃破後の発光効果に適用する明るさの倍率です。
+		}
+
+		BossDukeFishronEffects: {
+			Label: デュークフィッシュロン撃破後の発光
+			Tooltip: デュークフィッシュロンを倒すと、宝石や水生植物のタイルの発光が明るくなります。
+		}
+
+		BossDukeFishronEffectsMultiplier: {
+			Label: デュークフィッシュロン撃破後の明るさ倍率
+			Tooltip: デュークフィッシュロン撃破後の発光効果に適用する明るさの倍率です。
+		}
+
+		BossEmpressOfLightEffects: {
+			Label: エンプレスオブライト撃破後の発光
+			Tooltip: エンプレスオブライトを倒すと、水晶や聖域の植物のタイルの発光が明るくなります。
+		}
+
+		BossEmpressOfLightEffectsMultiplier: {
+			Label: エンプレスオブライト撃破後の明るさ倍率
+			Tooltip: エンプレスオブライト撃破後の発光効果に適用する明るさの倍率です。
+		}
+
+		BossLunaticCultistEffects: {
+			Label: 狂気の崇拝者撃破後の発光
+			Tooltip: 狂気の崇拝者を倒すと、ルミナイトタイルの発光が明るくなります。
+		}
+
+		BossLunaticCultistEffectsMultiplier: {
+			Label: 狂気の崇拝者撃破後の明るさ倍率
+			Tooltip: 狂気の崇拝者撃破後の発光効果に適用する明るさの倍率です。
+		}
+
+		BossMoonLordEffects: {
+			Label: ムーンロード撃破後の発光
+			Tooltip: ムーンロードを倒すと、ルミナイトの発光が明るくなります。
+		}
+
+		BossMoonLordEffectsMultiplier: {
+			Label: ムーンロード撃破後の明るさ倍率
+			Tooltip: ムーンロード撃破後のルミナイトに適用する明るさの倍率です。
+		}
+
+		BloodMoonEventEffects: {
+			Label: ブラッドムーン中のタイルの発光効果
+			Tooltip: ブラッドムーンの間、発光が設定されたすべてのタイルの色合いを変えます。
+		}
+
+		BloodMoonEventColor: {
+			Label: ブラッドムーン中の発光色
+			Tooltip: ブラッドムーンの間に適用する発光色です。
+		}
+
+		SolarEclipseEventEffects: {
+			Label: 日食中のタイルの発光効果
+			Tooltip: 日食の間、発光が設定されたすべてのタイルの色合いを変えます。
+		}
+
+		SolarEclipseEventColor: {
+			Label: 日食中の発光色
+			Tooltip: 日食の間に適用する発光色です。
+		}
+
+		FrostLegionEventEffects: {
+			Label: フロストレギオン中のタイルの発光効果
+			Tooltip: フロストレギオンの間、発光が設定されたすべてのタイルの色合いを変えます。
+		}
+
+		FrostLegionEventColor: {
+			Label: フロストレギオン中の発光色
+			Tooltip: フロストレギオンの間に適用する発光色です。
+		}
+
+		ProjectileLightEnabled: {
+			Label: 発射物の発光を有効化
+			Tooltip: 出現中の発射物を発光させます。
+		}
+
+		ProjectileLightColor: {
+			Label: 発射物の発光色
+			Tooltip: 発射物が放つ光の色です。
+		}
+
+		EnemyLightEnabled: {
+			Label: 敵の発光を有効化
+			Tooltip: 敵対するNPCを発光させます。
+		}
+
+		EnemyLightColor: {
+			Label: 敵の発光色
+			Tooltip: 敵が放つ光の色です。
+		}
+
+		Grass: {
+			Label: 芝生
+			Tooltip: 草のタイルの発光色です。
+		}
+
+		Plants: {
+			Label: 植物
+			Tooltip: 植物のタイルの発光色です。
+		}
+
+		Containers: {
+			Label: コンテナ
+			Tooltip: コンテナや大きながれきの山の発光色です。
+		}
+
+		Pots: {
+			Label: ツボ
+			Tooltip: ツボの発光色です。
+		}
+
+		Cactus: {
+			Label: サボテン
+			Tooltip: サボテンのタイルの発光色です。
+		}
+
+		HallowedFlora: {
+			Label: 聖域の植物
+			Tooltip: 聖域の草や植物、ツタの発光色です。
+		}
+
+		MushroomFlora: {
+			Label: 発光キノコの植物
+			Tooltip: 発光キノコのタイルや関連する植物のタイルの発光色です。
+		}
+
+		HerbFlora: {
+			Label: ハーブと染料植物
+			Tooltip: 各成長段階のハーブや染料植物の発光色です。
+		}
+
+		AquaticFlora: {
+			Label: 水生植物
+			Tooltip: サンゴ、海藻、オアシスの植物、スイレンの葉の発光色です。
+		}
+
+		SunflowerFlora: {
+			Label: ヒマワリ
+			Tooltip: ヒマワリの発光色です。
+		}
+
+		AshFlora: {
+			Label: 灰の地の植物
+			Tooltip: 灰の地に生える草や植物、ツタの発光色です。
+		}
+
+		BambooFlora: {
+			Label: 竹
+			Tooltip: 成長中の竹の発光色です。
+		}
+
+		ExoticMoss: {
+			Label: 珍しい苔
+			Tooltip: 苔（アルゴン）、苔（クリプトン）、苔（キセノン）、苔（ネオン）、苔（ヘリウム）の発光色です。
+		}
+
+		JungleBiome: {
+			Label: ジャングルバイオーム
+			Tooltip: ジャングルの植物の基本の発光色です。
+		}
+
+		SnowBiome: {
+			Label: 雪原バイオーム
+			Tooltip: 氷のタイルの発光色です。
+		}
+
+		DesertBiome: {
+			Label: 砂漠バイオーム
+			Tooltip: 砂漠の化石ブロックの発光色です。
+		}
+
+		CorruptionBiome: {
+			Label: 不浄バイオーム
+			Tooltip: 不浄の草の基本の発光色です。
+		}
+
+		CrimsonBiome: {
+			Label: 真紅バイオーム
+			Tooltip: 真紅のタイルの基本の発光色です。
+		}
+
+		LifeCrystal: {
+			Label: ライフクリスタル
+			Tooltip: ライフクリスタルやハートのランタンの結晶の発光色です。
+		}
+
+		ManaCrystal: {
+			Label: マナクリスタル
+			Tooltip: マナクリスタルのタイルの発光色です。
+		}
+
+		LifeFruit: {
+			Label: ライフフルーツ
+			Tooltip: ライフフルーツの発光色です。
+		}
+
+		RedMoss: {
+			Label: 苔(赤)
+			Tooltip: 赤い苔の発光色です。
+		}
+
+		PurpleMoss: {
+			Label: 苔(紫)
+			Tooltip: 紫の苔の発光色です。
+		}
+
+		LongMoss: {
+			Label: 長い苔
+			Tooltip: 長い苔の発光色です。
+		}
+
+		LavaMoss: {
+			Label: 苔(溶岩)
+			Tooltip: 溶岩の苔の発光色です。
+		}
+
+		GreenMoss: {
+			Label: 苔(緑)
+			Tooltip: 緑の苔の発光色です。
+		}
+
+		BrownMoss: {
+			Label: 苔(茶)
+			Tooltip: 茶色の苔の発光色です。
+		}
+
+		BlueMoss: {
+			Label: 苔(青)
+			Tooltip: 青い苔の発光色です。
+		}
+
+		LunarOre: {
+			Label: 鉱石(月)
+			Tooltip: ルミナイトの発光色です。
+		}
+
+		Titanium: {
+			Label: チタニウム
+			Tooltip: チタニウム鉱石の発光色です。
+		}
+
+		Adamantite: {
+			Label: アダマンタイト
+			Tooltip: アダマンタイト鉱石の発光色です。
+		}
+
+		Orichalcum: {
+			Label: オリハルコン
+			Tooltip: オリハルコン鉱石の発光色です。
+		}
+
+		Mythril: {
+			Label: ミスリル
+			Tooltip: ミスリル鉱石の発光色です。
+		}
+
+		Palladium: {
+			Label: パラジウム
+			Tooltip: パラジウム鉱石の発光色です。
+		}
+
+		Cobalt: {
+			Label: コバルト
+			Tooltip: コバルト鉱石の発光色です。
+		}
+
+		Hellstone: {
+			Label: ヘルストーン
+			Tooltip: ヘルストーンの発光色です。
+		}
+
+		Chlorophyte: {
+			Label: クロロファイト
+			Tooltip: クロロファイト鉱石の発光色です。
+		}
+
+		Meteorite: {
+			Label: メテオライト
+			Tooltip: メテオライトの発光色です。
+		}
+
+		Iron: {
+			Label: 鉄
+			Tooltip: 鉄鉱石の発光色です。
+		}
+
+		Lead: {
+			Label: 鉛
+			Tooltip: 鉛鉱石の発光色です。
+		}
+
+		Copper: {
+			Label: 銅
+			Tooltip: 銅鉱石の発光色です。
+		}
+
+		Tin: {
+			Label: スズ
+			Tooltip: スズ鉱石の発光色です。
+		}
+
+		Silver: {
+			Label: 銀
+			Tooltip: 銀鉱石の発光色です。
+		}
+
+		Gold: {
+			Label: 金
+			Tooltip: 金鉱石の発光色です。
+		}
+
+		Platinum: {
+			Label: プラチナ
+			Tooltip: プラチナ鉱石の発光色です。
+		}
+
+		Tungsten: {
+			Label: タングステン
+			Tooltip: タングステン鉱石の発光色です。
+		}
+
+		Amethyst: {
+			Label: アメジスト
+			Tooltip: アメジストの発光色です。
+		}
+
+		Topaz: {
+			Label: トパーズ
+			Tooltip: トパーズの発光色です。
+		}
+
+		Emerald: {
+			Label: エメラルド
+			Tooltip: エメラルドの発光色です。
+		}
+
+		AmberGemspark: {
+			Label: 発光(コハク)
+			Tooltip: 発光ブロック（コハク）の発光色です。
+		}
+
+		Diamond: {
+			Label: ダイアモンド
+			Tooltip: ダイアモンドの発光色です。
+		}
+
+		Ruby: {
+			Label: ルビー
+			Tooltip: ルビーの発光色です。
+		}
+
+		Sapphire: {
+			Label: サファイア
+			Tooltip: サファイアの発光色です。
+		}
+	}
+
+	LightingSettings: {
+		DisplayName: 発光設定
+
 		ModEnabled: {
 			Label: Modを有効化
 			Tooltip: ""
 		}
 
+		PlayerLight: {
+			Label: プレイヤーが光る
+			Tooltip: ""
+		}
+
+		BossKingSlimeEffects: {
+			Label: キングスライム撃破後の発光
+			Tooltip: ""
+		}
+
+		BossKingSlimeEffectsMultiplier: {
+			Label: キングスライム撃破後の明るさ倍率
+			Tooltip: ""
+		}
+
+		BossEyeofCthulhuEffects: {
+			Label: クトゥルフの目撃破後の発光
+			Tooltip: ""
+		}
+
+		BossEyeofCthulhuEffectsMultiplier: {
+			Label: クトゥルフの目撃破後の明るさ倍率
+			Tooltip: ""
+		}
+
+		BossEvilBiomeEffects: {
+			Label: 邪悪なバイオームのボス撃破後の発光
+			Tooltip: ""
+		}
+
+		BossEvilBiomeEffectsMultiplier: {
+			Label: 邪悪なバイオームのボス撃破後の明るさ倍率
+			Tooltip: ""
+		}
+
+		BossQueenBeeEffects: {
+			Label: 女王蜂撃破後の発光
+			Tooltip: ""
+		}
+
+		BossQueenBeeEffectsMultiplier: {
+			Label: 女王蜂撃破後の明るさ倍率
+			Tooltip: ""
+		}
+
+		BossSkeletronEffects: {
+			Label: スケルトロン撃破後の発光
+			Tooltip: ""
+		}
+
+		BossSkeletronEffectsMultiplier: {
+			Label: スケルトロン撃破後の明るさ倍率
+			Tooltip: ""
+		}
+
+		BossDeerclopsEffects: {
+			Label: ディアクロップス撃破後の発光
+			Tooltip: ""
+		}
+
+		BossDeerclopsEffectsMultiplier: {
+			Label: ディアクロップス撃破後の明るさ倍率
+			Tooltip: ""
+		}
+
+		BossWallOfFleshEffects: {
+			Label: ウォールオブフレッシュ撃破後の発光
+			Tooltip: ""
+		}
+
+		BossWallOfFleshEffectsMultiplier: {
+			Label: ウォールオブフレッシュ撃破後の明るさ倍率
+			Tooltip: ""
+		}
+
+		BossQueenSlimeEffects: {
+			Label: クイーンスライム撃破後の発光
+			Tooltip: ""
+		}
+
+		BossQueenSlimeEffectsMultiplier: {
+			Label: クイーンスライム撃破後の明るさ倍率
+			Tooltip: ""
+		}
+
+		BossMechEffects: {
+			Label: メカニカルボス撃破後の発光
+			Tooltip: ""
+		}
+
+		BossMechEffectsMultiplier: {
+			Label: メカニカルボス撃破後の明るさ倍率
+			Tooltip: ""
+		}
+
+		BossPlanteraEffects: {
+			Label: プランテラ撃破後の発光
+			Tooltip: ""
+		}
+
+		BossPlanteraEffectsMultiplier: {
+			Label: プランテラ撃破後の明るさ倍率
+			Tooltip: ""
+		}
+
+		BossGolemEffects: {
+			Label: ゴーレム撃破後の発光
+			Tooltip: ""
+		}
+
+		BossGolemEffectsMultiplier: {
+			Label: ゴーレム撃破後の明るさ倍率
+			Tooltip: ""
+		}
+
+		BossDukeFishronEffects: {
+			Label: デュークフィッシュロン撃破後の発光
+			Tooltip: ""
+		}
+
+		BossDukeFishronEffectsMultiplier: {
+			Label: デュークフィッシュロン撃破後の明るさ倍率
+			Tooltip: ""
+		}
+
+		BossEmpressOfLightEffects: {
+			Label: エンプレスオブライト撃破後の発光
+			Tooltip: ""
+		}
+
+		BossEmpressOfLightEffectsMultiplier: {
+			Label: エンプレスオブライト撃破後の明るさ倍率
+			Tooltip: ""
+		}
+
+		BossLunaticCultistEffects: {
+			Label: 狂気の崇拝者撃破後の発光
+			Tooltip: ""
+		}
+
+		BossLunaticCultistEffectsMultiplier: {
+			Label: 狂気の崇拝者撃破後の明るさ倍率
+			Tooltip: ""
+		}
+
+		BossMoonLordEffects: {
+			Label: ムーンロード撃破後の発光
+			Tooltip: ""
+		}
+
+		BossMoonLordEffectsMultiplier: {
+			Label: ムーンロード撃破後の明るさ倍率
+			Tooltip: ""
+		}
+
+		BloodMoonEventEffects: {
+			Label: ブラッドムーン中のタイルの発光効果
+			Tooltip: ""
+		}
+
+		BloodMoonEventColor: {
+			Label: ブラッドムーン中の発光色
+			Tooltip: ""
+		}
+
+		SolarEclipseEventEffects: {
+			Label: 日食中のタイルの発光効果
+			Tooltip: ""
+		}
+
+		SolarEclipseEventColor: {
+			Label: 日食中の発光色
+			Tooltip: ""
+		}
+
+		FrostLegionEventEffects: {
+			Label: フロストレギオン中のタイルの発光効果
+			Tooltip: ""
+		}
+
+		FrostLegionEventColor: {
+			Label: フロストレギオン中の発光色
+			Tooltip: ""
+		}
+
+		ProjectileLightEnabled: {
+			Label: 発射物の発光を有効化
+			Tooltip: ""
+		}
+
+		ProjectileLightColor: {
+			Label: 発射物の発光色
+			Tooltip: ""
+		}
+
+		EnemyLightEnabled: {
+			Label: 敵の発光を有効化
+			Tooltip: ""
+		}
+
+		EnemyLightColor: {
+			Label: 敵の発光色
+			Tooltip: ""
+		}
+
 		Grass: {
-			Tooltip: ""
 			Label: 芝生
-		}
-
-		Pots: {
 			Tooltip: ""
-			Label: ツボ
-		}
-
-		CrimsonBiome: {
-			Tooltip: ""
-			Label: クリムゾンバイオーム
-		}
-
-		LifeFruit: {
-			Tooltip: ""
-			Label: ライフフルーツ
-		}
-
-		LifeFruitBlue: {
-			Tooltip: ""
-			Label: ライフフルーツ(青)
-		}
-
-		LifeFruitGreen: {
-			Tooltip: ""
-			Label: ライフフルーツ(緑)
-		}
-
-		LifeFruitRed: {
-			Tooltip: ""
-			Label: ライフフルーツ(赤)
-		}
-
-		CorruptionBiome: {
-			Tooltip: ""
-			Label: 不浄バイオーム
-		}
-
-		DesertBiome: {
-			Tooltip: ""
-			Label: 砂漠バイオーム
-		}
-
-		SnowBiome: {
-			Tooltip: ""
-			Label: 雪原バイオーム
-		}
-
-		JungleBiome: {
-			Tooltip: ""
-			Label: ジャングルバイオーム
-		}
-
-		WalkingOnPlantsLightsThemUpBlue: {
-			Tooltip: ""
-			Label: 植物の上を歩くと光る(青)
-		}
-
-		WalkingOnPlantsLightsThemUpGreen: {
-			Tooltip: ""
-			Label: 植物の上を歩くと光る(緑)
-		}
-
-		WalkingOnPlantsLightsThemUpRed: {
-			Tooltip: ""
-			Label: 植物の上を歩くと光る(赤)
-		}
-
-		PlantsBlue: {
-			Tooltip: ""
-			Label: 植物(青)
-		}
-
-		PlantsGreen: {
-			Tooltip: ""
-			Label: 植物(緑)
-		}
-
-		PlantsRed: {
-			Tooltip: ""
-			Label: 植物(赤)
-		}
-
-		Sapphire: {
-			Tooltip: ""
-			Label: サファイア
-		}
-
-		Ruby: {
-			Tooltip: ""
-			Label: ルビー
-		}
-
-		Diamond: {
-			Tooltip: ""
-			Label: ダイアモンド
-		}
-
-		AmberGemspark: {
-			Tooltip: ""
-			Label: 発光(コハク)
-		}
-
-		Emerald: {
-			Tooltip: ""
-			Label: エメラルド
-		}
-
-		Topaz: {
-			Tooltip: ""
-			Label: トパーズ
-		}
-
-		Amethyst: {
-			Tooltip: ""
-			Label: アメジスト
-		}
-
-		CommonOres: {
-			Tooltip: ""
-			Label: 一般的な鉱石
-		}
-
-		Meteorite: {
-			Tooltip: ""
-			Label: メテオライト
-		}
-
-		Chlorophyte: {
-			Tooltip: ""
-			Label: クロロファイト
-		}
-
-		Hellstone: {
-			Tooltip: ""
-			Label: ヘルストーン
-		}
-
-		Cobalt: {
-			Tooltip: ""
-			Label: コバルト
-		}
-
-		Palladium: {
-			Tooltip: ""
-			Label: パラジウム
-		}
-
-		Mythril: {
-			Tooltip: ""
-			Label: ミスリル
-		}
-
-		Orichalcum: {
-			Tooltip: ""
-			Label: オリハルコン
-		}
-
-		Adamantite: {
-			Tooltip: ""
-			Label: アダマンタイト
-		}
-
-		Titanium: {
-			Tooltip: ""
-			Label: チタニウム
-		}
-
-		LunarOre: {
-			Tooltip: ""
-			Label: 鉱石(月)
-		}
-
-		BlueMoss: {
-			Tooltip: ""
-			Label: 苔(青)
-		}
-
-		BrownMoss: {
-			Tooltip: ""
-			Label: 苔(茶)
-		}
-
-		GreenMoss: {
-			Tooltip: ""
-			Label: 苔(緑)
-		}
-
-		LavaMoss: {
-			Tooltip: ""
-			Label: 苔(溶岩)
-		}
-
-		LongMoss: {
-			Tooltip: ""
-			Label: 長い苔
-		}
-
-		PurpleMoss: {
-			Tooltip: ""
-			Label: 苔(紫)
-		}
-
-		RedMoss: {
-			Tooltip: ""
-			Label: 苔(赤)
-		}
-
-		Jungle: {
-			Tooltip: ""
-			Label: ジャングル
-		}
-
-		Containers: {
-			Tooltip: ""
-			Label: コンテナ
 		}
 
 		Plants: {
-			Tooltip: ""
 			Label: 植物
+			Tooltip: ""
+		}
+
+		Containers: {
+			Label: コンテナ
+			Tooltip: ""
+		}
+
+		Pots: {
+			Label: ツボ
+			Tooltip: ""
 		}
 
 		Cactus: {
-			Tooltip: ""
 			Label: サボテン
+			Tooltip: ""
+		}
+
+		HallowedFlora: {
+			Label: 聖域の植物
+			Tooltip: ""
+		}
+
+		MushroomFlora: {
+			Label: 発光キノコの植物
+			Tooltip: ""
+		}
+
+		HerbFlora: {
+			Label: ハーブと染料植物
+			Tooltip: ""
+		}
+
+		AquaticFlora: {
+			Label: 水生植物
+			Tooltip: ""
+		}
+
+		SunflowerFlora: {
+			Label: ヒマワリ
+			Tooltip: ""
+		}
+
+		AshFlora: {
+			Label: 灰の地の植物
+			Tooltip: ""
+		}
+
+		BambooFlora: {
+			Label: 竹
+			Tooltip: ""
+		}
+
+		ExoticMoss: {
+			Label: 珍しい苔
+			Tooltip: ""
+		}
+
+		JungleBiome: {
+			Label: ジャングルバイオーム
+			Tooltip: ""
+		}
+
+		SnowBiome: {
+			Label: 雪原バイオーム
+			Tooltip: ""
+		}
+
+		DesertBiome: {
+			Label: 砂漠バイオーム
+			Tooltip: ""
+		}
+
+		CorruptionBiome: {
+			Label: 不浄バイオーム
+			Tooltip: ""
+		}
+
+		CrimsonBiome: {
+			Label: 真紅バイオーム
+			Tooltip: ""
 		}
 
 		LifeCrystal: {
-			Tooltip: ""
 			Label: ライフクリスタル
-		}
-
-		LifeCrystalRedness: {
 			Tooltip: ""
-			Label: ライフクリスタルの赤み
 		}
 
-		WalkingOnPlantsLightsThemUp: {
+		ManaCrystal: {
+			Label: マナクリスタル
 			Tooltip: ""
-			Label: 植物の上を歩くと光る
 		}
 
-		LightLifeFruitAndLifeCrystalsAndHearts: {
+		LifeFruit: {
+			Label: ライフフルーツ
 			Tooltip: ""
-			Label: ライフフルーツ、ライフクリスタルが光る
 		}
 
-		LightJungle: {
+		RedMoss: {
+			Label: 苔(赤)
 			Tooltip: ""
-			Label: ジャングルが光る
 		}
 
-		LightEnvironment: {
+		PurpleMoss: {
+			Label: 苔(紫)
 			Tooltip: ""
-			Label: 光源設定の有効化
 		}
 
-		Test: {
+		LongMoss: {
+			Label: 長い苔
 			Tooltip: ""
-			Label: テスト
 		}
 
-		Experimental: {
+		LavaMoss: {
+			Label: 苔(溶岩)
 			Tooltip: ""
-			Label: 実験的
 		}
 
-		LightOres: {
+		GreenMoss: {
+			Label: 苔(緑)
 			Tooltip: ""
-			Label: 鉱石が光る
 		}
 
-		PlayerLight: {
+		BrownMoss: {
+			Label: 苔(茶)
 			Tooltip: ""
-			Label: プレイヤーが光る
 		}
 
-		EntityRedHitLight: {
+		BlueMoss: {
+			Label: 苔(青)
 			Tooltip: ""
-			Label: エンティティが赤く光る
 		}
 
-		PlayerMeleeLight: {
+		LunarOre: {
+			Label: 鉱石(月)
 			Tooltip: ""
-			Label: プレイヤー近接攻撃ライト
 		}
 
-		DisplayName: 設定
+		Titanium: {
+			Label: チタニウム
+			Tooltip: ""
+		}
+
+		Adamantite: {
+			Label: アダマンタイト
+			Tooltip: ""
+		}
+
+		Orichalcum: {
+			Label: オリハルコン
+			Tooltip: ""
+		}
+
+		Mythril: {
+			Label: ミスリル
+			Tooltip: ""
+		}
+
+		Palladium: {
+			Label: パラジウム
+			Tooltip: ""
+		}
+
+		Cobalt: {
+			Label: コバルト
+			Tooltip: ""
+		}
+
+		Hellstone: {
+			Label: ヘルストーン
+			Tooltip: ""
+		}
+
+		Chlorophyte: {
+			Label: クロロファイト
+			Tooltip: ""
+		}
+
+		Meteorite: {
+			Label: メテオライト
+			Tooltip: ""
+		}
+
+		Iron: {
+			Label: 鉄
+			Tooltip: ""
+		}
+
+		Lead: {
+			Label: 鉛
+			Tooltip: ""
+		}
+
+		Copper: {
+			Label: 銅
+			Tooltip: ""
+		}
+
+		Tin: {
+			Label: 錫
+			Tooltip: ""
+		}
+
+		Silver: {
+			Label: 銀
+			Tooltip: ""
+		}
+
+		Gold: {
+			Label: 金
+			Tooltip: ""
+		}
+
+		Platinum: {
+			Label: プラチナ
+			Tooltip: ""
+		}
+
+		Tungsten: {
+			Label: タングステン
+			Tooltip: ""
+		}
+
+		Amethyst: {
+			Label: アメジスト
+			Tooltip: ""
+		}
+
+		Topaz: {
+			Label: トパーズ
+			Tooltip: ""
+		}
+
+		Emerald: {
+			Label: エメラルド
+			Tooltip: ""
+		}
+
+		AmberGemspark: {
+			Label: 発光(コハク)
+			Tooltip: ""
+		}
+
+		Diamond: {
+			Label: ダイヤモンド
+			Tooltip: ""
+		}
+
+		Ruby: {
+			Label: ルビー
+			Tooltip: ""
+		}
+
+		Sapphire: {
+			Label: サファイア
+			Tooltip: ""
+		}
+
+		PlayerLightEnabled: {
+			Label: プレイヤーの発光を有効化
+			Tooltip: ""
+		}
+
+		UiScale: {
+			Label: UIの拡大率
+			Tooltip: ""
+		}
+
+		TileEffectEntries: {
+			Label: タイルの発光設定一覧
+			Tooltip: ""
+		}
+
+		EventEffectEntries: {
+			Label: イベント中の発光設定一覧
+			Tooltip: ""
+		}
+
+		BossEffectEntries: {
+			Label: ボス撃破後の発光設定一覧
+			Tooltip: ""
+		}
+
+		EntityEffectEntries: {
+			Label: エンティティの発光設定一覧
+			Tooltip: ""
+		}
+	}
+
+	LightingTileEffectEntry: {
+		Tooltip: ""
+
+		Name: {
+			Label: 名前
+			Tooltip: ""
+		}
+
+		TileIds: {
+			Label: タイルID
+			Tooltip: ""
+		}
+
+		Color: {
+			Label: 色
+			Tooltip: ""
+		}
+
+		Enabled: {
+			Label: 有効化
+			Tooltip: ""
+		}
+	}
+
+	LightingEventEffectEntry: {
+		Tooltip: ""
+
+		EventId: {
+			Label: イベントID
+			Tooltip: ""
+		}
+
+		Enabled: {
+			Label: 有効化
+			Tooltip: ""
+		}
+
+		Color: {
+			Label: 色
+			Tooltip: ""
+		}
+
+		Name: {
+			Label: 名前
+			Tooltip: ""
+		}
+
+		EventIds: {
+			Label: イベントID
+			Tooltip: ""
+		}
+	}
+
+	LightingEventId: {
+		Tooltip: ""
+
+		Party: {
+			Label: パーティ
+			Tooltip: ""
+		}
+
+		LanternNight: {
+			Label: ランタンナイト
+			Tooltip: ""
+		}
+
+		Rain: {
+			Label: 雨
+			Tooltip: ""
+		}
+
+		Sandstorm: {
+			Label: 砂嵐
+			Tooltip: ""
+		}
+
+		WindyDay: {
+			Label: 風の日
+			Tooltip: ""
+		}
+
+		Thunderstorm: {
+			Label: 雷雨
+			Tooltip: ""
+		}
+
+		Starfall: {
+			Label: 流星群
+			Tooltip: ""
+		}
+
+		BloodMoon: {
+			Label: ブラッドムーン
+			Tooltip: ""
+		}
+
+		GoblinArmy: {
+			Label: ゴブリン軍団
+			Tooltip: ""
+		}
+
+		SlimeRain: {
+			Label: スライムレイン
+			Tooltip: ""
+		}
+
+		OldOnesArmy: {
+			Label: オールドワンズ・アーミー
+			Tooltip: ""
+		}
+
+		TorchGod: {
+			Label: たいまつの神
+			Tooltip: ""
+		}
+
+		FrostLegion: {
+			Label: フロストレギオン
+			Tooltip: ""
+		}
+
+		SolarEclipse: {
+			Label: 日食
+			Tooltip: ""
+		}
+
+		PirateInvasion: {
+			Label: 海賊の侵略
+			Tooltip: ""
+		}
+
+		PumpkinMoon: {
+			Label: パンプキンムーン
+			Tooltip: ""
+		}
+
+		FrostMoon: {
+			Label: フロストムーン
+			Tooltip: ""
+		}
+
+		MartianMadness: {
+			Label: 火星の侵攻
+			Tooltip: ""
+		}
+
+		LunarEvents: {
+			Label: ルナイベント
+			Tooltip: ""
+		}
+	}
+
+	LightingBossEffectEntry: {
+		Tooltip: ""
+
+		BossId: {
+			Label: ボスID
+			Tooltip: ""
+		}
+
+		Enabled: {
+			Label: 有効化
+			Tooltip: ""
+		}
+
+		Multiplier: {
+			Label: 明るさの倍率
+			Tooltip: ""
+		}
+
+		Name: {
+			Label: 名前
+			Tooltip: ""
+		}
+
+		BossIds: {
+			Label: ボスID
+			Tooltip: ""
+		}
+
+		TargetTileGroupKeys: {
+			Tooltip: ""
+			Label: 対象タイルグループのキー
+		}
+	}
+
+	LightingBossId: {
+		Tooltip: ""
+
+		KingSlime: {
+			Label: キングスライム
+			Tooltip: ""
+		}
+
+		EyeOfCthulhu: {
+			Label: クトゥルフの目
+			Tooltip: ""
+		}
+
+		EaterOfWorlds: {
+			Label: イーターオブワールド
+			Tooltip: ""
+		}
+
+		BrainOfCthulhu: {
+			Label: クトゥルフの脳
+			Tooltip: ""
+		}
+
+		EvilBiomeBoss: {
+			Label: 邪悪なバイオームのボス
+			Tooltip: ""
+		}
+
+		QueenBee: {
+			Label: 女王蜂
+			Tooltip: ""
+		}
+
+		Skeletron: {
+			Label: スケルトロン
+			Tooltip: ""
+		}
+
+		Deerclops: {
+			Label: ディアクロップス
+			Tooltip: ""
+		}
+
+		WallOfFlesh: {
+			Label: ウォールオブフレッシュ
+			Tooltip: ""
+		}
+
+		QueenSlime: {
+			Label: クイーンスライム
+			Tooltip: ""
+		}
+
+		MechBosses: {
+			Label: メカニカルボス
+			Tooltip: ""
+		}
+
+		Twins: {
+			Label: ツインズ
+			Tooltip: ""
+		}
+
+		Destroyer: {
+			Label: デストロイヤー
+			Tooltip: ""
+		}
+
+		SkeletronPrime: {
+			Label: スケルトロンプライム
+			Tooltip: ""
+		}
+
+		Plantera: {
+			Label: プランテラ
+			Tooltip: ""
+		}
+
+		Golem: {
+			Label: ゴーレム
+			Tooltip: ""
+		}
+
+		DukeFishron: {
+			Label: デュークフィッシュロン
+			Tooltip: ""
+		}
+
+		EmpressOfLight: {
+			Label: エンプレスオブライト
+			Tooltip: ""
+		}
+
+		LunaticCultist: {
+			Label: 狂気の崇拝者
+			Tooltip: ""
+		}
+
+		MoonLord: {
+			Label: ムーンロード
+			Tooltip: ""
+		}
+
+		DarkMage: {
+			Label: ダークメイジ
+			Tooltip: ""
+		}
+
+		Ogre: {
+			Label: オーガ
+			Tooltip: ""
+		}
+
+		Betsy: {
+			Label: ベッツィ
+			Tooltip: ""
+		}
+
+		FlyingDutchman: {
+			Label: フライング・ダッチマン
+			Tooltip: ""
+		}
+
+		MourningWood: {
+			Label: 嘆きの樹
+			Tooltip: ""
+		}
+
+		Pumpking: {
+			Label: パンプキング
+			Tooltip: ""
+		}
+
+		Everscream: {
+			Label: エバースクリーム
+			Tooltip: ""
+		}
+
+		SantaNk1: {
+			Label: サンタ-NK1
+			Tooltip: ""
+		}
+
+		IceQueen: {
+			Label: 氷の女王
+			Tooltip: ""
+		}
+
+		MartianSaucer: {
+			Label: マーズソーサー
+			Tooltip: ""
+		}
+
+		SolarPillar: {
+			Label: ソーラーピラー
+			Tooltip: ""
+		}
+
+		NebulaPillar: {
+			Label: ネビュラピラー
+			Tooltip: ""
+		}
+
+		VortexPillar: {
+			Label: ボルテックスピラー
+			Tooltip: ""
+		}
+
+		StardustPillar: {
+			Label: スターダストピラー
+			Tooltip: ""
+		}
+	}
+
+	LightingEntityEffectEntry: {
+		Tooltip: ""
+
+		Name: {
+			Label: 名前
+			Tooltip: ""
+		}
+
+		Enabled: {
+			Label: 有効化
+			Tooltip: ""
+		}
+
+		Color: {
+			Label: 色
+			Tooltip: ""
+		}
+
+		IncludePlayer: {
+			Label: プレイヤーを対象に含める
+			Tooltip: ""
+		}
+
+		IncludeAllEnemies: {
+			Label: すべての敵を対象に含める
+			Tooltip: ""
+		}
+
+		IncludeAllProjectiles: {
+			Label: すべての発射物を対象に含める
+			Tooltip: ""
+		}
+
+		NpcIds: {
+			Label: NPC ID
+			Tooltip: ""
+		}
+
+		ProjectileIds: {
+			Label: 発射物ID
+			Tooltip: ""
+		}
 	}
 }
 
+"Keybinds.Lighting Settings Panel.DisplayName": 発光設定パネル
