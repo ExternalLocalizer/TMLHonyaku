@@ -15,9 +15,9 @@ Common: {
 	DefM2: "[i:156]防御力 乗数 2:"
 	DefD1: "[i:156]防御力 除数1"
 	DefD2: "[i:156]防御力 除数2:"
-	ProjDam: "[i:40]敵対投射物の対プレイヤーダメージ"
-	HostileProjectileDamageDesc: 敵対投射物がプレイヤーに与える、防御力による軽減後の最終ダメージに倍率を掛けます。命中するたびに適用され、味方の投射物が敵に与えるダメージには影響しません。倍率 = (乗数 1 * 乗数 2) / (除数 1 * 除数 2)。
-	TownAttackDamageDesc: タウンNPCが選んだ攻撃のダメージに、通常のワールド進行度補正が掛かる前に倍率を適用します。NPCの接触ダメージは基礎値に使いません。倍率 = (乗数 1 * 乗数 2) / (除数 1 * 除数 2)。
+	ProjDam: "[i:40]敵対投射物のプレイヤーへのダメージ"
+	HostileProjectileDamageDesc: 敵対投射物がプレイヤーに与える、防御力による軽減後の最終ダメージに倍率を掛けます。命中するたびに適用され、味方の投射物が敵に与えるダメージには影響しません。倍率 = （乗数 1 * 乗数 2） / （除数1 * 除数2）。
+	TownAttackDamageDesc: タウンNPCが選んだ攻撃のダメージに、通常のワールド進行度補正が掛かる前に倍率を適用します。タウンNPCの接触ダメージは基礎値に使いません。倍率 = （乗数 1 * 乗数 2） / （除数1 * 除数2）。
 	NPCsParameters: "[i:2222]NPCs"
 	KS: "[i:2493]キングスライム"
 	EoC: "[i:2112]クトゥルフの目"
@@ -233,7 +233,7 @@ Editor: {
 	LegacyMultipliersHint: 旧設定の値です。この段階で「継承」を選ぶと適用されます。
 	LegacyMultipliersExpanded: グループの旧倍率
 	LegacyMultipliersCollapsed: グループの旧倍率
-	GroupMembersHint: グループに属するNPCを表示します。NPCを選ぶとカタログの詳細が開きます。
+	GroupMembersHint: グループに属するNPCを表示します。NPCを選ぶとカタログのNPCカードが開きます。
 	GroupMembersUnavailable: このセクションにはNPCグループが設定されていません。
 	GroupMembersEmpty: 条件に一致するNPCが見つかりません。
 	GroupMembers: グループ内のNPC
@@ -319,7 +319,7 @@ Editor: {
 	ValueSortReset: 選択をリセットして通常の並び順に戻す
 	ValueSortAllMods: TerrariaとすべてのMod
 	ValueSortChooseStat: 数値で並べ替えるステータスを選んでください。ステータスを選ばずにModで絞り込むこともできます。
-	ValueSortTieHint: 値が同じ場合は、名前・Mod・IDのいずれか現在の並び順に従います。
+	ValueSortTieHint: 値が同じ場合は、現在選択中の並び順に従います（名前・Mod・ID）。
 	ValueSortLoadingHint: 並べ替えの設定を切り替えると、NPCの値の再計算に時間がかかる場合があります。
 	ValueSortProgress: 値を計算中：{0} / {1}。完了までは通常の並び順で表示します。
 	ValueSortUnknown: 単一の数値で表せないNPC：{0}体。これらは数値があるNPCの後に表示されます。
@@ -368,7 +368,7 @@ Editor: {
 
 		難易度ボタンの左にある [deicon:SeedButton] 木のアイコンから特殊シードのルールを開けます。複数のルールを組み合わせられ、[deicon:TrashButton] ゴミ箱ですべて無効にできます。Get fixed boiは全ルールを有効にします。For the Worthyとマスターを組み合わせると、レジェンダリー難易度になります。ワールドを再生成せずにゲーム内のルールを変更できます。変更には編集権限が必要で、ワールドに保存されます。
 
-		絞り込みボタンの隣の [deicon:SortValueButton]「数値で並べ替え」では、体力・ダメージ・防御力のいずれかと、並び順、値の基準、出典Modを組み合わせられます。「ルール適用後」と「ルール適用前」は、NPCカードに表示される現在の難易度での値と同じです。「参考値」はゲームデータの値です。値は順次計算されます。単一の数値で表せないNPCは後ろに並び、同じ値のNPCは名前・Mod・IDのいずれか現在の並び順に従います。[deicon:TrashButton] ゴミ箱で並べ替えをリセットできます。検索とカテゴリの絞り込みは維持されます。
+		絞り込みボタンの隣の [deicon:SortValueButton]「数値で並べ替え」では、体力・ダメージ・防御力のいずれかと、並び順、値の基準、出典Modを組み合わせられます。「ルール適用後」と「ルール適用前」は、NPCカードに表示される現在の難易度での値と同じです。「参考値」はゲームデータの値です。値は順次計算されます。単一の数値で表せないNPCは後ろに並び、同じ値のNPCは、現在選択中の並び順に従います（名前・Mod・ID）。[deicon:TrashButton] ゴミ箱で並べ替えをリセットできます。検索とカテゴリの絞り込みは維持されます。
 
 		NPCカードを選ぶと、右側に画像と現在の難易度でのステータスが表示されます。ステータスのボタンを押すと編集できます。画像の下に [deicon:MoreInfoButton]「詳細」と [deicon:UpdateButton]「更新」があります。「詳細」では値の計算と、ワールド内で最も近くにいる同種のNPCの情報を確認できます。戦闘フェーズや他のModによって、戦闘中の値が変わる場合があります。
 		'''
@@ -411,7 +411,7 @@ Editor: {
 	RuleSnapshotHint: 最後に更新したときのルールです。
 	UpcomingRules: 次回の出現に適用されるルール
 	RulePolicyNote: 倍率は現在の計算値に掛け、固定値は計算値を置き換えます。最後に丸め処理と範囲制限を適用します。
-	CurrentNpcSnapshot: 最も近くにいるNPCの記録
+	CurrentNpcSnapshot: 最も近くにいる生存NPCの記録
 	FrozenAtSpawn: 出現時に確定したルール
 	SpawnPolicyHint: 設定を変更しても、出現済みのNPCのステータスは再計算されません。戦闘フェーズや他のModの影響で、現在値が変わることがあります。
 	SpawnSourceUnavailable: 出現時に適用されたルールの取得元を確認できません。
@@ -500,7 +500,7 @@ Editor: {
 	RuleMode: モード
 	AdditionalData: 追加データ
 	AbsentValue: なし
-	ServerHostOnly: ホスト、またはサーバー上で編集権限を付与されたプレイヤーが設定を保存できます。
+	ServerHostOnly: 設定を保存できるのは、ホスト、またはサーバー上で編集権限を付与されたプレイヤーだけです。
 	ServerInvalidConfig: 無効な設定値が含まれるため、サーバーが要求を拒否しました。
 	ServerStaleConfig: サーバーの設定が変わりました。編集を破棄して現在の値を確認し、やり直してください。
 	ServerSaveFailed: サーバーで保存やバックアップの準備ができませんでした。サーバーのログを確認してください。
@@ -558,7 +558,7 @@ Editor: {
 	PresetImportButton: インポート
 	PresetExportHint: 指定したプリセットをクリップボードにコピーし、他のプレイヤーと共有できます。現在の設定は変わりません。
 	PresetImportHint: クリップボードのテキストから、入力した名前でプリセットをこの端末に作成します。形式と5つの設定すべてを検証します。既存のプリセットは上書きせず、ゲームの設定にも適用しません。
-	PresetExchangeScope: エクスポートすると、プリセットをクリップボードにコピーします。取り込むには、新しい名前を入力して「インポート」を押してください。現在の設定は変わりません。
+	PresetExchangeScope: エクスポートすると、プリセットをクリップボードにコピーします。インポートするには、新しい名前を入力して「インポート」を押してください。現在の設定は変わりません。
 	PresetExported: クリップボードにコピーしたプリセット：
 	PresetOverviewButton: 全セクション
 	PresetOverviewButtonHint: プリセットの全5セクションの差分を表示します。セクションを選ぶと詳細な比較が表示されます。設定は適用されません。
@@ -786,7 +786,7 @@ Editor: {
 	DifficultyNormal: クラシック
 	DifficultyExpert: エキスパート
 	DifficultyMaster: マスター
-	PreviewOwnerHealth: 管理元の共有体力
+	PreviewOwnerHealth: 共有体力の管理元
 	NpcPreviewUnavailable: プレビューはまだ利用できません
 	PreviewBriefHint: 戦闘中のステータスは異なる場合があります。
 	NpcPreviewHint: 現在の難易度で新たに出現するNPCのステータスを計算した値です。戦闘中のステータスは異なる場合があります。

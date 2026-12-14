@@ -155,7 +155,7 @@ DeveloperConfig: {
 	# Fancy Sky
 	
 	ShowFancySkyColorGradients: {
-		Label: 空のグラデーションを表示
+		Label: 空の色グラデーションを表示
 		Tooltip:
 			'''
 			「ファンシーな空」で使用する色のグラデーションを表示します。
@@ -305,7 +305,7 @@ PreferencesConfig: {
 			主にたいまつの炎に影響します。
 
 			[c/FF00FF:レンダーモード][c/FF80FF:を][c/FF00FF:拡張HDRレンダリング][c/FF80FF:に設定すると、この設定が有効になります。]
-			[c/FF80FF:この設定が無効になるのは、][c/FF00FF:トーンマッピング方式][c/FF80FF:が次の場合です。][c/FF00FF:リニア]
+			[c/FF00FF:トーンマッピング方式][c/FF80FF:が][c/FF00FF:リニア][c/FF80FF:のとき、この設定は効果がありません。]
 			'''
 	}
 
@@ -394,10 +394,10 @@ PreferencesConfig: {
 	}
 
 	AmbientOcclusionIntensity: {
-		Label: 周囲の光の指数 (%)
+		Label: 周囲の光の指数(%)
 		Tooltip:
 			'''
-			周囲の光が光に与える影響の強さを調整します。
+			光が周囲の光から受ける影響の強さを調整します。
 
 			値が大きいほど、影が広く濃くなります。
 			'''
@@ -448,10 +448,10 @@ PreferencesConfig: {
 	}
 
 	FancyLightingEngineNonSolidOpaque: {
-		Label: ソリッドでないタイルからの影
+		Label: 非ソリッドタイルからの影
 		Tooltip:
 			'''
-			ソリッドでないタイルから光が失われるかどうかを切り替えます
+			非ソリッドタイルから光が失われるかどうかを切り替えます
 
 			主につる植物に影響します
 			'''
@@ -460,7 +460,7 @@ PreferencesConfig: {
 	# Fancy Sky
 	
 	FancySkyColorGradientsPreset: {
-		Label: 空の光のグラデーションプリセット
+		Label: 空の光の色グラデーションのプリセット
 		Tooltip:
 			'''
 			空の光に使用する色のグラデーションを選択します。
@@ -681,7 +681,7 @@ LightingConfig: {
 			ファンシーライティングエンジンで時間的最適化を使用します。
 
 			前回の照明更新時のデータを使って、ライティング品質を調整します。
-			光が強い場所での描画処理が速くなります。
+			光が強い場所でのライティング処理が速くなります。
 			ライティング品質がわずかに低下する場合があります。
 
 			[c/80FF80:この設定を有効にすると][c/00FF00:パフォーマンスが向上][c/80FF80:します。]
@@ -869,6 +869,6 @@ Snippets: {
 	RequireFancyAtmosphereOrFancySkyLightColors: "[c/FF00FF:ファンシーな大気][c/FF80FF:または][c/FF00FF:空の光の色][c/FF80FF:を][c/FF00FF:有効][c/FF80FF:にすると、この設定を適用できます。]"
 	RequireFancyAtmosphereOrFullHdr: "[c/FF00FF:ファンシーな大気][c/FF80FF:または][c/FF00FF:拡張HDRレンダリング][c/FF80FF:を][c/FF00FF:有効][c/FF80FF:にすると、この設定を適用できます。]"
 	RequireFancySkyLightShading: "[c/FF00FF:空の光による陰影][c/FF80FF:を][c/FF00FF:有効][c/FF80FF:にすると、この設定を適用できます。]"
-	NoEffectLinearToneMapping: "[c/FF80FF:この設定が無効になるのは、][c/FF00FF:トーンマッピング方式][c/FF80FF:が次の場合です。][c/FF00FF:リニア]"
+	NoEffectLinearToneMapping: "[c/FF00FF:トーンマッピング方式][c/FF80FF:が][c/FF00FF:リニア][c/FF80FF:のとき、この設定は効果がありません。]"
 	RequireRequireRenderModeFullHdrAndHdrBloom: "[c/FF00FF:拡張HDRレンダリング][c/FF80FF:と][c/FF00FF:ブルーム][c/FF80FF:を両方とも][c/FF00FF:有効][c/FF80FF:にすると、この設定を適用できます。]"
 }
