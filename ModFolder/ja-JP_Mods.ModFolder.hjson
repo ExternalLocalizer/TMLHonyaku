@@ -296,17 +296,17 @@ UI: {
 
 	SortButtons: {
 		FolderModSortModes: {
-			Custom.Tooltip: フォルダとModのカスタム順序
-			FolderFirst.Tooltip: フォルダを先に表示
-			ModFirst.Tooltip: Modを先に表示
+			Custom.Tooltip: "{$Mods.ModFolder.Configs.FolderModSortModes.Custom.Tooltip}"
+			FolderFirst.Tooltip: "{$Mods.ModFolder.Configs.FolderModSortModes.FolderFirst.Tooltip}"
+			ModFirst.Tooltip: "{$Mods.ModFolder.Configs.FolderModSortModes.ModFirst.Tooltip}"
 		}
 
 		FolderMenuSortModes: {
-			Custom.Tooltip: フォルダとModのカスタム順序
-			RecentlyUpdated.Tooltip: 変更が新しい順に並べ替え
-			OldlyUpdated.Tooltip: 変更が古い順に並べ替え
-			DisplayNameAtoZ.Tooltip: Mod名をアルファベット順に並べ替え
-			DisplayNameZtoA.Tooltip: Mod名をアルファベットの逆順に並べ替え
+			Custom.Tooltip: "{$Mods.ModFolder.Configs.FolderMenuSortModes.Custom.Tooltip}"
+			RecentlyUpdated.Tooltip: "{$Mods.ModFolder.Configs.FolderMenuSortModes.RecentlyUpdated.Tooltip}"
+			OldlyUpdated.Tooltip: "{$Mods.ModFolder.Configs.FolderMenuSortModes.OldlyUpdated.Tooltip}"
+			DisplayNameAtoZ.Tooltip: "{$Mods.ModFolder.Configs.FolderMenuSortModes.DisplayNameAtoZ.Tooltip}"
+			DisplayNameZtoA.Tooltip: "{$Mods.ModFolder.Configs.FolderMenuSortModes.DisplayNameZtoA.Tooltip}"
 		}
 
 		ToBeEnabled.Tooltip: 有効化予定のModのみ表示
@@ -335,7 +335,7 @@ UI: {
 		'''
 		フォルダを削除してもよろしいですか？
 		Shiftキーを押すとインデックスを削除します
-		Ctrlキーを押すとフォルダ内のすべてのModを購読解除します
+		Ctrlキーを押すとフォルダ内のすべてのModをサブスクライブ解除します
 		Altキーを押すとインデックスを削除し、内容を現在のフォルダに移動します
 		'''
 	DeleteFolderDoubleConfirmText: フォルダ内のすべてのModをサブスクライブ解除してもよろしいですか？
@@ -387,8 +387,8 @@ UI: {
 		DownloadModError: Modのダウンロードエラー！詳細はログを確認してください。
 		CantFindModInWorkshop: ワークショップでModが見つかりません: {0} ({1})
 		CantFindModInWorkshopWithoutDisplayName: ワークショップでModが見つかりません: {0}
-		NoPublishIdStored: Modの公開IDが保存されていません: {0} ({1})
-		NoPublishIdStoredWithoutDisplayName: Modの公開IDが保存されていません: {0}
+		NoPublishIdStored: ModのPublish IDが保存されていません: {0} ({1})
+		NoPublishIdStoredWithoutDisplayName: ModのPublish IDが保存されていません: {0}
 		DownloadModSucceed: Modのダウンロードが完了しました: {0} ({1})
 		EnableNotAllowedWhenLoading: 読み込み中はModを有効化できません！
 		DisableNotAllowedWhenLoading: 読み込み中はModを無効化できません！
@@ -497,7 +497,7 @@ Configs: {
 		}
 
 		DefaultFolderModSortMode: {
-			Label: フォルダとModの表示順
+			Label: フォルダとModのデフォルト表示順
 			Tooltip: ""
 		}
 
@@ -520,7 +520,7 @@ Configs: {
 			Label: サブスクライブ解除を高速化
 			Tooltip:
 				'''
-				複数のModのサブスクライブ解除が速くなりますが、処理中に動作が重くなりやすくなります。
+				複数のModをサブスクライブ解除する際、有効にすると速くなりますが動作が重くなりやすくなります。無効にすると遅くなりますが負荷は軽くなります。
 				（解除するModごとに1つのタスクを実行します）
 				'''
 		}
@@ -730,7 +730,7 @@ Configs: {
 
 		RecentlyUpdated: {
 			Label: 変更が新しい順
-			Tooltip: 最終変更日時が新しい順に並べ替えます。
+			Tooltip: "{$tModLoader.ModsSortRecently}"
 		}
 
 		OldlyUpdated: {
@@ -740,12 +740,12 @@ Configs: {
 
 		DisplayNameAtoZ: {
 			Label: アルファベット順
-			Tooltip: Mod名をアルファベット順に並べ替えます。
+			Tooltip: "{$tModLoader.ModsSortNamesAlph}"
 		}
 
 		DisplayNameZtoA: {
-			Label: アルファベットの逆順
-			Tooltip: Mod名をアルファベットの逆順に並べ替えます。
+			Label: 逆アルファベット順
+			Tooltip: "{$tModLoader.ModsSortNamesReverseAlph}"
 		}
 	}
 

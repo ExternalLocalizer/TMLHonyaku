@@ -231,7 +231,7 @@ BackgroundConfig: {
 	}
 
 VanillaFog: {
-		Label: バニラ背景への霧の追加
+		Label: バニラ背景の霧
 		Tooltip:
 			'''
 			ゲーム標準の環境背景（World Echoの背後に描かれる山や森林など）に、
@@ -241,17 +241,17 @@ VanillaFog: {
 	}
 
 	NoFogInDarkBiomes: {
-		Label: 暗い環境で霧を非表示にする
+		Label: 暗いバイオームでの霧を無効化
 		Tooltip:
 			'''
-			Calamityのアストラル感染など、他Modの非常に暗い環境に入ると霧が徐々に消え、
-			そこから離れると再び霧が現れます。背景そのものは非表示になりません。
-			暗い環境で明るい霧が浮いて見えるのを防ぎます。
+			Calamityのアストラル感染など、他Modの非常に暗いバイオームに入ると霧が徐々に消え、
+			そこから離れると再び霧が現れます。背景そのものは表示されたままです。
+			暗いバイオームでは明るい霧が浮いて見えるためです。
 			'''
 	}
 
 	DarkBiomeBrightness: {
-		Label: 暗い環境での背景の明るさ
+		Label: 暗いバイオームでの背景の明るさ
 		Tooltip:
 			'''
 			Calamityのアストラル感染など、他Modの非常に暗い環境でのWorld Echoの背景の明るさを設定します。

@@ -1,5 +1,5 @@
 PylonMessage: {
-	PylonConfig: PylonShieldConfig
+	PylonConfig: Pylon Shield 設定
 	PylonProtection: パイロン保護
 	Active: 有効
 	Inactive: 無効
@@ -10,10 +10,8 @@ PylonMessage: {
 	EvilBlocks: 邪悪なブロック、掃除
 	Absorb: HP
 	NoStars: 星が足りていない
-	PylonClientConfig: パイロンシールドクライアント設定
-	#"PylonShieldClientConfig"
-	PylonServerConfig: パイロンシールドサーバー設定
-	#"PylonShieldServerConfig"
+	PylonClientConfig: Pylon Shield クライアント設定
+	PylonServerConfig: Pylon Shield サーバー設定
 	PylonNoRange: このパイロンの近くで[i:66]を使用すると射程が伸びる
 	PurifyTip: 浄化
 	AbsorbTip: 保護
@@ -22,33 +20,33 @@ PylonMessage: {
 	NoProjectile: 近くのパイロンは投擲物から身を守らなくなる
 	ConsumeTip: 消費
 	NoTeleport: 使用するにはこのパイロンにテレポートできる必要がある
-	UpkeepLoss: 維持消耗
+	UpkeepLoss: 維持費
 	PylonDepleted: パイロンの保護範囲が消失しました。近くで[i:66]を使用して回復させてください。
 }
 
 Configuration: {
-	PylonSettingsHeader: パイロン保護設定[c/9ec9ff:(サーバー)]
-	PylonPreventEvils: "[i:784] パイロン付近のクリムゾン/腐敗の広がりを無効化"
-	PylonPreventEvilsTooltip: 不浄、クリムゾンのバイオームブロックがパイロンの範囲内に広がるのを止めます
-	PylonPreventHallow: "[i:781]パイロンの近くで聖域の広がりを無効化"
-	PylonPreventHallowTooltip: パイロンの範囲内で、神聖化されたバイオーム・ブロックが広がるのを止めます
+	PylonSettingsHeader: パイロン保護設定 [c/9ec9ff:(サーバー)]
+	PylonPreventEvils: "[i:784] パイロン付近での真紅/不浄の広がりを無効化"
+	PylonPreventEvilsTooltip: 不浄と真紅のバイオームブロックがパイロンの範囲内に広がるのを止めます
+	PylonPreventHallow: "[i:781] パイロンの近くで聖域の広がりを無効化"
+	PylonPreventHallowTooltip: パイロンの範囲内で、聖域のバイオーム・ブロックが広がるのを止めます
 	PylonBlockSolution: "[i:779] 環境変更銃を無効化"
-	PylonBlockSolutionTooltip: パイロンの範囲内で腐敗、深紅、神聖の溶液を無効化します
+	PylonBlockSolutionTooltip: パイロンの範囲内では、不浄・真紅・聖域の環境変更液を使用できなくなります
 	PylonActiveClean: "[i:780] パイロンのアクティブクリーニングを無効化"
 	PylonActiveCleanTooltip: パイロンの範囲内にある既存の邪悪なブロックを、パイロンが能動的にクリーニングするのを止めます
 	PylonAuraHeader: パイロンオーラのクライアント設定 [c/ff9eb4:(値の設定は慎重に行ってください！)]
 	PylonAuraIndicator: "[i:4876] パイロンの半径オーラ表示を無効化"
-	PylonAuraIndicatorTooltip: パイロンの保護範囲の視覚インジケータを隠します
+	PylonAuraIndicatorTooltip: パイロンの保護範囲の自動点滅表示を隠します。粉、星、またはバニラ/Modのパイロンを所持している間は、引き続き範囲が継続的にプレビュー表示されます。
 	PylonAuraID: "[i:75] パイロンオーラのパーティクルID"
 	PylonAuraIDTooltip: パイロンオーラのパーティクル効果
-	# (WARNING: Changing this setting may crash the game!)\n
+	# 警告：この設定を変更すると、ゲームがクラッシュする場合があります。
 	PylonAuraRotation: "[i:18]パイロンオーラの回転速度"
 	PylonAuraRotationTooltip: オーラ粒子の回転速度。
 	PylonAuraSize: "[i:18] パイロンオーラの粒子サイズ"
 	PylonAuraSizeTooltip: パイロンオーラのパーティクルサイズ
 	PylonAuraSpread: "[i:18] パイロンオーラのパーティクルの広がり"
 	PylonAuraSpreadTooltip: パイロンオーラの各パーティクル間の距離
-	PylonAuraDuration: "[i:18] パイロンオーラ粒子持の続時間"
+	PylonAuraDuration: "[i:18] パイロンオーラ粒子の持続時間"
 	PylonAuraDurationTooltip: オーラ粒子の寿命
 	ExtrasHeader: エクストラ
 	PylonDebug: "[i:1344] デバッグモード"
@@ -60,14 +58,14 @@ Configuration: {
 	PylonActiveCleanRandom: "[i:18] パイロンアクティブ・クリーニングチャンス"
 	PylonActiveCleanRandomTooltip: 1/Xの確率でパイロンアクティブクリーニングが呼び出されます
 	PylonBlockProjectile: "[i:2177] パイロンの投射防御を無効化"
-	PylonBlockProjectileTooltip: Pylonが飛んでくる弾丸を減らし、破壊するのを無効化します
+	PylonBlockProjectileTooltip: パイロンが飛んでくる弾丸を減らし、破壊するのを無効化します
 	PylonAuraIntensity: "[i:18] パイロンオーラ粒子の速度"
-	PylonAuraIntensityTooltip: オーラ粒子の速度.
+	PylonAuraIntensityTooltip: オーラ粒子の速度。
 	PylonServerAuth: "[i:1344] ローカル認証を要求"
 	PylonServerAuthTooltip:
 		'''
-		サーバーと同じネットワーク上にいるプレイヤーだけが、この設定を変更することができます
-		クライアントのコンフィグは、権限に関係なく誰でも自由に編集することができます
+		サーバー本体のコンピューターから接続しているプレイヤーのみ、この設定を変更できます
+		クライアント設定は、権限に関係なく誰でも自由に編集できます
 		'''
 	PylonPreventModded: "[i:782] パイロン付近でのMod/カスタム拡散の無効化"
 	PylonPreventModdedTooltip:
@@ -79,17 +77,17 @@ Configuration: {
 	CustomBlockHeader:
 		'''
 		カスタムタイルの変換:
-		キー:パイロンの対象となる（邪悪な）ブロック
-		➤ 値:パイロンからの変換後の（浄化された）ブロック
+		➤ キー: パイロンの対象となる（邪悪な）ブロック
+		➤ 値: パイロンからの変換後の（浄化された）ブロック
 		'''
 	CustomBlock: 変換するタイル/壁:
 	CustomBlockTooltip:
 		'''
 		非ブロック/壁アイテムを選択することはできません！
-		ブロックとブロック、壁と壁のペアのみが許可されます
+		ブロック同士、壁同士のペアのみが許可され、重複はできません
 		「キーブロック」は、その「値ブロック」がすでに存在する場合は作成できません
 		'''
-	InvalidConfig: ローカルサーバーアドレスと一致しません、Mod: PylonShiel
+	InvalidConfig: サーバー本体のコンピューター上のプレイヤーのみ、この設定を変更できます
 	PermissionDenied: "{0}に必要な権限がありません。"
 	PylonRequireActive: "[i:4951] パイロン保護を有効化"
 	PylonRequireActiveTooltip:
@@ -109,8 +107,8 @@ Configuration: {
 		'''
 		浄化によるパイロンの保護範囲の減少速度を調整します。
 		1 = デフォルト
-		2 = 2倍
-		0.5 = 半分。
+		2 = 2倍の速さ
+		0.5 = 半分の速さ
 		'''
 }
 

@@ -12,7 +12,7 @@ Projectiles: {
 }
 
 Keybinds: {
-	ModifyActive.DisplayName: デフォルトグループの近接改造を切り替え
+	ModifyActive.DisplayName: 近接改造の有効／無効を切り替え
 	ConfigSaveLoaderActive.DisplayName: 設定セーブローダーを開く
 	GroupManagerActive.DisplayName: 武器グループマネージャーを開く
 }
@@ -171,7 +171,7 @@ WeaponGroup: {
 
 	BindConfigName: {
 		Label: このグループの設定
-		$parentVal: Mods.CoolerItemVisualEffect.WeaponGroup.BindConfigName.$parentVal
+		$parentVal: "ローカル設定と併用:{0}"
 	}
 
 	WeaponList.Label: 武器リスト
@@ -317,8 +317,8 @@ Configs: {
 		}
 
 		WeaponColorAlpha: {
-			Label: 武器の対角線の色
-			Tooltip: 武器の対角線の色の係数
+			Label: 斜線
+			Tooltip: 武器の斜線色の係数
 		}
 
 		HeatMapAlpha: {
@@ -628,12 +628,12 @@ Configs: {
 		}
 
 		useWeaponDisplay: {
-			Label: 武器を背中に表示
+			Label: 武器表示の切り替え
 			Tooltip: ""
 		}
 
 		firstWeaponDisplay: {
-			Label: キャラクター選択画面で武器を背中に表示
+			Label: プレイヤー画面での武器表示
 			Tooltip: ""
 		}
 
@@ -932,7 +932,7 @@ Configs: {
 				W.G.M.下部の本のアイコンをクリックすると、詳しい操作方法を確認できます。
 
 				[c/0099FF:--重要--]
-				新バージョンで武器が使えない場合は、サーバー設定の「近接改造レベル」を確認してください。
+				新バージョンで武器が使えない場合は、サーバー設定の「近接改造レベル」を確認してください。（各値の意味は後述します）
 				武器グループマネージャーで、デフォルトグループにシーケンスを設定してください。
 				「なし」と表示される場合は、シーケンスを割り当て直してください。
 
@@ -940,7 +940,7 @@ Configs: {
 				'''
 		}
 
-AnnouncementForMeleeModifyLevel: {
+		AnnouncementForMeleeModifyLevel: {
 			Label: 「近接改造レベル」の詳細
 			Tooltip:
 				'''
@@ -978,8 +978,8 @@ AnnouncementForMeleeModifyLevel: {
 }
 
 Misc: {
-	MeleeModifyActive: デフォルトグループの近接改造を有効にしました
-	MeleeModifyDeactive: デフォルトグループの近接改造を無効にしました
+	MeleeModifyActive: 近接改造を有効にしました
+	MeleeModifyDeactive: 近接改造を無効にしました
 	UselessConfig:
 		'''
 		申し訳ない

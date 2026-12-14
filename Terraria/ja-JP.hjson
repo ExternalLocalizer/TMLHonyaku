@@ -20512,7 +20512,7 @@ tModLoader: {
 	MenuDownloadModsDescription: ゲーム内のModブラウザで、Modの検索、ダウンロード、アップデートができます。
 	MenuMods: Mod
 	MenuManageMods: Modの管理
-	MenuManageModsDescription: 有効なModの管理、Modの削除、Modパックの設定を行います。
+	MenuManageModsDescription: Modの有効化・無効化、Modの削除、Modパックの設定を行います。
 	MenuModSources: Modのソース
 	MenuDevelopMods: Modの開発
 	MenuDevelopModsDescription: 自作のMODソースコードを使用して、他の人が使用できるMODを開発し、公開できます。
@@ -20545,7 +20545,7 @@ tModLoader: {
 		'''
 	ShowNewUpdatedModsInfoMessage:
 		'''
-		前回の起動時以降、以下のMODがworkshopから追加または更新されました（このメッセージは設定で無効にできます）：
+		前回の起動以降、以下のMODがworkshopから追加または更新されました（このメッセージは設定で無効にできます）：
 
 		'''
 	ShowNewUpdatedModsInfoMessageNewMods:
@@ -20590,12 +20590,12 @@ tModLoader: {
 		このMODは自動的に更新されました
 		前回のバージョン：{0}
 		'''
-	ModAddedSinceLastLaunchMessage: このMODは前回の起動時以降に追加されたものです。
+	ModAddedSinceLastLaunchMessage: このMODは前回の起動以降に追加されたものです。
 	ViewOnGitHub: GitHubで表示
 	tModLoaderSettings: tModLoaderの設定
 	ModMenuSwap: テーマを切り替え
-	MenuModsEnabled: "{0} 個のModが有効"
-	MenuModUpdatesAvailable: （{0} 個のアップデートが利用可能！）
+	MenuModsEnabled: "{0}個のModが有効"
+	MenuModUpdatesAvailable: （{0}個のアップデートが利用可能！）
 	AudioNotSupported: オーディオハードウェアが見つかりません。すべてのオーディオを無効にします。
 	SwitchVersionInfoButton: tModLoaderのバージョンを切り替える
 	SwitchVersionInstructions: 切り替えたいバージョンを選択してください。ゲームは自動的に終了し、Steamが対象バージョンをダウンロードします。ダウンロード完了後、もう一度ゲームを起動してください。
@@ -20698,7 +20698,7 @@ tModLoader: {
 	ModsShowAllMods: すべてのModを表示
 	ModsShowEnabledMods: 有効なModのみ表示
 	ModsShowDisabledMods: 無効なModのみ表示
-	ModsShowAllLibraryTypes: すべてのModを表示
+	ModsShowAllLibraryTypes: すべての種類を表示
 	ModsShowLibraryMods: ライブラリModのみ表示
 	ModsShowNonLibraryMods: ライブラリ以外のModのみ表示
 	ModsXModsFilteredByEnabled: "{0}個のModが有効・無効のフィルターによって非表示になっています。"
@@ -20707,7 +20707,7 @@ tModLoader: {
 	ModsXModsFilteredByModLibrary: "{0}個のModがライブラリModフィルターによって非表示になっています。"
 	ModsXItems: "{0} {^0:アイテム;アイテム}"
 	ModsXNPCs: "{0} {^0:NPC;NPC}"
-	ModsXTiles: "{0} タイル"
+	ModsXTiles: "{0} {^0:ブロック;ブロック}"
 	ModsXWalls: "{0} {^0:壁;壁}"
 	ModsXBuffs: "{0} {^0:バフ;バフ}"
 	ModsXMounts: "{0} {^0:マウント;マウント}"
@@ -20800,7 +20800,7 @@ ModDownloadedFromInternet: インターネットからダウンロード済み
 	WorkshopDisclaimer: このアイテムを提出すると、tModLoaderの利用規約に同意したことになります。
 	NonModOwnerPublishWarning: 「{0}」という名前のModは他のMod開発者によってすでにworkshopに公開されています。このModの開発者でない場合、公開が失敗します。これはあなたのModの場合、正しいSteamアカウントでログインしているか確認してください。すべてのModは一意の内部名を持っている必要があります。
 	SteamPublishingLimit: エラー: Steam tModLoaderの所有者のみがゲーム内からworkshopに公開できます。
-	ModWasBuiltForDebugging: エラー：Workshopにアップロードできるのは「Release」ビルドのModのみです。ゲーム内の「ビルド＋リロード」を使えば、すぐにReleaseビルドを作成できます。
+	ModWasBuiltForDebugging: エラー：Workshopにアップロードできるのは「Release」ビルドのModのみです。ゲーム内の「ビルド + リロード」を使えば、すぐにReleaseビルドを作成できます。
 	NoWorkshopAccess:
 		'''
 		エラー: Steam workshopにアクセスできません。
@@ -20831,7 +20831,7 @@ ModDownloadedFromInternet: インターネットからダウンロード済み
 		再インストールしようとしている場合は、Steamの挙動の問題であるため、ゲームを再起動してください。
 		再起動しても解決しない場合は、以下の手順を実行してください:
 		1) Steamクライアントを開く
-		2) tModLoaderworkshopでModを見つける
+		2) tModLoader workshopでModを見つける
 		3) 実際のworkshopで「購読解除」と「再購読」を行う。
 		これらの手順は、Steamが購読解除を正しく処理しない場合に必要です。
 		'''
@@ -20869,7 +20869,7 @@ ModDownloadedFromInternet: インターネットからダウンロード済み
 	LoadErrorLikelyOutdated:
 		'''
 		このModは現在のtModLoaderバージョンに合わせて更新する必要があるか、他に導入しているModの一部とバージョンの互換性がない可能性があります。
-		詳しくは「ウェブヘルプを開く」ボタンをクリックしてください。
+		詳しくは「{$tModLoader.OpenWebHelp}」ボタンをクリックしてください。
 		'''
 	LoadErrorDotNet45Required: Modを使用するには.NET Framework 4.5以上が必要です。最新の.NET Frameworkをダウンロードしてください。
 	LoadErrorDependencyMissing: 必要なModがありません: {0} (必要とするMod: {1})
@@ -21013,7 +21013,7 @@ ModDownloadedFromInternet: インターネットからダウンロード済み
 	InstallPackLocalDesc:
 		'''
 		すべてのModを無効化し、
-		Modパック内に固定保存されたバージョンのModを有効化します。
+		Modパック内でバージョンを固定して保存したModを有効化します。
 		'''
 	ModPackMismatch: 最後に使用したModパック: {0}
 	ModPackDelete: Modパックを削除
@@ -21121,7 +21121,7 @@ ModDownloadedFromInternet: インターネットからダウンロード済み
 	MBShowMSServer: サーバー専用のModを表示
 	MBShowMSNoSync: 同期なしのModを表示
 	MBTagsSelected: タグ:
-	MBTagsCategories: カテゴリ: {0}
+	MBTagsCategories: カテゴリー: {0}
 	MBTagsLanguage: 言語: {0}
 	MBTagsClear: すべてのタグ選択をクリア
 	MBClearSpecialFilter: 特殊フィルターをクリア: {0}
@@ -21195,7 +21195,7 @@ ModDownloadedFromInternet: インターネットからダウンロード済み
 	RemoveForcedMinimumZoomYes: 最小ズーム制限を解除: オン
 	RemoveForcedMinimumZoomNo: 最小ズーム制限を解除: オフ
 	AttackSpeedScalingTooltipVisibility0: 攻撃速度効果のツールチップ: すべて表示
-	AttackSpeedScalingTooltipVisibility1: 攻撃速度効果のツールチップ: 調整後の効果を表示
+	AttackSpeedScalingTooltipVisibility1: 攻撃速度効果のツールチップ: 調整後の効果のみ表示
 	AttackSpeedScalingTooltipVisibility2: 攻撃速度効果のツールチップ: 非表示
 	AllowGreaterResolutionsYes: 高解像度を許可: オン
 	AllowGreaterResolutionsNo: 高解像度を許可: オフ
@@ -21203,8 +21203,8 @@ ModDownloadedFromInternet: インターネットからダウンロード済み
 	ShowMemoryEstimatesNo: Modのメモリ推定を表示: オフ
 	ShowModMenuNotificationsYes: 新しいメインメニューテーマが追加されたときに通知: オン
 	ShowModMenuNotificationsNo: 新しいメインメニューテーマが追加されたときに通知: オフ
-	ShowNewUpdatedModsInfoYes: 最後の起動以降に更新されたworkshopModを表示: オン
-	ShowNewUpdatedModsInfoNo: 最後の起動以降に更新されたworkshopModを表示: オフ
+	ShowNewUpdatedModsInfoYes: 最後の起動以降に更新されたworkshop Modを表示: オン
+	ShowNewUpdatedModsInfoNo: 最後の起動以降に更新されたworkshop Modを表示: オフ
 	ClearMBCredentials: Modブラウザ認証情報をクリア
 	AutomaticallyEnableNewlyDownloadedModsYes: 新しくダウンロードしたModを自動的に有効化: オン
 	AutomaticallyEnableNewlyDownloadedModsNo: 新しくダウンロードしたModを自動的に有効化: オフ
@@ -21532,7 +21532,7 @@ ModDownloadedFromInternet: インターネットからダウンロード済み
 	TagsLanguage_PolishDescription: この言語向けに対応
 	TagsRating_AdultsOnly: 成人向け
 	TagsRating_AdultsOnlyDescription: 性的に露骨な内容やグラフィックを含み、成人向けです。ユーザーはコンテンツを閲覧する前に18歳以上であることを確認する必要があります。
-	TagsRating_Gore: 過激なグロテスク
+	TagsRating_Gore: 過激なグロテスク表現
 	TagsRating_GoreDescription: 過激な暴力やグロテスクな内容を含みます。
 	TagsRating_QuestionableContent: 問題のあるコンテンツ
 	TagsRating_QuestionableContentDescription: すべての視聴者に適さない可能性のある大人向けのトピックを含みます。
