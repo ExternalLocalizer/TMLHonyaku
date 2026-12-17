@@ -28,8 +28,18 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
       - name: Run Linter
-        uses: ExternalLocalizer/TmlHjsonLinter@master
+        run: |
+          curl --fail --location --retry 3 \
+            --output "$RUNNER_TEMP/TmlHjsonLinter" \
+            https://github.com/ExternalLocalizer/TmlHjsonLinter/releases/download/2025.05.05-10.36.39/TmlHjsonLinter
+          chmod +x "$RUNNER_TEMP/TmlHjsonLinter"
+          "$RUNNER_TEMP/TmlHjsonLinter" .
 
   directory-check:
     name: Directory Check
