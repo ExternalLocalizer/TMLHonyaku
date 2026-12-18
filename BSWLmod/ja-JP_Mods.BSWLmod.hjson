@@ -4,38 +4,48 @@ CommonItemtooltip: {
 	BaseXP: 適用される基礎経験値: {0}
 	RuneUse:
 		'''
-		使用するには、ホットバーで希望の武器を選択し、ルーンを右クリックする
+		経験値ルーンの鍛冶台で武器に適用する
 		成功すると、ルーンは消費される
 		'''
 	OrbUse:
 		'''
-		使用するには、ホットバーで希望の武器を選択し、オーブを右クリックする
-		成功すると、オーブは消費さる
-		このオーブを使用するには、武器がすでに経験値を獲得している必要がある
+		経験値ルーンの鍛冶台で武器に適用する
+		このオーブを使用するには、武器が経験値を獲得できる状態である必要がある
+		自分に使う場合は、通常の消費アイテムと同じように、手に持って使用する
+		成功すると、オーブは消費される
 		'''
-	BaseXPHint: 基礎経験値とは、レベル0からレベル1に到達するのに必要な経験値のことで、この数値は他のすべてのレベルに到達するのに必要な経験値を計算するのに使われる
-	EtherealRune: どのレアリティの武器でもXPを獲得し、レベルアップできるようにする
-	XPOrb: 武器に即座にXPを与える
-	WithdrawOrb: 武器からXPを即座に差し引く
+	BaseXPHint: 基礎経験値によって、レベルアップに必要な経験値が決まる
+	EtherealRune: どのレアリティの武器でも経験値を獲得してレベルアップできるようにする
+	XPOrb: 武器またはプレイヤーに即座に経験値を与える
+	WithdrawOrb: 武器またはプレイヤーから即座に経験値を差し引く
 	DormantOrb:
 		'''
 		経験値オーブにクラフトできる
-		経験値オーブは武器に即座にXPを与えるために使用される
+		経験値オーブは武器やプレイヤーに即座に経験値を与えるために使う
 		'''
 	LvlStat: レベル: {0}
+	PrestigeLvlStat: レベル: {0} (プレステージ)
+	PrestigeLvlStatPlural: レベル: {0} (プレステージ x{1})
 	PlayerLvlStat: プレイヤーレベル: {0}
-	XPStat: XP: {0} ({1} で次のレベル)
-	PlayerXPStat: プレイヤー経験値: {0} ({1} で次のレベル)
+	PlayerPrestigeLvlStat: プレイヤーレベル: {0} (プレステージ)
+	PlayerPrestigeLvlStatPlural: プレイヤーレベル: {0} (プレステージ x{1})
+	SyncLvlStat: レベル: {0} (レベル同期: {0} > {1})
+	PrestigeSyncLvlStat: レベル: {0} (レベル同期: {0} > {1}) (プレステージ)
+	PrestigeSyncLvlStatPlural: レベル: {0} (レベル同期: {0} > {2}) (プレステージ x{1})
+	SyncPrestigeLvlStat: レベル: {0} (レベル同期: {0} > {2}) (プレステージ x{1}) (プレステージ同期: x{1} > x{3})
+	XPStat: 経験値: {0} (次のレベルまであと{1})
+	PlayerXPStat: プレイヤー経験値: {0} (次のレベルまであと{1})
 	XPStat100: 経験値: {0}
 	PlayerXPStat100: プレイヤー経験値: {0}
 	DmgStat: ダメージ増加: {0}
+	PlayerResistStat: ダメージ耐性増加: {0}
 	BaseXPStat: 基礎経験値: {0}
 	NoLeveling:
 		'''
-		現在、武器はXPを獲得できず、レベルアップもできません
-		経験値のルーンを入手してレベリングを始めましょう
+		この武器は経験値を獲得できず、レベルアップもできない
+		経験値ルーンの鍛冶台を手に入れて、武器の育成を始めよう
 		'''
-	ShiftView: SHIFTを押して使用可能なルーンを表示
+	ShiftView: Shiftキーを押している間、使用可能なルーンを表示
 	ViewRunes:
 		'''
 		使用可能なルーン:
@@ -43,23 +53,61 @@ CommonItemtooltip: {
 		いずれかのエーテル経験値ルーン
 		プリズム経験値ルーン
 		機械的経験値ルーン
-		経験値ルーン
+		オーバークロック経験値ルーン
 		不安定な経験値ルーン
 		'''
 	TargetGear: 選択している武器: {0}
 	WeaponLevelUp: "{2} はレベルアップした! ({0} > {1})"
 	WeaponLevelUpDef: 武器がレベルアップ! ({0} > {1})
-	WeaponMaxOut: "{2} は最大になった! ({0} > {1})"
-	WeaponmaxOutDef: 武器が最大になった! ({0} > {1})
+	WeaponMaxOut: "{2}のレベルが最大になった！ ({0} > {1})"
+	WeaponmaxOutDef: 武器のレベルが最大になった！ ({0} > {1})
 	WeaponLevelUpPopup: 武器がレベルアップ!
-	WeaponMaxOutPopup: 武器が最大になった!
+	WeaponMaxOutPopup: 武器のレベルが最大になった！
+	WeaponPrestigePopup: 武器がプレステージした！
+	WeaponPrestige: "{2}がプレステージした！ ({0} > {1})"
+	WeaponPrestigeDef: 武器がプレステージした！ ({0} > {1})
 	PlayerLevelUp: あなたはレベルアップした! ({0} > {1})
 	PlayerMaxOut: あなたのレベルは最大になった! ({0} > {1})
 	PlayerLevelUpPopup: あなたはレベルアップした!
 	PlayerMaxOutPopup: あなたのレベルは最大になった!
+	PlayerPrestige: プレステージした！ ({0} > {1})
+	PlayerPrestigePopup: プレステージした！
 	Maxed: 最大
 	EX: EX
 	Gem: " 宝石"
+	WeaponHitMedalCap:
+		'''
+		この武器は、メダルで決まるレベル上限に到達した
+		上限が上がるまで経験値を獲得できない
+		別のメダルを入手して使うか、Modの設定でこの制限を切り替えられる
+		'''
+	PlayerHitMedalCap:
+		'''
+		メダルで決まるプレイヤーのレベル上限に到達した
+		上限が上がるまで経験値を獲得できない
+		別のメダルを入手して使うか、Modの設定でこの制限を切り替えられる
+		'''
+	MedalsOff:
+		'''
+		メダルによるレベル上限は無効になっている
+		Modの設定で、武器とプレイヤーそれぞれの上限を切り替えられる
+		'''
+	MedalOnlyForWep:
+		'''
+		メダルによるレベル上限は武器にのみ適用される
+		Modの設定で、武器とプレイヤーそれぞれの上限を切り替えられる
+		'''
+	MedalOnlyForPlr:
+		'''
+		メダルによるレベル上限はプレイヤーにのみ適用される
+		Modの設定で、武器とプレイヤーそれぞれの上限を切り替えられる
+		'''
+	MedalCapIncrease: レベル上限が{0}に上がった！
+	MunchiesMedalTip:
+		'''
+		Mod設定でメダルの効果を無効にしている場合はドロップしない
+		プレイヤーごとにドロップし、使用済みの場合はドロップしない
+		'''
 }
 
 Items: {
@@ -67,11 +115,12 @@ Items: {
 		DisplayName: 青色のエーテル経験値ルーン
 		Tooltip:
 			'''
-			{$CommonItemtooltip.EtherealRune}
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
-			このルーンは、そこそこ強力な序盤戦、イーター／脳以前の武器に最適である
+			どのレアリティの武器でも経験値を獲得してレベルアップできるようにする
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
+			イーターオブワールドやクトゥルフの脳を倒す前の、序盤のそこそこ強い武器に向いている
 			'''
 	}
 
@@ -79,11 +128,12 @@ Items: {
 		DisplayName: 水色のエーテル経験値ルーン
 		Tooltip:
 			'''
-			{$CommonItemtooltip.EtherealRune}
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
-			このルーンは、特に強いプランテラやゴーレム以降の武器、または特に弱い狂信者以降の武器に使用するのが最適である
+			どのレアリティの武器でも経験値を獲得してレベルアップできるようにする
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
+			プランテラやゴーレム撃破後の特に強い武器や、狂気の崇拝者撃破後の特に弱い武器に向いている
 			'''
 	}
 
@@ -91,11 +141,12 @@ Items: {
 		DisplayName: 緑色のエーテル経験値ルーン
 		Tooltip:
 			'''
-			{$CommonItemtooltip.EtherealRune}
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
-			このルーンはハードモード中盤の武器に最適である
+			どのレアリティの武器でも経験値を獲得してレベルアップできるようにする
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
+			ハードモード突入前の中盤の武器に向いている
 			'''
 	}
 
@@ -103,11 +154,12 @@ Items: {
 		DisplayName: 薄紫色のエーテル経験値ルーン
 		Tooltip:
 			'''
-			{$CommonItemtooltip.EtherealRune}
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
-			このルーンは、最も強いハードモード初期の武器、または特に弱いメカボス以降の武器に使用するのがベストである
+			どのレアリティの武器でも経験値を獲得してレベルアップできるようにする
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
+			ハードモード序盤の最強クラスの武器や、メカボス撃破後の特に弱い武器に向いている
 			'''
 	}
 
@@ -115,11 +167,12 @@ Items: {
 		DisplayName: 薄赤色のエーテル経験値ルーン
 		Tooltip:
 			'''
-			{$CommonItemtooltip.EtherealRune}
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
-			このルーンはハードモードの初期、メカボス以前の武器に最適である
+			どのレアリティの武器でも経験値を獲得してレベルアップできるようにする
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
+			ハードモード序盤の、メカボスを倒す前に手に入る武器に向いている
 			'''
 	}
 
@@ -127,11 +180,12 @@ Items: {
 		DisplayName: 黄緑色のエーテル経験値ルーン
 		Tooltip:
 			'''
-			{$CommonItemtooltip.EtherealRune}
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
-			このルーンはハードモードの初期、メカボス以降の武器に最適である
+			どのレアリティの武器でも経験値を獲得してレベルアップできるようにする
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
+			メカボス撃破後のほとんどの武器に向いている
 			'''
 	}
 
@@ -139,11 +193,12 @@ Items: {
 		DisplayName: 橙色のエーテル経験値ルーン
 		Tooltip:
 			'''
-			{$CommonItemtooltip.EtherealRune}
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
-			このルーンはハードモード前の後期の武器に最適である
+			どのレアリティの武器でも経験値を獲得してレベルアップできるようにする
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
+			ハードモード突入前の終盤の武器に向いている
 			'''
 	}
 
@@ -151,10 +206,11 @@ Items: {
 		DisplayName: 桃色のエーテル経験値ルーン
 		Tooltip:
 			'''
-			{$CommonItemtooltip.EtherealRune}
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
+			どのレアリティの武器でも経験値を獲得してレベルアップできるようにする
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
 			このルーンは、メカボスを最低1体倒した後に手に入る武器など、ハードモード初期の強力な武器のほとんどに使用するのが最適である
 			'''
 	}
@@ -163,10 +219,11 @@ Items: {
 		DisplayName: 紫色のエーテル経験値ルーン
 		Tooltip:
 			'''
-			{$CommonItemtooltip.EtherealRune}
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
+			どのレアリティの武器でも経験値を獲得してレベルアップできるようにする
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
 			このルーンは、他のMODのムーンロード以降の武器のほとんどに使用するのがベストである
 			'''
 	}
@@ -175,11 +232,12 @@ Items: {
 		DisplayName: 赤色のエーテル経験値ルーン
 		Tooltip:
 			'''
-			{$CommonItemtooltip.EtherealRune}
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
-			このルーンは、ほとんどの狂信者以降の武器に使用するのが最適である
+			どのレアリティの武器でも経験値を獲得してレベルアップできるようにする
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
+			狂気の崇拝者撃破後のほとんどの武器に向いている
 			'''
 	}
 
@@ -187,10 +245,11 @@ Items: {
 		DisplayName: 白色のエーテル経験値ルーン
 		Tooltip:
 			'''
-			{$CommonItemtooltip.EtherealRune}
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
+			どのレアリティの武器でも経験値を獲得してレベルアップできるようにする
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
 			このルーンは、ほとんどの序盤の武器、特に弱い武器に最適である
 			'''
 	}
@@ -199,10 +258,11 @@ Items: {
 		DisplayName: 黄色のエーテル経験値ルーン
 		Tooltip:
 			'''
-			{$CommonItemtooltip.EtherealRune}
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
+			どのレアリティの武器でも経験値を獲得してレベルアップできるようにする
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
 			このルーンは、ほとんどのプランテラ以降の武器に使用するのが最適である
 			'''
 	}
@@ -211,9 +271,12 @@ Items: {
 		DisplayName: 吸収回収オーブ
 		Tooltip:
 			'''
-			{$CommonItemtooltip.WithdrawOrb}
-			{$CommonItemtooltip.OrbUse}
-			大量のXPを差し引く
+			武器またはプレイヤーから即座に経験値を差し引く
+			経験値ルーンの鍛冶台で武器に適用する
+			このオーブを使用するには、武器が経験値を獲得できる状態である必要がある
+			自分に使う場合は、通常の消費アイテムと同じように、手に持って使用する
+			成功すると、オーブは消費される
+			大量の経験値を差し引く
 			'''
 	}
 
@@ -221,9 +284,12 @@ Items: {
 		DisplayName: 深淵の回収オーブ
 		Tooltip:
 			'''
-			{$CommonItemtooltip.WithdrawOrb}
-			{$CommonItemtooltip.OrbUse}
-			巨大な量のXPを差し引く
+			武器またはプレイヤーから即座に経験値を差し引く
+			経験値ルーンの鍛冶台で武器に適用する
+			このオーブを使用するには、武器が経験値を獲得できる状態である必要がある
+			自分に使う場合は、通常の消費アイテムと同じように、手に持って使用する
+			成功すると、オーブは消費される
+			膨大な経験値を差し引く
 			'''
 	}
 
@@ -231,8 +297,9 @@ Items: {
 		DisplayName: 大休止経験値オーブ
 		Tooltip:
 			'''
-			{$CommonItemtooltip.DormantOrb}
-			'この大きさのオーブはとても希少だ'
+			経験値オーブにクラフトできる
+			経験値オーブは武器やプレイヤーに即座に経験値を与えるために使う
+			「この大きさのオーブはとても希少だ」
 			'''
 	}
 
@@ -240,18 +307,22 @@ Items: {
 		DisplayName: 休止経験値オーブ
 		Tooltip:
 			'''
-			{$CommonItemtooltip.DormantOrb}
-			'このおおきさのオーブは珍しい'
+			経験値オーブにクラフトできる
+			経験値オーブは武器やプレイヤーに即座に経験値を与えるために使う
+			「この大きさのオーブは珍しい」
 			'''
 	}
 
 	DullXP: {
-		DisplayName: 鈍感経験値オーブ
+		DisplayName: くすんだ経験値オーブ
 		Tooltip:
 			'''
-			{$CommonItemtooltip.XPOrb}
-			{$CommonItemtooltip.OrbUse}
-			微量のXPを与える
+			武器またはプレイヤーに即座に経験値を与える
+			経験値ルーンの鍛冶台で武器に適用する
+			このオーブを使用するには、武器が経験値を獲得できる状態である必要がある
+			自分に使う場合は、通常の消費アイテムと同じように、手に持って使用する
+			成功すると、オーブは消費される
+			微量の経験値を与える
 			'''
 	}
 
@@ -259,8 +330,9 @@ Items: {
 		DisplayName: 巨大休止経験値オーブ
 		Tooltip:
 			'''
-			{$CommonItemtooltip.DormantOrb}
-			'この大きさのオーブは極めて希少だ'
+			経験値オーブにクラフトできる
+			経験値オーブは武器やプレイヤーに即座に経験値を与えるために使う
+			「この大きさのオーブは極めて希少だ」
 			'''
 	}
 
@@ -268,8 +340,12 @@ Items: {
 		DisplayName: 神秘経験値オーブ
 		Tooltip:
 			'''
-			武器のレベルを1つ上げる
-			{$CommonItemtooltip.OrbUse}
+			武器またはプレイヤーのレベルを即座に1上げる
+			経験値ルーンの鍛冶台で武器に適用する
+			このオーブを使用するには、武器が経験値を獲得できる状態である必要がある
+			自分に使う場合は、通常の消費アイテムと同じように、手に持って使用する
+			成功すると、オーブは消費される
+			プレステージ済みの武器やプレイヤーに使うと高確率で失敗し、成否にかかわらずオーブは消費される
 			'''
 	}
 
@@ -277,8 +353,11 @@ Items: {
 		DisplayName: 強力経験値オーブ
 		Tooltip:
 			'''
-			{$CommonItemtooltip.XPOrb}
-			{$CommonItemtooltip.OrbUse}
+			武器またはプレイヤーに即座に経験値を与える
+			経験値ルーンの鍛冶台で武器に適用する
+			このオーブを使用するには、武器が経験値を獲得できる状態である必要がある
+			自分に使う場合は、通常の消費アイテムと同じように、手に持って使用する
+			成功すると、オーブは消費される
 			大量の経験値を得る
 			'''
 	}
@@ -287,9 +366,12 @@ Items: {
 		DisplayName: 抑制吸収オーブ
 		Tooltip:
 			'''
-			{$CommonItemtooltip.WithdrawOrb}
-			{$CommonItemtooltip.OrbUse}
-			少量のXPを差し引く
+			武器またはプレイヤーから即座に経験値を差し引く
+			経験値ルーンの鍛冶台で武器に適用する
+			このオーブを使用するには、武器が経験値を獲得できる状態である必要がある
+			自分に使う場合は、通常の消費アイテムと同じように、手に持って使用する
+			成功すると、オーブは消費される
+			少量の経験値を差し引く
 			'''
 	}
 
@@ -297,9 +379,12 @@ Items: {
 		DisplayName: 浅薄吸収オーブ
 		Tooltip:
 			'''
-			{$CommonItemtooltip.WithdrawOrb}
-			{$CommonItemtooltip.OrbUse}
-			微量のXPを差し引く
+			武器またはプレイヤーから即座に経験値を差し引く
+			経験値ルーンの鍛冶台で武器に適用する
+			このオーブを使用するには、武器が経験値を獲得できる状態である必要がある
+			自分に使う場合は、通常の消費アイテムと同じように、手に持って使用する
+			成功すると、オーブは消費される
+			微量の経験値を差し引く
 			'''
 	}
 
@@ -307,8 +392,9 @@ Items: {
 		DisplayName: 光る休止経験値オーブ
 		Tooltip:
 			'''
-			{$CommonItemtooltip.DormantOrb}
-			'この特別な種類のオーブは超レアだ'
+			経験値オーブにクラフトできる
+			経験値オーブは武器やプレイヤーに即座に経験値を与えるために使う
+			「この特別な種類のオーブは超レアだ」
 			'''
 	}
 
@@ -316,8 +402,9 @@ Items: {
 		DisplayName: 小休止経験値オーブ
 		Tooltip:
 			'''
-			{$CommonItemtooltip.DormantOrb}
-			'この大きさのオーブはある程度一般的だ'
+			経験値オーブにクラフトできる
+			経験値オーブは武器やプレイヤーに即座に経験値を与えるために使う
+			「この大きさのオーブはわりとよく見つかる」
 			'''
 	}
 
@@ -325,8 +412,11 @@ Items: {
 		DisplayName: 過給経験値オーブ
 		Tooltip:
 			'''
-			{$CommonItemtooltip.XPOrb}
-			{$CommonItemtooltip.OrbUse}
+			武器またはプレイヤーに即座に経験値を与える
+			経験値ルーンの鍛冶台で武器に適用する
+			このオーブを使用するには、武器が経験値を獲得できる状態である必要がある
+			自分に使う場合は、通常の消費アイテムと同じように、手に持って使用する
+			成功すると、オーブは消費される
 			巨大な量の経験値を得る
 			'''
 	}
@@ -335,8 +425,9 @@ Items: {
 		DisplayName: 微休止経験値オーブ
 		Tooltip:
 			'''
-			{$CommonItemtooltip.DormantOrb}
-			'このサイズのオーブは一般的だ'
+			経験値オーブにクラフトできる
+			経験値オーブは武器やプレイヤーに即座に経験値を与えるために使う
+			「このサイズのオーブはよく見つかる」
 			'''
 	}
 
@@ -344,8 +435,11 @@ Items: {
 		DisplayName: 揮発性吸収オーブ
 		Tooltip:
 			'''
-			武器のレベルを1つ下げる
-			{$CommonItemtooltip.OrbUse}
+			武器またはプレイヤーのレベルを即座に1下げる
+			経験値ルーンの鍛冶台で武器に適用する
+			このオーブを使用するには、武器が経験値を獲得できる状態である必要がある
+			自分に使う場合は、通常の消費アイテムと同じように、手に持って使用する
+			成功すると、オーブは消費される
 			'''
 	}
 
@@ -353,9 +447,12 @@ Items: {
 		DisplayName: 弱経験値オーブ
 		Tooltip:
 			'''
-			{$CommonItemtooltip.XPOrb}
-			{$CommonItemtooltip.OrbUse}
-			微量の経験値を得る
+			武器またはプレイヤーに即座に経験値を与える
+			経験値ルーンの鍛冶台で武器に適用する
+			このオーブを使用するには、武器が経験値を獲得できる状態である必要がある
+			自分に使う場合は、通常の消費アイテムと同じように、手に持って使用する
+			成功すると、オーブは消費される
+			少量の経験値を得る
 			'''
 	}
 
@@ -363,18 +460,24 @@ Items: {
 		DisplayName: 吸収オーブ
 		Tooltip:
 			'''
-			{$CommonItemtooltip.WithdrawOrb}
-			{$CommonItemtooltip.OrbUse}
+			武器またはプレイヤーから即座に経験値を差し引く
+			経験値ルーンの鍛冶台で武器に適用する
+			このオーブを使用するには、武器が経験値を獲得できる状態である必要がある
+			自分に使う場合は、通常の消費アイテムと同じように、手に持って使用する
+			成功すると、オーブは消費される
 			中量の経験値を差し引く
 			'''
 	}
 
 	Xp: {
-		DisplayName:経験値オーブ
+		DisplayName: 経験値オーブ
 		Tooltip:
 			'''
-			{$CommonItemtooltip.XPOrb}
-			{$CommonItemtooltip.OrbUse}
+			武器またはプレイヤーに即座に経験値を与える
+			経験値ルーンの鍛冶台で武器に適用する
+			このオーブを使用するには、武器が経験値を獲得できる状態である必要がある
+			自分に使う場合は、通常の消費アイテムと同じように、手に持って使用する
+			成功すると、オーブは消費される
 			中量の経験値を得る
 			'''
 	}
@@ -384,10 +487,12 @@ Items: {
 		Tooltip:
 			'''
 			武器の経験値獲得とレベルアップを無効にする
-			武器のレベリングを無効にしても、その武器の獲得経験値は消去されない
-			無効にした武器は、経験値を獲得しレベルアップする能力を、互換性のある経験値ルーンによって復活させることができる
-			無効にした武器は、使用したルーンが最初に有効化したものと異なっていても、再度有効化することができる
-			再有効化された武器は、初期状態ではそのレベルが誤って計算されることに注意してください。これはXPを獲得すると修正される
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			無効にしても、獲得済みの経験値は失われない
+			対応する経験値ルーンを使うと、経験値獲得とレベルアップを再び有効にできる
+			最初に使ったものとは別のルーンでもよい
+			再有効化直後はレベルが正しく計算されないが、経験値を獲得すると修正される
 			'''
 	}
 
@@ -397,8 +502,8 @@ Items: {
 			'''
 			エーテル経験値ルーンにクラフトできます
 			通常の経験値のルーンとは異なり、すべてのエーテル経験値ルーンは余分な素材を必要とせず、どの武器にも使用できる
-			レア度が変更された武器にはルーンを使用する
-			'ゲームバランスを重視するのであれば、これらの使用は控えめに、慎重に!'
+			Mod独自のレアリティを持つ武器には、エーテル経験値ルーンを使用する
+			「ゲームバランスを重視するのであれば、これらの使用は控えめに、慎重に!」
 			'''
 	}
 
@@ -415,11 +520,12 @@ Items: {
 		DisplayName: 機械的経験値ルーン
 		Tooltip:
 			'''
-			{$CommonItemtooltip.EtherealRune}
-			{$CommonItemtooltip.RuneUse}
-			このルーンは、武器に適用される基本経験値を設定で変更できるという点でユニークである
-			このルーンが適用される基礎経験値を変更すると、すでに適用されているすべての武器にも影響することに注意してください
-			{$CommonItemtooltip.BaseXPHint}
+			どのレアリティの武器でも経験値を獲得してレベルアップできるようにする
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			このルーンで武器に適用する基礎経験値は、設定で変更できる
+			基礎経験値を変更すると、このルーンを適用済みの武器すべてにも反映される
+			基礎経験値によって、レベルアップに必要な経験値が決まる
 			'''
 	}
 
@@ -427,11 +533,12 @@ Items: {
 		DisplayName: オーバークロック経験値ルーン
 		Tooltip:
 			'''
-			{$CommonItemtooltip.EtherealRune}
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
-			このルーンは、ムーンロード以降の非常に強力な武器や、他のMODの終盤の武器に使用するのがベストである
+			どのレアリティの武器でも経験値を獲得してレベルアップできるようにする
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
+			他のModでムーンロード撃破後に手に入る、終盤の非常に強力な武器に向いている
 			'''
 	}
 
@@ -439,10 +546,11 @@ Items: {
 		DisplayName: プリズム経験値ルーン
 		Tooltip:
 			'''
-			{$CommonItemtooltip.EtherealRune}
-			{$CommonItemtooltip.RuneUse}
-			このルーンは、武器に適用される基本経験値が武器のレアリティに依存するという点でユニークである
-			{$CommonItemtooltip.BaseXPHint}
+			どのレアリティの武器でも経験値を獲得してレベルアップできるようにする
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			このルーンで武器に適用する基礎経験値は、武器のレアリティによって決まる
+			基礎経験値によって、レベルアップに必要な経験値が決まる
 			'''
 	}
 
@@ -450,11 +558,12 @@ Items: {
 		DisplayName: 不安定な経験値ルーン
 		Tooltip:
 			'''
-			{$CommonItemtooltip.EtherealRune}
-			{$CommonItemtooltip.RuneUse}
-			このルーンは、武器に適用される基本経験値がその計算されたDPSに基づいているという点でユニークである
-			DPSの計算が不正確になる可能性が高いので、このルーンの扱いには注意が必要だ!
-			{$CommonItemtooltip.BaseXPHint}
+			どのレアリティの武器でも経験値を獲得してレベルアップできるようにする
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			このルーンで武器に適用する基礎経験値は、計算上の秒間ダメージで決まる
+			秒間ダメージの計算は誤差が出やすいので、このルーンを使うときは注意！
+			基礎経験値によって、レベルアップに必要な経験値が決まる
 			'''
 	}
 
@@ -463,9 +572,10 @@ Items: {
 		Tooltip:
 			'''
 			レアリティが白色以下の武器が経験値を獲得し、レベルアップできるようになる
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
 			'''
 	}
 
@@ -474,9 +584,10 @@ Items: {
 		Tooltip:
 			'''
 			レアリティが黄色以下の武器が経験値を獲得し、レベルアップできるようになる
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
 			'''
 	}
 
@@ -484,10 +595,11 @@ Items: {
 		DisplayName: 強化経験値ルーン
 		Tooltip:
 			'''
-			レアリティがブ青色以下の武器が経験値を獲得し、レベルアップできるようになる
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
+			レアリティが青色以下の武器が経験値を獲得し、レベルアップできるようになる
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
 			'''
 	}
 
@@ -496,9 +608,10 @@ Items: {
 		Tooltip:
 			'''
 			レアリティが桃色以下の武器が経験値を獲得し、レベルアップできるようになる
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
 			'''
 	}
 
@@ -507,9 +620,10 @@ Items: {
 		Tooltip:
 			'''
 			レアリティが橙色以下の武器が経験値を獲得し、レベルアップできるようになる
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
 			'''
 	}
 
@@ -518,9 +632,10 @@ Items: {
 		Tooltip:
 			'''
 			レアリティが薄紫色以下の武器が経験値を獲得し、レベルアップできるようになる
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
 			'''
 	}
 
@@ -529,9 +644,10 @@ Items: {
 		Tooltip:
 			'''
 			レアリティが赤色以下の武器が経験値を獲得し、レベルアップできるようになる。
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
 			'''
 	}
 
@@ -539,10 +655,11 @@ Items: {
 		DisplayName: 幻影の経験値ルーン
 		Tooltip:
 			'''
-			{$CommonItemtooltip.EtherealRune}
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
+			どのレアリティの武器でも経験値を獲得してレベルアップできるようにする
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
 			'''
 	}
 
@@ -551,9 +668,10 @@ Items: {
 		Tooltip:
 			'''
 			レアリティが緑色以下の武器が経験値を獲得し、レベルアップできるようになる
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
 			'''
 	}
 
@@ -562,9 +680,10 @@ Items: {
 		Tooltip:
 			'''
 			レアリティが薄赤色以下の武器が経験値を獲得し、レベルアップできるようになる
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
 			'''
 	}
 
@@ -573,9 +692,10 @@ Items: {
 		Tooltip:
 			'''
 			レアリティが黄緑色以下の武器が経験値を獲得し、レベルアップできるようになる
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
 			'''
 	}
 
@@ -583,10 +703,11 @@ Items: {
 		DisplayName: 宇宙経験値ルーン
 		Tooltip:
 			'''
-			レアリティが青緑色以下の武器が経験値を獲得し、レベルアップできるようになる
-			{$CommonItemtooltip.RuneUse}
-			{$CommonItemtooltip.BaseXP}
-			{$CommonItemtooltip.BaseXPHint}
+			レアリティが水色以下の武器が経験値を獲得し、レベルアップできるようになる
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			適用される基礎経験値: {0}
+			基礎経験値によって、レベルアップに必要な経験値が決まる
 			'''
 	}
 
@@ -594,9 +715,9 @@ Items: {
 		DisplayName: 反射のルーン
 		Tooltip:
 			'''
-			'内なる可能性を解き明かす、起源不明の謎のアーティファクト'
-			武器にレベルアップ能力を与えるには、石と宝石で鍛えた「休眠経験値ルーン」を探す
-			自分のレベルと経験を表示する
+			「内なる可能性を解き明かす、起源不明の謎のアーティファクト」
+			武器をレベルアップできるようにするには、かまどと流れ星から経験値ルーンの鍛冶台をクラフトする
+			自分のレベルと経験値を表示する
 			プレースホルダー (消さないで)
 			'''
 	}
@@ -606,326 +727,1116 @@ Items: {
 		Tooltip:
 			'''
 			装備時、機動力が低下し、追加ダメージを受ける
-			その代わり、武器は攻撃時に経験値を追加で獲得できる
-			自分のレベルと経験を表示する；
+			その代わり、攻撃時に獲得する経験値が増える
+			自分のレベルと経験値を表示する
 			プレースホルダー (消さないで)
 			'''
+	}
+
+	PrestigeRune: {
+		DisplayName: プレステージのルーン
+		Tooltip:
+			'''
+			レベル100の武器またはプレイヤーをプレステージする
+			武器に使う場合は、通常のルーンと同じように経験値ルーンの鍛冶台で適用する
+			自分に使う場合は、通常の消費アイテムと同じように、手に持って使用する
+			成功すると、ルーンは消費される
+			プレステージには次の効果がある
+			- レベルと経験値が0に戻る
+			- それまでのレベルで得たダメージ増加効果が残り、以降のレベルで得る効果と重複する
+			- 獲得経験値が武器は1/20、プレイヤーは1/50になる
+			'''
+	}
+
+	RuneStationItem: {
+		DisplayName: 経験値ルーンの鍛冶台
+		Tooltip:
+			'''
+			経験値ルーンや経験値オーブのクラフトと適用に使う
+			経験値ルーンやオーブを適用するには、鍛冶台を右クリックして画面を開く
+			経験値ルーンを入手するには、まず石のブロックと宝石から休止経験値ルーンをクラフトする
+			'''
+	}
+
+	DebugStation: {
+		DisplayName: デバッグ用鍛冶台
+		Tooltip:
+			'''
+			インベントリに入れておくと、インベントリを開くたびに経験値ルーンの鍛冶台の画面が表示される
+			豚の貯金箱、虚空の金庫、金庫、ディフェンダーの炉に入れても効果がある
+			入手不可。テスト用
+			'''
+	}
+
+	VoidRune: {
+		DisplayName: 虚無のルーン
+		Tooltip:
+			'''
+			武器の経験値獲得とレベルアップの機能を完全にリセットする
+			経験値ルーンの鍛冶台で武器に適用する
+			成功すると、ルーンは消費される
+			空のルーンと違い、武器の経験値とプレステージもリセットされる
+			無効にした武器は、経験値を獲得しレベルアップする能力を、互換性のある経験値ルーンによって復活させることができる
+			無効にした武器は、使用したルーンが最初に有効化したものと異なっていても、再度有効化することができる
+			'''
+	}
+
+	EoCMedal: {
+		DisplayName: 眼球のメダル
+		Tooltip:
+			'''
+			自分と武器のレベル上限を恒久的に5上げる
+			同じメダルは1回だけ使用できる
+			'''
+		MunchiesTip:
+			'''
+			クトゥルフの目が落とす
+			Mod設定でメダルの効果を無効にしている場合はドロップしない
+			プレイヤーごとにドロップし、使用済みの場合はドロップしない
+			'''
+	}
+
+	EvilMedal: {
+		DisplayName: 邪悪のメダル
+		Tooltip:
+			'''
+			自分と武器のレベル上限を恒久的に5上げる
+			同じメダルは1回だけ使用できる
+			'''
+		MunchiesTip:
+			'''
+			イーターオブワールドまたはクトゥルフの脳が落とす
+			Mod設定でメダルの効果を無効にしている場合はドロップしない
+			プレイヤーごとにドロップし、使用済みの場合はドロップしない
+			'''
+	}
+
+	QBMedal: {
+		DisplayName: 群れのメダル
+		Tooltip:
+			'''
+			自分と武器のレベル上限を恒久的に5上げる
+			同じメダルは1回だけ使用できる
+			'''
+		MunchiesTip:
+			'''
+			女王蜂が落とす
+			Mod設定でメダルの効果を無効にしている場合はドロップしない
+			プレイヤーごとにドロップし、使用済みの場合はドロップしない
+			'''
+	}
+
+	SkeleMedal: {
+		DisplayName: 死のメダル
+		Tooltip:
+			'''
+			自分と武器のレベル上限を恒久的に5上げる
+			同じメダルは1回だけ使用できる
+			'''
+		MunchiesTip:
+			'''
+			スケルトロンが落とす
+			Mod設定でメダルの効果を無効にしている場合はドロップしない
+			プレイヤーごとにドロップし、使用済みの場合はドロップしない
+			'''
+	}
+
+	WoFMedal: {
+		DisplayName: 肉のメダル
+		Tooltip:
+			'''
+			自分と武器のレベル上限を恒久的に10上げる
+			同じメダルは1回だけ使用できる
+			'''
+		MunchiesTip:
+			'''
+			ウォールオブフレッシュが落とす
+			Mod設定でメダルの効果を無効にしている場合はドロップしない
+			プレイヤーごとにドロップし、使用済みの場合はドロップしない
+			'''
+	}
+
+	QSMedal: {
+		DisplayName: ゼラチンのメダル
+		Tooltip:
+			'''
+			自分と武器のレベル上限を恒久的に5上げる
+			同じメダルは1回だけ使用できる
+			'''
+		MunchiesTip:
+			'''
+			クイーンスライムが落とす
+			Mod設定でメダルの効果を無効にしている場合はドロップしない
+			プレイヤーごとにドロップし、使用済みの場合はドロップしない
+			'''
+	}
+
+	TwinMedal: {
+		DisplayName: 視覚のメダル
+		Tooltip:
+			'''
+			自分と武器のレベル上限を恒久的に5上げる
+			同じメダルは1回だけ使用できる
+			レベル上限が25以上の場合のみ使用できる
+			'''
+		MunchiesTip:
+			'''
+			ツインズが落とす
+			Mod設定でメダルの効果を無効にしている場合はドロップしない
+			プレイヤーごとにドロップし、使用済みの場合はドロップしない
+			'''
+	}
+
+	DestroyMedal: {
+		DisplayName: 力のメダル
+		Tooltip:
+			'''
+			自分と武器のレベル上限を恒久的に5上げる
+			同じメダルは1回だけ使用できる
+			レベル上限が25以上の場合のみ使用できる
+			'''
+		MunchiesTip:
+			'''
+			デストロイヤーが落とす
+			Mod設定でメダルの効果を無効にしている場合はドロップしない
+			プレイヤーごとにドロップし、使用済みの場合はドロップしない
+			'''
+	}
+
+	PrimeMedal: {
+		DisplayName: 恐怖のメダル
+		Tooltip:
+			'''
+			自分と武器のレベル上限を恒久的に5上げる
+			同じメダルは1回だけ使用できる
+			レベル上限が25以上の場合のみ使用できる
+			'''
+		MunchiesTip:
+			'''
+			スケルトロンプライムが落とす
+			Mod設定でメダルの効果を無効にしている場合はドロップしない
+			プレイヤーごとにドロップし、使用済みの場合はドロップしない
+			'''
+	}
+
+	PlantMedal: {
+		DisplayName: 繁茂のメダル
+		Tooltip:
+			'''
+			自分と武器のレベル上限を恒久的に10上げる
+			同じメダルは1回だけ使用できる
+			レベル上限が25以上の場合のみ使用できる
+			'''
+		MunchiesTip:
+			'''
+			プランテラが落とす
+			Mod設定でメダルの効果を無効にしている場合はドロップしない
+			プレイヤーごとにドロップし、使用済みの場合はドロップしない
+			'''
+	}
+
+	GolemMedal: {
+		DisplayName: 古代のメダル
+		Tooltip:
+			'''
+			自分と武器のレベル上限を恒久的に5上げる
+			同じメダルは1回だけ使用できる
+			レベル上限が25以上の場合のみ使用できる
+			'''
+		MunchiesTip:
+			'''
+			ゴーレムが落とす
+			Mod設定でメダルの効果を無効にしている場合はドロップしない
+			プレイヤーごとにドロップし、使用済みの場合はドロップしない
+			'''
+	}
+
+	DukeMedal: {
+		DisplayName: 水界のメダル
+		Tooltip:
+			'''
+			自分と武器のレベル上限を恒久的に10上げる
+			同じメダルは1回だけ使用できる
+			レベル上限が50以上の場合のみ使用できる
+			'''
+		MunchiesTip:
+			'''
+			デュークフィッシュロンが落とす
+			Mod設定でメダルの効果を無効にしている場合はドロップしない
+			プレイヤーごとにドロップし、使用済みの場合はドロップしない
+			'''
+	}
+
+	EoLMedal: {
+		DisplayName: プリズムのメダル
+		Tooltip:
+			'''
+			自分と武器のレベル上限を恒久的に10上げる
+			同じメダルは1回だけ使用できる
+			レベル上限が50以上の場合のみ使用できる
+			'''
+		MunchiesTip:
+			'''
+			エンプレスオブライトが落とす
+			Mod設定でメダルの効果を無効にしている場合はドロップしない
+			プレイヤーごとにドロップし、使用済みの場合はドロップしない
+			'''
+	}
+
+	LunaticMedal: {
+		DisplayName: 月のメダル
+		Tooltip:
+			'''
+			自分と武器のレベル上限を恒久的に5上げる
+			同じメダルは1回だけ使用できる
+			レベル上限が75以上の場合のみ使用できる
+			'''
+		MunchiesTip:
+			'''
+			狂気の崇拝者が落とす
+			Mod設定でメダルの効果を無効にしている場合はドロップしない
+			プレイヤーごとにドロップし、使用済みの場合はドロップしない
+			'''
+	}
+
+	DebugXP: {
+		DisplayName: デバッグ用経験値オーブ
+		Tooltip:
+			'''
+			武器またはプレイヤーのレベルを即座に100にする
+			経験値ルーンの鍛冶台で武器に適用する
+			このオーブを使用するには、武器が経験値を獲得できる状態である必要がある
+			自分に使う場合は、通常の消費アイテムと同じように、手に持って使用する
+			成功すると、オーブは消費される
+			手に持って右クリックすると、プレイヤーのレベルとプレステージ回数が0に戻る
+			テスト用
+			'''
+	}
+
+	TrainingPotion: {
+		DisplayName: 修練のポーション
+		Tooltip: 敵を攻撃して獲得する経験値が{0}%増える
+	}
+
+	ChallengeTotemItem: {
+		DisplayName: 挑戦のトーテム
+		Tooltip:
+			'''
+			設置して起動すると、周囲のプレイヤーが与えるダメージが半分になる
+			その代わり、敵を攻撃して獲得する経験値が???%増える
+			'''
+		ProperTip: その代わり、敵を攻撃して獲得する経験値が{0}%増える
+	}
+
+	XPTithe: {
+		DisplayName: 経験値の供物
+		Tooltip:
+			'''
+			敵を攻撃して獲得する経験値が???%減る
+			その代わり、倒した敵が経験値オーブを落とす確率が大幅に上がる
+			'''
+		ProperTip: 敵を攻撃して獲得する経験値が{0}%減る
 	}
 }
 
 Configs: {
 	Config: {
-		DisplayName: Main Config
+		DisplayName: 設定
 
 		Headers: {
-			HeaderDMG: "[i:674] Damage Leveling [i:674]"
-			HeaderXP: "[i:BSWLmod/PrismRune] XP Rates [i:BSWLmod/PrismRune]"
-			HeaderCaps: "[i:BSWLmod/OverclockedRune] Stat Caps [i:BSWLmod/OverclockedRune]"
-			HeaderText: "[i:171] Text Displays [i:171]"
-			HeaderEtc: "[i:BSWLmod/ShinyDormant] Etc. [i:BSWLmod/ShinyDormant]"
+			HeaderDMG: "[i:674] レベルによるダメージ強化 [i:674]"
+			HeaderXP: "[i:BSWLmod/PrismRune] 経験値倍率 [i:BSWLmod/PrismRune]"
+			HeaderCaps: "[i:BSWLmod/OverclockedRune] ステータス上限 [i:BSWLmod/OverclockedRune]"
+			HeaderText: "[i:171] テキスト表示 [i:171]"
+			HeaderEtc: "[i:BSWLmod/BigDormant] その他 [i:BSWLmod/BigDormant]"
+			HeaderEnemies: "[i:440] 敵 [i:440]"
+			HeaderUI: "[i:3611] UI [i:3611]"
+			HeaderOrbs: "[i:BSWLmod/PowerfulXP] 経験値オーブ [i:BSWLmod/PowerfulXP]"
+			HeaderMedals: "[i:BSWLmod/DestroyMedal] メダル [i:BSWLmod/DestroyMedal]"
 		}
 
 		dmgMultiplier: {
-			Label: "[i:BSWLmod/UnstableRune] Damage Boost Multiplier"
+			Label: "[i:BSWLmod/UnstableRune] ダメージ増加倍率"
 			Tooltip:
 				'''
-				Adjusts how potent the damage boost from a weapon's level is.
-				By default, this boost exponentially scales up to x3 by level 100.
-				This multiplier is applied using the following formula: ((base damage boost - 1) * multiplier) + 1.
-				Setting this config lower will reduce the damage boost from leveling up, and setting it higher will increase the boost.
-				Set this to 0 to completley disable damage boosts from weapon level.
+				武器のレベルによるダメージ増加の効果を調整します。
+				初期設定では、レベルに応じて指数関数的に増加し、レベル100で3倍になります。
+				倍率の計算式は「((基本ダメージ倍率 - 1) × 設定値) + 1」です。
+				値を下げるとレベルアップによるダメージ増加が小さくなり、上げると大きくなります。
+				0にすると、武器のレベルによるダメージ増加が無効になります。
 				'''
 		}
 
 		playerDamage: {
-			Label: "[i:2349] Damage Boost Multiplier (Player Leveling)"
+			Label: "[i:2349] ダメージ増加倍率（プレイヤーレベル）"
 			Tooltip:
 				'''
-				Adjusts how potent the damage boost from a player's level is.
-				By default, this boost exponentially scales up to x1.4 by level 100, starting at level 10.
-				This multiplier is applied using the following formula: ((base damage boost - 1) * multiplier) + 1.
-				Setting this config lower will reduce the damage boost from leveling up, and setting it higher will increase the boost.
-				Set this to 0 to completley disable damage boosts from player level.
+				プレイヤーのレベルによるダメージ増加の効果を調整します。
+				初期値は0で、効果は無効です。ゲームバランスを重視する場合はこの値が推奨されます。
+				1にすると、与えるダメージがレベルに応じて指数関数的に増加し、レベル100で1.15倍になります。
+				値を下げるとレベルアップによるダメージ増加が小さくなり、上げると大きくなります。
+				'''
+		}
+
+		playerResist: {
+			Label: "[i:2346] ダメージ耐性の強化倍率（プレイヤーレベル）"
+			Tooltip:
+				'''
+				プレイヤーのレベルによるダメージ耐性の強化量を調整します。
+				初期値は0で、効果は無効です。ゲームバランスを重視する場合はこの値が推奨されます。
+				1にすると、受けるダメージがレベルに応じて指数関数的に減少し、レベル100で0.85倍になります。
+				値を下げるとレベルアップによる耐性の強化量が小さくなり、上げると大きくなります。
 				'''
 		}
 
 		xpGain: {
-			Label: "[i:BSWLmod/BasicRune] Weapons gain XP"
+			Label: "[i:BSWLmod/BasicRune] 武器の経験値獲得"
 			Tooltip:
 				'''
-				Toggles if weapons can gain XP by inflicting damage.
-				Damage dealt to most enemies by a weapon will grant the weapon XP. Weapons will eventually level up as they gain XP.
-				Note that even with this setting on, you will need to enable individual weapons' ability to gain XP with Experience Runes in-game.
-				When set to false, all weapons will stop gaining XP until this config is turned back on.
+				武器でダメージを与えた際に、その武器が経験値を獲得するかを切り替えます。
+				ほとんどの敵にダメージを与えると武器に経験値が入り、貯まるとレベルアップします。
+				この設定がオンでも、武器ごとに経験値ルーンを適用して経験値獲得を有効にする必要があります。
+				オフにすると、再びオンにするまですべての武器が経験値を獲得できなくなります。
 				'''
 		}
 
 		playerXP: {
-			Label: "[i:267] Player Leveling"
+			Label: "[i:267] プレイヤーの経験値倍率"
 			Tooltip:
 				'''
-				Toggles if players can gain XP by inflicting damage.
-				Unlike weapons, players' XP gains are always equal to damage dealt, and players' ability to gain XP is dependent soley on this setting.
-				Furthermore, player leveling is far less customizable and the XP needed to reach level 100 FAR exceeds what you'll gain in an average playthrough
-				For reference, you can expect to end up around level 45-50 (2.8-5.1 million XP) after beating the Moon Lord. 
-				Level 100 requires a whopping 10 billion XP. Do not expect to ever reach this by conventional means...
-				When set to false, all players will stop gaining XP until this config is turned back on.
+				ダメージを与えたときに、全プレイヤーが獲得する経験値の量を調整します。
+				プレイヤーのレベルアップに必要な経験値は、武器よりも急速に増えます。
+				プレイヤーの基礎経験値は一律5000で、レベル100には約610万の経験値が必要です。
+				通常のプレイでは、ムーンロード撃破時におおむねレベル75以上に到達します。
+				値を上げるとプレイヤーのレベルが上がりやすくなり、下げると上がりにくくなります。
+				'''
+		}
+
+		restrictPlayerXP: {
+			Label: "[i:BSWLmod/ReflectionRune] プレイヤーの経験値に補正を適用"
+			Tooltip:
+				'''
+				通常、プレイヤーが得る経験値は与えたダメージと同じなので、累計ダメージに相当します。
+				このままでは、ダミー人形や石像から出現する敵、ボスの繰り返し討伐などで一気にレベルを上げられます。
+				オンにすると、武器の経験値に適用される制限をプレイヤーの経験値にも適用します。
+				オンにしたあとは、プレイヤーの経験値を与ダメージの累計として使えなくなります。
 				'''
 		}
 
 		xpMultiplier: {
-			Label: "[i:BSWLmod/EnhancedRune] XP Multiplier"
+			Label: "[i:BSWLmod/EnhancedRune] 武器の経験値倍率"
 			Tooltip:
 				'''
-				Adjusts the amount of XP all weapons gain.
-				For reference, a weapon with a base XP of 1000 needs 600K XP for level 100; an Expert mode playthrough yields very roughly ~3+ million XP up to Moon Lord.
-				Hence, it takes many hours to train a weapon to level 100.
-				This is a long time, and is this way so that a weapon will gradually level up as you progress, assuming steady weapon usage.
-				Setting this config higher will allow weapons to level up faster, and setting it lower will make weapons level up slower.
+				ダメージを与えたときに、すべての武器が獲得する経験値の量を調整します。
+				基礎経験値が1000の武器はレベル100までに60万の経験値が必要です。エキスパートではムーンロード戦までに、おおよそ300万以上の経験値を獲得できます。
+				武器をレベル100まで育てるには、何時間もかかります。
+				同じ武器を使い続けると、ゲームの進行に沿って少しずつレベルが上がるように調整されています。
+				値を上げると武器のレベルが上がりやすくなり、下げると上がりにくくなります。
 				'''
 		}
 
 		bossXP: {
-			Label: "[i:43] Boss XP Multiplier"
+			Label: "[i:43] ボス出現中の経験値倍率"
 			Tooltip:
 				'''
-				Adjusts the amount of XP all weapons gain when a boss or mini-boss is active.
-				Bosses grant less XP than common enemies by default in order to make power-leveling less effective.
-				Setting this config lower will farther reduce XP when bosses are present, and setting it higher will causes a boss's presence to grant more XP than normal.
+				ボスやミニボスが出現している間に、武器とプレイヤーが獲得する経験値の量を調整します。
+				ボス戦を利用した急速なレベル上げを抑えるため、初期設定では通常の敵より得られる経験値が少なくなります。
+				値を下げるとボス出現中の獲得経験値がさらに減り、上げると通常より多く獲得できるようになります。
 				'''
 		}
 
 		wormXP: {
-			Label: "[i:556] Worm XP Multiplier"
+			Label: "[i:556] ワーム系の敵から得る経験値倍率"
 			Tooltip:
 				'''
-				Adjusts the amount of XP all weapons gain when attacking a worm.
-				By default, worms grant less XP than normal since their HP is generally high due to their multi-segmented nature.
-				Setting this config lower will farther reduce XP from worms, and setting it higher will make worms grant closer to the normal amount of XP.
+				ワーム系の敵を攻撃したときに、武器とプレイヤーが獲得する経験値の量を調整します。
+				ワーム系の敵は体が複数の部位に分かれ、ライフが高い傾向にあるため、初期設定では経験値が少なくなります。
+				値を下げるとワーム系の敵から得る経験値がさらに減り、上げると通常の獲得量に近づきます。
 				'''
 		}
 
 		orbMultiplier: {
-			Label: "[i:BSWLmod/SuperchargedXP]経験値オーブ Multiplier"
+			Label: "[i:BSWLmod/SuperchargedXP] 経験値オーブの効果倍率"
 			Tooltip:
 				'''
-				Adjusts the amount of XP all weapons gain/lose when using経験値オーブs.
-				Experience Orbs are items that are rarely dropped, and can be crafted into usable forms which instantly grant or deduct XP to/from a weapon.
-				For reference, by default it takes about 60 of the strongest tier of Orb, or 6000 of the weakest tier of Orb, to reach level 100 from level 0.
-				Setting this config lower will reduce XP gains/losses from Orbs, and setting it higher will increase XP gains/losses from Orbs.
-				Note that this config doesn't impact the potency of Mystic経験値オーブs or Volatile Withdrawl Orbs, which instead are level based gains/reductions.
+				経験値オーブを使ったときに武器が得る、または失う経験値の量を調整します。
+				経験値オーブはまれにドロップし、経験値ルーンの鍛冶台で使うと武器の経験値を即座に増減させます。
+				初期設定では、武器をレベル0から100に上げるのに、最上位のオーブなら約60個、最下位なら約6000個が必要です。
+				値を下げるとオーブによる経験値の増減が小さくなり、上げると大きくなります。
+				神秘経験値オーブと揮発性吸収オーブはレベルを直接増減させるため、この設定の影響を受けません。
 				'''
 		}
 
 		effortMultiplier: {
-			Label: "[i:BSWLmod/EffortRune] Effort Rune Multiplier"
+			Label: "[i:BSWLmod/EffortRune] 努力のルーンの効果倍率"
 			Tooltip:
 				'''
-				Adjusts the potency of the bonus multiplier to all weapon XP gains from the Effort Rune.
-				By default, the Effort Rune - when equipped - will apply a random x1.1 to x1.25 multiplier to weapon XP gains from attacking enemies
-				This config will scale the bonus of that multiplier (Ex: Setting this to x1.5 will result in a x1.15 to x1.375 bonus)
-				Setting this config lower will reduce the Effort Rune's bonus, and setting it higher will increase the bonus
+				努力のルーンによる獲得経験値ボーナスの効果を調整します。
+				初期設定では、装備中に敵を攻撃すると、獲得経験値に1.1～1.25倍の範囲でランダムな倍率がかかります。
+				この設定では上乗せ分に倍率をかけます。たとえば1.5にすると、獲得経験値は1.15～1.375倍になります。
+				値を下げると努力のルーンのボーナスが小さくなり、上げると大きくなります。
 				'''
 		}
 
 		customBaseXP: {
-			Label: "[i:BSWLmod/MechanicalRune] Custom Base XP"
+			Label: "[i:BSWLmod/MechanicalRune] 基礎経験値のカスタム設定"
 			Tooltip:
 				'''
-				Adjusts the Base XP given to weapons by Conduit Experience Runes.
-				Base XP is the XP required to reach level 1 from level 0, a number which is in turn used to calculate the required XP to reach all other levels.
-				For reference:
-				White rairty corresponds to a Base XP of 1000.
-				Light Red rarity corresponds to a Base XP of 10000.
-				Yellow rarity corresponds to a Base XP of 55000.
-				Red rarity corresponds to a Base XP of 100000.
-				The highest possible Base XP is 3250000.
-				Well-balanced, long-term leveling can typically be achieved by setting Base XP to ~10-20 times the DPS of your weapon(s).
-				When/if testing DPS, make sure to use progression-appropriate equipment for the best results.
+				機械的経験値ルーンで武器に設定する基礎経験値を調整します。
+				基礎経験値はレベル0から1に上がるのに必要な経験値で、それ以降の必要経験値の計算にも使います。
+				設定値の目安は以下のとおりです。
+				白色のレアリティに相当する基礎経験値は1000です。
+				薄赤色のレアリティに相当する基礎経験値は10000です。
+				黄色のレアリティに相当する基礎経験値は55000です。
+				赤色のレアリティに相当する基礎経験値は100000です。
+				設定できる基礎経験値の上限は3250000です。
+				長期的にバランスよく育てるには、武器の秒間ダメージの約10～20倍が目安です。
+				秒間ダメージを測る際は、ゲームの進行度に合った装備を使うと、より適切な設定値を判断できます。
 				'''
 		}
 
 		levelCap: {
-			Label: "[i:BSWLmod/MysticXP] Level Cap"
+			Label: "[i:BSWLmod/MysticXP] レベル上限"
 			Tooltip:
 				'''
-				Adjusts the maximum level weapons can achieve.
-				A weapon's level is dependent on its XP, changing this value won't lower weapon XP. However, it WILL lower the weapons' damage boosts.
-				Weapons with enough XP will simpily return to the highest level possible upon raising this value.
-				Note that level will never display as 'EX' at max level if the cap is set below 100.
-				Also note that a weapon's level will only update after inflicting damage, and XP to the next level may appear buggy (Negative numbers) before the level is refreshed.
+				武器とプレイヤーが到達できる最大レベルを調整します。
+				レベルは経験値に応じて決まります。この値を下げても経験値は減りませんが、ダメージ増加の効果は下がります。
+				十分な経験値があれば、この値を上げたときに到達可能な最大レベルまで戻ります。
+				上限を100未満にすると、プレステージできなくなります。
+				レベルはダメージを与えたときに更新されます。それまでは、次のレベルまでの必要経験値が負の値になることがあります。
 				'''
 		}
 
 		xpCap: {
-			Label: "[i:BSWLmod/OverclockedRune] XP Cap"
+			Label: "[i:BSWLmod/OverclockedRune] 経験値上限"
 			Tooltip:
 				'''
-				Adjusts the maximum amount of XP weapons can have.
-				Weapons with XP equal to or over the cap will stop earning more XP.
-				If the a weapon's XP exceeds the cap upon lowering the XP cap, its XP (and thus, level) will NOT change.
-				Note that XP will never display as 'MAX' at or above the max XP if the cap is below 2 billion (The hardcoded XP cap).
+				武器が蓄えられる経験値の上限を調整します。
+				上限以上の経験値を持つ武器は、それ以上経験値を獲得できません。
+				上限を下げて武器の経験値が上限を超えても、その武器の経験値やレベルは変わりません。
+				設定値が内部上限の20億未満の場合、経験値が上限に達しても「最大」とは表示されません。
+				プレイヤーの経験値上限はさらに高く、この設定の影響を受けません。
 				'''
 		}
 
 		dmgCap: {
-			Label: "[i:2349] Base Damage Boost Cap"
+			Label: "[i:2349] ダメージ増加の基本上限"
 			Tooltip:
 				'''
-				Adjusts the maximum damage boost that weapons can gain from leveling up.
-				This damage boost is dependent on level, changing this value won't lower weapon level.
-				Weapons that are high-leveled enough will simpily regain the highest damage boost possible upon raising this value.
-				This value is affected by the damage boost multiplier (Ex: A cap of x1.5 becomes x3 if the damage boost multiplier is x2).
-				Changing this value will NOT change the rate at which levels increase damage (Ex: x1.4 damage is ALWAYS achived at lvl 31, regardless of the cap).
-				Note that the damage boost will never display as 'MAX' if the cap is set below 2.5.
+				武器のレベルで得られるダメージ増加の上限を調整します。
+				ダメージ増加は武器のレベルに応じて決まり、この設定を下げても武器のレベルは下がりません。
+				武器のレベルが十分に高ければ、この設定値を上げたときにダメージ増加の効果も可能な範囲で戻ります。
+				この上限にもダメージ増加倍率がかかります。たとえば上限が1.5倍、倍率が2なら、上限は3倍になります。
+				この設定でレベルごとのダメージ増加のペースは変わりません。たとえば1.4倍に達するのは上限にかかわらずレベル31です。
 				'''
 		}
 
 		coloredDisplays: {
-			Label: "[i:2870] Color text displays"
+			Label: "[i:2870] テキストの色分け"
 			Tooltip:
 				'''
-				Toggles if most text displays should be colored or not.
-				Most text coloring is dynamic and based on the value of the displayed stat.
-				When set to false, text displays will remain a plain white color, like most other stats.
+				主なステータス表示の色分けを切り替えます。
+				ほとんどの表示色は、表示されているステータスの値に応じて変化します。
+				オフにすると、ほかの多くのステータスと同じ白色で表示します。
 				'''
 		}
 
 		showBaseXP: {
-			Label: "[i:BSWLmod/BasicRune] Base XP Display"
+			Label: "[i:BSWLmod/BasicRune] 基礎経験値の表示"
 			Tooltip:
 				'''
-				Toggles a display for the Base XP of weapons
-				Base XP is the XP required to reach level 1 from level 0, a number which is in turn used to calculate the required XP to reach all other levels.
-				This display can help with comparing how fast different weapons level up
-				When set to true, Base XP will be displayed below XP (Or damage boost, if it is displayed).
+				武器の基礎経験値を表示するか切り替えます。
+				基礎経験値はレベル0から1に上がるのに必要な経験値で、それ以降の必要経験値の計算にも使います。
+				武器ごとのレベルの上がりやすさを比較できます。
+				オンにすると経験値の下に表示します。ダメージ増加も表示している場合は、その下に表示します。
 				'''
 		}
 
 		showDMG: {
-			Label: "[i:2349] Damage Boost Display"
+			Label: "[i:2349] ダメージ増加の表示"
 			Tooltip:
 				'''
-				Toggles a display for the damage boost conffered by a weapon's level.
-				When set to true, the boost will be displayed below XP as a multiplier, rounded to 2 decimal places (Ex: 'Damage Boost: x1.78').
-				Note that this setting will have no effect if damage boosts are disabled (vi.a setting Damage Boost Multiplier to x0).
-				Also applies to the player stat displays of the Reflection Rune.
+				武器のレベルによるダメージ増加を表示するか切り替えます。
+				オンにすると、小数点以下2桁に丸めた倍率を経験値の下に表示します（例 「ダメージ増加: x1.78」）。
+				ダメージ増加倍率を0にしてダメージ増加を無効にしている場合、この設定は反映されません。
+				反射のルーンと努力のルーンに表示される、プレイヤーのダメージ増加とダメージ耐性にも適用されます。
 				'''
 		}
 
 		showLvl100: {
-			Label: "[i:BSWLmod/MysticXP] Numerical max level display"
+			Label: "[i:BSWLmod/MysticXP] 最大レベルを数値で表示"
 			Tooltip:
 				'''
-				Toggles the display for maximum level (100).
-				When set to true, level 100 is displayed as 'Level: 100'.
-				When set to false (default), level 100 is displayed as 'Level: EX'.
-				Also applies to the player stat displays of the Reflection Rune.
+				最大レベル（100）の表示形式を切り替えます。
+				オンにすると「レベル: 100」と表示します。
+				オフ（初期設定）では「レベル: EX」と表示します。
+				反射のルーンと努力のルーンに表示されるプレイヤーのステータスにも適用されます。
 				'''
 		}
 
 		showMaxXP: {
-			Label: "[i:BSWLmod/OverclockedRune] Numerical max XP display"
+			Label: "[i:BSWLmod/OverclockedRune] 最大経験値を数値で表示"
 			Tooltip:
 				'''
-				Toggles the display for maximum XP (2 Billion. XP is capped here to avoid the 32 bit integer limit).
-				When set to true, max XP is displayed as 'XP: 2000000000'.
-				When set to false (default), max XP is displayed as 'XP: MAX'.
-				Also applies to the player stat displays of the Reflection Rune.
+				最大経験値の表示形式を切り替えます（32ビット整数の上限を超えないよう、経験値上限は20億です）。
+				オンにすると「経験値: 2000000000」と表示します。
+				オフ（初期設定）では「経験値: 最大」と表示します。
+				反射のルーンと努力のルーンに表示されるプレイヤーのステータスにも適用されます。
 				'''
 		}
 
 		showMaxDMG: {
-			Label: "[i:1338] Numerical max damage display"
+			Label: "[i:1338] 最大ダメージ倍率を数値で表示"
 			Tooltip:
 				'''
-				Toggles the display for maximum damage boost, at lvl 100.
-				When set to false, the damage boost is instead displayed as 'Damage Boost: MAX'.
+				レベル100で得られるダメージ増加の最大値を、数値で表示するか切り替えます。
+				オフにすると「ダメージ増加: 最大」と表示します。
 				'''
 		}
 
 		showDisabledLeveling: {
-			Label: "[i:3617] Tooltip feeback for disabled leveling"
+			Label: "[i:3617] レベルアップ未解放の案内"
 			Tooltip:
 				'''
-				Toggles the display of a tooltip placed on weapons which can't level up yet.
-				When set to false, this tooltip will not appear.
+				レベルアップがまだ解放されていない武器に、案内文を表示するか切り替えます。
+				オフにすると案内文を表示しません。
 				'''
 		}
 
 		detailedDisabledLeveling: {
-			Label: "[i:903] Detailed feeback for disabled leveling"
+			Label: "[i:903] レベルアップ未解放の詳細案内"
 			Tooltip:
 				'''
-				Toggles if the feedback display for weapons which can't level up yet is or isn't more detailed.
-				When set to true, the tooltip will become longer and can state what Experience Runes will work.
+				レベルアップがまだ解放されていない武器の案内を詳しく表示するか切り替えます。
+				オンにすると案内文が長くなり、適用できる経験値ルーンを確認できます。
 				'''
 		}
 
 		dropOrbs: {
-			Label: "[i:BSWLmod/Dormant] Drop経験値オーブs"
+			Label: "[i:BSWLmod/Dormant] 経験値オーブのドロップ"
 			Tooltip:
 				'''
-				Toggles if enemies can drop経験値オーブs.
-				Experience Orbs are items that are rarely dropped, and can be crafted into usable forms which instantly grant or deduct XP to/from a weapon.
-				When set to false,経験値オーブs will stop dropping.
+				敵が経験値オーブを落とすか切り替えます。
+				経験値オーブはまれにドロップし、経験値ルーンの鍛冶台で使うと武器の経験値を即座に増減させます。
+				オフにすると経験値オーブがドロップしなくなります。
 				'''
 		}
 
 		lvlUpSound: {
-			Label: "[i:890] Sound feedback upon leveling up"
+			Label: "[i:890] レベルアップ時の効果音"
 			Tooltip:
 				'''
-				Toggles if a sound plays when a weapon levels up, as audio feedback.
-				Player level-ups also trigger feedback, if Player Leveling is enabled.
-				When set to false, level-ups won't have audio feedback.
+				武器のレベルアップ時に効果音を鳴らすか切り替えます。
+				プレイヤーのレベルアップが有効な場合は、プレイヤーのレベルが上がったときにも鳴ります。
+				オフにするとレベルアップ時の効果音が鳴らなくなります。
 				'''
 		}
 
 		lvlUpText: {
-			Label: "[i:3617] Text feedback upon leveling up"
+			Label: "[i:3617] レベルアップ時の通知"
 			Tooltip:
 				'''
-				Toggles if a notification appears in the chat and above the player when a weapon levels up, as feedback.
-				Player level-ups also trigger feedback, if Player Leveling is enabled.
-				When set to false, level-ups won't be announced.
+				武器のレベルアップ時に、チャット欄とプレイヤーの頭上に通知を表示するか切り替えます。
+				プレイヤーのレベルアップが有効な場合は、プレイヤーのレベルが上がったときにも通知します。
+				オフにするとレベルアップ時の通知を表示しません。
 				'''
 		}
 
 		augmentCrossmod: {
-			Label: "[i:398] Allow Weapon Augments cross-mod overhaul"
+			Label: "[i:398] Weapon AugmentsとのMod連携"
 			Tooltip:
 				'''
-				Toggles cross-mod features when the mod Weapon Augments is enabled.
-				When set to true and Weapon Augments is loaded, a weapon's level will contribute a smaller damage boost than normal.
-				In return, levels 25, 50, 75, and 100 will each grant an extra Augment slot to the weapon for a max of 5 at lvl 100.
-				Note that Weapon Augment's setting for Augment limit doesn't stack with this; the higher of the two values is used.
+				Weapon Augmentsを有効にしている場合に、連携機能を使うか切り替えます。
+				オンにすると、Weapon Augmentsが読み込まれている間は武器のレベルによるダメージ増加が通常より小さくなります。
+				その代わり、レベル25、50、75、100で強化スロットが1つずつ増え、レベル100で最大5枠になります。
+				Weapon Augments側のスロット上限とは加算されず、高い方の上限が採用されます。
 				'''
 		}
 
 		xpDust: {
-			Label: "[i:1348] XP Dust"
+			Label: "[i:1348] 経験値獲得時のパーティクル"
 			Tooltip:
 				'''
-				Adjusts the quantity and scale of dust spawned from gaining XP by attacking enemies
-				This is purely a visual effect and can be adjusted with no impact on gameplay
-				Setting this config lower will result in less dust of smaller size; this can be helpful if you experience performance issues
-				Setting this config to 0 will prevent XP-related dust from spawning entirely
+				敵を攻撃して経験値を獲得した際に出るパーティクルの数と大きさを調整します。
+				見た目だけの効果で、ゲームプレイには影響しません。
+				値を下げるとパーティクルが少なく小さくなります。動作が重い場合は、値を下げると負荷を軽減できます。
+				0にすると経験値獲得時のパーティクルが一切発生しません。
 				'''
 		}
 
 		eventXP: {
-			Label: "[i:361] Event XP Multiplier"
+			Label: "[i:361] イベント中の経験値倍率"
 			Tooltip:
 				'''
-				Adjusts the amount of XP all weapons gain when an event is active.
-				Events reduce XP by default in order to make power-leveling less effective.
-				Partially stacks with the Boss XP Multiplier if a boss/miniboss is present during an event;
-				This is done by adding the mutlipliers together (as decimals) and then dividing by 3 (as opposed to 2 for an average).
-				Note: An extra x0.5 multiplier is applied during the Old One's Army event.
-				Also, this multiplier is only 75% effective on the Lunar Events (More XP overall).
-				Setting this config lower will farther reduce XP during events, and setting it higher will grant closer to the normal amount of XP.
+				イベント中に武器とプレイヤーが獲得する経験値の量を調整します。
+				イベントを利用した急速なレベル上げを抑えるため、初期設定では獲得経験値が減少します。
+				イベント中にボスやミニボスが出現している場合は、ボス出現中の経験値倍率と一部重複します。
+				この場合、両方の倍率を小数で足し合わせ、平均を取るときの2ではなく3で割って計算します。
+				オールドワンズ・アーミーの開催中は、さらに0.5倍の倍率がかかります。
+				ルナイベント中は、この倍率の効果が75%に抑えられ、獲得経験値が多くなります。
+				値を下げるとイベント中の獲得経験値がさらに減り、上げると通常の獲得量に近づきます。
 				'''
 		}
+
+		bannerXP: {
+			Label: "[i:2928] バナーによる経験値増加の割合"
+			Tooltip:
+				'''
+				バナーの効果対象の敵を攻撃したときに、武器とプレイヤーが獲得する経験値の量を調整します。
+				初期設定では、ダメージの上昇による経験値の増加を一部抑えます。
+				バナーによるダメージ増加分のうち、どれだけを経験値に反映するかを設定します。
+				たとえば50%（0.5）にすると、エキスパートではバナーの対象の敵へのダメージが100%増えても、経験値の増加は50%です。
+				値を下げるとバナーによる経験値の増加が小さくなり、上げると大きくなります。
+				'''
+		}
+
+		orphanFosterLinks: {
+			Label: "[i:5114] アイテムと発射体の手動ひも付け"
+			Tooltip:
+				'''
+				発射体の種類ごとに、発射元としてひも付けるアイテムの種類を指定できます。
+				指定した種類の発射体が発射元のアイテムを自動で特定できない場合にだけ適用します。
+				発射元が不明な発射体は、所有者のインベントリにある指定の種類のアイテムのうち、最初に見つかったものにひも付きます。
+				ひも付けには、対象のアイテムが経験値を獲得できる必要があります。
+				ほとんどの発射体では設定不要です。バニラでは、召喚時の強化処理によりアビゲイルとホワイトタイガーでこの問題が発生します。
+				'''
+		}
+
+		bonusXpAmount: {
+			Label: "[i:BSWLmod/MoonRune] 敵の強化に伴う経験値ボーナス"
+			Tooltip:
+				'''
+				「進行度に応じた敵の強化」がオンの場合、強くなった敵に対処しやすいよう、すべての武器の獲得経験値にボーナスが付きます。
+				最初のボスを倒すと5%増加し、進行に応じて上がり、ムーンロードを倒すと100%増加します。
+				この設定ではボーナスに倍率をかけます。たとえば0.5にすると、40%増加が20%増加になります。
+				0にするとボーナスを無効にします。
+				'''
+		}
+
+		enemyLevels: {
+			Label: "[i:544] 進行度に応じた敵の強化"
+			Tooltip:
+				'''
+				オンにするとゲームの進行に応じて敵のステータスが上がり、武器を育てる必要性が高まります。
+				バニラのボスを初めて倒すたびに、敵のライフと防御力が恒久的に上がります。
+				武器のレベルが主にプレイヤーの攻撃を強化するため、敵が与えるダメージは増えません。
+				初期設定では、ムーンロード撃破後に敵のライフが最大3倍、防御力が最大1.5倍になります。
+				強化の効果は、ほかの設定項目で調整できます。
+				オンにすると敵の強化に合わせて獲得経験値も大きく増加します。詳しくは「敵の強化に伴う経験値ボーナス」を参照してください。
+				'''
+		}
+
+		hpBoostMult: {
+			Label: "[i:3544] 敵のライフ強化倍率"
+			Tooltip:
+				'''
+				「進行度に応じた敵の強化」による敵のライフの増加量を調整します。
+				増加分に直接倍率をかけます。たとえば2にすると、80%増加が160%増加になります。
+				'''
+		}
+
+		defenseBoostMult: {
+			Label: "[i:938] 敵の防御力強化倍率"
+			Tooltip:
+				'''
+				「進行度に応じた敵の強化」による敵の防御力の増加量を調整します。
+				増加分に直接倍率をかけます。たとえば2にすると、5%増加が10%増加になります。
+				'''
+		}
+
+		overrideBoosts: {
+			Label: "[i:3095] 敵のステータス強化を上書き"
+			Tooltip:
+				'''
+				「進行度に応じた敵の強化」で適用されるライフと防御力の倍率を、別の値で上書きするか切り替えます。
+				詳しくは「敵のライフ強化の上書き倍率」と「敵の防御力強化の上書き倍率」を参照してください。
+				'''
+		}
+
+		hpBoostOverride: {
+			Label: "[i:535] 敵のライフ強化の上書き倍率"
+			Tooltip:
+				'''
+				「進行度に応じた敵の強化」がオンのとき、敵のライフにかかる倍率を指定します。
+				ムーンロード撃破後のコンテンツでさらに敵を強化したい場合などに使えます。
+				「敵のライフ強化倍率」の効果と重複します。
+				「敵のステータス強化を上書き」がオフの場合は反映されません。
+				'''
+		}
+
+		defenseBoostOverride: {
+			Label: "[i:397] 敵の防御力強化の上書き倍率"
+			Tooltip:
+				'''
+				「進行度に応じた敵の強化」がオンのとき、敵の防御力にかかる倍率を指定します。
+				ムーンロード撃破後のコンテンツでさらに敵を強化したい場合などに使えます。
+				「敵の防御力強化倍率」の効果と重複します。
+				「敵のステータス強化を上書き」がオフの場合は反映されません。
+				'''
+		}
+
+		bossBoostPotency: {
+			Label: "[i:4933] ボスの強化倍率"
+			Tooltip:
+				'''
+				「進行度に応じた敵の強化」のうち、ボスにのみかかる追加倍率を調整します。
+				ライフと防御力の両方に適用され、それぞれの強化倍率や上書き倍率とも重複します。
+				強化によってボスのステータスが高くなりすぎた場合などに調整できます。
+				'''
+		}
+
+		orbDropRate: {
+			Label: "[i:BSWLmod/ShinyDormant] 経験値オーブのドロップ率"
+			Tooltip:
+				'''
+				すべての種類の経験値オーブのドロップ率に、直接倍率をかけます。
+				初期設定で最も出やすいオーブのドロップ率は1/200、最も希少なオーブは1/3200です。
+				ボスはドロップ抽選が5回行われます。
+				'''
+		}
+
+		perNPCMultiplier: {
+			Label: "[i:BSWLmod/InfusedRune] 敵の種類ごとの経験値倍率"
+			Tooltip:
+				'''
+				敵の種類ごとに、個別の経験値倍率を設定できます。
+				ここで指定した倍率は「武器の経験値倍率」より優先されます。
+				仕様上、入力できる値は整数のみです。
+				小数の倍率も指定できるようにするため、入力値を10で割った倍率が適用されます。
+				たとえば9を入力すると、対象の敵には0.9倍が適用されます。
+				入力値は0～100の範囲に収まり、倍率は0～10倍になります。
+				'''
+		}
+
+		prestigeCap: {
+			Label: "[i:BSWLmod/PrestigeRune] プレステージ回数の上限"
+			Tooltip:
+				'''
+				武器とプレイヤーがプレステージできる最大回数を調整します。
+				プレステージすると、レベル100のプレイヤーや武器のレベルと経験値がリセットされます。それまでのダメージ増加は残り、さらに強化できます。
+				レベル0からすぐにレベルを上げ直せないよう、プレステージ後は経験値を獲得しにくくなります。
+				上限が2回以上の場合は、レベル100に到達するたびに再度プレステージでき、効果は乗算で重なります。
+				プレステージ回数が上限に達した武器やプレイヤーは、それ以上プレステージできません。
+				上限を引き下げて既存の回数が上限を超えても、プレステージ回数は変わりません。
+				この場合、該当の武器やプレイヤーは経験値を獲得できなくなります。
+				'''
+		}
+
+		difficultyXP: {
+			Label: "[i:BSWLmod/PhantasmalRune] 難易度別の経験値倍率"
+			Tooltip:
+				'''
+				エキスパートやマスター、または「For the Worthy」「Get Fixed Boi」のワールドで獲得する経験値の量を調整します。
+				この条件でプレイすると、報酬として通常より少し多くの経験値を獲得します。
+				マスターではこの倍率が2回、エキスパートと各ワールドシードでは1回ずつかかります。複数回かかる場合は乗算します。
+				高難易度では敵のライフが高いため、この補正を除いても獲得経験値は通常より多くなります。
+				値を下げると高難易度での獲得経験値が減り、上げると増えます。
+				'''
+		}
+
+		levelSync: {
+			Label: "[i:5328] レベル同期"
+			Tooltip:
+				'''
+				オンにすると、武器のダメージ増加を計算する際、プレイヤーのレベルが武器レベルの上限になります。
+				たとえばプレイヤーがレベル30の場合、レベル30を超える武器のダメージ増加はレベル30相当として計算します。
+				武器がプレイヤーのレベルを超えていても、経験値を獲得してレベルアップできます。影響するのはダメージ増加だけです。
+				プレイヤーレベルによるダメージ増加やダメージ耐性を使っていない場合でも、プレイヤーレベルを上げるメリットが生まれます。
+				通常、プレイヤーのレベルは武器より上がりにくいため、この機能を使う場合は「プレイヤーの経験値倍率」を上げることを推奨します。
+				'''
+		}
+
+		uiDisplacement: {
+			Label: "[i:2799] UIの位置調整"
+			Tooltip:
+				'''
+				経験値ルーンの鍛冶台の画面を、指定したピクセル数（X、Y）だけ移動します。
+				負の値を指定すると、画面の左上に近づきます。
+				正の値を指定すると、画面の右下に近づきます。
+				初期位置はインベントリのゴミ箱スロットの下です。
+				極端な値にすると、鍛冶台の画面が表示範囲外に移動することがあります。
+				'''
+		}
+
+		altUiDisplacement: {
+			Label: "[i:407] UIの位置を整数で指定"
+			Tooltip:
+				'''
+				UIの位置調整に、上のベクトル設定と下の整数設定のどちらを使うか切り替えます。
+				オフにすると、上のベクトル設定を使います。
+				オンにすると、下の整数設定を使います。
+				整数設定では、スライダーの代わりに値を直接入力でき、細かく位置を調整できます。
+				'''
+		}
+
+		uiNudgeX: {
+			Label: "[i:486] UIの位置調整（X・整数）"
+			Tooltip:
+				'''
+				経験値ルーンの鍛冶台の画面を、指定したピクセル数だけ左右に移動します。
+				負の値を指定すると、画面の左に近づきます。
+				正の値を指定すると、画面の右に近づきます。
+				0の場合は、インベントリの右端付近に表示します。
+				極端な値にすると、鍛冶台の画面が表示範囲外に移動することがあります。
+				「UIの位置を整数で指定」をオンにすると反映されます。
+				'''
+		}
+
+		uiNudgeY: {
+			Label: "[i:486] UIの位置調整（Y・整数）"
+			Tooltip:
+				'''
+				経験値ルーンの鍛冶台の画面を、指定したピクセル数だけ上下に移動します。
+				負の値を指定すると、画面の上に近づきます。
+				正の値を指定すると、画面の下に近づきます。
+				0の場合は、インベントリのゴミ箱スロットの下に表示します。
+				極端な値にすると、鍛冶台の画面が表示範囲外に移動することがあります。
+				「UIの位置を整数で指定」をオンにすると反映されます。
+				'''
+		}
+
+		annoyDumbPlayers: {
+			Label: "[i:BSWLmod/RuneStationItem] ワールド参加時の案内"
+			Tooltip:
+				'''
+				ワールドに参加するたびに、このModの案内をチャット欄に表示するか切り替えます。
+				案内では、初めて遊ぶプレイヤーにModの始め方や設定の開き方を紹介します。
+				せっかく設定を開いたので、ほかの項目ものぞいてみてください。
+				このModの多くの機能を調整したり、個別にオン・オフを切り替えたりできます。
+				各機能や仕組みを詳しく解説するツールチップも数多く用意しています。
+				'''
+		}
+
+		useMedalCapsOnWep: {
+			Label: "[i:BSWLmod/PrimeMedal] メダルによる武器のレベル上限"
+			Tooltip:
+				'''
+				メダルで決まるレベル上限を、武器に適用するか切り替えます。
+				初期上限はレベル10で、専用のメダルを使うと上限が上がります。
+				多くのボスは固有のメダルを持ち、そのメダルをまだ使っていなければドロップします。
+				レベルが上限に達した武器は、上限を引き上げるか無効にするまで経験値を獲得できません。
+				「レベル上限」設定と併用でき、メダルによる上限が先に適用されます。
+				プレイヤー側の上限は「メダルによるプレイヤーのレベル上限」で設定します。
+				'''
+		}
+
+		useMedalCapsOnPlr: {
+			Label: "[i:BSWLmod/TwinMedal] メダルによるプレイヤーのレベル上限"
+			Tooltip:
+				'''
+				メダルで決まるレベル上限を、プレイヤーに適用するか切り替えます。
+				初期上限はレベル10で、専用のメダルを使うと上限が上がります。
+				多くのボスは固有のメダルを持ち、そのメダルをまだ使っていなければドロップします。
+				レベルが上限に達したプレイヤーは、上限を引き上げるか無効にするまで経験値を獲得できません。
+				「レベル上限」設定と併用でき、メダルによる上限が先に適用されます。
+				武器側の上限は「メダルによる武器のレベル上限」で設定します。
+				'''
+		}
+
+		MedalDropCondition: メダルをまだ使っていない場合に落とす
+
+		trainingPotBoost: {
+			Label: "[i:BSWLmod/TrainingPotion] 修練のポーションの経験値倍率"
+			Tooltip:
+				'''
+				修練のポーションによる獲得経験値の倍率を調整します。
+				修練のポーションの効果中、敵を攻撃して得る経験値に設定値を直接かけます。
+				値を下げると修練のポーションのボーナスが小さくなり、上げると大きくなります。
+				'''
+		}
+
+		grindMultiplier: {
+			Label: "[i:BSWLmod/ChallengeTotemItem] 挑戦のトーテムの経験値倍率"
+			Tooltip:
+				'''
+				挑戦のトーテムによる獲得経験値の倍率を調整します。
+				挑戦のトーテムの効果中、敵を攻撃して得る経験値に設定値を直接かけます。
+				値を下げると挑戦のトーテムのボーナスが小さくなり、上げると大きくなります。
+				'''
+		}
+
+		xpTitheMultiplier: {
+			Label: "[i:BSWLmod/XPTithe] 経験値の供物の減少倍率"
+			Tooltip:
+				'''
+				経験値の供物による獲得経験値の減少量を調整します。
+				装備中は、敵を攻撃して獲得する経験値が、ここで指定した割合だけ減ります。
+				その代わり、経験値オーブのドロップ抽選が追加で複数回行われ、入手しやすくなります。
+				値を下げると経験値の減少量が小さくなり、上げると大きくなります。
+				追加抽選の回数は「経験値の供物による追加ドロップ抽選回数」で調整できます。
+				'''
+		}
+
+		xpTitheBonusRolls: {
+			Label: "[i:BSWLmod/XPTithe] 経験値の供物による追加ドロップ抽選回数"
+			Tooltip:
+				'''
+				経験値の供物による、経験値オーブの追加ドロップ抽選回数を設定します。
+				装備中は、敵を攻撃して獲得する経験値が減ります。
+				その代わり、ここで指定した回数分、ドロップ抽選が追加されます。
+				獲得経験値の減少量は「経験値の供物の減少倍率」で調整できます。
+				'''
+		}
+	}
+}
+
+Tiles: {
+	RuneStationTile.MapEntry: 経験値ルーンの鍛冶台
+	ChallengeTotemTile.MapEntry: 挑戦のトーテム
+}
+
+UI: {
+	GetStartedTip:
+		'''
+		[i:BSWLmod/DormantRune] Block's Leveling Modを遊んでくれてありがとう！ [i:BSWLmod/DormantRune]
+		まずはかまどと流れ星3個から、[i:BSWLmod/RuneStationItem] 経験値ルーンの鍛冶台をクラフトしよう
+
+		このメッセージは、Mod設定の「その他」から非表示にできます
+		Mod設定を開くには、設定メニューで「Mod設定」を選んでください
+		'''
+	Title: 武器の育成
+	WeaponSlot.Tooltip: ここに武器を入れる
+	RuneSlot.Tooltip: ここに経験値ルーンやオーブを入れる
+	CloseButton: 閉じる
+
+	ApplyButton: {
+		Name: 適用
+
+		Tooltip: {
+			Generic: セットした経験値ルーンやオーブを武器に適用します
+			# ================
+			# Application Tips
+			# ================
+			ValidRune:
+				'''
+				{0}を{1}に適用します
+				この武器が経験値を獲得し、レベルアップできるようになります
+				'''
+			ValidOrb:
+				'''
+				{0}を{1}に適用します
+				この武器に即座に経験値を与えます
+				'''
+			ValidWithdrawOrb:
+				'''
+				{0}を{1}に適用します
+				この武器の経験値を即座に減らします
+				'''
+			ValidMysticOrb:
+				'''
+				{0}を{1}に適用します
+				この武器のレベルを即座に1上げます
+				'''
+			ValidMysticOrbPrestige:
+				'''
+				{0}を{1}に適用します
+				低確率で、この武器のレベルを即座に1上げます
+				成否にかかわらず、オーブは消費されます
+				'''
+			ValidVolatileOrb:
+				'''
+				{0}を{1}に適用します
+				この武器のレベルを即座に1下げます
+				'''
+			ValidBlankRune:
+				'''
+				{0}を{1}に適用します
+				この武器の経験値獲得とレベルアップを無効にします
+				獲得済みの経験値は残ります。対応するルーンを使えば、再びレベルアップできるようになります
+				'''
+			ValidVoidRune:
+				'''
+				{0}を{1}に適用します
+				武器の経験値獲得とレベルアップの機能を完全にリセットします
+				獲得済みの経験値とプレステージ回数もリセットされます
+				対応するルーンを使えば、再びレベルアップできるようになります
+				'''
+			CustomScalingVoidRune:
+				'''
+				{0}を{1}に適用します
+				この武器は特殊なため、経験値獲得やレベルアップを無効にできません
+				このルーンで、経験値とプレステージ回数はリセットできます
+				'''
+			ValidPrestigeRune:
+				'''
+				{0}を{1}に適用します
+				この武器をプレステージし、次の効果を適用します
+				- レベルと経験値が0に戻る
+				- それまでのレベルで得たダメージ増加効果が残り、以降のレベルで得る効果と重複する
+				- 獲得経験値が1/20になる
+				'''
+			# =============
+			# Need Item Tip
+			# =============
+			NeedWeapon:
+				'''
+				武器を入れてください
+				弾薬やアクセサリーに該当しない、使い切りでない武器をセットできます
+				'''
+			NeedRune:
+				'''
+				経験値ルーンを入れてください
+				この鍛冶台で休止経験値ルーンとほかの素材から、各種経験値ルーンをクラフトできます
+				休止経験値ルーンも、この鍛冶台で石のブロックと宝石からクラフトできます
+				'''
+			NeedOrb:
+				'''
+				適用できるアイテムを入れてください
+				この鍛冶台では、経験値を獲得できる武器に次のアイテムを適用できます
+				- 経験値オーブ、吸収系のオーブ
+				- 空のルーン、虚無のルーン
+				- プレステージのルーン（レベル100の場合）
+				'''
+			# ====================
+			# Incompatibility Tips
+			# ====================
+			RuneIncompatibility:
+				'''
+				武器のレアリティが高すぎるため、この経験値ルーンは適用できません
+				上位のルーンか、エーテル経験値ルーンを使ってください
+				'''
+			AlreadyRuned:
+				'''
+				この武器はすでに経験値を獲得してレベルアップできるため、この経験値ルーンは効果がありません
+				この鍛冶台では、経験値を獲得できる武器に次のアイテムを適用できます
+				- 経験値オーブ
+				- 空のルーン、虚無のルーン
+				- プレステージのルーン（レベル100の場合）
+				'''
+			NeedLeveling:
+				'''
+				この武器はまだ経験値を獲得してレベルアップできないため、{0}を適用できません
+				対応する経験値ルーンを入手し、この鍛冶台で武器に適用してください
+				'''
+			CantPrestige: この武器はレベル100に達していないため、プレステージできません
+			MaxPrestige: この武器はプレステージ回数の上限に達しています
+			XpTooHigh: この武器は経験値上限に達しているため、この経験値オーブを適用できません
+			XpTooLow: この武器には経験値がないため、この吸収系のオーブを適用できません
+			LevelTooHigh: この武器はレベル上限に達しているため、神秘経験値オーブを適用できません
+			LevelTooLow: この武器はレベル0のため、揮発性吸収オーブを適用できません
+			NoBlankRune: この武器は特殊なため、空のルーンを適用できません
+		}
+	}
+
+	Feedback: {
+		Success: 武器「{1}」に「{0}」を適用した！
+
+		Fail: {
+			MissingItem: 武器と、経験値ルーンまたはオーブをセットしてください
+			Incompatible: 適用できません。詳しくは「適用」ボタンのツールチップを確認してください
+			Error: エラー: 経験値ルーンやオーブを適用できませんでした！
+		}
+	}
+}
+
+Buffs: {
+	TrainingBuff: {
+		DisplayName: 修練
+		Description: 獲得経験値アップ！
+	}
+
+	GrindBuff: {
+		DisplayName: 挑戦者の鍛錬
+		Description: 与えるダメージが減る代わりに、獲得経験値が増える
 	}
 }
