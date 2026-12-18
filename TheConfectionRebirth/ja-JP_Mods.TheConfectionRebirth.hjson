@@ -1,6 +1,6 @@
 common: {
 	Banner: " バナー"
-	Banner2: "{$CommonItemTooltip.BannerBonus}"
+	Banner2: 以下のモンスターに対してボーナスを得る：
 	CaughtInConfection: お菓子楽園で釣れる
 	CaughtInConfectionSF: 地上のお菓子楽園で釣れる
 	CaughtInConfectionUG: 地下お菓子楽園で釣れる
@@ -13,46 +13,46 @@ common: {
 	SwirlySwarm: ぐるぐるスウォーム
 	StrawberryStrike: ストロベリーストライク
 	ChocolateCharge: チョコレートチャージ
-	Impersonate: "「Confectionの開発者に成りすますのに最適！」"
+	Impersonate: 「Confectionの開発者に成りすますのに最適！」
 }
 
 SetBonus: {
-	CreamwoodHelmet: 1 防御力
+	CreamwoodHelmet: 防御力が1増加
 	NeapoliniteMask:
 		'''
-		80ダメージ与えるごとに、クリティカル率が5秒間、2%上昇
-		この効果で上昇したクリティカル率が10%に達すると、5秒間、クリティカル時に防御力を無視する
+		80ダメージを与えるごとに、5秒間クリティカル率が2%上昇する
+		上昇量が10%に達すると、5秒間、近接攻撃のクリティカルが敵の防御力を無視する
 		'''
 	NeapoliniteHelmet:
 		'''
-		10mph移動するごとに5秒間、ダメージが4%増加し、クリティカル率が2%上昇
-		最大で5スタックまで重複する
+		移動速度が10 mph上がるごとに、5秒間、遠距離ダメージが4%増加し、クリティカル率が2%上昇
+		最大5段階まで重複する
 		'''
 	NeapoliniteHeadgear:
 		'''
-		3秒でマナを25回復すると5秒間、毎秒ストロベリーを生成する
-		ストロベリーは敵を追尾し、装備中の武器の50%のダメージを与える（最大5個）
+		3秒以内にマナが25回復するごとに、5秒間、毎秒召喚するイチゴが1個増える（毎秒最大5個）
+		イチゴは敵を追尾し、所持アイテムの攻撃力 50%分のダメージを与える
 		'''
 	NeapoliniteHat:
 		'''
-		8秒間、攻撃を受けないとバフを得る（最大5段階）
-		最初は渦のミニオンを召喚し、既存のミニオンを複製する
-		以降はミニオンの追加と、鞭とミニオンを強化
+		攻撃を受けずに8秒経つごとに、バフが1段階上昇する（最大5段階）
+		第1段階では渦ミニオンを1体召喚し、召喚済みのミニオンのうち1体を複製する
+		第2段階以降も渦ミニオンは1体で、段階に応じて鞭やミニオンが強化される
 		'''
 }
 
 Bestiary: {
 	Birdnana: 環境に紛れるため、鳥かバナナの姿に擬態する奇妙な生物。これは鳥か、それともバナナか？
 	CherryBug: サクランボのような風味で知られる虫。食品の香料としてよく使われる。
-	ChocolateBunny: まるで純粋なチョコレートでできているかのように見せているウサギ。
+	ChocolateBunny: まるごとチョコレートでできているように見せかけたウサギ。
 	ChocolateFrog: お菓子楽園で雨が降る時、チョコをまとったようなカエルが姿を見せるのだ。
 	GrumbleBee: お菓子楽園の植物を世話し、受粉を行う穏やかで陽気なハチ。
 	GummyWorm: 岩の下には、クッキーだらけの土の中でうごめく小さな虹色のワームが見つかる。非常に酸っぱいが、魚たちには大人気。
-	Pip: マシュマロのような見た目をした、とても小さな鳥。小さな翼でその大きな体を運ぶ姿は、どこか感心させられる。
+	Pip: マシュマロそっくりの小鳥。あれほど小さな翼で大きな体を支えて飛ぶ姿には、思わず感心してしまう。
 	RoyalCherryBug: チェリーバグの王。その存在の周囲には死の気配が立ち込め、決して手を出してはならない。
 	#enemies
 	Rollercookie: このダブルチョコチップクッキーは、お菓子楽園の意思が形となった存在で、不要な侵入者を追い払う。
-	BirthdayCookie: ローラークッキーの中には、季節感ある姿に変わり、警戒を解いて近づいてくるものがいる。
+	BirthdayCookie: ローラークッキーの中には、季節に合わせて親しみやすい姿に変わり、侵入者を油断させて忍び寄るものもいる。
 	Meowzer: ネコとお菓子が合わさった存在。巨大なタルトキャノンで、夜のお菓子楽園に侵入した者を攻撃する。ネコ半分、ペストリー半分...虹色レーザーの猛威は全開。
 	SweetGummy: 長期保存のためゼリーに覆われたミイラ。その見た目はまるでクマのようだ。
 	WildWilly: 珍しいゾンビである『キャンディマン』。特別なチケットを手に、お菓子楽園をさまよっている。
@@ -62,37 +62,37 @@ Bestiary: {
 	SherbetSlime: お菓子楽園の雨水がミルクや砂糖、数百種のフレーバーと反応し、シャーベット状の塊を生み出す。それらはゼリー状の存在によって動かされている。
 	StripedPigron: このドラゴンだか豚だかわかりにくい奴は、その丸々太った姿にもかかわらず、優れたステルス機能を備えている。それがどのようにして誕生したのかは不明。
 	CrazyCone: サッカライトの破片により生命を与えられたドリル。お菓子楽園を守るため、容赦なく襲いかかる。
-	SugarGhoul: お菓子楽園で焼き上げられたグールで、極端に甘い唾液を垂らし、触れた者の体力を鈍らせる。
-	GummyWyrm: グミでできた竜のような蛇で、小さなグミワームに紛れている。近づくと、大きな口を開けて『キス』をしてくる。
+	SugarGhoul: お菓子楽園で焼き上げられたグール。極端に甘い唾液を垂らし、触れた者を衰弱させる。
+	GummyWyrm: グミでできた竜のような蛇で、見た目のよく似たサワーワームに擬態している。近づくと、大きな口を開けて『キス』をしてくる。
 	SacchariteSharpnose: 太古の昔、この砂漠には海水の川が流れていた。これらの強力な生物は、干上がった砂の中でも生き延びるよう進化した。
 	BigMimicConfection: お菓子楽園に侵されたミミックは、甘味の力で強大化する。普通の宝箱から無理やり生み出されることもある。
 	Iscreamer: バナナワープの力によって生きた存在となったコーン。その強大すぎる力のせいで、常に悲鳴を上げ続けている。
 	Dudley: 砂の力で命を得た小さなチョコの山。下敷きになるのは避けたいところだ。
 	Prickster: 一見サッカライトの結晶の塊だが、実は擬態したカメ。地下お菓子楽園で獲物を貫く。
-	FoaminFloat: 泡立つルートビアの雲。地下コンフェクションの水たまりに圧力が溜まると爆発し、フォーミンフロートが生まれる。
+	FoaminFloat: 泡立つルートビアの雲。地下お菓子楽園の水たまりに圧力が溜まると爆発し、フォーミンフロートが生まれる。
 	IcecreamGal: お菓子楽園に迷い込んだ少女。しかし油断は禁物、彼女はあなたを狙っている。
 	CrookedCookie: 跳ねることで機敏に動く小さなクッキー。ジャンプはできないが、その反動を活かして戦う。クリームサンドウィッチの創造物。
 	MintJr: 空を飛ぶミントクッキー。ミントの力で攻撃者を減速させる。クリームサンドウィッチの創造物。
-	Hunger: 粘つく中心を持つサンドクッキーで、ミミックのように跳びついて獲物を捕らえる。クリームサンドウィッチの創造物。
-	CreamsandWitch: お菓子の砂漠にある彼女の故郷に近づく者は誰でも、砂糖の力を使って打ち負かす魔女だ。
+	Hunger: ねっとりした中身を持つサンドクッキー。ミミックのように跳びつき、脅威とみなした相手を体の中に捕らえようとする。クリームサンドウィッチの創造物。
+	CreamsandWitch: 砂漠のお菓子楽園を故郷とする魔女。近づく者は誰であれ砂糖の力で打ち負かす。
 }
 
 ItemAnglerChat: {
-	CookieCutterShark: 
+	CookieCutterShark:
 		'''
 		あのお菓子楽園の奥深くに、生きたクッキーカッターがいるらしいんだ。
 		ボクの所へ持ってくるんだ！そいつで生きたクッキーを焼き上げてやるんだ！
 		'''
-	SweetGummyFish: 
+	SweetGummyFish:
 		'''
 		地下お菓子楽園でさ、スウェーデン産の妙な魚がいるって噂。
 		まるでグミのような体付きで、とっても甘いなんて話まである...
 		本当に甘いのかすぐにでも確かめたい！釣ってくるんだ！
 		'''
-	Sprinklefish: 
+	Sprinklefish:
 		'''
-		あのスプリンクルの山、たまに魚の様に泳ぎ回っているんだってさ！
-		味見したいから、ヒレを生やして逃げ出す前に1匹捕ってきて！
+		お菓子楽園のスプリンクルの山、覚えてる？ たまにヒレが生えて、泳いでいくやつがいるんだってさ！
+		味見してみたいから、1匹釣ってきて！
 		'''
 }
 
@@ -134,7 +134,7 @@ Tiles: {
 
 	NeapoliniteOre.MapEntry: ネアポリナイト鉱石
 	NeapoliniteBar.MapEntry: ネアポリナイトのインゴット
-	HallowedOre.MapEntry: 聖なる鉱石
+	HallowedOre.MapEntry: 聖域鉱石
 	ConfectionTorch.MapEntry: お菓子楽園のたいまつ
 	ConfectionPylonTile.MapEntry: お菓子楽園のパイロン
 	CreamwoodBath.MapEntry: クリームウッドの浴槽
@@ -160,7 +160,7 @@ Tiles: {
 	SoulofDelightinaBottle.MapEntry: 瓶詰めの幸福のソウル
 	SoulofSpiteinaBottle.MapEntry: 瓶詰めの憎悪のソウル
 	SacchariteBath.MapEntry: サッカライトの浴槽
-	SacchariteBed.MapEntry:サッカライトのベッド
+	SacchariteBed.MapEntry: サッカライトのベッド
 	SacchariteBookcase.MapEntry: サッカライトの本棚
 	SacchariteCandelabra.MapEntry: サッカライトの燭台
 	SacchariteCandle.MapEntry: サッカライトの蝋燭
@@ -242,7 +242,7 @@ Items: {
 
 	BirdnanaBanner: {
 		DisplayName: バードナナのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}バードナナ"
+		Tooltip: 以下のモンスターに対してボーナスを得る：バードナナ
 	}
 
 	Birdnana: {
@@ -252,7 +252,7 @@ Items: {
 
 	CherryBugBanner: {
 		DisplayName: チェリーバグのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}チェリーバグ"
+		Tooltip: 以下のモンスターに対してボーナスを得る：チェリーバグ
 	}
 
 	CherryBug: {
@@ -262,7 +262,7 @@ Items: {
 
 	ChocolateBunnyBanner: {
 		DisplayName: チョコレートうさぎのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}チョコレートうさぎ"
+		Tooltip: 以下のモンスターに対してボーナスを得る：チョコレートうさぎ
 	}
 
 	ChocolateBunny: {
@@ -272,7 +272,7 @@ Items: {
 
 	ChocolateFrogBanner: {
 		DisplayName: チョコガエルのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}チョコガエル"
+		Tooltip: 以下のモンスターに対してボーナスを得る：チョコガエル
 	}
 
 	ChocolateFrog: {
@@ -282,7 +282,7 @@ Items: {
 
 	PipBanner: {
 		DisplayName: ピップのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}ピップ"
+		Tooltip: 以下のモンスターに対してボーナスを得る：ピップ
 	}
 
 	Pip: {
@@ -414,7 +414,7 @@ Items: {
 	}
 
 	DiamondCreamstoneBlock: {
-		DisplayName: ダイアモンドクリームストーンブロック
+		DisplayName: ダイヤモンドクリームストーンブロック
 		Tooltip: ""
 	}
 
@@ -539,7 +539,7 @@ Items: {
 	}
 
 	DiamondCreamstoneWall: {
-		DisplayName: ダイアモンドクリームストーンの壁
+		DisplayName: ダイヤモンドクリームストーンの壁
 		Tooltip: ""
 	}
 
@@ -594,7 +594,7 @@ Items: {
 	}
 
 	NeapoliniteBrickWall: {
-		DisplayName: ネアポリナイトレンガの壁
+		DisplayName: ネアポリナイトのレンガ壁
 		Tooltip: ""
 	}
 
@@ -614,7 +614,7 @@ Items: {
 	}
 
 	HallowedBrickWall: {
-		DisplayName: 聖なるレンガの壁
+		DisplayName: 聖なるレンガ壁
 		Tooltip: ""
 	}
 
@@ -627,7 +627,7 @@ Items: {
 		DisplayName: 聖域球
 		Tooltip:
 			'''
-			投げてワールドに広がる善を変化させよう！
+			投げると、ワールドで有効な聖域系バイオームの設定を切り替える（聖域／お菓子楽園）
 			「風景を変えるとき」
 			'''
 	}
@@ -668,7 +668,7 @@ Items: {
 	}
 
 	PottedConfectionTree: {
-		DisplayName: お菓子楽園の鉢植え
+		DisplayName: お菓子楽園の木の鉢植え
 		Tooltip: ""
 	}
 
@@ -699,7 +699,7 @@ Items: {
 
 	ConfectionCampfire: {
 		DisplayName: お菓子楽園のキャンプファイア
-		Tooltip: "{$ItemTooltip.Campfire}"
+		Tooltip: キャンプファイアの近くではライフ自然回復が増進
 	}
 
 	ConfectionTorch: {
@@ -719,7 +719,11 @@ Items: {
 
 	ConfectionPylon: {
 		DisplayName: お菓子楽園のパイロン
-		Tooltip: "{$CommonItemTooltip.TeleportationPylon}"
+		Tooltip:
+			'''
+			２人以上の住民が近くにいる別のパイロンへテレポート
+			１種につき１つだけ、適したバイオームに設置することができる
+			'''
 	}
 
 	ShiftingCreamsandsDye: {
@@ -814,7 +818,7 @@ Items: {
 		Tooltip:
 			'''
 			近接ダメージが7%増加
-			近接攻撃速度が5%上昇
+			近接速度が5%上昇
 			'''
 	}
 
@@ -825,7 +829,7 @@ Items: {
 
 	Pix: {
 		DisplayName: ピックス
-		Tooltip: 「パクセルと混同すんなど」
+		Tooltip: 「パクセルと混同すんなよ」
 	}
 
 	NeapoliniteRepeater: {
@@ -845,15 +849,14 @@ Items: {
 
 	NeapoliniteJoustingLance: {
 		DisplayName: ネアポリナイトランス
-		Tooltip: "{$ItemTooltip.HallowJoustingLance}"
+		Tooltip: 勢いによって攻撃力が増加
 	}
 
 	CosmicCookieCannon: {
 		DisplayName: コズミッククッキー砲
 		Tooltip:
 			'''
-			当たった敵にネアポリナイトスターで追撃する
-			「あれ？撃ってるのクッキーじゃなくてブラウニーでは？」
+			「あれ？ 撃ってるのはコズミックブラウニーじゃないの？」
 			'''
 	}
 
@@ -877,8 +880,8 @@ Items: {
 			'''
 			「そう、ちょっとトリッキーなんだよね」
 			ジェルを弾薬として使用する
-			炎が時折揺らめいており、敵を炎上させる
-			水中に入らない限り炎は消えない
+			敵に火をつけると、炎は時折ちらつく
+			水中に入らない限り完全には消えない
 			'''
 	}
 
@@ -909,10 +912,7 @@ Items: {
 
 	CreamBeam: {
 		DisplayName: クリームビーム
-		Tooltip:
-			'''
-			追尾して2回分裂するチョコクリームビームを発射する
-			'''
+		Tooltip: 追尾して2回分裂するチョコクリームビームを発射する
 	}
 
 	MagicalKazoo: {
@@ -1095,7 +1095,7 @@ Items: {
 	}
 
 	KeyofSpite: {
-		DisplayName: スパイトの鍵
+		DisplayName: 憎悪の鍵
 		Tooltip: 「多くの魂の力が込められている」
 	}
 
@@ -1110,7 +1110,7 @@ Items: {
 	}
 
 	KeyofDelight: {
-		DisplayName: 喜びの鍵
+		DisplayName: 幸福の鍵
 		Tooltip: 「多くの魂の力が込められている」
 	}
 
@@ -1160,7 +1160,7 @@ Items: {
 	}
 
 	CookieShirt: {
-		DisplayName: クッキーのスーツ
+		DisplayName: クッキーのシャツ
 		Tooltip: ""
 	}
 
@@ -1244,8 +1244,8 @@ Items: {
 		Tooltip:
 			'''
 			空を飛ぶことができ、落下速度が低下
-			下入力でホバリングする
-			上入力でホバリングをやめる
+			下キーでホバリングを切り替える
+			上キーでホバリングを解除する
 			'''
 	}
 
@@ -1402,8 +1402,7 @@ Items: {
 		DisplayName: スイートトゥース
 		Tooltip:
 			'''
-			3本ごとに発射する矢がクリームの力を宿し、
-			ダメージ、ノックバック、貫通数が増加する
+			矢を3本撃つごとに、3本目にクリームの力を宿す
 			'''
 	}
 
@@ -1479,7 +1478,7 @@ Items: {
 
 	SherbetCampfire: {
 		DisplayName: シャーベットのキャンプファイア
-		Tooltip: "{$ItemTooltip.Campfire}"
+		Tooltip: キャンプファイアの近くではライフ自然回復が増進
 	}
 
 	SherbetFlare: {
@@ -1523,7 +1522,7 @@ Items: {
 
 	Sprinklefish: {
 		DisplayName: スプリンクルフィッシュ
-		Tooltip: 地表のお菓子楽園で釣れる
+		Tooltip: 地上のお菓子楽園で釣れる
 	}
 
 	Cakekite: {
@@ -1537,18 +1536,18 @@ Items: {
 	}
 
 	SugarFish: {
-		DisplayName: シュガーミノー
+		DisplayName: ワープミノー
 		Tooltip: ""
 	}
 
 	GummyStaff: {
 		DisplayName: フェアリートゥース
-		Tooltip: 共に戦うキャンディの妖精を召喚する
+		Tooltip: 共に戦うキャンディフェアリーを召喚する
 	}
 
 	BananawarpPeel: {
 		DisplayName: バナナワープの皮
-		Tooltip: 設置した場所にポータルを生成（2つ使用して接続）
+		Tooltip: 投げた皮が割れた場所にポータルを生成（2つ使用して接続）
 	}
 
 	Brownie: {
@@ -1570,7 +1569,7 @@ Items: {
 		Tooltip:
 			'''
 			全ステータスが中程度強化
-			「焼きたてのペストリーは、火傷にご注意」
+			「焼きたてのペストリーは、中身やアイシングで火傷しないように」
 			'''
 	}
 
@@ -1578,7 +1577,7 @@ Items: {
 		DisplayName: 次元分裂
 		Tooltip:
 			'''
-			指定位置にポータルを設置
+			カーソル位置にポータルを設置
 			2つ設置すると、プレイヤーや敵が行き来できる
 			'''
 	}
@@ -1587,7 +1586,7 @@ Items: {
 		DisplayName: リキティスプリット
 		Tooltip:
 			'''
-			指定位置にポータルを設置
+			カーソル位置にポータルを設置
 			2つ設置すると、プレイヤーや敵が行き来できる
 			'''
 	}
@@ -1598,7 +1597,7 @@ Items: {
 	}
 
 	PixieStick: {
-		DisplayName: 妖精のスティック
+		DisplayName: ピクシースティック
 		Tooltip: 騎乗（ピクシースティック）を召喚する
 	}
 
@@ -1618,126 +1617,123 @@ Items: {
 	}
 
 	CherryBomberBanner: {
-		DisplayName: Mods.TheConfectionRebirth.NPCs.CherryBomber.DisplayName Banner
-		Tooltip: "{$CommonItemTooltip.BannerBonus}Mods.TheConfectionRebirth.NPCs.CherryBomber.DisplayName"
+		DisplayName: チェリーボマーのバナー
+		Tooltip: 以下のモンスターに対してボーナスを得る：チェリーボマー
 	}
 
 	ConfectionMimicBanner: {
 		DisplayName: お菓子楽園ミミックのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}お菓子楽園ミミック"
+		Tooltip: 以下のモンスターに対してボーナスを得る：お菓子楽園ミミック
 	}
 
 	CrazyConeBanner: {
 		DisplayName: クレイジーコーンのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}クレイジーコーン"
+		Tooltip: 以下のモンスターに対してボーナスを得る：クレイジーコーン
 	}
 
 	CreamsandWitchBanner: {
 		DisplayName: クリームサンドウィッチのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}クリームサンドウィッチ"
+		Tooltip: 以下のモンスターに対してボーナスを得る：クリームサンドウィッチ
 	}
 
 	SacchariteSharpnoseBanner: {
 		DisplayName: ｻｯｶﾗｲﾄｼｬｰﾌﾟﾉｰｽﾞのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}ｻｯｶﾗｲﾄｼｬｰﾌﾟﾉｰｽﾞ"
+		Tooltip: 以下のモンスターに対してボーナスを得る：ｻｯｶﾗｲﾄｼｬｰﾌﾟﾉｰｽﾞ
 	}
 
 	CrookedCookieBanner: {
 		DisplayName: いびつなクッキーのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}いびつなクッキー"
+		Tooltip: 以下のモンスターに対してボーナスを得る：いびつなクッキー
 	}
 
 	DudleyBanner: {
 		DisplayName: ダドリーのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}ダドリー"
+		Tooltip: 以下のモンスターに対してボーナスを得る：ダドリー
 	}
 
 	FoaminFloatBanner: {
 		DisplayName: フォーミンフロートのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}フォーミンフロート"
+		Tooltip: 以下のモンスターに対してボーナスを得る：フォーミンフロート
 	}
 
 	GummyWyrmBanner: {
 		DisplayName: グミワームのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}グミワーム"
+		Tooltip: 以下のモンスターに対してボーナスを得る：グミワーム
 	}
 
 	HungerBanner: {
 		DisplayName: ハンガーのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}ハンガー"
+		Tooltip: 以下のモンスターに対してボーナスを得る：ハンガー
 	}
 
 	IcecreamGalBanner: {
 		DisplayName: アイスクリームガールのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}アイスクリームガール"
+		Tooltip: 以下のモンスターに対してボーナスを得る：アイスクリームガール
 	}
 
 	IscreamerBanner: {
 		DisplayName: アイスクリーマーのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}アイスクリーマー"
+		Tooltip: 以下のモンスターに対してボーナスを得る：アイスクリーマー
 	}
 
 	MeowzerBanner: {
 		DisplayName: ミャウザーのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}ミャウザー"
+		Tooltip: 以下のモンスターに対してボーナスを得る：ミャウザー
 	}
 
 	MintJrBanner: {
 		DisplayName: ミントJr.のバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}ミントJr."
+		Tooltip: 以下のモンスターに対してボーナスを得る：ミントJr.
 	}
 
 	ParfaitSlimeBanner: {
 		DisplayName: パフェスライムのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}パフェスライム"
+		Tooltip: 以下のモンスターに対してボーナスを得る：パフェスライム
 	}
 
 	PricksterBanner: {
 		DisplayName: プリックスターのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}プリックスター"
+		Tooltip: 以下のモンスターに対してボーナスを得る：プリックスター
 	}
 
 	RollerCookieBanner: {
 		DisplayName: ローラークッキーのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}ローラークッキー"
+		Tooltip: 以下のモンスターに対してボーナスを得る：ローラークッキー
 	}
 
 	SherbetSlimeBanner: {
 		DisplayName: シャーベットスライムのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}シャーベットスライム"
+		Tooltip: 以下のモンスターに対してボーナスを得る：シャーベットスライム
 	}
 
 	SprinklingBanner: {
 		DisplayName: スプリンクリングのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}スプリンクリング"
+		Tooltip: 以下のモンスターに対してボーナスを得る：スプリンクリング
 	}
 
 	StripedPigronBanner: {
 		DisplayName: ストライプピグロンのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}ストライプピグロン"
+		Tooltip: 以下のモンスターに対してボーナスを得る：ストライプピグロン
 	}
 
 	SweetGummyBanner: {
 		DisplayName: スイートグミのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}スイートグミ"
+		Tooltip: 以下のモンスターに対してボーナスを得る：スイートグミ
 	}
 
 	TheUnfirmBanner: {
-		DisplayName: Mods.TheConfectionRebirth.NPCs.Unfirm.DisplayName Banner
-		Tooltip: "{$CommonItemTooltip.BannerBonus}Mods.TheConfectionRebirth.NPCs.Unfirm.DisplayName"
+		DisplayName: 揺らぎし者のバナー
+		Tooltip: 以下のモンスターに対してボーナスを得る：揺らぎし者
 	}
 
 	WildWillyBanner: {
 		DisplayName: ワイルドウィリーのバナー
-		Tooltip: "{$CommonItemTooltip.BannerBonus}ワイルドウィリー"
+		Tooltip: 以下のモンスターに対してボーナスを得る：ワイルドウィリー
 	}
 
 	CherryBurstArrow: {
 		DisplayName: チェリーの炸裂矢
-		Tooltip:
-			'''
-			チェリーの破片となって爆発し、破片もまた爆発する
-			'''
+		Tooltip: チェリーの破片となって爆発し、破片もまた爆発する
 	}
 
 	CherryGrenade: {
@@ -1756,7 +1752,7 @@ Items: {
 	}
 
 	SacchariteBullet: {
-		DisplayName:サッカライトの弾丸
+		DisplayName: サッカライトの弾丸
 		Tooltip: 敵や地形に貼り付く
 	}
 
@@ -1774,8 +1770,7 @@ Items: {
 		DisplayName: フレンドリーグミワーム
 		Tooltip:
 			'''
-			召喚タグダメージ 8
-			「振り回されても特に気にしていない様子」
+			「武器みたいに振り回されても、特に気にしていない様子」
 			'''
 	}
 
@@ -1791,12 +1786,12 @@ Items: {
 
 	GastropodStaff: {
 		DisplayName: ガストロポッドの杖
-		Tooltip: 共に戦う小さなガストロポッドを召喚する
+		Tooltip: 共に戦うミニガストロポッドを召喚する
 	}
 
 	PastryStaff: {
 		DisplayName: ペストリースタッフ
-		Tooltip: 共に戦う小さなミャウザーを召喚する
+		Tooltip: 共に戦うミニミャウザーを召喚する
 	}
 
 	ConfectionUndergroundOtherworldlyMusicBox: {
@@ -1863,10 +1858,10 @@ Projectiles: {
 	CreamSolution.DisplayName: 環境変更液（クリーム）
 	SugarPowder.DisplayName: 砂糖の粉
 	SugarWaterBottle.DisplayName: 砂糖水
-	CookiestCookieBlock.DisplayName: クッキーストクッキーブロック
+	CookiestCookieBlock.DisplayName: 超クッキーブロック
 	RocketPop.DisplayName: ロケットポップ
 	RocketPopExplosion.DisplayName: ロケットポップ
-	HallowedGlobe.DisplayName: 聖域の地球儀
+	HallowedGlobe.DisplayName: 聖域球
 	StrawberryStrike.DisplayName: ストロベリー
 	NeapoliniteCookies.DisplayName: ネアポリナイトクッキー
 	Drixer.DisplayName: ドリクサー
@@ -1883,7 +1878,7 @@ Projectiles: {
 	BakersDozen.DisplayName: ベイカーズダズン
 	BakersDozenSlash.DisplayName: ベイカーズダズン
 	RollerCookieSummon.DisplayName: ローラークッキー
-	IcecreamBall.DisplayName: アイスクリームベル
+	IcecreamBall.DisplayName: アイスクリームボール
 	CreamBolt.DisplayName: チョコレートクリームビーム
 	BirdnanaLightPet.DisplayName: 魔法のバードナナ
 	RollerCookiePet.DisplayName: ローラークッキー
@@ -1911,26 +1906,26 @@ Projectiles: {
 	SacchariteArrow.DisplayName: サッカライトの矢
 	SacchariteBullet.DisplayName: サッカライトの弾丸
 	SacchariteDart.DisplayName: サッカライトのダーツ
-	RockCandy.DisplayName: 岩のキャンディ
-	RockCandyShard.DisplayName: 岩のキャンディの欠片
+	RockCandy.DisplayName: ロックキャンディ
+	RockCandyShard.DisplayName: ロックキャンディの欠片
 	GummyWormWhip.DisplayName: フレンドリーグミワーム
 	BearClaw.DisplayName: ベアクロー
 	YoyoCookieYoyo.DisplayName: マカロン
 	GastropodSummonPinkLazer.DisplayName: ピンクのレーザー
-	GastropodSummon.DisplayName: 小さなガストロポッド
+	GastropodSummon.DisplayName: ミニガストロポッド
 	MeawzerSummonLazer.DisplayName: トースターレーザー
-	MeawzerSummon.DisplayName: 小さなミャウザー
+	MeawzerSummon.DisplayName: ミニミャウザー
 	MeowzerBeam.DisplayName: ミャウザーのビーム
 	DefenciveSprinkle.DisplayName: スプリンクル
 	SprinklerBall.DisplayName: ラージスプリンクル
-	ParfaitSpike.DisplayName: フルーツパフェ
+	ParfaitSpike.DisplayName: パフェのフルーツ
 	RootbeerSpray.DisplayName: ルートビアスプレー
 	IcecreamStar.DisplayName: アイスクリームの星
 }
 
 Configs: {
 	FargoSeedConfectionConfiguration: {
-		DisplayName: Fargoシード：Confection設定
+		DisplayName: Fargoシード：Confection 設定
 		Headers.DrunkSeedRequiresFargosbestofbothworldsmod: Drunk Seed（Fargo's Best of Both Worlds Mod必須）
 
 		BothGoods: {
@@ -1943,25 +1938,25 @@ Configs: {
 		CookieSpread: {
 			Tooltip:
 				'''
-				No Spread:
+				No Spread（拡散なし）：
 				　お菓子楽園専用のブロックは広がりません
 				　ワールド生成でも出現しません
 
-				Partial Spread:
+				Partial Spread（一部拡散）：
 				　お菓子楽園専用のブロックは、拡散可能なブロックが
-				　6x6範囲内にあるときのみ広がります（例: クリームストーン、クリームグラスなど）
+				　6×6の範囲内にあるときのみ広がります（例: クリームストーン、クリームグラスなど）
 
-				Full Spread:
-				　以下のブロックが拡散するようになります:
+				Full Spread（完全拡散）：
+				　以下のブロックが拡散するようになります：
 				　　　クッキーブロック
 				　　　クリームブロック
-				　　　ピンクフェアリーフロス
-				　　　パープルフェアリーフロス
-				　　　ブルーフェアリーフロス
+				　　　妖精わたあめ（ピンク）
+				　　　妖精わたあめ（紫）
+				　　　妖精わたあめ（青）
 				　　　超クッキーブロック
-				　　　全てのクリームストーン系宝石
+				　　　すべてのクリームストーン系宝石
 				'''
-			Label: クッキー＆クリームの広がり
+			Label: クッキーとクリームの拡散
 		}
 
 		Headers.ConfectionServersideConfig: Confection サーバー側設定
@@ -1973,8 +1968,8 @@ HardmodeGeneration.Confection: 忘れられていた甘味とスパイスの味�
 
 Buffs: {
 	CookiestBlockBuff: {
-		DisplayName: 超クッキー盛りブロック
-		Description: この物量が何よりの証拠だ
+		DisplayName: 超クッキーブロック
+		Description: クッキーが増量されているから、すぐわかる
 	}
 
 	VanillaValorI: {
@@ -2049,12 +2044,12 @@ Buffs: {
 
 	StrawberryStrikeV: {
 		DisplayName: ストロベリーストライク (V)
-		Description: 毎秒５体の攻撃イチゴを召喚
+		Description: 毎秒5体の攻撃イチゴを召喚
 	}
 
 	SwirlySwarmI: {
 		DisplayName: ぐるぐるスウォーム (I)
-		Description: 渦チョコレートが一緒に戦ってくれる
+		Description: チョコレートの渦ミニオンが一緒に戦ってくれる
 	}
 
 	SwirlySwarmII: {
@@ -2089,7 +2084,7 @@ Buffs: {
 
 	HumanCandle: {
 		DisplayName: 人間キャンドル
-		Description: 炎がちらついている。水をかければ消えるはずだ！
+		Description: 炎がついたり消えたりしている。水に入れば消えるはずだ！
 	}
 
 	RollerCookieBuff: {
@@ -2123,8 +2118,8 @@ Buffs: {
 	}
 
 	CcretBuff: {
-		DisplayName: 泡立つフロートマウント
-		Description: 「君は今、フォーミン・フロートに乗ってる！」
+		DisplayName: フォーミンフロート
+		Description: 「君は今、フォーミンフロートに乗ってる！」
 	}
 
 	PixieStickBuff: {
@@ -2133,7 +2128,7 @@ Buffs: {
 	}
 
 	CreamsandWitchPet: {
-		DisplayName: ちびクリームサンド魔女
+		DisplayName: ちびクリームサンドウィッチ
 		Description: 小さな魔女が小さな魔法をかけてくれる
 	}
 
@@ -2186,15 +2181,16 @@ DryadSpecialText: {
 	#These 2 status texts are injected into the other localised text formats
 	WorldStatusCandyComma: "{0}% お菓子楽園と化し、"
 	WorldDescriptionSweeterAir: 空気がずっと甘くなってきているわ。
+	AltlibConfectionText: confected
 }
 
 TownNPCMood_Nurse.LikeBiome_Confection: 薬を飲みやすくしてくれるから、{BiomeName}は気に入ってるの。
 TownNPCMood_DD2Bartender.LikeBiome_Confection: 客がよく食べてよく飲むから、{BiomeName}はいい場所だな。
-TownNPCMood_PartyGirl.LikeBiome_Confection: なんで{BiomeName}が好きかって？だって『GIANT COOKIES』があるんだから！
+TownNPCMood_PartyGirl.LikeBiome_Confection: なんで{BiomeName}が好きかって？ だって巨大なクッキーがあるんだよ！
 TownNPCMood_Wizard.LikeBiome_Confection: "{BiomeName}には強い魔力が宿っている。ここほど惹かれる場所はない。"
 TownNPCMood_Clothier.DislikeBiome_Confection: "{BiomeName}でクッキーを食べてみたが、口いっぱいに土が入っただけだった。"
-TownNPCMood_WitchDoctor.DislikeBiome_Confection: "{BiomeName}はあまりにも人工的すぎる...自然が滅びていく光景だ！"
-TownNPCMood_TaxCollector.DislikeBiome_Confection: "{BiomeName}で集金などできん...足元がベタついて仕方ない！"
+TownNPCMood_WitchDoctor.DislikeBiome_Confection: "{BiomeName}はあまりにも人工的だ...自然が滅びていく光景だ！"
+TownNPCMood_TaxCollector.DislikeBiome_Confection: "{BiomeName}で集金などできん…靴が床に張り付くんだ！"
 CaptureBiomeChoice.Confection: お菓子楽園
 
 HallowSelection: {
@@ -2237,7 +2233,7 @@ Biomes: {
 	}
 
 	IceConfectionSurfaceBiome: {
-		DisplayName: 未使用（雪原NPCが存在しないため）
+		DisplayName: 未使用（雪原の地上に出現するNPCがいなくなったため）
 		TownNPCDialogueName: 未使用
 	}
 
@@ -2260,7 +2256,7 @@ Biomes: {
 Achievements: {
 	DrixerMixer: {
 		Name: ドリクサー調合機
-		Description: ネアポリナイトのインゴットと3体のメカボスのソウルから、ドリクサーまたはピクスを作成する。
+		Description: ネアポリナイトのインゴットと3体のメカボスのソウルから、ドリクサーまたはピックスを作成する。
 		FriendlyName: ドリクサー調合機
 	}
 
@@ -2278,10 +2274,10 @@ Achievements: {
 }
 
 Bestiary_ItemDropConditions: {
-	SoulOfDelight: お菓子楽園地下でドロップする
-	SoulOfSpite: 真紅地下でドロップする
-	SoulOfNight: 不浄地下でドロップする
-	ConfectionKeyCondition: ハードモードのお菓子楽園でドロップする
+	SoulOfDelight: 地下お菓子楽園で落とす
+	SoulOfSpite: 真紅地下で落とす
+	SoulOfNight: 不浄地下で落とす
+	ConfectionKeyCondition: ハードモードのお菓子楽園で落とす
 }
 
 Conditions.InConfection: お菓子楽園
@@ -2324,8 +2320,8 @@ AltBiomes: {
 			HallowSelection: {
 				Confection: {
 					Title: {
-						DisplayName: Mods. The Confection Rebirth. Hallow Selection. Confection. Title
-						GenPassName: Mods. The Confection Rebirth. Hallow Selection. Confection. Title
+						DisplayName: お菓子楽園
+						GenPassName: お菓子楽園を生成中
 						DryadTextDescriptor: Mods. The Confection Rebirth. Hallow Selection. Confection. Title
 					}
 				}
