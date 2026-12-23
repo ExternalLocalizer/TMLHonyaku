@@ -1,7 +1,9 @@
-# hazamax405様より
+#
+#
 
 ItemName: {
-	RandomRelic: 不特定の遺物
+	# Items
+	RandomRelic: ランダムな遺物
 	ClassBook: クラスの本
 	WhiteCloth: 白色の布
 	BlueCloth: 青色の布
@@ -9,379 +11,281 @@ ItemName: {
 	OrangeCloth: 橙色の布
 	PinkCloth: 桃色の布
 	RedCloth: 赤色の布
-	BloodMage: Class: 血の魔術師
-	Commander: Class: 司令官
-	Scout: Class: 斥候
-	Soulmancer: Class: 霊媒師
-	Vanguard: Class: 前衛
-	Gambler: Class: 賭博師
-	Plague: Class: ペスト医師
+	# Classes
+	BloodMage: クラス: 血の魔術師
+	Commander: クラス: 司令官
+	Scout: クラス: 斥候
+	Soulmancer: クラス: 霊媒師
+	Vanguard: クラス: 前衛
+	Gambler: クラス: 賭博師
+	Plague: クラス: ペスト医師
+	# Class Weapons
 	BloodSpray: 血の噴霧者
-	FadingDagger: 色褪せた刃
+	FadingDagger: 色褪せた短剣
 	SeekingSpirit: 探求する魂
-	SoulBurner: 魂を燃やすもの
-	TrainingRapier: 修練するレイピア
+	SoulBurner: 魂を燃やす者
+	TrainingRapier: 訓練用レイピア
 }
 
-PlayerStatsText: プレイヤーステータス
-
+# Player Stats
+PlayerStatsText: プレイヤーのステータス
 MagicDamage: 魔法ダメージ
-
-MagicCrit: 魔法クリティカル
-
+MagicCrit: 魔法クリティカル率
 MeleeDamage: 近接ダメージ
-
-MeleeCrit: 近接クリティカル
-
+MeleeCrit: 近接クリティカル率
 RangedDamage: 遠距離ダメージ
-
-RangedCrit: 遠距離クリティカル
-
+RangedCrit: 遠距離クリティカル率
 SummonDamage: 召喚ダメージ
-
-SummonCrit: 召喚クリティカル
-
+SummonCrit: 召喚クリティカル率
 AllDamage: 全ダメージ
-
-AllCrit: 全クリティカル
-
-MaxHealth: 最大HP
-
+AllCrit: 全クリティカル率
+MaxHealth: 最大ライフ
 MaxMana: 最大マナ
-
 Defense: 防御力
-
-ManaCost: マナコスト
-
-MaxMinions: 最大召喚数
-
-WhipRange: 鞭範囲
-
-DamageReduction: ダメージ軽減
-
+ManaCost: マナ消費
+MaxMinions: ミニオンの最大召喚数
+WhipRange: 鞭の範囲
+DamageReduction: ダメージ軽減率
 MovementSpeed: 移動速度
-
 MovementAcceleration: 移動加速度
-
 AttackSpeed: 攻撃速度
-
-AbilityPower: アビリティ力
-
+AbilityPower: アビリティ威力
 HealingPower: 回復力
-
-CooldownReduction: クールダウン削減
-
+CooldownReduction: クールダウン短縮率
 UltCost: アルティメットコスト
-
-UltCostReduction: ウルトコスト削減
-
-DodgeChance: 回避確率
-
+UltCostReduction: アルティメットコスト軽減率
+DodgeChance: 回避率
 TimesDied: 死亡回数
-
-EnemiesKilled: 敵を倒した数
-
-DamageTaken: 受けたダメージ
-
-HighestCrit: 最大クリティカル
-
+EnemiesKilled: 敵の討伐数
+DamageTaken: 被ダメージ
+HighestCrit: 最大クリティカルダメージ
+# General
 Level: レベル
-
-HoldToPreviewAbilities: Hold 'UP' to preview abilities
-
+HoldToPreviewAbilities: 「上」を長押しでアビリティの詳細を表示
 ClassPrefix: クラス
-
 Passive: パッシブ
-
 Ability1: アビリティ 1
-
 Ability2: アビリティ 2
-
 Ultimate: アルティメット
-
 RelicPrefix: 遺物
-
 GivesRelic: ランダムな遺物を得る
-
 EquipableRelic: 装備可能な遺物
-
-CraftableRelic: 装備可能でクラフト可能な遺物
-
-EquipableFighter: 戦闘クラスで装備可能
-
-EquipableCarry: 運搬クラスで装備可能
-
-EquipableSupport: 支援クラスで装備可能
-
-EquipableTank: タンククラスで装備可能
-
+CraftableRelic: クラフトして装備できる遺物
+EquipableFighter: 装備可能なファイタークラス
+EquipableCarry: 装備可能なキャリークラス
+EquipableSupport: 装備可能な支援クラス
+EquipableTank: 装備可能なタンククラス
 Talents: 才能
-
 Specializations: 専門分野
-
-UnlocksAfter10Text: 才能ツリーでスキルポイントを10ポイント消費すると開放される
-
+UnlocksAfter10Text: 才能ツリーでスキルポイントを10ポイント使うと解放
 Locked: ロック中
-
 RelicsList: 遺物一覧
-
 Runes: ルーン
+# -------------------------------------------------------------------------------------------------------------------------------
+# FOR CLASSES, YOU DONT NEED TO TRANSLATE ABILITY/CLASS NAMES IF YOU DON'T WANT TO OR IF THERE ISN'T A DIRECT/CORRECT TRANSLATION
+# -------------------------------------------------------------------------------------------------------------------------------
 
-BloodMage_P_Name: Vein Ripper
-
-BloodMage_P_Prev: When hitting enemies with a magic weapon you have a chance to rip their veins, dealing additional damage based on a precentage of your held weapon's damage.
-
-BloodMage_A1_Name: Transfusion
-
-BloodMage_A1_Prev: Throw a blob of your own blood that will seek out the nearest enemy, damage it, and come back to you with a bit of its blood, restoring your health.
-
-BloodMage_A2_Name: Blood Enchantment
-
-BloodMage_A2_Prev: Enchant you magic weapons with your own blood, making it also cost the same amount of mana it uses as health.
-
-BloodMage_A2_Prev_2: Increase the damage you deal and refunds the health cost if an enemy is hit.
-
-BloodMage_Ult_Name: Regeneration
-
-BloodMage_Ult_Prev: Regen some of your health over a duration.
-
+# Blood Mage
+BloodMage_P_Name: 血管断裂
+BloodMage_P_Prev: 魔法武器で攻撃を当てると、一定確率で敵の血管を切り裂き、手に持っている武器の攻撃力に応じた追加ダメージを与える。
+BloodMage_A1_Name: 輸血
+BloodMage_A1_Prev: 自分の血の塊を投げる。血の塊は最も近い敵を追尾してダメージを与え、敵の血を少し奪って戻り、自分のライフを回復する。
+BloodMage_A2_Name: 血のエンチャント
+BloodMage_A2_Prev: 自分の血を魔法武器に宿し、マナと同量のライフも消費するようになる。
+BloodMage_A2_Prev_2: 与えるダメージが増加し、攻撃が敵に当たると消費したライフが戻る。
+BloodMage_Ult_Name: 再生
+BloodMage_Ult_Prev: 一定時間、ライフが徐々に回復する。
 BloodMage_Aghanims: a
-
-Commander_P_Name: Commander's Will
-
-Commander_P_Prev: For each minion slot you have gain a small amount of damage reduction.
-
-Commander_A1_Name: War Banner
-
-Commander_A1_Prev: Place a war banner at your feet, players standing inside its area will deal increased damage and take reduced damage.
-
-Commander_A2_Name: Battle Cry
-
-Commander_A2_Prev: Scream loudly, intimidating enemies around you and increasing the damage they take for a period of time.
-
-Commander_Ult_Name: Inspire
-
-Commander_Ult_Prev: Inspire yourself and your teammates, granting everyone guaranteed critical hits for a period of time (affects minions).
-
+# Commander
+Commander_P_Name: 司令官の意志
+Commander_P_Prev: ミニオンの召喚枠1つにつき、受けるダメージがわずかに減少する。
+Commander_A1_Name: 軍旗
+Commander_A1_Prev: 足元に軍旗を立てる。効果範囲内のプレイヤーは与えるダメージが増加し、受けるダメージが減少する。
+Commander_A2_Name: 戦いの咆哮
+Commander_A2_Prev: 大声で周囲の敵を威圧し、一定時間、敵が受けるダメージを増加させる。
+Commander_Ult_Name: 鼓舞
+Commander_Ult_Prev: 自分と仲間を鼓舞し、一定時間、全員の攻撃が必ずクリティカルになる。ミニオンにも効果がある。
 Commander_Aghanims: a
-
-Crusader_P_Name: Tenacity
-
-Crusader_P_Prev: Reduce damage taken by 3%. This effect is increased by an additional 4% while under the effects of a healing buff.
-
-Crusader_A1_Name: Protection
-
-Crusader_A1_Prev: Apply a healing buff to all players that slowly heals them each second. Players regen health at a rate of 1% of their max health p/sec.
-
-Crusader_A2_Name: Hallowed Hammer
-
-Crusader_A2_Prev: Throw a hallowed hammer towards your cursor, the hammer will damage all enemies in its path.
-
-Crusader_Ult_Name: Guardian Angel
-
-Crusader_Ult_Prev: A guardian angel watches over everyone, granting all players a reduction to the damage they take for 10s.
-
+# Crusader
+Crusader_P_Name: 不屈
+Crusader_P_Prev: 受けるダメージが3%減少する。回復バフの効果中はさらに4%減少する。
+Crusader_A1_Name: 加護
+Crusader_A1_Prev: プレイヤー全員に回復バフを付与する。毎秒、それぞれの最大ライフの1%が回復する。
+Crusader_A2_Name: 聖なるハンマー
+Crusader_A2_Prev: カーソルに向かって聖なるハンマーを投げ、軌道上のすべての敵にダメージを与える。
+Crusader_Ult_Name: 守護天使
+Crusader_Ult_Prev: 守護天使の加護により、10秒間、プレイヤー全員が受けるダメージが減少する。
 Crusader_Aghanims: a
-
-Scout_P_Name: Agility
-
-Scout_P_Prev: The scout can double jump and has slightly increased movement speed.
-
-Scout_P_DisableDoubleJump: Disable scout's passive double jump
-
-Scout_P_EnableDoubleJump: Enable scout's passive double jump
-
-Scout_A1_Name: Hit-a-Soda
-
-Scout_A1_Prev: Take a sip from an energy drink you made yourself, increasing the damage you deal by temporarily.
-
-Scout_A2_Name: Explosive Trap
-
-Scout_A2_Prev: Place a low cooldown explosive trap under your cursor, enemies that get too close to the trap will take damage.
-
-Scout_Ult_Name: Nuclear-Slap (TM)
-
-Scout_Ult_Prev_1: Become invincible for
-
-Scout_Ult_Prev_2: seconds, and gain increased mobility.
-
+# Scout
+Scout_P_Name: 身軽さ
+Scout_P_Prev: 斥候は2段ジャンプができ、移動速度もわずかに上昇する。
+Scout_P_DisableDoubleJump: 斥候のパッシブによる2段ジャンプを無効にする
+Scout_P_EnableDoubleJump: 斥候のパッシブによる2段ジャンプを有効にする
+Scout_A1_Name: ヒット・ア・ソーダ
+Scout_A1_Prev: 自家製のエナジードリンクを一口飲み、与えるダメージを一時的に増加させる。
+Scout_A2_Name: 爆発罠
+Scout_A2_Prev: カーソルの位置にクールダウンの短い爆発罠を設置し、近づいた敵にダメージを与える。
+Scout_Ult_Name: 核ビンタ (TM)
+Scout_Ult_Prev_1: 発動すると
+Scout_Ult_Prev_2: 秒間無敵になり、機動力が上昇する。
 Scout_Aghanims: a
-
-Soulmancer_P_Name: Soul Rip
-
-Soulmancer_P_Prev_1: Hitting enemies with magic weapons has a chance to rip a fragment of their soul, causing it to harm any nearby enemies.
-
-Soulmancer_P_Prev_2: These soul fragments can critically strike.
-
-Soulmancer_A1_Name: Consume
-
-Soulmancer_A1_Prev: For a short duration, if you are below 50% health, everytime you hit an enemy with a soul fragment, recall it to
-
-Soulmancer_A1_Prev_2: yourself, consuming it and healing you for a small percentage of your max health per fragment consumed.
-
-Soulmancer_A2_Name: Soul Shatter
-
-Soulmancer_A2_Prev: Shatter the soul of nearby enemies dealing heavy damage and ripping an additional fragment per soul shattered.
-
-Soulmancer_Ult_Name: Self Sacrifice
-
-Soulmancer_Ult_Prev: Rapidly rip fragments of your own soul, slightly draining your own health per fragment. Each soul fragment deals 1.5x [Soul Rip]'s damage.
-
+# Soulmancer
+Soulmancer_P_Name: 魂の剥離
+Soulmancer_P_Prev_1: 魔法武器で攻撃を当てると、一定確率で敵の魂の一部を引き剥がす。魂の断片は周囲の敵にダメージを与える。
+Soulmancer_P_Prev_2: 魂の断片による攻撃でもクリティカルが発生する。
+Soulmancer_A1_Name: 魂喰らい
+Soulmancer_A1_Prev: 短時間、魂の断片が敵に当たるたびに、その断片を自分のもとに呼び戻して取り込む。
+Soulmancer_A1_Prev_2: 断片を1つ取り込むごとに、最大ライフに応じてライフが少し回復する。
+Soulmancer_A2_Name: 魂の粉砕
+Soulmancer_A2_Prev: 周囲の敵の魂を砕いて大ダメージを与え、砕いた魂1つにつき断片を追加で1つ引き剥がす。
+Soulmancer_Ult_Name: 自己犠牲
+Soulmancer_Ult_Prev: 自分の魂から次々と断片を引き剥がし、そのたびにライフを少し失う。各断片は[魂の剥離]の1.5倍のダメージを与える。
 Soulmancer_Aghanims: a
-
-Vanguard_P_Name: Enchanted Armor
-
-Vanguard_P_Prev: Enemies take damage when hitting you.
-
-Vanguard_A1_Name: Spear Of Light
-
-Vanguard_A1_Prev: Throw a spear of light, the spear explodes if it comes close to an enemy, dealing damage to all enemies around it.
-
-Vanguard_A2_Name: Barrier Of Light
-
-Vanguard_A2_Prev: Cast a light barrier around you, reducing damage taken.
-
-Vanguard_Ult_Name: Sword Of Judgement
-
-Vanguard_Ult_Prev: A huge sword comes falling from the skies, dealing heavy damage and executing enemies.
-
+# Vanguard
+Vanguard_P_Name: 魔法の鎧
+Vanguard_P_Prev: 自分を攻撃した敵にダメージを与える。
+Vanguard_A1_Name: 光の槍
+Vanguard_A1_Prev: 光の槍を投げる。槍は敵に近づくと爆発し、周囲のすべての敵にダメージを与える。
+Vanguard_A2_Name: 光の障壁
+Vanguard_A2_Prev: 自分の周りに光の障壁を張り、受けるダメージを軽減する。
+Vanguard_Ult_Name: 裁きの剣
+Vanguard_Ult_Prev: 天から巨大な剣が降り、敵に大ダメージを与えてとどめを刺す。
 Vanguard_Aghanims: a
-
-Gambler_P_Name: Luck of the Draw
-
-Gambler_P_Prev: Any damage you deal is randomized to deal between 75% and 125% damage.
-
-Gambler_P_Feedback_Enabled: Click to disable the passive's visual feedback.
-
-Gambler_P_Feedback_Disabled: Click to enable the passive's visual feedback.
-
-Gambler_A1_Name: Roll the Dice
-
-Gambler_A1_Prev: Roll 3 dice, the dice will target enemies and strike them.
-
-Gambler_A2_Name: Lucky Streak
-
-Gambler_A2_Prev: Your passive's minimum and maximum damage dealt is temporarily increased.
-
-Gambler_Ult_Name: Jackpot
-
-Gambler_Ult_Prev: For a duration, increase your attack speed, ability power and reduce your [Roll the Dice]'s ability cooldown.
-
-Gambler_Ult_Prev2: Additionally your class' crit loss per level is inverted making it positive instead.
-
+# Gambler
+Gambler_P_Name: 運任せ
+Gambler_P_Prev: 与えるダメージが毎回、通常の75%～125%の範囲でランダムに変動する。
+Gambler_P_Feedback_Enabled: クリックでパッシブの視覚効果をオフにする。
+Gambler_P_Feedback_Disabled: クリックでパッシブの視覚効果をオンにする。
+Gambler_A1_Name: ダイスロール
+Gambler_A1_Prev: ダイスを3個振る。ダイスはそれぞれ敵を狙って攻撃する。
+Gambler_A2_Name: 連勝街道
+Gambler_A2_Prev: パッシブによるダメージの下限と上限が一時的に上昇する。
+Gambler_Ult_Name: ジャックポット
+Gambler_Ult_Prev: 一定時間、攻撃速度とアビリティ威力が上昇し、[ダイスロール]のクールダウンが短くなる。
+Gambler_Ult_Prev2: さらに、クラスのレベルに応じたクリティカル率の低下分が、同じだけの上昇効果に変わる。
 Gambler_Aghanims: a
 
 Plague: {
-	P_Name: Lethality
+	P_Name: 致死性
 	P_Prev:
 		'''
-		Minions have a chance to land critical hits on enemies.
-		Minions deal increased damage vs Plagued enemies and their crit chance is increased vs them too.
+		ミニオンの攻撃が一定確率でクリティカルになる。
+		疫病にかかった敵に対しては、ミニオンのダメージとクリティカル率が上昇する。
 		'''
-	A1_Name: Infect
+	A1_Name: 感染
 	A1_Prev:
 		'''
-		Release an insect to damage enemies and infect them with Plagued. Insects can multiply themselves on-hit.
-		Enemies affected by Plagued take heavy damage over time based on their max health.
+		虫を放ち、敵にダメージを与えて疫病に感染させる。虫は攻撃が当たると増殖することがある。
+		疫病にかかった敵は、最大ライフに応じた大ダメージを継続的に受ける。
 		'''
-	A2_Name: Infection Burst
-	A2_Prev: Deal damage to any enemy affected by Plagued and re-apply it's damage over time with a lesser duration.
-	Ult_Name: Deadzone
-	Ult_Prev: Create a deadzone around yourself that continously strikes enemies, dealing true damage to any enemies.
+	A2_Name: 感染爆発
+	A2_Prev: 疫病にかかったすべての敵にダメージを与え、通常より短い時間、疫病の継続ダメージを再び付与する。
+	Ult_Name: 死の領域
+	Ult_Prev: 自分の周りに死の領域を作り出す。領域内の敵に防御力を無視したダメージを与え続ける。
 }
 
 Keybinds: {
-	"Class Ability: 1": {
-		DisplayName: Class  Ability: 1
-	}
-
-	"Class Ability: 2": {
-		DisplayName: Class  Ability: 2
-	}
-
-	"Class Ability: Ultimate": {
-		DisplayName: Class  Ability:  Ultimate
-	}
-
-	Menu: {
-		DisplayName: Menu
-	}
+	"Class Ability: 1.DisplayName": クラスアビリティ: 1
+	"Class Ability: 2.DisplayName": クラスアビリティ: 2
+	"Class Ability: Ultimate.DisplayName": クラスアビリティ: アルティメット
+	Menu.DisplayName: メニュー
 }
 
-Tiles: {
-	LostRuneFragment: {
-		MapEntry: Lost Rune Fragment
-	}
-}
+Tiles.LostRuneFragment.MapEntry: 失われたルーンの断片
 
 Buffs: {
 	Inspire: {
-		DisplayName: Inspire
-		Description: All attacks are guaranteed to be critical strikes, minions are also affected
+		DisplayName: 鼓舞
+		Description: ミニオンを含むすべての攻撃が必ずクリティカルになる
 	}
 
 	WarBanner: {
-		DisplayName: War Banner
+		DisplayName: 軍旗
 		Description:
 			'''
-			Increased damage dealt
-			Reduced damage taken
+			与えるダメージが増加
+			受けるダメージが減少
 			'''
 	}
 
 	GuardianAngel: {
-		DisplayName: Guardian Angel
-		Description: Reducing damage taken by a lot
+		DisplayName: 守護天使
+		Description: 受けるダメージが大幅に減少
 	}
 
 	Jackpot: {
-		DisplayName: Jackpot
+		DisplayName: ジャックポット
 		Description:
 			'''
-			Your class' banner crit loss is now inverted, granting you positive crit chance instead
-			Attack speed increased
-			Cooldown reduction increased
+			クラスの旗でクリティカル率が低下する代わりに、同じ分だけ上昇する
+			攻撃速度が上昇
+			クールダウン短縮率が上昇
 			'''
 	}
 
 	LuckyStreak: {
-		DisplayName: Lucky Streak
-		Description: Increasing your passive's minimum and maximum damage dealt
+		DisplayName: 連勝街道
+		Description: パッシブによるダメージの下限と上限が上昇
 	}
 
 	InventorPassive: {
-		DisplayName: Inventor Passive
-		Description: Increasing both your and your turret's attack speed
+		DisplayName: 発明家のパッシブ
+		Description: 自分とタレットの攻撃速度が上昇
 	}
 
 	LeysAttackSpeed: {
-		DisplayName: Leys Attack Speed
-		Description: Increasing attack speed
+		DisplayName: レイの攻撃速度
+		Description: 攻撃速度が上昇
 	}
 
 	LeysCrit: {
-		DisplayName: Leys Crit
-		Description: Increasing critical strike chance
+		DisplayName: レイのクリティカル率
+		Description: クリティカル率が上昇
 	}
 
 	LeysDamage: {
-		DisplayName: Leys Damage
-		Description: Increasing damage
+		DisplayName: レイのダメージ
+		Description: 与えるダメージが増加
 	}
 
 	LeysEndurance: {
-		DisplayName: Leys Endurance
-		Description: Reducing damage taken
+		DisplayName: レイの耐久力
+		Description: 受けるダメージが減少
 	}
 
 	PlagueInfection: {
-		DisplayName: Plague Infection
-		Description: Taking heavy damage
+		DisplayName: 疫病
+		Description: 大ダメージを受け続けている
 	}
 
 	PlagueInsectHit: {
-		DisplayName: Plague Insect Hit
-		Description: Insect hit count
+		DisplayName: 感染昆虫の命中回数
+		Description: 虫の攻撃が命中した回数
+	}
+
+	SacrificeDot1: {
+		DisplayName: 犠牲の継続ダメージ1
+		Description: Mods.ApacchiisClassesMod2.Buffs.SacrificeDot1.Description
+	}
+
+	SacrificeDot2: {
+		DisplayName: 犠牲の継続ダメージ2
+		Description: Mods.ApacchiisClassesMod2.Buffs.SacrificeDot2.Description
+	}
+
+	ImperialMandate: {
+		DisplayName: 皇帝の勅令
+		Description: Mods.ApacchiisClassesMod2.Buffs.ImperialMandate.Description
+	}
+
+	ApothecaryMaxHealthMix: {
+		DisplayName: 薬師の最大ライフ増強薬
+		Description: Mods.ApacchiisClassesMod2.Buffs.ApothecaryMaxHealthMix.Description
+	}
+
+	ApothecaryMaxHealthMixUpgraded: {
+		DisplayName: 薬師の最大ライフ増強薬・改
+		Description: Mods.ApacchiisClassesMod2.Buffs.ApothecaryMaxHealthMixUpgraded.Description
 	}
 }
 
@@ -447,7 +351,7 @@ Items: {
 	}
 
 	FadingDagger: {
-		DisplayName: 色褪せた刃
+		DisplayName: 色褪せた短剣
 		Tooltip: ""
 	}
 
@@ -462,7 +366,7 @@ Items: {
 	}
 
 	TrainingRapier: {
-		DisplayName: 修練するレイピア
+		DisplayName: 訓練用レイピア
 		Tooltip: ""
 	}
 
@@ -473,22 +377,22 @@ Items: {
 
 	LostRune: {
 		DisplayName: 失われたルーン
-		Tooltip: 右クリックで描かれたルーンを得る
+		Tooltip: 右クリックでルーンを1回引ける
 	}
 
 	LostRuneFragment: {
 		DisplayName: 失われたルーンの断片
-		Tooltip: "古代のルーン、まだなにも刻まれていない"
+		Tooltip: "「古代のルーンの断片…」"
 	}
 
 	OrangeCloth: {
 		DisplayName: 橙色の布
-		Tooltip: 召喚ダメージクラスに使用
+		Tooltip: 召喚ダメージクラスのクラフトに使用
 	}
 
 	PinkCloth: {
 		DisplayName: 桃色の布
-		Tooltip: ???クラスのクラフトに使用
+		Tooltip: 「???」クラスのクラフトに使用
 	}
 
 	RedCloth: {
@@ -607,7 +511,7 @@ Items: {
 	}
 
 	MushroomConcentrate: {
-		DisplayName: マッシュルームの集中
+		DisplayName: マッシュルームの濃縮液
 		Tooltip: ""
 	}
 
@@ -662,7 +566,7 @@ Items: {
 	}
 
 	Peanut: {
-		DisplayName: 137番目のピーナッツ
+		DisplayName: 173番目のピーナッツ
 		Tooltip: ""
 	}
 
@@ -677,7 +581,7 @@ Items: {
 	}
 
 	RandomRelic: {
-		DisplayName: 不特定の遺物
+		DisplayName: ランダムな遺物
 		Tooltip: 右クリックで開く
 	}
 
@@ -712,7 +616,7 @@ Items: {
 	}
 
 	TearsOfLife: {
-		DisplayName: 人生の涙
+		DisplayName: 生命の涙
 		Tooltip: ""
 	}
 
@@ -722,7 +626,7 @@ Items: {
 	}
 
 	TornWhipPart: {
-		DisplayName: トゲ鞭の部品
+		DisplayName: ちぎれた鞭の一部
 		Tooltip: ""
 	}
 
@@ -743,7 +647,7 @@ Items: {
 
 	WhiteCloth: {
 		DisplayName: 白色の布
-		Tooltip: 選択したクラスのダメージタイプを作成するために使用する
+		Tooltip: 好きなダメージタイプのクラスをクラフトするために使用
 	}
 
 	ZIP: {
@@ -773,7 +677,7 @@ Items: {
 
 	AghanimsShard: {
 		DisplayName: アガニムの欠片
-		Tooltip: 遺物のアガニムの笏の効果を永続的に付与する
+		Tooltip: 遺物「アガニムの笏」の効果を永続的に得る
 	}
 
 	RelicFragment: {
@@ -786,339 +690,431 @@ Items: {
 		Tooltip: ""
 	}
 
-	Operator: {
-		DisplayName: オペレーター
+	Titania: {
+		DisplayName: ティターニア
+		Tooltip: ""
+	}
+
+	StaffOfTheApprentice: {
+		DisplayName: 見習いの杖
+		Tooltip: ""
+	}
+
+	StaffOfTheMaster: {
+		DisplayName: 師匠の杖
+		Tooltip: ""
+	}
+
+	BlackBaloon: {
+		DisplayName: 後悔
+		Tooltip: ""
+	}
+
+	ArcaneBarrier: {
+		DisplayName: 魔力障壁
+		Tooltip: ""
+	}
+
+	Sacrifice: {
+		DisplayName: 犠牲
+		Tooltip: ""
+	}
+
+	ImperialMandate: {
+		DisplayName: 皇帝の勅令
+		Tooltip: ""
+	}
+
+	RevengeSpirit: {
+		DisplayName: 復讐の霊
+		Tooltip: ""
+	}
+
+	Apothecary: {
+		DisplayName: 薬師
+		Tooltip: ""
+	}
+
+	CoreOfMasochism: {
+		DisplayName: 被虐の核
 		Tooltip: ""
 	}
 }
 
 Projectiles: {
-	BloodEnchantment: {
-		DisplayName: 血のエンチャント
-	}
-
-	BloodEnchantment2: {
-		DisplayName: 血のエンチャント2
-	}
-
-	BloodEnchantment3: {
-		DisplayName: 血のエンチャント3
-	}
-
-	BloodEnchantment4: {
-		DisplayName: 血のエンチャント4
-	}
-
-	Transfusion: {
-		DisplayName: 輸血
-	}
-
-	BattleCry: {
-		DisplayName: 戦いの咆哮
-	}
-
-	WarBanner: {
-		DisplayName: 軍旗
-	}
-
-	Dice: {
-		DisplayName: ダイス
-	}
-
-	Cog: {
-		DisplayName: 歯車
-	}
-
-	Sentry: {
-		DisplayName: セントリー
-	}
-
-	SentryShot: {
-		DisplayName: セントリーの弾
-	}
-
-	MajorsCareProj: {
-		DisplayName: メジャーケアの発射物
-	}
-
-	PlagueInsect: {
-		DisplayName: 感染昆虫
-	}
-
-	ScoutTrap: {
-		DisplayName: 斥候の罠
-	}
-
-	SoulFragment: {
-		DisplayName: 魂の断片
-	}
-
-	SoulFragmentAbsorb: {
-		DisplayName: 魂の断片吸収
-	}
-
-	SoulShatter: {
-		DisplayName: 魂の粉砕
-	}
-
-	VanguardSpear: {
-		DisplayName: 十字軍の槍
-	}
-
-	VanguardUltimate: {
-		DisplayName: 十字軍のアルティメット
-	}
-
-	BloodSpray: {
-		DisplayName: 血の噴霧者
-	}
-
-	FadingDagger: {
-		DisplayName: 色褪せた刃
-	}
-
-	SeekingSpirit: {
-		DisplayName: 探求する魂
-	}
-
-	SoulBurn: {
-		DisplayName: 魂を燃やす者
-	}
-
-	TrainingRapier: {
-		DisplayName: 修練するレイピア
-	}
+	BloodEnchantment.DisplayName: 血のエンチャント
+	BloodEnchantment2.DisplayName: 血のエンチャント2
+	BloodEnchantment3.DisplayName: 血のエンチャント3
+	BloodEnchantment4.DisplayName: 血のエンチャント4
+	Transfusion.DisplayName: 輸血
+	BattleCry.DisplayName: 戦いの咆哮
+	WarBanner.DisplayName: 軍旗
+	Dice.DisplayName: ダイス
+	Cog.DisplayName: 歯車
+	Sentry.DisplayName: セントリー
+	SentryShot.DisplayName: セントリーの弾
+	MajorsCareProj.DisplayName: メジャーケアの発射物
+	PlagueInsect.DisplayName: 感染昆虫
+	ScoutTrap.DisplayName: 斥候の罠
+	SoulFragment.DisplayName: 魂の断片
+	SoulFragmentAbsorb.DisplayName: 魂の断片吸収
+	SoulShatter.DisplayName: 魂の粉砕
+	VanguardSpear.DisplayName: 前衛の槍
+	VanguardUltimate.DisplayName: 前衛のアルティメット
+	BloodSpray.DisplayName: 血の噴霧者
+	FadingDagger.DisplayName: 色褪せた短剣
+	SeekingSpirit.DisplayName: 探求する魂
+	SoulBurn.DisplayName: 魂の燃焼
+	TrainingRapier.DisplayName: 訓練用レイピア
+	TitaniaPixie.DisplayName: ティターニアのピクシー
+	RevengeSpirit.DisplayName: 復讐の霊
 }
 
 Config: {
 	MaxClassLevel: {
-		Label: Max Class Level
+		Label: クラスの最大レベル
 		Tooltip:
 			'''
-			Changes the maximum level all classes can reach
-			(Default: 100)
+			すべてのクラスのレベル上限を設定します。
+			(初期値: 100)
+			'''
+	}
+
+	BloodMagePassiveSFX: {
+		Label: 血の魔術師のパッシブ効果音を無効化
+		Tooltip:
+			'''
+			血の魔術師のパッシブ発動時に効果音を鳴らさないようにします。
+			(初期値: オフ)
+			'''
+	}
+
+	GeneralistClasses: {
+		Label: クラスの汎用化
+		Tooltip:
+			'''
+			全クラスの旗の補正対象を、近接や遠距離などの特定のダメージから全ダメージに変更します。
+			どのビルドでも好きなクラスを使えるようになります。
+			(初期値: オフ)
 			'''
 	}
 
 	ExtraRelicSlot: {
-		Label: Extra Relic Slot
+		Label: 遺物スロットを追加
 		Tooltip:
 			'''
-			If true, you get to equip two relics at a time instead of only one
-			(Relics slotted on this slot will remain on it until removed, even with this setting disabled)
-			(Make sure to remove said relics before deactivating this option if you want to keep it)
-			(Default: Off)
+			有効にすると、同時に装備できる遺物が1つから2つに増えます。
+			(この設定を無効にしても、追加スロットの遺物は取り外すまでそのまま残ります。)
+			(遺物を手元に残したい場合は、設定を無効にする前に取り外してください。)
+			(初期値: オフ)
 			'''
 	}
 
 	ChatMessageSupportAbility: {
-		Label: Chat Message When Using Supportive Ability
+		Label: 支援アビリティの使用をチャットで通知
 		Tooltip:
 			'''
-			Dislay a message on the game's chat to everyone everytime someone casts a support-type ability like healing or buffing
-			(Default: On)
+			誰かが回復やバフ付与などの支援アビリティを使うたびに、チャットで全員に通知します。
+			(初期値: オン)
 			'''
 	}
 
 	HiddenAccStats: {
-		Label: Hidden Accessory Disables Stats
+		Label: クラス非表示時にステータス補正を無効化
 		Tooltip:
 			'''
-			If true, all classes wont grant you stats when the accessory slot's visual is hidden
-			(Default: Off)
+			有効な場合、クラスを装備したアクセサリースロットを非表示にすると、そのクラスのステータス補正が無効になります。
+			(初期値: オフ)
 			'''
 	}
 
 	EnemyDamageMultiplier: {
-		Label: Enemy Damage Multiplier
+		Label: 敵の与ダメージ倍率
 		Tooltip:
 			'''
-			Increases how much damage enemies deal to the player
-			(Default: 1.05x)
+			敵がプレイヤーに与えるダメージの倍率を設定します。
+			(初期値: 1.05x)
 			'''
 	}
 
 	EnemyNonBossHealthMultiplier: {
-		Label: Enemy (Non-boss) Health Multiplier
+		Label: 敵の最大ライフ倍率 (ボス以外)
 		Tooltip:
 			'''
-			Increases how much max health enemies that are NOT bosses have
-			(Default: 1.05x)
+			ボス以外の敵の最大ライフの倍率を設定します。
+			(初期値: 1.05x)
 			'''
 	}
 
 	BossHealthMultiplier: {
-		Label: Boss Health Multiplier
+		Label: ボスの最大ライフ倍率
 		Tooltip:
 			'''
-			Increases how much max health Bosses have
-			(Default: 1.05x)
+			ボスの最大ライフの倍率を設定します。
+			(初期値: 1.05x)
 			'''
 	}
 
 	ClassStatsMultiplier: {
-		Label: Class Stats Multiplier
+		Label: クラスのステータス上昇倍率
 		Tooltip:
 			'''
-			Changes how much stats your class gives you per level
-			(Default: 1)
+			クラスのレベルが上がるたびに、ステータスが上昇する量を何倍にするか設定します。
+			(初期値: 1)
 			'''
 	}
 
 	NegativeClassStatsMultiplier: {
-		Label: Negative Class Stats Multiplier
+		Label: クラスのステータス低下倍率
 		Tooltip:
 			'''
-			Changes how much negative stats your class gives you per level
-			(Default: 1)
+			クラスのレベルが上がるたびに、ステータスが低下する量を何倍にするか設定します。
+			(初期値: 1)
 			'''
 	}
 
 	RuneStatsMultiplier: {
-		Label: Rune Stats Multiplier
+		Label: ルーンのステータス補正倍率
 		Tooltip:
 			'''
-			Changes how much stats runes gives you
-			(Default: 1)
+			ルーンによるステータス補正の倍率を設定します。
+			(初期値: 1)
 			'''
 	}
 
 	APWeaponDPS: {
-		Label: Ability Power Gained By Held Weapon's Base DPS
+		Label: 武器のDPSによるアビリティ威力補正
 		Tooltip:
 			'''
-			Changes how much ability power the player gets depending on the base dps of their currently held weapon
-			The higher this is, the more ability power you get
-			(Default: 0.05)
+			手に持っている武器の基礎DPSに応じて、アビリティ威力がどれだけ上がるかを設定します。
+			値が大きいほど、アビリティ威力が上がります。
+			(初期値: 0.05)
+			'''
+	}
+
+	ThoriumHealingScaling: {
+		Label: Thoriumの回復量ボーナスの割合
+		Tooltip:
+			'''
+			このModで得た回復力のうち、指定した割合をThoriumのヒーラーの回復量ボーナスに加算します。
+			(「Thorium Mod」が必要です。)
+			(初期値: 0.50 (50%))
 			'''
 	}
 
 	CalamityScaling: {
-		Label: Calamity Scaling
+		Label: Calamity向けのステータス調整
 		Tooltip:
 			'''
-			If enabled the amount of stats you gain from your class' banner stats will be slighty increased for each boss defeated after entering Hardmode.
-			(Does NOT actually need Calamity installed/enabled to work)
-			(Default: Off)
+			有効にすると、ハードモード突入後にボスを倒すたびに、クラスの旗によるステータス上昇量が少しずつ増えます。
+			(「Calamity」を導入していなくても機能します。)
+			(初期値: オフ)
 			'''
 	}
 
 	CompactHUD: {
-		Label: Compact HUD
+		Label: コンパクトHUD
 		Tooltip:
 			'''
-			Removes the ability cooldown bars from the HUD, reducing obstruction
-			(Default: Off)
+			アビリティのクールダウンバーを非表示にして、視界を広げます。
+			(初期値: オフ)
 			'''
 	}
 
 	BlinkingHUD: {
-		Label: Blinking HUD
+		Label: HUDの点滅
 		Tooltip:
 			'''
-			Abilities and Ultimate bars and text will blink if they are ready to use and only when you're in battle
-			(Default: On)
+			戦闘中のみ、使用可能になったアビリティやアルティメットのバーと文字が点滅します。
+			(初期値: オン)
 			'''
 	}
 
 	SmallerAbilityVFX: {
-		Label: Smaller Ability VFX
+		Label: アビリティの視覚効果を縮小
 		Tooltip:
 			'''
-			Visual effects from abilities such as Blood Mage's [Blood Enchantment] are scaled down to reduce obstruction
-			(Default: Off)
+			血の魔術師の[血のエンチャント]など、アビリティの視覚効果を小さくして視界を確保します。
+			(初期値: オフ)
+			'''
+	}
+
+	ZoomEffects: {
+		Label: ズーム効果
+		Tooltip:
+			'''
+			一部のアビリティで画面のズーム倍率が一時的に変化します。
+			(初期値: オン)
 			'''
 	}
 
 	AnnounceLevelUp: {
-		Label: Announce Level Up Message
+		Label: レベルアップ通知
 		Tooltip:
 			'''
-			Displays a message in chat whenever you level up a class
-			(Default: Off)
+			クラスのレベルが上がるたびにチャットで通知します。
+			(初期値: オフ)
 			'''
 	}
 
 	ShowQuestHUD: {
-		Label: Show Quest HUD
+		Label: クエストHUDを表示
 		Tooltip:
 			'''
-			Toggles the quest HUD on the top of the screen
-			(Default: On)
+			画面上部のクエストHUDの表示を切り替えます。
+			(初期値: オン)
 			'''
 	}
 
 	NewQuestChatMessage: {
-		Label: New Quest Chat Message
+		Label: 新規クエストのチャット通知
 		Tooltip:
 			'''
-			Toggles if a chat message will be sent everytime a new daily quest is given to the player
-			(Default: Off)
+			新しいデイリークエストを受けるたびに、チャットで通知するかどうかを設定します。
+			(初期値: オフ)
 			'''
 	}
 
 	QuestDescTextWidth: {
-		Label: Quest Description Text Width
+		Label: クエスト説明の表示幅
 		Tooltip:
 			'''
-			Changes the max width the quest objective text will occupy, decrease if the text overlaps with other HUD elements
-			Useful for lower resolutions
-			(Default: 700)
+			クエストの目標文の最大表示幅を設定します。他のHUDと重なる場合は値を小さくしてください。
+			解像度が低い場合に便利です。
+			(初期値: 700)
 			'''
 	}
 
 	TeamHUD: {
-		Label: Team HUD
+		Label: チームHUD
 		Tooltip:
 			'''
-			Displays on your screen other player's health values, selected classes and respawn timers
-			Especially useful for supportive classes
-			(Default: On)
+			他のプレイヤーのライフ、選択中のクラス、復活までの残り時間を画面に表示します。
+			特に支援クラスで役立ちます。
+			(初期値: オン)
 			'''
 	}
 
 	TeamHUDPlacementHorizontal: {
-		Label: Team HUD Horizontal Placement
+		Label: チームHUDの横位置
 		Tooltip:
 			'''
-			Changes where the team HUD is placed on your screen horizontally
-			Value means screen width percentage, 0 is left side, 100 is right side
-			(Default: 0.8)
+			画面上のチームHUDの横位置を設定します。
+			画面の幅に対する割合で指定します。0が左端、100が右端です。
+			(初期値: 0.8)
 			'''
 	}
 
 	TeamHUDPlacementVertical: {
-		Label: Team HUD Vertical Placement
+		Label: チームHUDの縦位置
 		Tooltip:
 			'''
-			Changes where the team HUD is placed on your screen vertically
-			Value means screen height percentage, 0 is the top of your screen, 100 is the bottom
-			(Default: 0.04)
+			画面上のチームHUDの縦位置を設定します。
+			画面の高さに対する割合で指定します。0が上端、100が下端です。
+			(初期値: 0.04)
 			'''
+	}
+
+	FragmentDrop: {
+		Label: 敵がルーンの断片をドロップ
+		Tooltip:
+			'''
+			敵が一定確率でルーンの断片を落とすかどうかを設定します。
+			(初期値: オン)
+			'''
+	}
+
+	ScreenShake: {
+		Label: 画面の揺れ
+		Tooltip:
+			'''
+			画面の揺れのオンとオフを切り替えます。
+			(初期値: オン)
+			'''
+	}
+
+	ScreenShakeIntensity: {
+		Label: 画面の揺れの強さ
+		Tooltip:
+			'''
+			画面が揺れる強さを設定します。
+			(初期値: 1)
+			'''
+	}
+
+	HUDStyle: {
+		Label: HUDのレイアウト
+		Tooltip:
+			'''
+			HUDのレイアウトを変更します。画面上の表示位置は変わりません。
+			(初期値: Left)
+			'''
+	}
+
+	CoreMasochismChance: {
+		Label: 被虐の核によるルーンの断片のドロップ率
+		Tooltip:
+			'''
+			遺物「被虐の核」がルーンの断片を落とす確率を設定します。
+			0.01 = 1000回に1回、0.05 = 200回に1回、0.1 = 100回に1回
+			(初期値: 0.05)
+			'''
+	}
+
+	ReworkedHudHorizontalPosition: {
+		Label: 新HUDの横位置
+		Tooltip: ""
+	}
+
+	ReworkedHudVerticalPosition: {
+		Label: 新HUDの縦位置
+		Tooltip: ""
+	}
+
+	ApothecaryHelpPanel: {
+		Label: 薬師のヘルプパネル
+		Tooltip: ""
 	}
 }
 
 Configs: {
 	_ACMConfigServer: {
-		DisplayName: ACM Config Server
+		DisplayName: ACM サーバー設定
 
 		Headers: {
-			General: General
-			Balance: Balance
-
-			Mod: {
-				Compatibility: Mod Compatibility
-			}
+			General: 全般
+			Balance: バランス
+			Mod.Compatibility: 他のModとの互換性
 		}
 	}
 
 	ACMConfigClient: {
-		DisplayName: ACM Config Client
+		DisplayName: ACM クライアント設定
 
 		Headers: {
-			HUD: HUD Header
-			Effects/Feeback: Effects/Feeback Header
+			HUD: HUD
+			QuestsHUD: クエストHUD
+			TeamHUD: チームHUD
+			Effects/Feeback: エフェクトとフィードバック
 		}
 	}
 }
 
+Changelog.Text:
+	'''
+	Modバージョン: [1.5.8]
+	--------------------------------------------[概要]--------------------------------------------
+
+	--------------------------------------------[全般]--------------------------------------------
+	- サーバー設定に「クラスの汎用化」を追加しました。有効にすると、すべてのクラスが「汎用クラス」になります。
+	近接や遠距離など、特定のダメージだけに適用されていたクラスの補正が、全ダメージに適用されます。
+	これにより、ほぼどんなビルドでも好きなクラスを使えます。
+
+	--------------------------------------------[クラス]--------------------------------------------
+	血の魔術師
+	- パッシブの効果音を無効にするオプションをクライアント設定に追加しました。
+
+	--------------------------------------------[遺物]--------------------------------------------
+
+	--------------------------------------------[アイテム]--------------------------------------------
+	'''

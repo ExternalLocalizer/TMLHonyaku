@@ -315,7 +315,7 @@ Configs: {
 		}
 
 		CustomAbyssGeneration: {
-			Label:深淵の生成の変更
+			Label: 深淵の生成の変更
 			Tooltip: ワールド生成時に有効にしていると、深淵がInfernum固有の生成方式になります。
 		}
 	}
@@ -352,29 +352,21 @@ ExoMechsFight: {
 }
 
 IntroScreen: {
-	AEWIntroScreen: {
-		TextToDisplay:
-			'''
-			Primeval Warden
-			The Eidolon Wyrm
-			'''
-	}
-
-	AnahitaIntroScreen: {
-		TextToDisplay:
-			'''
-			Forgotten Deity
-			Anahita
-			'''
-	}
-
-	AquaticScourgeIntroScreen: {
-		TextToDisplay:
-			'''
-			Sulphuric Serpent
-			The Aquatic Scourge
-			'''
-	}
+	AEWIntroScreen.TextToDisplay:
+		'''
+		Primeval Warden
+		The Eidolon Wyrm
+		'''
+	AnahitaIntroScreen.TextToDisplay:
+		'''
+		Forgotten Deity
+		Anahita
+		'''
+	AquaticScourgeIntroScreen.TextToDisplay:
+		'''
+		Sulphuric Serpent
+		The Aquatic Scourge
+		'''
 
 	AresIntroScreen: {
 		TextToDisplay:
@@ -389,189 +381,121 @@ IntroScreen: {
 			'''
 	}
 
-	ArtemisAndApolloIntroScreen: {
-		TextToDisplay:
-			'''
-			The Supreme Hunters
-			Artemis and Apollo
-			'''
-	}
-
-	AstrumAureusIntroScreen: {
-		TextToDisplay:
-			'''
-			The Infected Stomper
-			Astrum Aureus
-			'''
-	}
-
-	AstrumDeusIntroScreen: {
-		TextToDisplay:
-			'''
-			The Star Weaver
-			Astrum Deus
-			'''
-	}
-
-	BereftVassalIntroScreen: {
-		TextToDisplay:
-			'''
-			Argus
-			The Bereft Vassal
-			'''
-	}
-
-	BetsyIntroScreen: {
-		TextToDisplay:
-			'''
-			Mother of Wyverns
-			Betsy
-			'''
-	}
-
-	BrainOfCthulhuIntroScreen: {
-		TextToDisplay:
-			'''
-			Eldritch Mind
-			The Brain of Cthulhu
-			'''
-	}
-
-	BrimstoneElementalIntroScreen: {
-		TextToDisplay:
-			'''
-			Scarred Numen
-			The Brimstone Elemental
-			'''
-	}
-
-	CalamitasShadowIntroScreen: {
-		TextToDisplay:
-			'''
-			False Witch
-			Calamitas' Shadow
-			'''
-	}
-
-	CeaselessVoidIntroScreen: {
-		TextToDisplay:
-			'''
-			The Never-Ending
-			Ceaseless Void
-			'''
-	}
-
-	CrabulonIntroScreen: {
-		TextToDisplay:
-			'''
-			The Reanimated Carcass
-			Crabulon
-			'''
-	}
-
-	CryogenIntroScreen: {
-		TextToDisplay:
-			'''
-			The Unstable Prison
-			Cryogen
-			'''
-	}
-
-	CultistIntroScreen: {
-		TextToDisplay:
-			'''
-			Ancient Doomsayer
-			The Lunatic Cultist
-			'''
-	}
-
-	DeerclopsIntroScreen: {
-		TextToDisplay:
-			'''
-			Winter Beast
-			The Deerclops
-			'''
-	}
-
-	DesertScourgeIntroScreen: {
-		TextToDisplay:
-			'''
-			Dried Glutton
-			The Desert Scourge
-			'''
-	}
-
-	DestroyerIntroScreen: {
-		TextToDisplay:
-			'''
-			World Excavator
-			The Destroyer
-			'''
-	}
-
-	DoGIntroScreen: {
-		TextToDisplay:
-			'''
-			The Conceited
-			Devourer of Gods
-			'''
-	}
-
-	DraedonIntroScreen: {
-		TextToDisplay:
-			'''
-			The Cosmic Engineer
-			Draedon
-			'''
-	}
-
-	DragonfollyIntroScreen: {
-		TextToDisplay:
-			'''
-			False Offspring
-			The Dragonfolly
-			'''
-	}
-
-	DreadnautilusIntroScreen: {
-		TextToDisplay:
-			'''
-			Nightmare of the Blood Moon
-			Dreadnautilus
-			'''
-	}
-
-	DukeFishronIntroScreen: {
-		TextToDisplay:
-			'''
-			Terror of the Seas
-			Duke Fishron
-			'''
-	}
-
-	EaterOfWorldsIntroScreen: {
-		TextToDisplay:
-			'''
-			Terror of the Corruption
-			The Eater of Worlds
-			'''
-	}
-
-	EmpressOfLightIntroScreen: {
-		TextToDisplay:
-			'''
-			Prismatic Fae
-			The Empress of Light
-			'''
-	}
-
-	EyeOfCthulhuIntroScreen: {
-		TextToDisplay:
-			'''
-			Demonic Seer
-			The Eye of Cthulhu
-			'''
-	}
+	ArtemisAndApolloIntroScreen.TextToDisplay:
+		'''
+		The Supreme Hunters
+		Artemis and Apollo
+		'''
+	AstrumAureusIntroScreen.TextToDisplay:
+		'''
+		The Infected Stomper
+		Astrum Aureus
+		'''
+	AstrumDeusIntroScreen.TextToDisplay:
+		'''
+		The Star Weaver
+		Astrum Deus
+		'''
+	BereftVassalIntroScreen.TextToDisplay:
+		'''
+		Argus
+		The Bereft Vassal
+		'''
+	BetsyIntroScreen.TextToDisplay:
+		'''
+		Mother of Wyverns
+		Betsy
+		'''
+	BrainOfCthulhuIntroScreen.TextToDisplay:
+		'''
+		Eldritch Mind
+		The Brain of Cthulhu
+		'''
+	BrimstoneElementalIntroScreen.TextToDisplay:
+		'''
+		Scarred Numen
+		The Brimstone Elemental
+		'''
+	CalamitasShadowIntroScreen.TextToDisplay:
+		'''
+		False Witch
+		Calamitas' Shadow
+		'''
+	CeaselessVoidIntroScreen.TextToDisplay:
+		'''
+		The Never-Ending
+		Ceaseless Void
+		'''
+	CrabulonIntroScreen.TextToDisplay:
+		'''
+		The Reanimated Carcass
+		Crabulon
+		'''
+	CryogenIntroScreen.TextToDisplay:
+		'''
+		The Unstable Prison
+		Cryogen
+		'''
+	CultistIntroScreen.TextToDisplay:
+		'''
+		Ancient Doomsayer
+		The Lunatic Cultist
+		'''
+	DeerclopsIntroScreen.TextToDisplay:
+		'''
+		Winter Beast
+		The Deerclops
+		'''
+	DesertScourgeIntroScreen.TextToDisplay:
+		'''
+		Dried Glutton
+		The Desert Scourge
+		'''
+	DestroyerIntroScreen.TextToDisplay:
+		'''
+		World Excavator
+		The Destroyer
+		'''
+	DoGIntroScreen.TextToDisplay:
+		'''
+		The Conceited
+		Devourer of Gods
+		'''
+	DraedonIntroScreen.TextToDisplay:
+		'''
+		The Cosmic Engineer
+		Draedon
+		'''
+	DragonfollyIntroScreen.TextToDisplay:
+		'''
+		False Offspring
+		The Dragonfolly
+		'''
+	DreadnautilusIntroScreen.TextToDisplay:
+		'''
+		Nightmare of the Blood Moon
+		Dreadnautilus
+		'''
+	DukeFishronIntroScreen.TextToDisplay:
+		'''
+		Terror of the Seas
+		Duke Fishron
+		'''
+	EaterOfWorldsIntroScreen.TextToDisplay:
+		'''
+		Terror of the Corruption
+		The Eater of Worlds
+		'''
+	EmpressOfLightIntroScreen.TextToDisplay:
+		'''
+		Prismatic Fae
+		The Empress of Light
+		'''
+	EyeOfCthulhuIntroScreen.TextToDisplay:
+		'''
+		Demonic Seer
+		The Eye of Cthulhu
+		'''
 
 	GolemIntroScreen: {
 		TextToDisplay:
@@ -586,45 +510,31 @@ IntroScreen: {
 			'''
 	}
 
-	GreatSandSharkIntroScreen: {
-		TextToDisplay:
-			'''
-			Taurus
-			The Great Sand Shark
-			'''
-	}
-
-	HiveMindIntroScreen: {
-		TextToDisplay:
-			'''
-			Collective Growth
-			The Hive Mind
-			'''
-	}
-
-	KingSlimeIntroScreen: {
-		TextToDisplay:
-			'''
-			Monarch of the Gelatinous
-			King Slime
-			'''
-	}
-
-	LeviathanIntroScreen: {
-		TextToDisplay:
-			'''
-			Timeworn Beast
-			The Leviathan
-			'''
-	}
-
-	MoonLordIntroScreen: {
-		TextToDisplay:
-			'''
-			Eldritch Remains
-			The Moon Lord
-			'''
-	}
+	GreatSandSharkIntroScreen.TextToDisplay:
+		'''
+		Taurus
+		The Great Sand Shark
+		'''
+	HiveMindIntroScreen.TextToDisplay:
+		'''
+		Collective Growth
+		The Hive Mind
+		'''
+	KingSlimeIntroScreen.TextToDisplay:
+		'''
+		Monarch of the Gelatinous
+		King Slime
+		'''
+	LeviathanIntroScreen.TextToDisplay:
+		'''
+		Timeworn Beast
+		The Leviathan
+		'''
+	MoonLordIntroScreen.TextToDisplay:
+		'''
+		Eldritch Remains
+		The Moon Lord
+		'''
 
 	OldDukeIntroScreen: {
 		TextToDisplay:
@@ -639,53 +549,36 @@ IntroScreen: {
 			'''
 	}
 
-	PBGIntroScreen: {
-		TextToDisplay:
-			'''
-			Biomechanical Colossus
-			The Plaguebringer Goliath
-			'''
-	}
-
-	PerforatorHiveIntroScreen: {
-		TextToDisplay:
-			'''
-			Bloodied Parasites
-			The Perforators
-			'''
-	}
-
-	PlanteraIntroScreen: {
-		TextToDisplay:
-			'''
-			The Overgrowth
-			Plantera
-			'''
-	}
-
-	PolterghastIntroScreen: {
-		TextToDisplay:
-			'''
-			Wrathful Coalescence
-			The Polterghast
-			'''
-	}
-
-	ProfanedGuardiansIntroScreen: {
-		TextToDisplay:
-			'''
-			Disciples of Purity
-			The Profaned Guardians
-			'''
-	}
-
-	ProfanedTempleIntroScreen: {
-		TextToDisplay:
-			'''
-			Cleansed Site
-			The Profaned Garden
-			'''
-	}
+	PBGIntroScreen.TextToDisplay:
+		'''
+		Biomechanical Colossus
+		The Plaguebringer Goliath
+		'''
+	PerforatorHiveIntroScreen.TextToDisplay:
+		'''
+		Bloodied Parasites
+		The Perforators
+		'''
+	PlanteraIntroScreen.TextToDisplay:
+		'''
+		The Overgrowth
+		Plantera
+		'''
+	PolterghastIntroScreen.TextToDisplay:
+		'''
+		Wrathful Coalescence
+		The Polterghast
+		'''
+	ProfanedGuardiansIntroScreen.TextToDisplay:
+		'''
+		Disciples of Purity
+		The Profaned Guardians
+		'''
+	ProfanedTempleIntroScreen.TextToDisplay:
+		'''
+		Cleansed Site
+		The Profaned Garden
+		'''
 
 	ProvidenceIntroScreen: {
 		TextToDisplay:
@@ -700,105 +593,67 @@ IntroScreen: {
 			'''
 	}
 
-	QueenBeeIntroScreen: {
-		TextToDisplay:
-			'''
-			Hive Matriarch
-			Queen Bee
-			'''
-	}
-
-	QueenSlimeIntroScreen: {
-		TextToDisplay:
-			'''
-			Hallowed Mass
-			The Queen Slime
-			'''
-	}
-
-	RavagerIntroScreen: {
-		TextToDisplay:
-			'''
-			The Fortress of Flesh
-			Ravager
-			'''
-	}
-
-	SCalIntroScreen: {
-		TextToDisplay:
-			'''
-			The Brimstone Witch
-			Calamitas
-			'''
-	}
-
-	SignusIntroScreen: {
-		TextToDisplay:
-			'''
-			The Fathomless Assassin
-			Signus
-			'''
-	}
-
-	SkeletronIntroScreen: {
-		TextToDisplay:
-			'''
-			The Old Man's Curse
-			Skeletron
-			'''
-	}
-
-	SkeletronPrimeIntroScreen: {
-		TextToDisplay:
-			'''
-			Contraption of Dread
-			Skeletron Prime
-			'''
-	}
-
-	SlimeGodIntroScreen: {
-		TextToDisplay:
-			'''
-			Primordial Formation
-			The Slime God
-			'''
-	}
-
-	StormWeaverIntroScreen: {
-		TextToDisplay:
-			'''
-			Atmospheric Predator
-			The Storm Weaver
-			'''
-	}
-
-	TerminusIntroScreen: {
-		TextToDisplay: You found the Terminus!
-	}
-
-	ThanatosIntroScreen: {
-		TextToDisplay:
-			'''
-			The Perfect Annihilator
-			Thanatos
-			'''
-	}
-
-	TwinsIntroScreen: {
-		TextToDisplay:
-			'''
-			Mechanical Observers
-			The Twins
-			'''
-	}
-
-	WoFIntroScreen: {
-		TextToDisplay:
-			'''
-			Hungering Conglomeration
-			The Wall of Flesh
-			'''
-	}
+	QueenBeeIntroScreen.TextToDisplay:
+		'''
+		Hive Matriarch
+		Queen Bee
+		'''
+	QueenSlimeIntroScreen.TextToDisplay:
+		'''
+		Hallowed Mass
+		The Queen Slime
+		'''
+	RavagerIntroScreen.TextToDisplay:
+		'''
+		The Fortress of Flesh
+		Ravager
+		'''
+	SCalIntroScreen.TextToDisplay:
+		'''
+		The Brimstone Witch
+		Calamitas
+		'''
+	SignusIntroScreen.TextToDisplay:
+		'''
+		The Fathomless Assassin
+		Signus
+		'''
+	SkeletronIntroScreen.TextToDisplay:
+		'''
+		The Old Man's Curse
+		Skeletron
+		'''
+	SkeletronPrimeIntroScreen.TextToDisplay:
+		'''
+		Contraption of Dread
+		Skeletron Prime
+		'''
+	SlimeGodIntroScreen.TextToDisplay:
+		'''
+		Primordial Formation
+		The Slime God
+		'''
+	StormWeaverIntroScreen.TextToDisplay:
+		'''
+		Atmospheric Predator
+		The Storm Weaver
+		'''
+	TerminusIntroScreen.TextToDisplay: You found the Terminus!
+	ThanatosIntroScreen.TextToDisplay:
+		'''
+		The Perfect Annihilator
+		Thanatos
+		'''
+	TwinsIntroScreen.TextToDisplay:
+		'''
+		Mechanical Observers
+		The Twins
+		'''
+	WoFIntroScreen.TextToDisplay:
+		'''
+		Hungering Conglomeration
+		The Wall of Flesh
+		'''
 
 	YharonIntroScreen: {
 		TextToDisplay:
@@ -815,6 +670,7 @@ IntroScreen: {
 }
 
 Items: {
+	// Beware translators, this line must match the "enrage" word in the tooltip of your language
 	EnrageTooltip: 憤怒
 	DeveloperItem: "[c/{0}:~ Developer Item ~]"
 	InfernumOnly: "[c/{0}:Infernum]"
@@ -834,14 +690,12 @@ Items: {
 		}
 	}
 
-	CelestialSigil: {
-		SummoningText:
-			'''
-			ムーンロードを召喚する
-			プレイヤーの位置にアリーナを生成する
-			消耗品ではない
-			'''
-	}
+	CelestialSigil.SummoningText:
+		'''
+		ムーンロードを召喚する
+		プレイヤーの位置にアリーナを生成する
+		消耗品ではない
+		'''
 
 	ProfanedCore: {
 		SummoningText: 地底世界の右端にある冒涜された神殿の祭壇で使用すると、プロヴィデンスを召喚する
@@ -857,13 +711,8 @@ Items: {
 			'''
 	}
 
-	EyeofDesolation: {
-		SummoningText: 夜間に使用すると {0} を召喚する
-	}
-
-	RuneofKos: {
-		DeveloperText: シースレスヴォイドはダンジョンの奥底でしか戦えない
-	}
+	EyeofDesolation.SummoningText: 夜間に使用すると {0} を召喚する
+	RuneofKos.DeveloperText: シースレスヴォイドはダンジョンの奥底でしか戦えない
 
 	SandstormsCore: {
 		PortalDetail:
@@ -874,14 +723,12 @@ Items: {
 		GatewayWarning: あなたのワールドには現在忘却の門がありません。狂気の崇拝者をもう一度倒して生成してください。
 	}
 
-	LihzahrdPowerCell: {
-		SummoningText:
-			'''
-			トカゲ族の祭壇で使用するとゴーレムを召喚する
-			祭壇の周囲に長方形のアリーナを召喚する
-			祭壇が神殿の中にある場合、アリーナ内のブロックは壊れる
-			'''
-	}
+	LihzahrdPowerCell.SummoningText:
+		'''
+		トカゲ族の祭壇で使用するとゴーレムを召喚する
+		祭壇の周囲に長方形のアリーナを召喚する
+		祭壇が神殿の中にある場合、アリーナ内のブロックは壊れる
+		'''
 
 	CherishedSealocket: {
 		DisplayName: 大切な海のペンダント
@@ -897,8 +744,8 @@ Items: {
 		DisplayName: 大海の花
 		Tooltip:
 			'''
-			水中での視認性を大幅に向上
-			水中のビジュアル効果を追加
+			「海を創りし者の呼び声が夜空に静寂をもたらし、大海の祝福を授ける」
+			衣装スロットに装備していても危険な夜間イベントを防ぎ、水中での視界を大幅に改善する
 			'''
 	}
 
@@ -914,6 +761,7 @@ Items: {
 			'''
 	}
 
+	// Important: Don't translate this tooltip, currently is being used for the tooltip effect
 	SakuraBloom: {
 		DisplayName: 桜の花
 		Tooltip:
@@ -953,9 +801,7 @@ Items: {
 		Tooltip: ""
 	}
 
-	ProfanedCrystalDye: {
-		DisplayName: 冒涜されたクリスタルの染料
-	}
+	ProfanedCrystalDye.DisplayName: 冒涜されたクリスタルの染料
 
 	ElysianRose: {
 		DisplayName: 至高のバラ
@@ -1385,6 +1231,7 @@ Items: {
 		Tooltip: "{0}"
 	}
 
+	// Important: Don't translate this tooltip, currently is being used for the tooltip effect
 	SakuraBud: {
 		DisplayName: 桜のつぼみ
 		Tooltip:
@@ -1696,13 +1543,8 @@ Items: {
 }
 
 Keybinds: {
-	"Wayfinder Create Key": {
-		DisplayName: ゲート生成
-	}
-
-	"Wayfinder Destroy Key": {
-		DisplayName: ゲート破壊
-	}
+	"Wayfinder Create Key.DisplayName": ゲート生成
+	"Wayfinder Destroy Key.DisplayName": ゲート破壊
 }
 
 MusicDisplay: {
@@ -1722,80 +1564,29 @@ MusicDisplay: {
 	}
 }
 
+// Will use the CalamitasShadowClone.DisplayName field. If you only have {0} here, then it must be wrapped in "".
 NameOverrides: {
-	CalamitasShadowClone: {
-		EntryName: "{0}"
-	}
-
-	GreatSandShark: {
-		EntryName: タウルス
-	}
+	CalamitasShadowClone.EntryName: "{0}"
+	GreatSandShark.EntryName: タウルス
 }
 
 NPCs: {
-	ColossalSquidTentacle: {
-		DisplayName: 触手
-	}
-
-	DepthFeeder: {
-		DisplayName: デプスフィーダー
-	}
-
-	Herring: {
-		DisplayName: ニシン
-	}
-
-	LionfishEnemy: {
-		DisplayName: ミノカサゴ
-	}
-
-	DeusSpawn: {
-		DisplayName: Deus Spawn
-	}
-
-	BrainIllusion: {
-		DisplayName: クトゥルフの脳
-	}
-
-	BrainIllusion2: {
-		DisplayName: クトゥルフの脳
-	}
-
-	SoulSeeker2: {
-		DisplayName: ソウルシーカー
-	}
-
-	LightSnuffingHand: {
-		DisplayName: Light Snuffing Shadow Hand
-	}
-
-	AresEnergyKatana: {
-		DisplayName: XF-09 Ares Energy Katana
-	}
-
-	AresPulseCannon: {
-		DisplayName: XF-09 Ares Pulse Cannon
-	}
-
-	RedPlasmaEnergy: {
-		DisplayName: Plasma Orb
-	}
-
-	RedirectingBubble: {
-		DisplayName: Bubble
-	}
-
-	ExplodingServant: {
-		DisplayName: Servant of Cthulhu
-	}
-
-	GolemFistLeft: {
-		DisplayName: Golem Fist
-	}
-
-	GolemFistRight: {
-		DisplayName: Golem Fist
-	}
+	ColossalSquidTentacle.DisplayName: 触手
+	DepthFeeder.DisplayName: デプスフィーダー
+	Herring.DisplayName: ニシン
+	LionfishEnemy.DisplayName: ミノカサゴ
+	DeusSpawn.DisplayName: Deus Spawn
+	BrainIllusion.DisplayName: クトゥルフの脳
+	BrainIllusion2.DisplayName: クトゥルフの脳
+	SoulSeeker2.DisplayName: ソウルシーカー
+	LightSnuffingHand.DisplayName: Light Snuffing Shadow Hand
+	AresEnergyKatana.DisplayName: XF-09 Ares Energy Katana
+	AresPulseCannon.DisplayName: XF-09 Ares Pulse Cannon
+	RedPlasmaEnergy.DisplayName: Plasma Orb
+	RedirectingBubble.DisplayName: Bubble
+	ExplodingServant.DisplayName: Servant of Cthulhu
+	GolemFistLeft.DisplayName: Golem Fist
+	GolemFistRight.DisplayName: Golem Fist
 
 	BereftVassal: {
 		DisplayName: 遺された臣下、アルガス
@@ -1807,73 +1598,23 @@ NPCs: {
 		}
 	}
 
-	Ninja: {
-		DisplayName: Ninja
-	}
-
-	BuilderDroneBig: {
-		DisplayName: Big Builder Drone
-	}
-
-	BuilderDroneSmall: {
-		DisplayName: Small Builder Drone
-	}
-
-	ExplosivePlagueCharger: {
-		DisplayName: Explosive Plague Charger
-	}
-
-	PlagueNuke: {
-		DisplayName: Plague Nuke
-	}
-
-	SmallDrone: {
-		DisplayName: Small Drone
-	}
-
-	PlanteraPinkTentacle: {
-		DisplayName: Plantera's Tentacle
-	}
-
-	PolterghastLeg: {
-		DisplayName: Ghostly Leg
-	}
-
-	EtherealHand: {
-		DisplayName: Ethereal Hand
-	}
-
-	HealerShieldCrystal: {
-		DisplayName: Holy Shield
-	}
-
-	SplitBigSlime: {
-		DisplayName: Unstable Slime Spawn
-	}
-
-	SplitBigSlimeAnimation: {
-		DisplayName: Unstable Slime Spawn
-	}
-
-	ShadowDemon: {
-		DisplayName: Shadow Hydra
-	}
-
-	GolemArenaPlatform: {
-		DisplayName: Golem Arena Platform
-	}
-
-	CalamitasShadowClone: {
-		DisplayName: 忘れ去られしカラミタスの影
-	}
-
-	CataclysmShadow: {
-		DisplayName: 忘れ去られしカタクリズムの影
-	}
-
-	CatastropheShadow: {
-		DisplayName: 忘れ去られしカタストロフィの影
-	}
+	Ninja.DisplayName: Ninja
+	BuilderDroneBig.DisplayName: Big Builder Drone
+	BuilderDroneSmall.DisplayName: Small Builder Drone
+	ExplosivePlagueCharger.DisplayName: Explosive Plague Charger
+	PlagueNuke.DisplayName: Plague Nuke
+	SmallDrone.DisplayName: Small Drone
+	PlanteraPinkTentacle.DisplayName: Plantera's Tentacle
+	PolterghastLeg.DisplayName: Ghostly Leg
+	EtherealHand.DisplayName: Ethereal Hand
+	HealerShieldCrystal.DisplayName: Holy Shield
+	SplitBigSlime.DisplayName: Unstable Slime Spawn
+	SplitBigSlimeAnimation.DisplayName: Unstable Slime Spawn
+	ShadowDemon.DisplayName: Shadow Hydra
+	GolemArenaPlatform.DisplayName: Golem Arena Platform
+	CalamitasShadowClone.DisplayName: 忘れ去られしカラミタスの影
+	CataclysmShadow.DisplayName: 忘れ去られしカタクリズムの影
+	CatastropheShadow.DisplayName: 忘れ去られしカタストロフィの影
 
 	Dreadnautilus: {
 		BossChecklistIntegration: {
@@ -2114,2429 +1855,613 @@ PetDialog: {
 }
 
 Projectiles: {
-	AbyssalIce: {
-		DisplayName: Abyssal Ice
-	}
-
-	BoxJellyZap: {
-		DisplayName: Jelly Zap
-	}
-
-	DevilfishExplosion: {
-		DisplayName: Devilburst
-	}
-
-	EidolistElectricOrb: {
-		DisplayName: Electric Orb
-	}
-
-	EidolistElectricOrb2: {
-		DisplayName: Electric Orb
-	}
-
-	EidolistIce: {
-		DisplayName: Abyssal Ice
-	}
-
-	EidolistIceBomb: {
-		DisplayName: Abyssal Ice
-	}
-
-	EidolistLightning: {
-		DisplayName: Lightning Bolt
-	}
-
-	EidolistRitual: {
-		DisplayName: Ritual
-	}
-
-	ElectricPulse: {
-		DisplayName: Electric Pulse
-	}
-
-	InkBlob: {
-		DisplayName: Ink Blob
-	}
-
-	InkBolt: {
-		DisplayName: Ink
-	}
-
-	MiniReaperShark: {
-		DisplayName: Reaper Shark
-	}
-
-	ReaperSharkIceBreath: {
-		DisplayName: Ice Breath
-	}
-
-	SimpleAbyssalSoul: {
-		DisplayName: Abyssal Spirit
-	}
-
-	AbyssalSoul: {
-		DisplayName: Abyssal Spirit
-	}
-
-	AbyssalSoulTelegraph: {
-		DisplayName: Abyssal Telegraph
-	}
-
-	AEWIllusionTelegraphLine: {
-		DisplayName: Telegraph
-	}
-
-	AEWNightmareWyrm: {
-		DisplayName: Eidolon Wyrm
-	}
-
-	AEWSplitForm: {
-		DisplayName: Adult Eidolon Wyrm
-	}
-
-	AEWTelegraphLine: {
-		DisplayName: Telegraph
-	}
-
-	CircleCenterTelegraph: {
-		DisplayName: Telegraph
-	}
-
-	ConvergingLumenylCrystal: {
-		DisplayName: Divine Lumenyl
-	}
-
-	DivineLightBolt: {
-		DisplayName: Divine Light Bolt
-	}
-
-	DivineLightLaserbeam: {
-		DisplayName: Divine Light Deathray
-	}
-
-	DivineLightOrb: {
-		DisplayName: Divine Light Orb
-	}
-
-	HorizontalRayTerminus: {
-		DisplayName: Horizontal Ray Terminus
-	}
-
-	LightCleaveTelegraph: {
-		DisplayName: Telegraph
-	}
-
-	PsychicBlast: {
-		DisplayName: Psychic Blast
-	}
-
-	TerminusDeathray: {
-		DisplayName: Primordial Light
-	}
-
-	AcceleratingArcingAcid: {
-		DisplayName: Acid
-	}
-
-	AcidBubble: {
-		DisplayName: Acid Bubble
-	}
-
-	AquaticScourgeBodySpike: {
-		DisplayName: Irradiated Spike
-	}
-
-	AquaticScourgeGore: {
-		DisplayName: Gore
-	}
-
-	FallingAcid: {
-		DisplayName: Acid
-	}
-
-	LeechFeeder: {
-		DisplayName: Feeder
-	}
-
-	RadiationPulse: {
-		DisplayName: Radiation Pulse
-	}
-
-	SulphuricGas: {
-		DisplayName: Sulphuric Acid Gas
-	}
-
-	SulphuricGasDebuff: {
-		DisplayName: Sulphuric Acid Gas
-	}
-
-	SulphuricTornado: {
-		DisplayName: Sulphuric Typhoon
-	}
-
-	SulphurousRockRubble: {
-		DisplayName: Sulphuric Rubble
-	}
-
-	WaterClearingBubble: {
-		DisplayName: Acid Bubble
-	}
-
-	AstralBlueComet: {
-		DisplayName: Astral Comet
-	}
-
-	AstralLaserInfernum: {
-		DisplayName: Astral Laser Volley
-	}
-
-	AstralMissile: {
-		DisplayName: Astral Missile
-	}
-
-	BlueLaserbeam: {
-		DisplayName: Astral Deathray
-	}
-
-	MissileTelegraphLine: {
-		DisplayName: Telegraph
-	}
-
-	OrangeLaserbeam: {
-		DisplayName: Astral Deathray
-	}
-
-	AstralBlackHole: {
-		DisplayName: Astral Black Hole
-	}
-
-	AstralConstellation: {
-		DisplayName: Star
-	}
-
-	AstralCrystal: {
-		DisplayName: Astral Crystal
-	}
-
-	AstralFlame2: {
-		DisplayName: Astral Flame
-	}
-
-	AstralPlasmaFireball: {
-		DisplayName: Astral Plasma Flame
-	}
-
-	AstralPlasmaSpark: {
-		DisplayName: Astral Plasma Spark
-	}
-
-	AstralRubble: {
-		DisplayName: Astral Rubble
-	}
-
-	AstralSparkle: {
-		DisplayName: Astral Sparkle
-	}
-
-	AstralTelegraphLine: {
-		DisplayName: Telegraph
-	}
-
-	AstralVortex: {
-		DisplayName: Consumed Vortex
-	}
-
-	DarkGodLaser: {
-		DisplayName: Antimatter Deathray
-	}
-
-	DarkStar: {
-		DisplayName: Dark Star
-	}
-
-	InfectionGlob: {
-		DisplayName: Infection Glob
-	}
-
-	MassiveInfectedStar: {
-		DisplayName: Consumed Star
-	}
-
-	BloodGeyser2: {
-		DisplayName: Ichor Geyser
-	}
-
-	IchorSpit: {
-		DisplayName: Ichor
-	}
-
-	PsionicLightningBolt: {
-		DisplayName: Psionic Lightning Bolt
-	}
-
-	PsionicOrb: {
-		DisplayName: Psychic Energy
-	}
-
-	Brimrose: {
-		DisplayName: Brimrose
-	}
-
-	BrimstoneDeathray: {
-		DisplayName: Brimstone Deathray
-	}
-
-	BrimstoneFireball: {
-		DisplayName: Brimstone Flame
-	}
-
-	BrimstonePetal: {
-		DisplayName: Brimstone Petal
-	}
-
-	BrimstonePetal2: {
-		DisplayName: Brimstone Petal
-	}
-
-	BrimstoneRose: {
-		DisplayName: Brimstone Rose
-	}
-
-	BrimstoneSkull: {
-		DisplayName: Brimstone Skull
-	}
-
-	BrimstoneTelegraphRay: {
-		DisplayName: Brimstone Deathray
-	}
-
-	HomingBrimstoneSkull: {
-		DisplayName: Brimstone Hellblast
-	}
-
-	RedFlameTelegraph: {
-		DisplayName: Fuck you nobody is going to ever see this name
-	}
-
-	AccentuationHexProj: {
-		DisplayName: Calamitous Hex
-	}
-
-	ArcingBrimstoneDart: {
-		DisplayName: Brimstone Dart
-	}
-
-	BrimstoneBomb: {
-		DisplayName: Brimstone Bomb
-	}
-
-	BrimstoneBoomExplosion: {
-		DisplayName: Explosion
-	}
-
-	BrimstoneLightning: {
-		DisplayName: Brimstone Lightning Bolt
-	}
-
-	BrimstoneMeteor: {
-		DisplayName: Brimstone Meteor
-	}
-
-	BrimstoneSlash: {
-		DisplayName: Brimstone Slash
-	}
-
-	CatharsisHexProj: {
-		DisplayName: Calamitous Hex
-	}
-
-	CatharsisSoul: {
-		DisplayName: Burning Soul of Catharsis
-	}
-
-	CharredWand: {
-		DisplayName: Charred Wand
-	}
-
-	ConvergingShadowSpark: {
-		DisplayName: Shadow Spark
-	}
-
-	DarkMagicFlame: {
-		DisplayName: Dark Magic Flame
-	}
-
-	EntropyBeam: {
-		DisplayName: Entropic Beam
-	}
-
-	HauntingSoulSeeker: {
-		DisplayName: Soul Seeker
-	}
-
-	HomingBrimstoneBurst: {
-		DisplayName: Brimstone Flame
-	}
-
-	IndignationHexProj: {
-		DisplayName: Calamitous Hex
-	}
-
-	LargeDarkFireOrb: {
-		DisplayName: Dark Fire Orb
-	}
-
-	LingeringBrimstoneFlames: {
-		DisplayName: Brimstone Fire Cloud
-	}
-
-	RisingBrimstoneFireball: {
-		DisplayName: Brimstone Bomb
-	}
-
-	ShadowBlob: {
-		DisplayName: Shadow Blob
-	}
-
-	SoulSeekerResurrectionBeam: {
-		DisplayName: Necromantic Beam
-	}
-
-	ThinBrimstoneSlash: {
-		DisplayName: Brimstone Slash
-	}
-
-	WeaknessHexProj: {
-		DisplayName: Calamitous Hex
-	}
-
-	ZealHexProj: {
-		DisplayName: Calamitous Hex
-	}
-
-	AcceleratingDarkEnergy: {
-		DisplayName: Dark Energy
-	}
-
-	CeaselessEnergyPulse: {
-		DisplayName: Ceaseless Energy Pulse
-	}
-
-	CeaselessVoidLineTelegraph: {
-		DisplayName: Line Telegraph
-	}
-
-	CeaselessVoidShell: {
-		DisplayName: Metal Shell
-	}
-
-	CeaselessVortex: {
-		DisplayName: Ceaseless Vortex
-	}
-
-	CeaselessVortexTear: {
-		DisplayName: Ceaseless Tear
-	}
-
-	ConvergingDungeonRubble: {
-		DisplayName: Energized Rubble
-	}
-
-	EnergyTelegraph: {
-		DisplayName: Dark Energy Shard
-	}
-
-	GammaBurstLineTelegraph: {
-		DisplayName: Line Telegraph
-	}
-
-	OtherworldlyBolt: {
-		DisplayName: Otherwordly Bolt
-	}
-
-	RealitySlice: {
-		DisplayName: Reality Tear
-	}
-
-	SpinningDarkEnergy: {
-		DisplayName: Dark Energy
-	}
-
-	TelegraphedOtherwordlyBolt: {
-		DisplayName: Otherwordly Bolt
-	}
-
-	HomingSpore: {
-		DisplayName: Spore
-	}
-
-	MushroomPillar: {
-		DisplayName: Mushroom Column
-	}
-
-	SporeCloud: {
-		DisplayName: Spore Gas
-	}
-
-	AimedIcicleSpike: {
-		DisplayName: Icicle Spike
-	}
-
-	AuroraSpirit: {
-		DisplayName: Aurora Spirit
-	}
-
-	AuroraSpirit2: {
-		DisplayName: Aurora Spirit
-	}
-
-	IceBomb2: {
-		DisplayName: Ice Bomb
-	}
-
-	IcePillar: {
-		DisplayName: Ice Pillar
-	}
-
-	IceRain2: {
-		DisplayName: Ice Rain
-	}
-
-	IcicleSpike: {
-		DisplayName: Icicle Spike
-	}
-
-	AncientDoom: {
-		DisplayName: Doomer
-	}
-
-	CultistFireBeamTelegraph: {
-		DisplayName: Telegraph
-	}
-
-	CultistRitual: {
-		DisplayName: Ritual
-	}
-
-	DarkBolt: {
-		DisplayName: Dark Bolt
-	}
-
-	DarkBoltLarge: {
-		DisplayName: Dark Bolt
-	}
-
-	DarkPulse: {
-		DisplayName: Dark Pulse
-	}
-
-	DeathExplosion: {
-		DisplayName: Explosion
-	}
-
-	DoomBeam: {
-		DisplayName: Death Beam
-	}
-
-	FireballLineTelegraph: {
-		DisplayName: Telegraph
-	}
-
-	FireBeam: {
-		DisplayName: Flame Beam
-	}
-
-	IceMass: {
-		DisplayName: Ice Mass
-	}
-
-	IceShard: {
-		DisplayName: Ice Shard
-	}
-
-	LightBeam: {
-		DisplayName: Beam
-	}
-
-	LightBurst: {
-		DisplayName: Light Burst
-	}
-
-	TeleportTelegraph: {
-		DisplayName: Telegraph
-	}
-
-	AcceleratingShadowHand: {
-		DisplayName: Shadow Hand
-	}
-
-	ArenaIcicle: {
-		DisplayName: Long Icicle
-	}
-
-	DeathAnimationShadowHand: {
-		DisplayName: Shadow Hand
-	}
-
-	DeerclopsEyeLaserbeam: {
-		DisplayName: Firebeam
-	}
-
-	DeerclopsP2Wave: {
-		DisplayName: Explosion
-	}
-
-	GroundIcicleSpike: {
-		DisplayName: Ice Spike
-	}
-
-	ShadowHandArena: {
-		DisplayName: Shadow Hand
-	}
-
-	SpinningShadowHand: {
-		DisplayName: Shadow Hand
-	}
-
-	SandBlastInfernum: {
-		DisplayName: Sand Blast
-	}
-
-	Sandnado: {
-		DisplayName: Sand Tornado
-	}
-
-	SandstormBlast: {
-		DisplayName: Sand Blast
-	}
-
-	DestroyerBomb: {
-		DisplayName: Explosion
-	}
-
-	DestroyerPierceLaser: {
-		DisplayName: Flame Laser
-	}
-
-	DestroyerPierceLaserTelegraph: {
-		DisplayName: Telegraph
-	}
-
-	EnergyBlast2: {
-		DisplayName: Energy Blast
-	}
-
-	EnergySpark: {
-		DisplayName: Red Spark
-	}
-
-	EnergySpark2: {
-		DisplayName: Red Spark
-	}
-
-	AcceleratingDoGBurst: {
-		DisplayName: Death Fire
-	}
-
-	DoGChargeGate: {
-		DisplayName: Portal
-	}
-
-	DoGDeathInfernum: {
-		DisplayName: Death Beam
-	}
-
-	DoGPhase2IntroPortalGate: {
-		DisplayName: Portal
-	}
-
-	DoGSpawnBoom: {
-		DisplayName: Explosion
-	}
-
-	RealityBreakPortalLaserWall: {
-		DisplayName: Portal
-	}
-
-	RoDFailPulse: {
-		DisplayName: Explosion
-	}
-
-	AresBeamExplosion: {
-		DisplayName: Exoburst Explosion
-	}
-
-	AresBeamTelegraph: {
-		DisplayName: Gamma Disintegration Beam Telegraph
-	}
-
-	AresCannonLaser: {
-		DisplayName: Exo Flame Laser
-	}
-
-	AresDeathBeamTelegraph: {
-		DisplayName: Exo Overload Telegraph
-	}
-
-	AresEnergyDeathray: {
-		DisplayName: Exo Energy Burst
-	}
-
-	AresEnergyDeathrayTelegraph: {
-		DisplayName: Exo Energy Burst Telegraph
-	}
-
-	AresEnergySlash: {
-		DisplayName: Exo Energy Slash
-	}
-
-	AresLaserDeathray: {
-		DisplayName: Laser Deathray
-	}
-
-	AresLaughBoom: {
-		DisplayName: Explosion
-	}
-
-	AresPlasmaFireball: {
-		DisplayName: Volatile Plasma Blast
-	}
-
-	AresPrecisionBlast: {
-		DisplayName: Precision Blast
-	}
-
-	AresPulseBlast: {
-		DisplayName: Exopulse Energy Burst
-	}
-
-	AresPulseDeathray: {
-		DisplayName: Pulse Deathray
-	}
-
-	AresSpinningDeathBeam: {
-		DisplayName: Exo Overload Beam
-	}
-
-	AresSpinningRedDeathray: {
-		DisplayName: Exothermal Disintegration Deathray
-	}
-
-	AresTeslaGasField: {
-		DisplayName: Electric Cloud
-	}
-
-	AresTeslaOrb: {
-		DisplayName: Tesla Sphere
-	}
-
-	AresTeslaSpark: {
-		DisplayName: Tesla Spark
-	}
-
-	ExoburstSpark: {
-		DisplayName: Exoburst Spark
-	}
-
-	HotMetal: {
-		DisplayName: Superheated Metal
-	}
-
-	PlasmaGas: {
-		DisplayName: Plasma
-	}
-
-	SmallPlasmaSpark: {
-		DisplayName: Plasma Spark
-	}
-
-	ApolloAcceleratingPlasmaSpark: {
-		DisplayName: Plasma Spark
-	}
-
-	ApolloFallingPlasmaSpark: {
-		DisplayName: Plasma Spark
-	}
-
-	ApolloFlamethrower: {
-		DisplayName: Exoplasma Flamethrower
-	}
-
-	ApolloPlasmaFireball: {
-		DisplayName: Volatile Plasma Blast
-	}
-
-	ApolloRocketInfernum: {
-		DisplayName: High Explosive Plasma Rocket
-	}
-
-	ArtemisBasicShotLaser: {
-		DisplayName: Exo Flame Laser
-	}
-
-	ArtemisGasFireballBlast: {
-		DisplayName: Volatile Fireball Blast
-	}
-
-	ArtemisGatlingLaser: {
-		DisplayName: Exo Flame Laser
-	}
-
-	ArtemisLaser: {
-		DisplayName: Exo Flame Laser
-	}
-
-	ArtemisLaserbeamTelegraph: {
-		DisplayName: Laserbeam Telegraph
-	}
-
-	ArtemisSpinLaser: {
-		DisplayName: Ohio Beam
-	}
-
-	ArtemisSweepLaserbeam: {
-		DisplayName: Ohio Beam
-	}
-
-	ExoplasmaBomb: {
-		DisplayName: Exoplasma Bomb
-	}
-
-	ExoplasmaExplosion: {
-		DisplayName: Exoplasma Explosion
-	}
-
-	PlasmaChargeTelegraph: {
-		DisplayName: Charge Telegraph
-	}
-
-	SuperheatedExofireGas: {
-		DisplayName: Superheated Fire
-	}
-
-	ThermonuclearDeathOrb: {
-		DisplayName: Thermonuclear Death Orb
-	}
-
-	DetatchedThanatosLaser: {
-		DisplayName: Exo Flame Laser
-	}
-
-	ExolaserBomb: {
-		DisplayName: Exolaser Bomb
-	}
-
-	ExolaserSpark: {
-		DisplayName: Exolaser Spark
-	}
-
-	LightOverloadRay: {
-		DisplayName: Prismatic Overload Beam
-	}
-
-	LightRayTelegraph: {
-		DisplayName: Prismatic Light
-	}
-
-	OverloadBoom: {
-		DisplayName: Explosion
-	}
-
-	RefractionRotor: {
-		DisplayName: Refraction Rotor
-	}
-
-	ThanatosAresComboLaser: {
-		DisplayName: Exo Flame Laser
-	}
-
-	BigFollyFeather: {
-		DisplayName: Feather
-	}
-
-	BirbThunderAuraFlare: {
-		DisplayName: Draconic Aura Flare
-	}
-
-	ExplodingEnergyOrb: {
-		DisplayName: Plasma Orb
-	}
-
-	FollyFeather: {
-		DisplayName: Feather
-	}
-
-	LightningCloud: {
-		DisplayName: Lightning
-	}
-
-	LightningCloud2: {
-		DisplayName: Lightning
-	}
-
-	LightningSuperchargeTelegraph: {
-		DisplayName: Charge Telegraph
-	}
-
-	RedLightningRedirectingFeather: {
-		DisplayName: Lightning Feather
-	}
-
-	RedLightningSnipeFeather: {
-		DisplayName: Lightning Feather
-	}
-
-	RedSpark: {
-		DisplayName: Lightning Feather
-	}
-
-	VolatileLightning: {
-		DisplayName: Lightning Cloud
-	}
-
-	BloodBolt: {
-		DisplayName: Blood Bolt
-	}
-
-	BloodShot2: {
-		DisplayName: Blood
-	}
-
-	GoreSpike: {
-		DisplayName: Spike
-	}
-
-	GoreSpitBall: {
-		DisplayName: Gore Spit Ball
-	}
-
-	SanguineBat: {
-		DisplayName: Sanguine Bat
-	}
-
-	ChargeTyphoon: {
-		DisplayName: Typhoon
-	}
-
-	SharkSummoner: {
-		DisplayName: Summon Thing
-	}
-
-	SmallWave: {
-		DisplayName: Wave
-	}
-
-	TidalWave: {
-		DisplayName: Tidal Wave
-	}
-
-	Tornado: {
-		DisplayName: Tornado
-	}
-
-	TyphoonBlade: {
-		DisplayName: Typhoon Blade
-	}
-
-	AcceleratingPrismaticBolt: {
-		DisplayName: Prismatic Bolt
-	}
-
-	ArcingLightBolt: {
-		DisplayName: Light Bolt
-	}
-
-	EmpressAurora: {
-		DisplayName: Aurora
-	}
-
-	EmpressExplosion: {
-		DisplayName: Explosion
-	}
-
-	EmpressPrism: {
-		DisplayName: Prism
-	}
-
-	EmpressSparkle: {
-		DisplayName: Majestic Sparkle
-	}
-
-	EmpressSword: {
-		DisplayName: Empress Blade
-	}
-
-	EtherealLance: {
-		DisplayName: Ethereal Lance
-	}
-
-	LanceCreatingSword: {
-		DisplayName: Empress Blade
-	}
-
-	LightOverloadBeam: {
-		DisplayName: Prismatic Overload Ray
-	}
-
-	PrismaticBolt: {
-		DisplayName: Prismatic Bolt
-	}
-
-	PrismLaserbeam: {
-		DisplayName: Prismatic Ray
-	}
-
-	ShimmeringLightWave: {
-		DisplayName: Explosion
-	}
-
-	SpinningPrismLaserbeam: {
-		DisplayName: Prismatic Ray
-	}
-
-	StarBolt: {
-		DisplayName: Star Bolt
-	}
-
-	StolenCelestialObject: {
-		DisplayName: Big Stolen Celestial Object
-	}
-
-	CorruptThorn: {
-		DisplayName: Corrupt Thorn
-	}
-
-	CursedBullet: {
-		DisplayName: Cursed Shot
-	}
-
-	CursedFlameBomb: {
-		DisplayName: Cursed Flame Bomb
-	}
-
-	ShadowOrb: {
-		DisplayName: Shadow Orb
-	}
-
-	BloodShot: {
-		DisplayName: Blood
-	}
-
-	EoCTooth: {
-		DisplayName: Tooth
-	}
-
-	EoCTooth2: {
-		DisplayName: Tooth
-	}
-
-	SittingBlood: {
-		DisplayName: Tooth Ball
-	}
-
-	FistBullet: {
-		DisplayName: Fist Bullet
-	}
-
-	FistBulletTelegraph: {
-		DisplayName: Telegraph
-	}
-
-	GolemEyeLaserRay: {
-		DisplayName: Heat Ray
-	}
-
-	GolemLaser: {
-		DisplayName: Heat Laser
-	}
-
-	GroundFireCrystal: {
-		DisplayName: Fire Crystal
-	}
-
-	SpikeTrap: {
-		DisplayName: Spike Trap
-	}
-
-	StationarySpikeTrap: {
-		DisplayName: Spike Trap
-	}
-
-	ThermalDeathray: {
-		DisplayName: Thermal Deathray
-	}
-
-	BereftVassalBigBoom: {
-		DisplayName: Explosion
-	}
-
-	BereftVassalSpear: {
-		DisplayName: Myrindael
-	}
-
-	BereftVassalTeleportBoom: {
-		DisplayName: Explosion
-	}
-
-	DustDevil: {
-		DisplayName: Dust Devil
-	}
-
-	GreatSandBlast: {
-		DisplayName: Sand Blast
-	}
-
-	GroundSlamWave: {
-		DisplayName: Wave
-	}
-
-	PressureSandnado: {
-		DisplayName: Sand Tornado
-	}
-
-	SandBlob: {
-		DisplayName: Sand Blob
-	}
-
-	SparkTelegraphLine: {
-		DisplayName: Telegraph
-	}
-
-	TorrentWave: {
-		DisplayName: Wave
-	}
-
-	VassalLightning: {
-		DisplayName: Myrndael Lightning Bolt
-	}
-
-	VassalSpark: {
-		DisplayName: Spark
-	}
-
-	WaterSlice: {
-		DisplayName: Water Tear
-	}
-
-	WaterSpear: {
-		DisplayName: Water Spear
-	}
-
-	WaterTorrentBeam: {
-		DisplayName: Water Torrent
-	}
-
-	BlobProjectile: {
-		DisplayName: Hive Blob
-	}
-
-	EaterOfSouls: {
-		DisplayName: Eater of Souls
-	}
-
-	HiveMindWave: {
-		DisplayName: Explosion
-	}
-
-	ShadeFire: {
-		DisplayName: Fire
-	}
-
-	DeathSlash: {
-		DisplayName: Ninja Slice
-	}
-
-	JewelBeam: {
-		DisplayName: Beam
-	}
-
-	Shuriken: {
-		DisplayName: Shuriken
-	}
-
-	AnahitaWaterIllusion: {
-		DisplayName: Anahita Illusion
-	}
-
-	AquaticAberrationProj: {
-		DisplayName: Aquatic Aberration
-	}
-
-	AtlantisSpear: {
-		DisplayName: Atlantis Spear
-	}
-
-	AtlantisSpear2: {
-		DisplayName: Atlantis Spear
-	}
-
-	HeavenlyLullaby: {
-		DisplayName: Heavenly Lullaby
-	}
-
-	LeviathanMeteor: {
-		DisplayName: Leviathan Meteor
-	}
-
-	LeviathanSpawner: {
-		DisplayName: Water
-	}
-
-	LeviathanSpawnWave: {
-		DisplayName: Wave
-	}
-
-	LeviathanVomit: {
-		DisplayName: Leviathan Vomit
-	}
-
-	RedirectingWaterBolt: {
-		DisplayName: Water Spear
-	}
-
-	WaterBolt: {
-		DisplayName: Water Spear
-	}
-
-	LunarAsteroid: {
-		DisplayName: Lunar Flame
-	}
-
-	LunarFireball: {
-		DisplayName: Lunar Flame
-	}
-
-	LunarFlare: {
-		DisplayName: Phantasmal Flare
-	}
-
-	LunarFlareTelegraph: {
-		DisplayName: Telegraph
-	}
-
-	MoonLordDeathAnimationHandler: {
-		DisplayName: Death Animation
-	}
-
-	MoonLordDeathBloodBlob: {
-		DisplayName: Ichor Blob
-	}
-
-	MoonLordExplosion: {
-		DisplayName: Explosion
-	}
-
-	MoonLordExplosionCinder: {
-		DisplayName: Cinder
-	}
-
-	MoonLordWave: {
-		DisplayName: Explosion
-	}
-
-	NonHomingPhantasmalEye: {
-		DisplayName: Phantasmal Eye
-	}
-
-	PhantasmalDeathray: {
-		DisplayName: Phantasmal Deathray
-	}
-
-	PhantasmalOrb: {
-		DisplayName: Phantasmal Orb
-	}
-
-	PressurePhantasmalDeathray: {
-		DisplayName: Phantasmal Deathray
-	}
-
-	StardustConstellation: {
-		DisplayName: Star
-	}
-
-	TrueEyeChargeTelegraph: {
-		DisplayName: Charge Telegraph
-	}
-
-	VoidBlackHole: {
-		DisplayName: Void
-	}
-
-	HomingAcid: {
-		DisplayName: Acid
-	}
-
-	OldDukeTooth: {
-		DisplayName: Rotten Tooth
-	}
-
-	SharkSummonVortex: {
-		DisplayName: Sulphurous Vortex
-	}
-
-	SulphuricBlob: {
-		DisplayName: Sulphuric Blob
-	}
-
-	BloodGlob: {
-		DisplayName: Blood Glob
-	}
-
-	Crimera: {
-		DisplayName: Crimera
-	}
-
-	FallingIchor: {
-		DisplayName: Ichor
-	}
-
-	FallingIchorBlast: {
-		DisplayName: Ichor Blob
-	}
-
-	FlyingIchor: {
-		DisplayName: Ichor
-	}
-
-	IchorBlast: {
-		DisplayName: Ichor Blast
-	}
-
-	IchorBolt: {
-		DisplayName: Ichor Spit
-	}
-
-	PerforatorWave: {
-		DisplayName: Explosion
-	}
-
-	ToothBall: {
-		DisplayName: Tooth Ball
-	}
-
-	BombingTelegraph: {
-		DisplayName: Telegraph
-	}
-
-	HostilePlagueSeeker: {
-		DisplayName: Plague Seeker
-	}
-
-	LargePlagueExplosion: {
-		DisplayName: Explosion
-	}
-
-	PlagueCloud: {
-		DisplayName: Plague Cloud
-	}
-
-	PlagueDeathray: {
-		DisplayName: Plague Ray
-	}
-
-	PlagueMissile: {
-		DisplayName: Missile
-	}
-
-	PlagueMissile2: {
-		DisplayName: Missile
-	}
-
-	PlagueNuclearExplosion: {
-		DisplayName: Explosion
-	}
-
-	PlagueVomit: {
-		DisplayName: Plague Vomit
-	}
-
-	PlagueWave: {
-		DisplayName: Explosion
-	}
-
-	RedirectingPlagueMissile: {
-		DisplayName: Missile
-	}
-
-	BouncingPetal: {
-		DisplayName: Petal
-	}
-
-	ExplodingFlower: {
-		DisplayName: Flower
-	}
-
-	NettlevineArenaSeparator: {
-		DisplayName: Nettlevine
-	}
-
-	Petal: {
-		DisplayName: Petal
-	}
-
-	SporeFlower: {
-		DisplayName: Flower
-	}
-
-	SporeGas: {
-		DisplayName: Spore Gas
-	}
-
-	ArcingSoul: {
-		DisplayName: Soul
-	}
-
-	CirclingEctoplasm: {
-		DisplayName: Ectoplasm Wisp
-	}
-
-	EctoplasmShot: {
-		DisplayName: Ectoplasm Blast
-	}
-
-	GhostlyVortex: {
-		DisplayName: Phantoplasm Vortex
-	}
-
-	Light: {
-		DisplayName: Light
-	}
-
-	NonReturningSoul: {
-		DisplayName: Soul
-	}
-
-	NotSpecialSoul: {
-		DisplayName: Soul
-	}
-
-	PolterghastWave: {
-		DisplayName: Explosion
-	}
-
-	SoulTelegraphLine: {
-		DisplayName: Telegraph
-	}
-
-	SpinningSoul: {
-		DisplayName: Soul
-	}
-
-	WavySoul: {
-		DisplayName: Soul
-	}
-
-	EvenlySpreadPrimeLaserRay: {
-		DisplayName: Deathray
-	}
-
-	LightningStrike: {
-		DisplayName: Lightning
-	}
-
-	MetallicSpike: {
-		DisplayName: Metal Spike
-	}
-
-	PrimeMissile: {
-		DisplayName: Missile
-	}
-
-	PrimeShield: {
-		DisplayName: Shield
-	}
-
-	PrimeSmallLaser: {
-		DisplayName: Laser
-	}
-
-	SawSpark: {
-		DisplayName: Saw Spark
-	}
-
-	SmallElectricGasGloud: {
-		DisplayName: Electric Cloud
-	}
-
-	TeslaBomb: {
-		DisplayName: Tesla Bomb
-	}
-
-	CommanderSpear: {
-		DisplayName: Holy Spear
-	}
-
-	CommanderSpearThrown: {
-		DisplayName: Profaned Spear
-	}
-
-	DefenderShield: {
-		DisplayName: Rock Shield
-	}
-
-	GuardiansRodFailPulse: {
-		DisplayName: Explosion
-	}
-
-	HolyAimedDeathray: {
-		DisplayName: Flame Beam
-	}
-
-	HolyAimedDeathrayTelegraph: {
-		DisplayName: Telegraph
-	}
-
-	HolyDogmaFireball: {
-		DisplayName: Large Fireball
-	}
-
-	HolyFireRift: {
-		DisplayName: Fire Rift
-	}
-
-	HolyFireWall: {
-		DisplayName: Fire Wall
-	}
-
-	HolyPushbackWall: {
-		DisplayName: Fire Wall
-	}
-
-	HolySineSpear: {
-		DisplayName: Profaned Spear
-	}
-
-	HolySpinningFireBeam: {
-		DisplayName: Holy Fire Beam
-	}
-
-	LavaEruptionPillar: {
-		DisplayName: Lava Geyser
-	}
-
-	LingeringHolyFire: {
-		DisplayName: Holy Fire
-	}
-
-	MagicCrystalShot: {
-		DisplayName: Crystalline Light
-	}
-
-	MagicSpiralCrystalShot: {
-		DisplayName: Crystalline Light
-	}
-
-	ProfanedCirclingRock: {
-		DisplayName: Profaned Rock
-	}
-
-	ProfanedCrack: {
-		DisplayName: Profaned Cracks
-	}
-
-	ProfanedField: {
-		DisplayName: Profaned Defender Field
-	}
-
-	ProfanedRock: {
-		DisplayName: Profaned Rock
-	}
-
-	ProfanedSpearInfernum: {
-		DisplayName: Profaned Spear
-	}
-
-	TelegraphedProfanedSpearInfernum: {
-		DisplayName: Profaned Spear
-	}
-
-	AcceleratingCrystalShard: {
-		DisplayName: Holy Crystal Shard
-	}
-
-	AcceleratingMagicProfanedRock: {
-		DisplayName: Profaned Rock
-	}
-
-	CleansingFireball: {
-		DisplayName: Cleansing Fireball
-	}
-
-	CommanderSpear2: {
-		DisplayName: Holy Spear
-	}
-
-	CrystalTelegraphLine: {
-		DisplayName: Telegraph
-	}
-
-	DyingSun: {
-		DisplayName: Dying Sun
-	}
-
-	FallingCrystalShard: {
-		DisplayName: Holy Crystal Shard
-	}
-
-	HolyBasicFireball: {
-		DisplayName: Holy Fireball
-	}
-
-	HolyBomb: {
-		DisplayName: Holy Bomb
-	}
-
-	HolyCinder: {
-		DisplayName: Holy Cinder
-	}
-
-	HolyCross: {
-		DisplayName: Holy Symbol
-	}
-
-	HolyCrystalSpike: {
-		DisplayName: Crystal Spike
-	}
-
-	HolyMagicLaserbeam: {
-		DisplayName: Holy Disintegration Deathray
-	}
-
-	HolyRitual: {
-		DisplayName: Holy Ritual
-	}
-
-	HolySpear: {
-		DisplayName: Holy Spear
-	}
-
-	HolySpearFirePillar: {
-		DisplayName: Lava Geyser
-	}
-
-	HolySunExplosion: {
-		DisplayName: Holy Explosion
-	}
-
-	ProfanedLava: {
-		DisplayName: Searing Lava of Atonement
-	}
-
-	ProfanedLavaBlob: {
-		DisplayName: Lava Blob
-	}
-
-	ProvBoomDeath: {
-		DisplayName: Explosion
-	}
-
-	ProvidenceArenaBorder: {
-		DisplayName: Border
-	}
-
-	ProvidenceWave: {
-		DisplayName: Explosion
-	}
-
-	ProvSummonFlameExplosion: {
-		DisplayName: Hyperthermal Explosion
-	}
-
-	StrongProfanedCrack: {
-		DisplayName: Profaned Cracks
-	}
-
-	BeeWave: {
-		DisplayName: Explosion
-	}
-
-	ConvergingHornet: {
-		DisplayName: Hornet
-	}
-
-	HoneyBlast: {
-		DisplayName: Honey Blast
-	}
-
-	HornetHive: {
-		DisplayName: Hive
-	}
-
-	TinyBee: {
-		DisplayName: Bee
-	}
-
-	BouncingSlimeProj: {
-		DisplayName: Bouncy Slime
-	}
-
-	FallingCrystal: {
-		DisplayName: Hallow Crystal
-	}
-
-	FallingGel: {
-		DisplayName: Falling Gel
-	}
-
-	FallingSpikeSlimeProj: {
-		DisplayName: Crystal Slime
-	}
-
-	HallowBlade: {
-		DisplayName: Hallow Blade
-	}
-
-	HallowBladeLaserbeam: {
-		DisplayName: Hallow Blade Deathray
-	}
-
-	HallowCrystalSpike: {
-		DisplayName: Crystal Spike
-	}
-
-	HallowLaserbeam: {
-		DisplayName: Hallow Deathray
-	}
-
-	QueenJewelBeam: {
-		DisplayName: Beam
-	}
-
-	QueenSlimeCrown: {
-		DisplayName: Queen Slime's Crown
-	}
-
-	QueenSlimeCrystalSpike: {
-		DisplayName: Crystal Spike
-	}
-
-	QueenSlimeLightWave: {
-		DisplayName: Explosion
-	}
-
-	QueenSlimeSplitFormProj: {
-		DisplayName: Heavenly Slime
-	}
-
-	SpinningLaserCrystal: {
-		DisplayName: Hallow Crystal
-	}
-
-	DarkFlamePillar: {
-		DisplayName: Dark Flame Pillar
-	}
-
-	DarkFlamePillarTelegraph: {
-		DisplayName: Telegraph
-	}
-
-	DarkMagicCinder: {
-		DisplayName: Dark Magic Cinder
-	}
-
-	DarkMagicFireball: {
-		DisplayName: Dark Magic Fireball
-	}
-
-	GroundBloodSpike: {
-		DisplayName: Blood Spike
-	}
-
-	GroundBloodSpikeCreator: {
-		DisplayName: Blood Spike Creator
-	}
-
-	RitualFlame: {
-		DisplayName: Blue Flame
-	}
-
-	SlammingRockPillar: {
-		DisplayName: Rock Pillar
-	}
-
-	StompShockwave: {
-		DisplayName: Shockwave
-	}
-
-	UnholyBloodGlob: {
-		DisplayName: Ungodly Blood
-	}
-
-	CosmicExplosion: {
-		DisplayName: Cosmic Explosion
-	}
-
-	CosmicKunai: {
-		DisplayName: Cosmic Kunai
-	}
-
-	CosmicMine: {
-		DisplayName: Cosmic Mine
-	}
-
-	DarkCosmicBomb: {
-		DisplayName: Cosmic Bomb
-	}
-
-	EldritchScythe: {
-		DisplayName: Scythe
-	}
-
-	ShadowDashTelegraph: {
-		DisplayName: Telegraph
-	}
-
-	ShadowSlash: {
-		DisplayName: Shadow Slash
-	}
-
-	AcceleratingSkull: {
-		DisplayName: Skull
-	}
-
-	NonHomingSkull: {
-		DisplayName: Skull
-	}
-
-	ShadowflameFireball: {
-		DisplayName: Shadowflame Bomb
-	}
-
-	SpinningFireball: {
-		DisplayName: Shadowflame Fireball
-	}
-
-	DeceleratingCrimulanGlob: {
-		DisplayName: Unstable Crimulan Glob
-	}
-
-	DeceleratingEbonianGlob: {
-		DisplayName: Unstable Ebonian Glob
-	}
-
-	GroundSlimeGlob: {
-		DisplayName: Unstable Slime Glob
-	}
-
-	HomingWeaverSpark: {
-		DisplayName: Spark
-	}
-
-	WeaverSpark: {
-		DisplayName: Spark
-	}
-
-	WindGust: {
-		DisplayName: Wind Gust
-	}
-
-	AcceleratingDarkMagicFlame: {
-		DisplayName: Dark Magic Flame
-	}
-
-	BrimstoneDemonSummonExplosion: {
-		DisplayName: Brimstone Explosion
-	}
-
-	BrimstoneFlameOrb: {
-		DisplayName: Brimstone Flame Orb
-	}
-
-	BrimstoneFlamePillar: {
-		DisplayName: Brimstone Flame Pillar
-	}
-
-	BrimstoneFlamePillarTelegraph: {
-		DisplayName: Telegraph
-	}
-
-	BrimstoneJewelProj: {
-		DisplayName: Brimstone Jewel
-	}
-
-	BrimstoneLaserbeam: {
-		DisplayName: Brimstone Deathray
-	}
-
-	CatastropheSlash: {
-		DisplayName: Resonance Slash
-	}
-
-	CondemnationArrowSCal: {
-		DisplayName: Dark Arrow
-	}
-
-	CondemnationProj: {
-		DisplayName: Condemnation
-	}
-
-	CalamitasCutsceneProj: {
-		DisplayName: Calamitas
-	}
-
-	DemonicBomb: {
-		DisplayName: Demonic Bomb
-	}
-
-	DemonicExplosion: {
-		DisplayName: Demonic Explosion
-	}
-
-	DemonicTelegraphLine: {
-		DisplayName: Telegraph
-	}
-
-	FlameOverloadBeam: {
-		DisplayName: Brimstone Flame Overload Ray
-	}
-
-	HeresyProjSCal: {
-		DisplayName: Heresy
-	}
-
-	InfernumBrimstoneGigablast: {
-		DisplayName: Brimstone Gigablast
-	}
-
-	LostSoulProj: {
-		DisplayName: Burning Soul
-	}
-
-	RedirectingDarkSoul: {
-		DisplayName: Dark Soul
-	}
-
-	RedirectingHellfireSCal: {
-		DisplayName: Brimstone Hellfire
-	}
-
-	RedirectingLostSoulProj: {
-		DisplayName: Burning Soul
-	}
-
-	RitualBrimstoneHeart: {
-		DisplayName: Brimstone Heart
-	}
-
-	SepulcherBone: {
-		DisplayName: Occult Bone
-	}
-
-	SepulcherSoulBomb: {
-		DisplayName: Wrathful Spirits
-	}
-
-	ShadowBolt: {
-		DisplayName: Shadow Bolt
-	}
-
-	ShadowFlameBlast: {
-		DisplayName: Shadow Blast
-	}
-
-	ShadowGigablast: {
-		DisplayName: Shadow Gigablast
-	}
-
-	ShadowSpark: {
-		DisplayName: Shadow Spark
-	}
-
-	SuicideBomberDemonExplosion: {
-		DisplayName: Explosion
-	}
-
-	SuicideBomberDemonHostile: {
-		DisplayName: Demon
-	}
-
-	SuicideBomberRitual: {
-		DisplayName: Ritual
-	}
-
-	SupremeCalamitasBrotherPortal: {
-		DisplayName: Dark Portal
-	}
-
-	SCalSymbol: {
-		DisplayName: Alchemical Symbol
-	}
-
-	VigilanceProj: {
-		DisplayName: Vigilance
-	}
-
-	CursedCinder: {
-		DisplayName: Cursed Cinder
-	}
-
-	CursedFireballBomb: {
-		DisplayName: Cursed Fireball Bomb
-	}
-
-	CursedFlameBurst: {
-		DisplayName: Cursed Flame
-	}
-
-	CursedFlameBurstTelegraph: {
-		DisplayName: Telegraph
-	}
-
-	HomingCursedFlameBurst: {
-		DisplayName: Cursed Flame
-	}
-
-	LaserGroundShock: {
-		DisplayName: Ground Shock
-	}
-
-	LightningTelegraph: {
-		DisplayName: Telegraph Ray
-	}
-
-	RedLightning: {
-		DisplayName: Lightning
-	}
-
-	RetinazerAimedDeathray: {
-		DisplayName: Deathray
-	}
-
-	RetinazerAimedDeathray2: {
-		DisplayName: Deathray
-	}
-
-	RetinazerGroundDeathray: {
-		DisplayName: Deathray
-	}
-
-	RetinazerLaser: {
-		DisplayName: Death Laser
-	}
-
-	SpazmatismFlamethrower: {
-		DisplayName: Cursed Flamethrower
-	}
-
-	TwinsEnergyExplosion: {
-		DisplayName: Boom
-	}
-
-	TwinsLensFlare: {
-		DisplayName: Lens Flare
-	}
-
-	TwinsShield: {
-		DisplayName: Shield
-	}
-
-	TwinsSpriteExplosion: {
-		DisplayName: Twins Sprite Explosion
-	}
-
-	CursedSoul: {
-		DisplayName: Soul
-	}
-
-	FireBeamTelegraph: {
-		DisplayName: Telegraph
-	}
-
-	FireBeamWoF: {
-		DisplayName: Flame Beam
-	}
-
-	TileTentacle: {
-		DisplayName: Tentacle
-	}
-
-	DraconicBlossomPetal: {
-		DisplayName: Draconic Blossom Petal
-	}
-
-	DraconicInfernado: {
-		DisplayName: Draconic Infernado
-	}
-
-	DragonFireball: {
-		DisplayName: Fireball
-	}
-
-	HomingFireball: {
-		DisplayName: Homing Fireball
-	}
-
-	InfernadoSpawner: {
-		DisplayName: Big Flare
-	}
-
-	LingeringDragonFlames: {
-		DisplayName: Dragonfire
-	}
-
-	MajesticSparkleBig: {
-		DisplayName: Majestic Sparkle
-	}
-
-	RedirectingYharonMeteor: {
-		DisplayName: Dragon Fireball
-	}
-
-	VortexOfFlame: {
-		DisplayName: Vortex of Flame
-	}
-
-	VortexTelegraphBeam: {
-		DisplayName: Flame Beam Telegraph
-	}
-
-	YharonBoom: {
-		DisplayName: Boom
-	}
-
-	YharonFlameExplosion: {
-		DisplayName: Hyperthermal Explosion
-	}
-
-	YharonFlamethrower: {
-		DisplayName: Draconic Flame Breath
-	}
-
-	YharonHeatFlashFireball: {
-		DisplayName: Fire
-	}
-
-	YharonMajesticSparkle: {
-		DisplayName: Majestic Sparkle
-	}
-
-	DraconicBurst: {
-		DisplayName: Draconic Burst
-	}
-
-	ExplodingWyvern: {
-		DisplayName: Wyvern
-	}
-
-	MeteorCinder: {
-		DisplayName: Cinder
-	}
-
-	MoltenMeteor: {
-		DisplayName: Meteor
-	}
-
-	CloudLightning: {
-		DisplayName: Cloud Lightning
-	}
-
-	LargeCloud: {
-		DisplayName: Large Cloud
-	}
-
-	LargeHail: {
-		DisplayName: Large Hail
-	}
-
-	SmallHail: {
-		DisplayName: Small Hail
-	}
-
-	ChainGuillotine: {
-		DisplayName: Chain Guillotine
-	}
-
-	CursedDart: {
-		DisplayName: Cursed Flame Dart
-	}
-
-	CursedFlamePillar: {
-		DisplayName: Cursed Flame Pillar
-	}
-
-	FetidBaghnakhs: {
-		DisplayName: Fetid Baghnakhs
-	}
-
-	IchorDart: {
-		DisplayName: Ichor Dart
-	}
-
-	LifeDrainingField: {
-		DisplayName: Life-Draining Field
-	}
-
-	DarkMagicCircle: {
-		DisplayName: Dark Magic
-	}
-
-	RedirectingWeakDarkMagicFlame: {
-		DisplayName: Dark Flame
-	}
-
-	PearlSwirl: {
-		DisplayName: Pearl Swirl
-	}
-
-	CrystalShard: {
-		DisplayName: Crystal Shard
-	}
-
-	FlyingKnife: {
-		DisplayName: Flying Knife
-	}
-
-	HolyStar: {
-		DisplayName: Holy Star
-	}
-
-	PiercingCrystalShard: {
-		DisplayName: Crystal Shard
-	}
-
-	ConvergingGammaEnergy: {
-		DisplayName: Gamma Cinder
-	}
-
-	GammaRain: {
-		DisplayName: Gamma Rain
-	}
-
-	GammaSuperDeathray: {
-		DisplayName: Gamma Deathray
-	}
-
-	BouncingSpitBall: {
-		DisplayName: Spit Ball
-	}
-
-	RisingFireball: {
-		DisplayName: Fireball
-	}
-
-	SandFlameBall: {
-		DisplayName: Sand Ball
-	}
-
-	Sandnado2: {
-		DisplayName: Sand Tornado
-	}
-
-	WanderersShellWater: {
-		DisplayName: Water Torrent
-	}
-
-	BrimstoneCrescentStaffProj: {
-		DisplayName: Brimstone Crescent Staff
-	}
-
-	BrimstoneForcefieldExplosion: {
-		DisplayName: Brimstone Explosion
-	}
-
-	CherryBlossomPetal: {
-		DisplayName: Cherry Blossom Petal
-	}
-
-	GuardiansSummonerProjectile: {
-		DisplayName: Guardians Summoner Projectile
-	}
-
-	HydrothermalSmoke: {
-		DisplayName: Steam
-	}
-
-	PortalLensFlare: {
-		DisplayName: Lens Flare
-	}
-
-	ProvidenceSummonerProjectile: {
-		DisplayName: Providence Summoner Projectile
-	}
-
-	ScreenShakeProj: {
-		DisplayName: Screen Shake
-	}
-
-	TerminusAnimationProj: {
-		DisplayName: Terminus Animation Proj
-	}
-
-	WaterglassTokenProjectile: {
-		DisplayName: Waterglass Token
-	}
-
-	HyperplaneMatrixProjectile: {
-		DisplayName: Hyperplane Matrix
-	}
-
-	AridBattlecryProjectile: {
-		DisplayName: Arid Battlecry
-	}
-
-	EyeOfMadnessProj: {
-		DisplayName: Eye of Madness
-	}
-
-	IllusionersReverieProj: {
-		DisplayName: Illusioner's Reverie
-	}
-
-	KevinProjectile: {
-		DisplayName: Kevin
-	}
-
-	LingeringSandSkull: {
-		DisplayName: Sand Skull
-	}
-
-	MiniSandShark: {
-		DisplayName: Mini Sand Shark
-	}
-
-	ShadowIllusion: {
-		DisplayName: Lens Flare
-	}
-
-	ShadowTendril: {
-		DisplayName: Shadow Tendril
-	}
-
-	EggGoldProjectile: {
-		DisplayName: Golden Egg
-	}
-
-	EggProjectile: {
-		DisplayName: Egg
-	}
-
-	MyrindaelBonkProjectile: {
-		DisplayName: Myrindael
-	}
-
-	MyrindaelLightning: {
-		DisplayName: Myrndael Lightning Bolt
-	}
-
-	MyrindaelSpark: {
-		DisplayName: Myrindael Spark
-	}
-
-	MyrindaelSpinProjectile: {
-		DisplayName: Myrindael
-	}
-
-	AsterPetProj: {
-		DisplayName: Aster
-	}
-
-	BlahajProj: {
-		DisplayName: Blahaj
-	}
-
-	BronzePetProj: {
-		DisplayName: Yharn
-	}
-
-	HatGirl: {
-		DisplayName: Hat Girl
-	}
-
-	SheepGod: {
-		DisplayName: Sheep God
-	}
-
-	GlassmakerFire: {
-		DisplayName: Glass Flames
-	}
-
-	GlassmakerHoldout: {
-		DisplayName: Glassmaker
-	}
-
-	GlassPiece: {
-		DisplayName: Glass Piece
-	}
-
-	DreamtasticEnergyBolt: {
-		DisplayName: Dreamer's Energy Bolt
-	}
-
-	DreamtasticProj: {
-		DisplayName: Dreamtastic
-	}
-
-	StormMaidensLightning: {
-		DisplayName: Storm Maiden Lightning Bolt
-	}
-
-	StormMaidensRetributionProj: {
-		DisplayName: Storm Maiden's Retribution
-	}
-
-	StormMaidensRetributionWorldProj: {
-		DisplayName: Storm Maiden's Retribution
-	}
-
-	WanderersShellProj: {
-		DisplayName: Wanderer's Shell
-	}
-
-	WayfinderGate: {
-		DisplayName: Wayfinder Gate
-	}
-
-	WayfinderHoldout: {
-		DisplayName: Wayfinder
-	}
-
-	WayfinderItemProjectile: {
-		DisplayName: Wayfinder
-	}
-
-	WayfinderSymbol: {
-		DisplayName: Wayfinder Gate Symbol
-	}
-
-	MushBombInfernum: {
-		DisplayName: Mush Bomb Infernum
-	}
-
-	DoGProviCutsceneInitialPortal: {
-		DisplayName: Do G Provi Cutscene Initial Portal
-	}
-
-	DoGProviCutsceneProjectile: {
-		DisplayName: Do G Provi Cutscene Projectile
-	}
-
-	ProviBurnPulseRing: {
-		DisplayName: Provi Burn Pulse Ring
-	}
-
-	PerditusProjectile: {
-		DisplayName: Perditus
-	}
-
-	PunctusProjectile: {
-		DisplayName: Punctus
-	}
-
-	PunctusRock: {
-		DisplayName: Punctus Rock
-	}
-
-	BrimstoneBarrageOld: {
-		DisplayName: Brimstone Dart
-	}
-
-	SupremeCataclysmFistOld: {
-		DisplayName: Fist of Fury
-	}
-
-	VortexFireball: {
-		DisplayName: Vortex Fireball
-	}
+	AbyssalIce.DisplayName: Abyssal Ice
+	BoxJellyZap.DisplayName: Jelly Zap
+	DevilfishExplosion.DisplayName: Devilburst
+	EidolistElectricOrb.DisplayName: Electric Orb
+	EidolistElectricOrb2.DisplayName: Electric Orb
+	EidolistIce.DisplayName: Abyssal Ice
+	EidolistIceBomb.DisplayName: Abyssal Ice
+	EidolistLightning.DisplayName: Lightning Bolt
+	EidolistRitual.DisplayName: Ritual
+	ElectricPulse.DisplayName: Electric Pulse
+	InkBlob.DisplayName: Ink Blob
+	InkBolt.DisplayName: Ink
+	MiniReaperShark.DisplayName: Reaper Shark
+	ReaperSharkIceBreath.DisplayName: Ice Breath
+	SimpleAbyssalSoul.DisplayName: Abyssal Spirit
+	AbyssalSoul.DisplayName: Abyssal Spirit
+	AbyssalSoulTelegraph.DisplayName: Abyssal Telegraph
+	AEWIllusionTelegraphLine.DisplayName: Telegraph
+	AEWNightmareWyrm.DisplayName: Eidolon Wyrm
+	AEWSplitForm.DisplayName: Adult Eidolon Wyrm
+	AEWTelegraphLine.DisplayName: Telegraph
+	CircleCenterTelegraph.DisplayName: Telegraph
+	ConvergingLumenylCrystal.DisplayName: Divine Lumenyl
+	DivineLightBolt.DisplayName: Divine Light Bolt
+	DivineLightLaserbeam.DisplayName: Divine Light Deathray
+	DivineLightOrb.DisplayName: Divine Light Orb
+	HorizontalRayTerminus.DisplayName: Horizontal Ray Terminus
+	LightCleaveTelegraph.DisplayName: Telegraph
+	PsychicBlast.DisplayName: Psychic Blast
+	TerminusDeathray.DisplayName: Primordial Light
+	AcceleratingArcingAcid.DisplayName: Acid
+	AcidBubble.DisplayName: Acid Bubble
+	AquaticScourgeBodySpike.DisplayName: Irradiated Spike
+	AquaticScourgeGore.DisplayName: Gore
+	FallingAcid.DisplayName: Acid
+	LeechFeeder.DisplayName: Feeder
+	RadiationPulse.DisplayName: Radiation Pulse
+	SulphuricGas.DisplayName: Sulphuric Acid Gas
+	SulphuricGasDebuff.DisplayName: Sulphuric Acid Gas
+	SulphuricTornado.DisplayName: Sulphuric Typhoon
+	SulphurousRockRubble.DisplayName: Sulphuric Rubble
+	WaterClearingBubble.DisplayName: Acid Bubble
+	AstralBlueComet.DisplayName: Astral Comet
+	AstralLaserInfernum.DisplayName: Astral Laser Volley
+	AstralMissile.DisplayName: Astral Missile
+	BlueLaserbeam.DisplayName: Astral Deathray
+	MissileTelegraphLine.DisplayName: Telegraph
+	OrangeLaserbeam.DisplayName: Astral Deathray
+	AstralBlackHole.DisplayName: Astral Black Hole
+	AstralConstellation.DisplayName: Star
+	AstralCrystal.DisplayName: Astral Crystal
+	AstralFlame2.DisplayName: Astral Flame
+	AstralPlasmaFireball.DisplayName: Astral Plasma Flame
+	AstralPlasmaSpark.DisplayName: Astral Plasma Spark
+	AstralRubble.DisplayName: Astral Rubble
+	AstralSparkle.DisplayName: Astral Sparkle
+	AstralTelegraphLine.DisplayName: Telegraph
+	AstralVortex.DisplayName: Consumed Vortex
+	DarkGodLaser.DisplayName: Antimatter Deathray
+	DarkStar.DisplayName: Dark Star
+	InfectionGlob.DisplayName: Infection Glob
+	MassiveInfectedStar.DisplayName: Consumed Star
+	BloodGeyser2.DisplayName: Ichor Geyser
+	IchorSpit.DisplayName: Ichor
+	PsionicLightningBolt.DisplayName: Psionic Lightning Bolt
+	PsionicOrb.DisplayName: Psychic Energy
+	Brimrose.DisplayName: Brimrose
+	BrimstoneDeathray.DisplayName: Brimstone Deathray
+	BrimstoneFireball.DisplayName: Brimstone Flame
+	BrimstonePetal.DisplayName: Brimstone Petal
+	BrimstonePetal2.DisplayName: Brimstone Petal
+	BrimstoneRose.DisplayName: Brimstone Rose
+	BrimstoneSkull.DisplayName: Brimstone Skull
+	BrimstoneTelegraphRay.DisplayName: Brimstone Deathray
+	HomingBrimstoneSkull.DisplayName: Brimstone Hellblast
+	RedFlameTelegraph.DisplayName: Fuck you nobody is going to ever see this name
+	AccentuationHexProj.DisplayName: Calamitous Hex
+	ArcingBrimstoneDart.DisplayName: Brimstone Dart
+	BrimstoneBomb.DisplayName: Brimstone Bomb
+	BrimstoneBoomExplosion.DisplayName: Explosion
+	BrimstoneLightning.DisplayName: Brimstone Lightning Bolt
+	BrimstoneMeteor.DisplayName: Brimstone Meteor
+	BrimstoneSlash.DisplayName: Brimstone Slash
+	CatharsisHexProj.DisplayName: Calamitous Hex
+	CatharsisSoul.DisplayName: Burning Soul of Catharsis
+	CharredWand.DisplayName: Charred Wand
+	ConvergingShadowSpark.DisplayName: Shadow Spark
+	DarkMagicFlame.DisplayName: Dark Magic Flame
+	EntropyBeam.DisplayName: Entropic Beam
+	HauntingSoulSeeker.DisplayName: Soul Seeker
+	HomingBrimstoneBurst.DisplayName: Brimstone Flame
+	IndignationHexProj.DisplayName: Calamitous Hex
+	LargeDarkFireOrb.DisplayName: Dark Fire Orb
+	LingeringBrimstoneFlames.DisplayName: Brimstone Fire Cloud
+	RisingBrimstoneFireball.DisplayName: Brimstone Bomb
+	ShadowBlob.DisplayName: Shadow Blob
+	SoulSeekerResurrectionBeam.DisplayName: Necromantic Beam
+	ThinBrimstoneSlash.DisplayName: Brimstone Slash
+	WeaknessHexProj.DisplayName: Calamitous Hex
+	ZealHexProj.DisplayName: Calamitous Hex
+	AcceleratingDarkEnergy.DisplayName: Dark Energy
+	CeaselessEnergyPulse.DisplayName: Ceaseless Energy Pulse
+	CeaselessVoidLineTelegraph.DisplayName: Line Telegraph
+	CeaselessVoidShell.DisplayName: Metal Shell
+	CeaselessVortex.DisplayName: Ceaseless Vortex
+	CeaselessVortexTear.DisplayName: Ceaseless Tear
+	ConvergingDungeonRubble.DisplayName: Energized Rubble
+	EnergyTelegraph.DisplayName: Dark Energy Shard
+	GammaBurstLineTelegraph.DisplayName: Line Telegraph
+	OtherworldlyBolt.DisplayName: Otherwordly Bolt
+	RealitySlice.DisplayName: Reality Tear
+	SpinningDarkEnergy.DisplayName: Dark Energy
+	TelegraphedOtherwordlyBolt.DisplayName: Otherwordly Bolt
+	HomingSpore.DisplayName: Spore
+	MushroomPillar.DisplayName: Mushroom Column
+	SporeCloud.DisplayName: Spore Gas
+	AimedIcicleSpike.DisplayName: Icicle Spike
+	AuroraSpirit.DisplayName: Aurora Spirit
+	AuroraSpirit2.DisplayName: Aurora Spirit
+	IceBomb2.DisplayName: Ice Bomb
+	IcePillar.DisplayName: Ice Pillar
+	IceRain2.DisplayName: Ice Rain
+	IcicleSpike.DisplayName: Icicle Spike
+	AncientDoom.DisplayName: Doomer
+	CultistFireBeamTelegraph.DisplayName: Telegraph
+	CultistRitual.DisplayName: Ritual
+	DarkBolt.DisplayName: Dark Bolt
+	DarkBoltLarge.DisplayName: Dark Bolt
+	DarkPulse.DisplayName: Dark Pulse
+	DeathExplosion.DisplayName: Explosion
+	DoomBeam.DisplayName: Death Beam
+	FireballLineTelegraph.DisplayName: Telegraph
+	FireBeam.DisplayName: Flame Beam
+	IceMass.DisplayName: Ice Mass
+	IceShard.DisplayName: Ice Shard
+	LightBeam.DisplayName: Beam
+	LightBurst.DisplayName: Light Burst
+	TeleportTelegraph.DisplayName: Telegraph
+	AcceleratingShadowHand.DisplayName: Shadow Hand
+	ArenaIcicle.DisplayName: Long Icicle
+	DeathAnimationShadowHand.DisplayName: Shadow Hand
+	DeerclopsEyeLaserbeam.DisplayName: Firebeam
+	DeerclopsP2Wave.DisplayName: Explosion
+	GroundIcicleSpike.DisplayName: Ice Spike
+	ShadowHandArena.DisplayName: Shadow Hand
+	SpinningShadowHand.DisplayName: Shadow Hand
+	SandBlastInfernum.DisplayName: Sand Blast
+	Sandnado.DisplayName: Sand Tornado
+	SandstormBlast.DisplayName: Sand Blast
+	DestroyerBomb.DisplayName: Explosion
+	DestroyerPierceLaser.DisplayName: Flame Laser
+	DestroyerPierceLaserTelegraph.DisplayName: Telegraph
+	EnergyBlast2.DisplayName: Energy Blast
+	EnergySpark.DisplayName: Red Spark
+	EnergySpark2.DisplayName: Red Spark
+	AcceleratingDoGBurst.DisplayName: Death Fire
+	DoGChargeGate.DisplayName: Portal
+	DoGDeathInfernum.DisplayName: Death Beam
+	DoGPhase2IntroPortalGate.DisplayName: Portal
+	DoGSpawnBoom.DisplayName: Explosion
+	RealityBreakPortalLaserWall.DisplayName: Portal
+	RoDFailPulse.DisplayName: Explosion
+	AresBeamExplosion.DisplayName: Exoburst Explosion
+	AresBeamTelegraph.DisplayName: Gamma Disintegration Beam Telegraph
+	AresCannonLaser.DisplayName: Exo Flame Laser
+	AresDeathBeamTelegraph.DisplayName: Exo Overload Telegraph
+	AresEnergyDeathray.DisplayName: Exo Energy Burst
+	AresEnergyDeathrayTelegraph.DisplayName: Exo Energy Burst Telegraph
+	AresEnergySlash.DisplayName: Exo Energy Slash
+	AresLaserDeathray.DisplayName: Laser Deathray
+	AresLaughBoom.DisplayName: Explosion
+	AresPlasmaFireball.DisplayName: Volatile Plasma Blast
+	AresPrecisionBlast.DisplayName: Precision Blast
+	AresPulseBlast.DisplayName: Exopulse Energy Burst
+	AresPulseDeathray.DisplayName: Pulse Deathray
+	AresSpinningDeathBeam.DisplayName: Exo Overload Beam
+	AresSpinningRedDeathray.DisplayName: Exothermal Disintegration Deathray
+	AresTeslaGasField.DisplayName: Electric Cloud
+	AresTeslaOrb.DisplayName: Tesla Sphere
+	AresTeslaSpark.DisplayName: Tesla Spark
+	ExoburstSpark.DisplayName: Exoburst Spark
+	HotMetal.DisplayName: Superheated Metal
+	PlasmaGas.DisplayName: Plasma
+	SmallPlasmaSpark.DisplayName: Plasma Spark
+	ApolloAcceleratingPlasmaSpark.DisplayName: Plasma Spark
+	ApolloFallingPlasmaSpark.DisplayName: Plasma Spark
+	ApolloFlamethrower.DisplayName: Exoplasma Flamethrower
+	ApolloPlasmaFireball.DisplayName: Volatile Plasma Blast
+	ApolloRocketInfernum.DisplayName: High Explosive Plasma Rocket
+	ArtemisBasicShotLaser.DisplayName: Exo Flame Laser
+	ArtemisGasFireballBlast.DisplayName: Volatile Fireball Blast
+	ArtemisGatlingLaser.DisplayName: Exo Flame Laser
+	ArtemisLaser.DisplayName: Exo Flame Laser
+	ArtemisLaserbeamTelegraph.DisplayName: Laserbeam Telegraph
+	ArtemisSpinLaser.DisplayName: Ohio Beam
+	ArtemisSweepLaserbeam.DisplayName: Ohio Beam
+	ExoplasmaBomb.DisplayName: Exoplasma Bomb
+	ExoplasmaExplosion.DisplayName: Exoplasma Explosion
+	PlasmaChargeTelegraph.DisplayName: Charge Telegraph
+	SuperheatedExofireGas.DisplayName: Superheated Fire
+	ThermonuclearDeathOrb.DisplayName: Thermonuclear Death Orb
+	DetatchedThanatosLaser.DisplayName: Exo Flame Laser
+	ExolaserBomb.DisplayName: Exolaser Bomb
+	ExolaserSpark.DisplayName: Exolaser Spark
+	LightOverloadRay.DisplayName: Prismatic Overload Beam
+	LightRayTelegraph.DisplayName: Prismatic Light
+	OverloadBoom.DisplayName: Explosion
+	RefractionRotor.DisplayName: Refraction Rotor
+	ThanatosAresComboLaser.DisplayName: Exo Flame Laser
+	BigFollyFeather.DisplayName: Feather
+	BirbThunderAuraFlare.DisplayName: Draconic Aura Flare
+	ExplodingEnergyOrb.DisplayName: Plasma Orb
+	FollyFeather.DisplayName: Feather
+	LightningCloud.DisplayName: Lightning
+	LightningCloud2.DisplayName: Lightning
+	LightningSuperchargeTelegraph.DisplayName: Charge Telegraph
+	RedLightningRedirectingFeather.DisplayName: Lightning Feather
+	RedLightningSnipeFeather.DisplayName: Lightning Feather
+	RedSpark.DisplayName: Lightning Feather
+	VolatileLightning.DisplayName: Lightning Cloud
+	BloodBolt.DisplayName: Blood Bolt
+	BloodShot2.DisplayName: Blood
+	GoreSpike.DisplayName: Spike
+	GoreSpitBall.DisplayName: Gore Spit Ball
+	SanguineBat.DisplayName: Sanguine Bat
+	ChargeTyphoon.DisplayName: Typhoon
+	SharkSummoner.DisplayName: Summon Thing
+	SmallWave.DisplayName: Wave
+	TidalWave.DisplayName: Tidal Wave
+	Tornado.DisplayName: Tornado
+	TyphoonBlade.DisplayName: Typhoon Blade
+	AcceleratingPrismaticBolt.DisplayName: Prismatic Bolt
+	ArcingLightBolt.DisplayName: Light Bolt
+	EmpressAurora.DisplayName: Aurora
+	EmpressExplosion.DisplayName: Explosion
+	EmpressPrism.DisplayName: Prism
+	EmpressSparkle.DisplayName: Majestic Sparkle
+	EmpressSword.DisplayName: Empress Blade
+	EtherealLance.DisplayName: Ethereal Lance
+	LanceCreatingSword.DisplayName: Empress Blade
+	LightOverloadBeam.DisplayName: Prismatic Overload Ray
+	PrismaticBolt.DisplayName: Prismatic Bolt
+	PrismLaserbeam.DisplayName: Prismatic Ray
+	ShimmeringLightWave.DisplayName: Explosion
+	SpinningPrismLaserbeam.DisplayName: Prismatic Ray
+	StarBolt.DisplayName: Star Bolt
+	StolenCelestialObject.DisplayName: Big Stolen Celestial Object
+	CorruptThorn.DisplayName: Corrupt Thorn
+	CursedBullet.DisplayName: Cursed Shot
+	CursedFlameBomb.DisplayName: Cursed Flame Bomb
+	ShadowOrb.DisplayName: Shadow Orb
+	BloodShot.DisplayName: Blood
+	EoCTooth.DisplayName: Tooth
+	EoCTooth2.DisplayName: Tooth
+	SittingBlood.DisplayName: Tooth Ball
+	FistBullet.DisplayName: Fist Bullet
+	FistBulletTelegraph.DisplayName: Telegraph
+	GolemEyeLaserRay.DisplayName: Heat Ray
+	GolemLaser.DisplayName: Heat Laser
+	GroundFireCrystal.DisplayName: Fire Crystal
+	SpikeTrap.DisplayName: Spike Trap
+	StationarySpikeTrap.DisplayName: Spike Trap
+	ThermalDeathray.DisplayName: Thermal Deathray
+	BereftVassalBigBoom.DisplayName: Explosion
+	BereftVassalSpear.DisplayName: Myrindael
+	BereftVassalTeleportBoom.DisplayName: Explosion
+	DustDevil.DisplayName: Dust Devil
+	GreatSandBlast.DisplayName: Sand Blast
+	GroundSlamWave.DisplayName: Wave
+	PressureSandnado.DisplayName: Sand Tornado
+	SandBlob.DisplayName: Sand Blob
+	SparkTelegraphLine.DisplayName: Telegraph
+	TorrentWave.DisplayName: Wave
+	VassalLightning.DisplayName: Myrndael Lightning Bolt
+	VassalSpark.DisplayName: Spark
+	WaterSlice.DisplayName: Water Tear
+	WaterSpear.DisplayName: Water Spear
+	WaterTorrentBeam.DisplayName: Water Torrent
+	BlobProjectile.DisplayName: Hive Blob
+	EaterOfSouls.DisplayName: Eater of Souls
+	HiveMindWave.DisplayName: Explosion
+	ShadeFire.DisplayName: Fire
+	DeathSlash.DisplayName: Ninja Slice
+	JewelBeam.DisplayName: Beam
+	Shuriken.DisplayName: Shuriken
+	AnahitaWaterIllusion.DisplayName: Anahita Illusion
+	AquaticAberrationProj.DisplayName: Aquatic Aberration
+	AtlantisSpear.DisplayName: Atlantis Spear
+	AtlantisSpear2.DisplayName: Atlantis Spear
+	HeavenlyLullaby.DisplayName: Heavenly Lullaby
+	LeviathanMeteor.DisplayName: Leviathan Meteor
+	LeviathanSpawner.DisplayName: Water
+	LeviathanSpawnWave.DisplayName: Wave
+	LeviathanVomit.DisplayName: Leviathan Vomit
+	RedirectingWaterBolt.DisplayName: Water Spear
+	WaterBolt.DisplayName: Water Spear
+	LunarAsteroid.DisplayName: Lunar Flame
+	LunarFireball.DisplayName: Lunar Flame
+	LunarFlare.DisplayName: Phantasmal Flare
+	LunarFlareTelegraph.DisplayName: Telegraph
+	MoonLordDeathAnimationHandler.DisplayName: Death Animation
+	MoonLordDeathBloodBlob.DisplayName: Ichor Blob
+	MoonLordExplosion.DisplayName: Explosion
+	MoonLordExplosionCinder.DisplayName: Cinder
+	MoonLordWave.DisplayName: Explosion
+	NonHomingPhantasmalEye.DisplayName: Phantasmal Eye
+	PhantasmalDeathray.DisplayName: Phantasmal Deathray
+	PhantasmalOrb.DisplayName: Phantasmal Orb
+	PressurePhantasmalDeathray.DisplayName: Phantasmal Deathray
+	StardustConstellation.DisplayName: Star
+	TrueEyeChargeTelegraph.DisplayName: Charge Telegraph
+	VoidBlackHole.DisplayName: Void
+	HomingAcid.DisplayName: Acid
+	OldDukeTooth.DisplayName: Rotten Tooth
+	SharkSummonVortex.DisplayName: Sulphurous Vortex
+	SulphuricBlob.DisplayName: Sulphuric Blob
+	BloodGlob.DisplayName: Blood Glob
+	Crimera.DisplayName: Crimera
+	FallingIchor.DisplayName: Ichor
+	FallingIchorBlast.DisplayName: Ichor Blob
+	FlyingIchor.DisplayName: Ichor
+	IchorBlast.DisplayName: Ichor Blast
+	IchorBolt.DisplayName: Ichor Spit
+	PerforatorWave.DisplayName: Explosion
+	ToothBall.DisplayName: Tooth Ball
+	BombingTelegraph.DisplayName: Telegraph
+	HostilePlagueSeeker.DisplayName: Plague Seeker
+	LargePlagueExplosion.DisplayName: Explosion
+	PlagueCloud.DisplayName: Plague Cloud
+	PlagueDeathray.DisplayName: Plague Ray
+	PlagueMissile.DisplayName: Missile
+	PlagueMissile2.DisplayName: Missile
+	PlagueNuclearExplosion.DisplayName: Explosion
+	PlagueVomit.DisplayName: Plague Vomit
+	PlagueWave.DisplayName: Explosion
+	RedirectingPlagueMissile.DisplayName: Missile
+	BouncingPetal.DisplayName: Petal
+	ExplodingFlower.DisplayName: Flower
+	NettlevineArenaSeparator.DisplayName: Nettlevine
+	Petal.DisplayName: Petal
+	SporeFlower.DisplayName: Flower
+	SporeGas.DisplayName: Spore Gas
+	ArcingSoul.DisplayName: Soul
+	CirclingEctoplasm.DisplayName: Ectoplasm Wisp
+	EctoplasmShot.DisplayName: Ectoplasm Blast
+	GhostlyVortex.DisplayName: Phantoplasm Vortex
+	Light.DisplayName: Light
+	NonReturningSoul.DisplayName: Soul
+	NotSpecialSoul.DisplayName: Soul
+	PolterghastWave.DisplayName: Explosion
+	SoulTelegraphLine.DisplayName: Telegraph
+	SpinningSoul.DisplayName: Soul
+	WavySoul.DisplayName: Soul
+	EvenlySpreadPrimeLaserRay.DisplayName: Deathray
+	LightningStrike.DisplayName: Lightning
+	MetallicSpike.DisplayName: Metal Spike
+	PrimeMissile.DisplayName: Missile
+	PrimeShield.DisplayName: Shield
+	PrimeSmallLaser.DisplayName: Laser
+	SawSpark.DisplayName: Saw Spark
+	SmallElectricGasGloud.DisplayName: Electric Cloud
+	TeslaBomb.DisplayName: Tesla Bomb
+	CommanderSpear.DisplayName: Holy Spear
+	CommanderSpearThrown.DisplayName: Profaned Spear
+	DefenderShield.DisplayName: Rock Shield
+	GuardiansRodFailPulse.DisplayName: Explosion
+	HolyAimedDeathray.DisplayName: Flame Beam
+	HolyAimedDeathrayTelegraph.DisplayName: Telegraph
+	HolyDogmaFireball.DisplayName: Large Fireball
+	HolyFireRift.DisplayName: Fire Rift
+	HolyFireWall.DisplayName: Fire Wall
+	HolyPushbackWall.DisplayName: Fire Wall
+	HolySineSpear.DisplayName: Profaned Spear
+	HolySpinningFireBeam.DisplayName: Holy Fire Beam
+	LavaEruptionPillar.DisplayName: Lava Geyser
+	LingeringHolyFire.DisplayName: Holy Fire
+	MagicCrystalShot.DisplayName: Crystalline Light
+	MagicSpiralCrystalShot.DisplayName: Crystalline Light
+	ProfanedCirclingRock.DisplayName: Profaned Rock
+	ProfanedCrack.DisplayName: Profaned Cracks
+	ProfanedField.DisplayName: Profaned Defender Field
+	ProfanedRock.DisplayName: Profaned Rock
+	ProfanedSpearInfernum.DisplayName: Profaned Spear
+	TelegraphedProfanedSpearInfernum.DisplayName: Profaned Spear
+	AcceleratingCrystalShard.DisplayName: Holy Crystal Shard
+	AcceleratingMagicProfanedRock.DisplayName: Profaned Rock
+	CleansingFireball.DisplayName: Cleansing Fireball
+	CommanderSpear2.DisplayName: Holy Spear
+	CrystalTelegraphLine.DisplayName: Telegraph
+	DyingSun.DisplayName: Dying Sun
+	FallingCrystalShard.DisplayName: Holy Crystal Shard
+	HolyBasicFireball.DisplayName: Holy Fireball
+	HolyBomb.DisplayName: Holy Bomb
+	HolyCinder.DisplayName: Holy Cinder
+	HolyCross.DisplayName: Holy Symbol
+	HolyCrystalSpike.DisplayName: Crystal Spike
+	HolyMagicLaserbeam.DisplayName: Holy Disintegration Deathray
+	HolyRitual.DisplayName: Holy Ritual
+	HolySpear.DisplayName: Holy Spear
+	HolySpearFirePillar.DisplayName: Lava Geyser
+	HolySunExplosion.DisplayName: Holy Explosion
+	ProfanedLava.DisplayName: Searing Lava of Atonement
+	ProfanedLavaBlob.DisplayName: Lava Blob
+	ProvBoomDeath.DisplayName: Explosion
+	ProvidenceArenaBorder.DisplayName: Border
+	ProvidenceWave.DisplayName: Explosion
+	ProvSummonFlameExplosion.DisplayName: Hyperthermal Explosion
+	StrongProfanedCrack.DisplayName: Profaned Cracks
+	BeeWave.DisplayName: Explosion
+	ConvergingHornet.DisplayName: Hornet
+	HoneyBlast.DisplayName: Honey Blast
+	HornetHive.DisplayName: Hive
+	TinyBee.DisplayName: Bee
+	BouncingSlimeProj.DisplayName: Bouncy Slime
+	FallingCrystal.DisplayName: Hallow Crystal
+	FallingGel.DisplayName: Falling Gel
+	FallingSpikeSlimeProj.DisplayName: Crystal Slime
+	HallowBlade.DisplayName: Hallow Blade
+	HallowBladeLaserbeam.DisplayName: Hallow Blade Deathray
+	HallowCrystalSpike.DisplayName: Crystal Spike
+	HallowLaserbeam.DisplayName: Hallow Deathray
+	QueenJewelBeam.DisplayName: Beam
+	QueenSlimeCrown.DisplayName: Queen Slime's Crown
+	QueenSlimeCrystalSpike.DisplayName: Crystal Spike
+	QueenSlimeLightWave.DisplayName: Explosion
+	QueenSlimeSplitFormProj.DisplayName: Heavenly Slime
+	SpinningLaserCrystal.DisplayName: Hallow Crystal
+	DarkFlamePillar.DisplayName: Dark Flame Pillar
+	DarkFlamePillarTelegraph.DisplayName: Telegraph
+	DarkMagicCinder.DisplayName: Dark Magic Cinder
+	DarkMagicFireball.DisplayName: Dark Magic Fireball
+	GroundBloodSpike.DisplayName: Blood Spike
+	GroundBloodSpikeCreator.DisplayName: Blood Spike Creator
+	RitualFlame.DisplayName: Blue Flame
+	SlammingRockPillar.DisplayName: Rock Pillar
+	StompShockwave.DisplayName: Shockwave
+	UnholyBloodGlob.DisplayName: Ungodly Blood
+	CosmicExplosion.DisplayName: Cosmic Explosion
+	CosmicKunai.DisplayName: Cosmic Kunai
+	CosmicMine.DisplayName: Cosmic Mine
+	DarkCosmicBomb.DisplayName: Cosmic Bomb
+	EldritchScythe.DisplayName: Scythe
+	ShadowDashTelegraph.DisplayName: Telegraph
+	ShadowSlash.DisplayName: Shadow Slash
+	AcceleratingSkull.DisplayName: Skull
+	NonHomingSkull.DisplayName: Skull
+	ShadowflameFireball.DisplayName: Shadowflame Bomb
+	SpinningFireball.DisplayName: Shadowflame Fireball
+	DeceleratingCrimulanGlob.DisplayName: Unstable Crimulan Glob
+	DeceleratingEbonianGlob.DisplayName: Unstable Ebonian Glob
+	GroundSlimeGlob.DisplayName: Unstable Slime Glob
+	HomingWeaverSpark.DisplayName: Spark
+	WeaverSpark.DisplayName: Spark
+	WindGust.DisplayName: Wind Gust
+	AcceleratingDarkMagicFlame.DisplayName: Dark Magic Flame
+	BrimstoneDemonSummonExplosion.DisplayName: Brimstone Explosion
+	BrimstoneFlameOrb.DisplayName: Brimstone Flame Orb
+	BrimstoneFlamePillar.DisplayName: Brimstone Flame Pillar
+	BrimstoneFlamePillarTelegraph.DisplayName: Telegraph
+	BrimstoneJewelProj.DisplayName: Brimstone Jewel
+	BrimstoneLaserbeam.DisplayName: Brimstone Deathray
+	CatastropheSlash.DisplayName: Resonance Slash
+	CondemnationArrowSCal.DisplayName: Dark Arrow
+	CondemnationProj.DisplayName: Condemnation
+	CalamitasCutsceneProj.DisplayName: Calamitas
+	DemonicBomb.DisplayName: Demonic Bomb
+	DemonicExplosion.DisplayName: Demonic Explosion
+	DemonicTelegraphLine.DisplayName: Telegraph
+	FlameOverloadBeam.DisplayName: Brimstone Flame Overload Ray
+	HeresyProjSCal.DisplayName: Heresy
+	InfernumBrimstoneGigablast.DisplayName: Brimstone Gigablast
+	LostSoulProj.DisplayName: Burning Soul
+	RedirectingDarkSoul.DisplayName: Dark Soul
+	RedirectingHellfireSCal.DisplayName: Brimstone Hellfire
+	RedirectingLostSoulProj.DisplayName: Burning Soul
+	RitualBrimstoneHeart.DisplayName: Brimstone Heart
+	SepulcherBone.DisplayName: Occult Bone
+	SepulcherSoulBomb.DisplayName: Wrathful Spirits
+	ShadowBolt.DisplayName: Shadow Bolt
+	ShadowFlameBlast.DisplayName: Shadow Blast
+	ShadowGigablast.DisplayName: Shadow Gigablast
+	ShadowSpark.DisplayName: Shadow Spark
+	SuicideBomberDemonExplosion.DisplayName: Explosion
+	SuicideBomberDemonHostile.DisplayName: Demon
+	SuicideBomberRitual.DisplayName: Ritual
+	SupremeCalamitasBrotherPortal.DisplayName: Dark Portal
+	SCalSymbol.DisplayName: Alchemical Symbol
+	VigilanceProj.DisplayName: Vigilance
+	CursedCinder.DisplayName: Cursed Cinder
+	CursedFireballBomb.DisplayName: Cursed Fireball Bomb
+	CursedFlameBurst.DisplayName: Cursed Flame
+	CursedFlameBurstTelegraph.DisplayName: Telegraph
+	HomingCursedFlameBurst.DisplayName: Cursed Flame
+	LaserGroundShock.DisplayName: Ground Shock
+	LightningTelegraph.DisplayName: Telegraph Ray
+	RedLightning.DisplayName: Lightning
+	RetinazerAimedDeathray.DisplayName: Deathray
+	RetinazerAimedDeathray2.DisplayName: Deathray
+	RetinazerGroundDeathray.DisplayName: Deathray
+	RetinazerLaser.DisplayName: Death Laser
+	SpazmatismFlamethrower.DisplayName: Cursed Flamethrower
+	TwinsEnergyExplosion.DisplayName: Boom
+	TwinsLensFlare.DisplayName: Lens Flare
+	TwinsShield.DisplayName: Shield
+	TwinsSpriteExplosion.DisplayName: Twins Sprite Explosion
+	CursedSoul.DisplayName: Soul
+	FireBeamTelegraph.DisplayName: Telegraph
+	FireBeamWoF.DisplayName: Flame Beam
+	TileTentacle.DisplayName: Tentacle
+	DraconicBlossomPetal.DisplayName: Draconic Blossom Petal
+	DraconicInfernado.DisplayName: Draconic Infernado
+	DragonFireball.DisplayName: Fireball
+	HomingFireball.DisplayName: Homing Fireball
+	InfernadoSpawner.DisplayName: Big Flare
+	LingeringDragonFlames.DisplayName: Dragonfire
+	MajesticSparkleBig.DisplayName: Majestic Sparkle
+	RedirectingYharonMeteor.DisplayName: Dragon Fireball
+	VortexOfFlame.DisplayName: Vortex of Flame
+	VortexTelegraphBeam.DisplayName: Flame Beam Telegraph
+	YharonBoom.DisplayName: Boom
+	YharonFlameExplosion.DisplayName: Hyperthermal Explosion
+	YharonFlamethrower.DisplayName: Draconic Flame Breath
+	YharonHeatFlashFireball.DisplayName: Fire
+	YharonMajesticSparkle.DisplayName: Majestic Sparkle
+	DraconicBurst.DisplayName: Draconic Burst
+	ExplodingWyvern.DisplayName: Wyvern
+	MeteorCinder.DisplayName: Cinder
+	MoltenMeteor.DisplayName: Meteor
+	CloudLightning.DisplayName: Cloud Lightning
+	LargeCloud.DisplayName: Large Cloud
+	LargeHail.DisplayName: Large Hail
+	SmallHail.DisplayName: Small Hail
+	ChainGuillotine.DisplayName: Chain Guillotine
+	CursedDart.DisplayName: Cursed Flame Dart
+	CursedFlamePillar.DisplayName: Cursed Flame Pillar
+	FetidBaghnakhs.DisplayName: Fetid Baghnakhs
+	IchorDart.DisplayName: Ichor Dart
+	LifeDrainingField.DisplayName: Life-Draining Field
+	DarkMagicCircle.DisplayName: Dark Magic
+	RedirectingWeakDarkMagicFlame.DisplayName: Dark Flame
+	PearlSwirl.DisplayName: Pearl Swirl
+	CrystalShard.DisplayName: Crystal Shard
+	FlyingKnife.DisplayName: Flying Knife
+	HolyStar.DisplayName: Holy Star
+	PiercingCrystalShard.DisplayName: Crystal Shard
+	ConvergingGammaEnergy.DisplayName: Gamma Cinder
+	GammaRain.DisplayName: Gamma Rain
+	GammaSuperDeathray.DisplayName: Gamma Deathray
+	BouncingSpitBall.DisplayName: Spit Ball
+	RisingFireball.DisplayName: Fireball
+	SandFlameBall.DisplayName: Sand Ball
+	Sandnado2.DisplayName: Sand Tornado
+	WanderersShellWater.DisplayName: Water Torrent
+	BrimstoneCrescentStaffProj.DisplayName: Brimstone Crescent Staff
+	BrimstoneForcefieldExplosion.DisplayName: Brimstone Explosion
+	CherryBlossomPetal.DisplayName: Cherry Blossom Petal
+	GuardiansSummonerProjectile.DisplayName: Guardians Summoner Projectile
+	HydrothermalSmoke.DisplayName: Steam
+	PortalLensFlare.DisplayName: Lens Flare
+	ProvidenceSummonerProjectile.DisplayName: Providence Summoner Projectile
+	ScreenShakeProj.DisplayName: Screen Shake
+	TerminusAnimationProj.DisplayName: Terminus Animation Proj
+	WaterglassTokenProjectile.DisplayName: Waterglass Token
+	HyperplaneMatrixProjectile.DisplayName: Hyperplane Matrix
+	AridBattlecryProjectile.DisplayName: Arid Battlecry
+	EyeOfMadnessProj.DisplayName: Eye of Madness
+	IllusionersReverieProj.DisplayName: Illusioner's Reverie
+	KevinProjectile.DisplayName: Kevin
+	LingeringSandSkull.DisplayName: Sand Skull
+	MiniSandShark.DisplayName: Mini Sand Shark
+	ShadowIllusion.DisplayName: Lens Flare
+	ShadowTendril.DisplayName: Shadow Tendril
+	EggGoldProjectile.DisplayName: Golden Egg
+	EggProjectile.DisplayName: Egg
+	MyrindaelBonkProjectile.DisplayName: Myrindael
+	MyrindaelLightning.DisplayName: Myrndael Lightning Bolt
+	MyrindaelSpark.DisplayName: Myrindael Spark
+	MyrindaelSpinProjectile.DisplayName: Myrindael
+	AsterPetProj.DisplayName: Aster
+	BlahajProj.DisplayName: Blahaj
+	BronzePetProj.DisplayName: Yharn
+	HatGirl.DisplayName: Hat Girl
+	SheepGod.DisplayName: Sheep God
+	GlassmakerFire.DisplayName: Glass Flames
+	GlassmakerHoldout.DisplayName: Glassmaker
+	GlassPiece.DisplayName: Glass Piece
+	DreamtasticEnergyBolt.DisplayName: Dreamer's Energy Bolt
+	DreamtasticProj.DisplayName: Dreamtastic
+	StormMaidensLightning.DisplayName: Storm Maiden Lightning Bolt
+	StormMaidensRetributionProj.DisplayName: Storm Maiden's Retribution
+	StormMaidensRetributionWorldProj.DisplayName: Storm Maiden's Retribution
+	WanderersShellProj.DisplayName: Wanderer's Shell
+	WayfinderGate.DisplayName: Wayfinder Gate
+	WayfinderHoldout.DisplayName: Wayfinder
+	WayfinderItemProjectile.DisplayName: Wayfinder
+	WayfinderSymbol.DisplayName: Wayfinder Gate Symbol
+	MushBombInfernum.DisplayName: Mush Bomb Infernum
+	DoGProviCutsceneInitialPortal.DisplayName: Do G Provi Cutscene Initial Portal
+	DoGProviCutsceneProjectile.DisplayName: Do G Provi Cutscene Projectile
+	ProviBurnPulseRing.DisplayName: Provi Burn Pulse Ring
+	PerditusProjectile.DisplayName: Perditus
+	PunctusProjectile.DisplayName: Punctus
+	PunctusRock.DisplayName: Punctus Rock
+	BrimstoneBarrageOld.DisplayName: Brimstone Dart
+	SupremeCataclysmFistOld.DisplayName: Fist of Fury
+	VortexFireball.DisplayName: Vortex Fireball
+	RancorFog.DisplayName: The Fog Is Coming
 }
 
 Status: {
@@ -4611,25 +2536,11 @@ Status: {
 }
 
 Tiles: {
-	HydrothermalVent: {
-		MapEntry: Geyser
-	}
-
-	GolemArena: {
-		MapEntry: Arena
-	}
-
-	MoonlordArena: {
-		MapEntry: Arena
-	}
-
-	SeaShell: {
-		MapEntry: Sea Shell
-	}
-
-	ArenaTile: {
-		MapEntry: Arena Tile
-	}
+	HydrothermalVent.MapEntry: Geyser
+	GolemArena.MapEntry: Arena
+	MoonlordArena.MapEntry: Arena
+	SeaShell.MapEntry: Sea Shell
+	ArenaTile.MapEntry: Arena Tile
 }
 
 UI: {
@@ -4644,10 +2555,12 @@ UI: {
 
 	GuardiansPlaqueUI: {
 		HoverText: 読む
+		// !! Beware translators: The "ancient artifact" string must be the same as the one in the SpecialText
 		PlaqueText: Three disciples. One mind. One deity. One purpose. Tempered by the holy flames of Providence, an ancient artifact is crystalized, with the sole purpose of initiating the Ritual at the cliff of this Temple.
 		SpecialText: ancient artifact
 	}
 
+	// Enrage tooltips
 	EnrageTooltipReplacements: {
 		DecapoditaSprout: キノコバイオームの外に出ると発狂する
 		WormFood: 不浄の大地の外に出ると発狂する
@@ -4684,4 +2597,3 @@ WorldGen: {
 	LostColosseum: 忘れられた闘技場を建設中
 	ProfanedGarden: 古代の女神のための神殿を建設中
 }
-
