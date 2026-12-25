@@ -1,55 +1,18 @@
-MapObject: {
-	Microbirch: マイクロバーチ
-}
+MapObject.Microbirch: マイクロバーチ
 
 Tiles: {
-	BirchChest: {
-		MapEntry: バーチの宝箱
-	}
-
-	MicrobirchSapling: {
-		MapEntry: マイクロバーチの苗木
-	}
-
-	Microbirch: {
-		MapEntry: マイクロバーチ
-	}
-
-	BirchWorkbench: {
-		MapEntry: バーチの作業台
-	}
-
-	BirchDoorOpen: {
-		MapEntry: バーチのドア
-	}
-
-	BirchDoorClosed: {
-		MapEntry: バーチのドア
-	}
-
-	BirchCandle: {
-		MapEntry: バーチの蝋燭
-	}
-
-	ArborSapling: {
-		MapEntry: 苗木
-	}
-
-	BirchDresser: {
-		MapEntry: バーチのドレッサー
-	}
-
-	ArborPylonTile: {
-		MapEntry: アーバーのパイロン
-	}
-
-	StarlitWindsBox: {
-		MapEntry: オルゴール(Starlit Winds)
-	}
-
-	FloatingFallBox: {
-		MapEntry: オルゴール(Floating Fall)
-	}
+	MicrobirchSapling.MapEntry: マイクロバーチの苗木
+	Microbirch.MapEntry: マイクロバーチ
+	BirchWorkbench.MapEntry: バーチの作業台
+	BirchDoorOpen.MapEntry: バーチのドア
+	BirchDoorClosed.MapEntry: バーチのドア
+	BirchCandle.MapEntry: バーチの蝋燭
+	ArborSapling.MapEntry: 苗木
+	BirchDresser.MapEntry: バーチのドレッサー
+	ArborPylonTile.MapEntry: アーバーのパイロン
+	StarlitWindsBox.MapEntry: オルゴール(Starlit Winds)
+	FloatingFallBox.MapEntry: オルゴール(Floating Fall)
+	BirchChest.MapEntry: バーチの宝箱
 }
 
 Biomes: {
@@ -59,15 +22,7 @@ Biomes: {
 	}
 }
 
-Projectiles: {
-	MispiritLeaves: {
-		DisplayName: ミスプリの葉
-	}
-
-	FallingMicrobirch: {
-		DisplayName: 落下するマイクロバーチ
-	}
-}
+Projectiles.FallingMicrobirch.DisplayName: 落下するマイクロバーチ
 
 MusicDisplay: {
 	ModName: Arbor
@@ -89,22 +44,33 @@ Configs: {
 
 		NewMusic: {
 			Label: 新規楽曲
-			Tooltip: オフの際、古い未完成曲（作：Heltonyan）が流れます。デフォルトはオン
+			Tooltip: 
+				'''
+				無効の際、古い未完成曲（作：Heltonyan）が流れます。
+				デフォルトは有効。
+				'''
 		}
 
 		NoMusic: {
 			Label: 音楽無し
-			Tooltip: Arborのカスタムミュージックを無効化します
+			Tooltip: Arborのカスタムミュージックを無効化します。
 		}
 	}
 }
 
-InBiome: In Arbor
+InBiome: アーバーに滞在中
 
 MicrobirchKill: {
 	0: "{0} は自分の頭の真上で木を切りました。"
 	1: "{0} は重力を…再発見しました。"
 	2: 木が{0}の頭に落ちました。
+}
+
+Dialogue: {
+	Mechanic: この涼しい風のおかげで、作業中も私と私のデバイスを涼しく保つことができるんだ！
+	Cyborg: 風力発電ト風力冷却ノイイトコドリダ。フタツデヒトツナノダ！
+	Painter: この景色は好きだけど、ここは絵の具の乾きが早すぎる！どうやって描けばいいんだ？
+	Clothier: 風の強い日もいいかもしれないけど、ファッションには不向きだ。
 }
 
 Items: {
@@ -179,7 +145,7 @@ Items: {
 	}
 
 	BrushToothBannerItem: {
-		DisplayName: ブラッシュ・トゥースのバナー
+		DisplayName: ブラッシュトゥースのバナー
 		Tooltip: ""
 	}
 
@@ -210,7 +176,11 @@ Items: {
 
 	ArborPylonItem: {
 		DisplayName: アーバーのパイロン
-		Tooltip: ""
+		Tooltip: 
+			'''
+			2人以上の住民が近くにいる別のパイロンへテレポート
+			1種につき1つだけ、適したバイオームに設置できる
+			'''
 	}
 
 	Debug: {
@@ -252,6 +222,21 @@ Items: {
 		DisplayName: バーチの宝箱
 		Tooltip: ""
 	}
+
+	BirchClockBlock: {
+		DisplayName: バーチの時計
+		Tooltip: ""
+	}
+
+	BirchSinkItem: {
+		DisplayName: バーチのシンク
+		Tooltip: ""
+	}
+
+	BirchSofaItem: {
+		DisplayName: バーチのソファ
+		Tooltip: ""
+	}
 }
 
 NPCs: {
@@ -265,11 +250,3 @@ NPCs: {
 		Entry: ケラチンと葉が奇妙に混ざり合った存在。小さな食事にも、大きな食事にも貪欲。意外に軽い。
 	}
 }
-
-Dialogue: {
-	Mechanic: この涼しい風のおかげで、作業中も私と私のデバイスを涼しく保つことができるんだ！
-	Cyborg: 風力発電ト風力冷却ノイイトコドリダ。フタツデヒトツナノダ！
-	Painter: この景色は好きだけど、ここは絵の具の乾きが早すぎる！どうやって描けばいいんだ？
-	Clothier: 風の強い日もいいかもしれないけど、ファッションには不向きだ。
-}
-
