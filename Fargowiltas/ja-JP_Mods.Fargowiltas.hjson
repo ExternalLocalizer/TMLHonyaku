@@ -1,744 +1,243 @@
-Bestiary: {
-	Deviantt: モンスターのスポーンアイテムと（その気になれば）助け舟を出す。この陽気でエネルギッシュなバケモンは、お金と同じくらい暴力が好き。少しデフォルメされている。
-	Abominationn: 天候をコントロールし、侵略を阻止することができるが、怠け者で武器は手にくっついている。だが、食事は不要だし近づくと何かの力で勝手にドアが開くので特に困ってはいない。
-	Mutant: 兄弟からはブラザーと呼ばれるが、性別の確認は拒否している。自分の過去を話すよりも、ケンカや小さなペットを見ることに興味がある。強い相手を探しているようだ。
-	LumberJack: 生き物を集め、あらゆる種類の木を切るのが大好きな、ごく普通の木こり。しかし、彼には見た目以上の何かがあるのだろうか？秘密の神の力？...おそらくないだろう。
-	Squirrel: このお洒落な生き物は、インベントリにあると気づいた貴重なアイテムの複製を売っている。どうやって手に入れたかは明かさない。
-}
-
-Biome: {
-	Sky: 空
-}
-
-Configs: {
-	FargoServerConfig: {
-		DisplayName: サーバー設定
-
-		Mutant: {
-			Label: "[i:Fargowiltas/MutantMask] [c/ffffff:ミュータントが出現できる]"
-			Tooltip: ""
-		}
-
-		Abom: {
-			Label: "[i:Fargowiltas/AbominationnMask] [c/ffffff:アボミネーションが出現できる]"
-			Tooltip: ""
-		}
-
-		Devi: {
-			Label: "[i:Fargowiltas/DevianttMask] [c/ffffff:デビアントが出現できる]"
-			Tooltip: ""
-		}
-
-		Lumber: {
-			Label: "[i:Fargowiltas/LumberjackMask] [c/ffffff:木こりが出現できる]"
-			Tooltip: ""
-		}
-
-		Squirrel: {
-			Label: "[i:239] [c/ffffff:リスが出現できる]"
-			Tooltip: ""
-		}
-
-		CatchNPCs: {
-			Label: "[i:267] タウンNPCを虫取り網で捕獲できる"
-			Tooltip: ""
-		}
-
-		NPCSales: {
-			Label: "[i:267] タウンNPCが特別なアイテムを販売"
-			Tooltip: ""
-		}
-
-		SaferBoundNPCs: {
-			Label: "[i:1274] 救出できるタウンNPCは接触ダメージを受けない"
-			Tooltip: ""
-		}
-
-		Halloween: {
-			Label: "[i:1774] 常にハロウィン"
-			Tooltip: ""
-		}
-
-		Christmas: {
-			Label: "[i:1869] 常にクリスマス"
-			Tooltip: ""
-		}
-
-		DrunkWorld: {
-			Label: "[i:353] Drunkワールド"
-			Tooltip: ""
-		}
-
-		BeeWorld: {
-			Label: "[i:1133] Beeワールド"
-			Tooltip: ""
-		}
-
-		WorthyWorld: {
-			Label: "[i:2107] For the Worthyワールド"
-			Tooltip: ""
-		}
-
-		CelebrationWorld: {
-			Label: "[i:3732] Celebrationワールド"
-			Tooltip: ""
-		}
-
-		ConstantWorld: {
-			Label: "[i:5109] The Constantワールド"
-			Tooltip: ""
-		}
-		
-		NoTrapsWorld: {
-			Label: "[i:510] No Trapsワールド"
-			Tooltip: ""
-		}
-
-		RemixWorld: {
-			Label: "[i:4711] Don't dig upワールド"
-			Tooltip: ""
-		}
-
-		ZenithWorld: {
-			Label: "[i:4956] Get fixed boiワールド"
-			Tooltip: ""
-		}		
-
-		UnlimitedAmmo: {
-			Label: "[i:771] ﾊｰﾄﾞﾓｰﾄﾞで弾を3996個以上ｽﾀｯｸしていると消費しない"
-			Tooltip: ""
-		}
-
-		UnlimitedConsumableWeapons: {
-			Label: "[i:42] ﾊｰﾄﾞﾓｰﾄﾞで消費武器を3996個以上ｽﾀｯｸしていると消費しない"
-			Tooltip: ""
-		}
-
-		UnlimitedPotionBuffsOn120: {
-			Label: "[i:292] 30個以上ｽﾀｯｸしているとﾊﾞﾌやｴｻが永続/無限になる"
-			Tooltip: ポーションと釣りエサは30個以上スタックしていると永続/無限になります
-		}
-
-		ExtraBuffSlots: {
-			Label: "[i:3000] バフスロットの追加"
-			Tooltip: ""
-		}
-
-		AnglerQuestInstantReset: {
-			Label: "[i:2374] 釣りクエストを即リセット"
-			Tooltip: ""
-		}
-
-		ExtraLures: {
-			Label: "[i:2373] 釣竿のルアーを増やす"
-			Tooltip: ""
-		}
-
-		StalkerMoneyTrough: {
-			Label: "[i:3213] 空飛ぶブタの貯金箱がプレイヤーを追いかける"
-			Tooltip: ""
-		}
-
-		RottenEggs: {
-			Label: "[i:1809] 強烈な腐った卵"
-			Tooltip: NPCが死ぬほど腐った卵を嫌がるようになります
-		}
-
-		BannerRecipes: {
-			Label: "[i:1683] バナーを使うレシピ"
-			Tooltip: ""
-		}
-
-		IncreaseMaxStack: {
-			Label: "[i:2] 最大スタック数の増加"
-			Tooltip: ""
-		}
-
-		ExtractSpeed: {
-			Label: "[i:997] 取り出し機の速度を早くする"
-			Tooltip: ""
-		}
-
-		Fountains: {
-			Label: "[i:909] 噴水でバイオームを変更できる"
-			Tooltip: ""
-		}
-
-		PermanentStationsNearby: {
-			Label: "[i:3198] 近くのプレイヤーに家具のバフを自動的に付与する"
-			Tooltip: ""
-		}
-
-		BossZen: {
-			Label: "[i:3117] ボス戦中は雑魚敵が出現しない"
-			Tooltip: "自然出現を無効にしますが、ボスが召喚する雑魚敵には効果がありません"
-		}
-
-		PiggyBankAcc: {
-			Label: "[i:87] 豚の貯金箱内の情報・建築アイテムが機能する"
-			Tooltip: ""
-		}
-
-		ModdedPiggyBankAcc: {
-			Label: "[i:87] 豚の貯金箱内のModアイテムが機能する"
-			Tooltip: ""
-		}
-
-		FasterLavaFishing: {
-			Label: "[i:4881] 溶岩での釣りが早くなる"
-			Tooltip: ""
-		}
-
-		TorchGodEX: {
-			Label: "[i:5043] たいまつの神の加護：設置したたいまつを自動的に変換する"
-			Tooltip: 真のたいまつ運に従います（「トーチ神の加護」と異なる場合があります）
-		}
-
-		PylonsIgnoreEvents: {
-			Label: "[i:4876] パイロンは進行中のイベントの影響を受けない"
-			Tooltip: ""
-		}
-
-		SafeTerraformers: {
-			Label: "[i:Fargowiltas/InstaBridge] 地形整備ツールのセーフティモード"
-			Tooltip:
-				'''
-				地形整備ツール（架橋装置やシティバスターなど）は、「重要な構造物リスト」に登録されたエリアの破壊を回避します
-				このオプションを有効にすると非常に慎重になり、洞窟内の家など一般的な生成物も破壊しないことがあります
-				'''
-		}
-
-		Headers: {
-			TownNPCs: タウンNPC
-			Seasons: 季節
-			Seeds: シード値
-			Unlimited: 無限化
-			StatMultipliers: ステータス倍率
-			Misc: その他
-		}
-
-		EnemyHealth: {
-			Label: "[i:29] 敵のライフ"
-			Tooltip: 全ての敵のライフに乗算補正をかけます
-		}
-
-		BossHealth: {
-			Label: "[i:29] ボスのライフ"
-			Tooltip: 
-				'''
-				全てのボスのライフに乗算補正をかけます
-				「敵のライフ」と「ボスのライフ」のうち高い方の倍率が適用されます
-				'''
-		}
-
-		EnemyDamage: {
-			Label: "[i:3507] 敵のダメージ"
-			Tooltip: 全ての敵と飛び道具の「ダメージ軽減後のダメージ」に乗算補正をかけます
-		}
-
-		BossDamage: {
-			Label: "[i:3507] ボスのダメージ"
-			Tooltip: 
-				'''
-				全てのボスの「ダメージ軽減後のダメージ」に乗算補正をかけます
-				「敵のダメージ」と「ボスのダメージ」のうち高い方の倍率が適用されます
-				'''
-		}
-
-		BossApplyToAllWhenAlive: {
-			Label: ボスが出現中は全ての敵にボス倍率を適用
-			Tooltip: ボスが出現中は「ボスのライフ」と「ボスのダメージ」の設定がボスだけでなく全ての敵に適用されます
-		}
-
-		DisableTombstones: {
-			Label: "[i:Fargowiltas/GraveBuster] 墓石を出現させない"
-			Tooltip: プレイヤーが死亡しても墓石が出現しなくなります
-		}
-	}
-
-	FargoClientConfig: {
-		DisplayName: クライアント設定
-
-		ExpandedTooltips: {
-			Label: "[i:171] 詳細ツールチップ（Mutant Modの変更点を表示）"
-			Tooltip: ""
-		}
-
-		ExactTooltips: {
-			Label: "[i:171] 正確なアイテム速度とノックバックを表示"
-			Tooltip: アイテムの速度は使用時間で表示され、大きいほど遅くなります
-		}
-
-		AnimatedRecipeGroups: {
-			Label: "[i:9] アニメーションレシピグループ"
-			Tooltip: レシピグループに属する複数のアイテムを、表示時に順番に切り替えて見せるかどうかを設定します
-		}
-
-
-		HideUnlimitedBuffs: {
-			Label: "[i:292] 永続バフをバフスロットに表示しない"
-			Tooltip: ""
-		}
-
-		DoubleTapDashDisabled: {
-			Label: "[i:3097] ダッシュのダブルタップを無効化"
-			Tooltip: 
-				'''
-				ダブルタップによるダッシュを無効にします
-				この設定に関係なく「ダッシュキー」は使用できます
-				'''
-		}
-
-		DoubleTapSetBonusDisabled: {
-			Label: "[i:3776] セットボーナスのダブルタップを無効化"
-			Tooltip: 
-				'''
-				ダブルタップによるセットボーナス効果の発動を無効にします
-				この設定に関係なく「セットボーナスキー」は使用できます
-				'''
-		}
-
-		DebuffOpacity: {
-			Label: "[i:1612] デバフ表示の最大不透明度"
-			Tooltip: ""
-		}
-
-		DebuffFaderRatio: {
-			Label: "[i:1612] デバフ残り時間のフェード強度"
-			Tooltip: ""
-		}
-
-		TransparentFriendlyProjectiles: {
-			Label: "[i:1309] プレイヤーの弾や魔法などの飛び道具を半透明にする"
-			Tooltip: バニラのクオリティ設定を中または低に設定すると最適に動作します
-		}
-
-		MultiplayerDeathSpectate: {
-			Label: マルチプレイ時のデスカメラ
-			Tooltip: ""
-		}
-	}
-
-	SeasonSelections: {
-		Tooltip: ""
-
-		Normal: {
-			Label: バニラ仕様
-		}
-
-		AlwaysOn: {
-			Label: 常に適用する
-		}
-
-		AlwaysOff: {
-			Label: 常に停止する
-		}
-	}
-
-	Common: {
-		CanSpawn: スポーン可能
-	}
-}
-
-RecipeGroups: {
-	EvilWood: エボンウッドもしくはシェイドウッド
-	CommonFish: 普通の魚
-	CaughtNPC: 捕まえたタウンNPC
-	CaughtSlime: 捕まえたタウンスライム
-	ArmoredBonesBanner: アーマードスケルトン系のバナー
-	FoodT2: 満足のいく食事
-	FoodT3: この上ない食事
-	GemRobe: 宝石のローブ
-	WoodenCrate: $ItemName.WoodenCrate
-	IronCrate: $ItemName.IronCrate
-	GoldenCrate: $ItemName.GoldenCrate
-	JungleCrate: $ItemName.JungleCrate
-	SkyCrate: $ItemName.SkyCrate
-	CorruptCrate: $ItemName.CorruptCrate
-	CrimsonCrate: $ItemName.CrimsonCrate
-	// HallowedCrate: HallowedCrate
-	DungeonCrate: $ItemName.DungeonCrate
-	FrozenCrate: $ItemName.FrozenCrate
-	SandCrate: $ItemName.OasisCrate
-	LavaCrate: $ItemName.ObsidianCrate
-	OceanCrate: $ItemName.OceanCrate
-	Or: または
-}
-
 UI: {
-	StatButton: ステータスシート
-	SearchText: ここで検索...
-	MeleeDamage: 近接ダメージ: {0} %
-	MeleeCritical: 近接クリティカル: {0} %
-	MeleeSpeed: 近接速度: {0} %
-	RangedDamage: 遠距離ダメージ: {0} %
-	RangedCritical: 遠距離クリティカル: {0} %
-	MagicDamage: 魔法ダメージ: {0} %
-	MagicCritical: 魔法クリティカル: {0} %
-	ManaCostReduction: マナ消費軽減: {0} %
-	SummonDamage: 召喚ダメージ: {0} %
-	SummonCritical: 召喚クリティカル: {0} %
-	MaxMinions: 最大召喚数: {0}
-	MaxSentries: 最大セントリー数: {0}
-	ArmorPenetration: 防御無視: {0}
-	Aggro: 狙われやすさ: {0}
-	Life: ライフ: {0}
-	LifeRegen: ライフ回復: {0}/秒
-	Mana: マナ: {0}
-	ManaRegen: マナ回復: {0}/秒
-	Defense: 防御力: {0}
-	DRCap: （上限 {0}％）
-	DamageReduction: 被ダメージ軽減: {0} % {1}
-	Luck: 運: {0}
-	FishingQuests: 釣りクエスト完了数: {0}
-	BattleCry: "{$Items.BattleCry.DisplayName}: {0}"
+	Close: 閉じる
+	Clear: 検索をクリア
+	CombinedUIButton: 便利機能を開く
+	PotionToggler: ポーション切り替え
+	On: オン
+	Off: オフ
+
+	StatSheet: {
+		CombinedUI: ステータス一覧
+		InternalName: ステータス一覧
+		PermaUpgrade: 永続強化
+		Combat: 戦闘
+		ArmorPenetration: 防御無視値：{0}
+		Life: ライフ：{0}
+		LifeRegen: ライフ自然回復：毎秒{0}
+		Defense: 防御力：{0}
+		KnockbackImmunity: ノックバック無効：{0}
+		Aggro: 狙われやすさ：{0}
+		DamageReduction: 被ダメージ軽減率：{0}%
+		Movement: 移動
+		MovementSpeed: 移動速度：{0}%
+		MaxSpeed: 最高速度：{0} mph
+		Acceleration: 加速度：{0}%
+		Deceleration: 減速度：{0}%
+		WingTime: 飛行時間：{0}
+		WingTimeMoreThan60Sec: ∞
+		WingTimeActual: "{0}秒"
+		WingMaxSpeed: 飛行最高速度：{0} mph
+		WingAscentModifier: 翼の上昇補正：{0}
+		Utility: その他
+		Luck: 運：{0}
+		BattleCry: 戦いの角笛：{0}
+		FishingQuests: 釣りクエスト：{0}
+		MiningSpeed: 採掘速度：{0}%
+		ExtraPlacementRange: 追加設置範囲：{0}
+		PlacementSpeed: 設置速度：{0}%
+		SpawnRate: 敵の出現率：{0}%
+		MaxSpawns: 最大出現数：{0}
+		GolfScore: ゴルフスコア：{0}
+		Melee: 近接
+		MeleeDamage: 近接ダメージ：{0}%
+		MeleeCritical: 近接クリティカル率：{0}%
+		MeleeSpeed: 近接攻撃速度：{0}%
+		MeleeSize: 近接武器の大きさ：{0}%
+		Ranged: 遠距離
+		RangedDamage: 遠距離ダメージ：{0}%
+		RangedCritical: 遠距離クリティカル率：{0}%
+		Magic: 魔法
+		MagicDamage: 魔法ダメージ：{0}%
+		MagicCritical: 魔法クリティカル率：{0}%
+		Mana: マナ：{0}
+		ManaRegen: マナ自然回復：毎秒{0}
+		ManaCostReduction: マナ消費軽減率：{0}%
+		Summon: 召喚
+		SummonDamage: 召喚ダメージ：{0}%
+		StatFraction: "{0}/{1}"
+		Minions: ミニオン：{0}
+		Sentries: セントリー：{0}
+		WhipSpeed: 鞭の攻撃速度：{0}%
+		WhipLength: 鞭の射程：{0}%
+		PinTooltip: Alt＋クリックで情報表示に固定
+		UnpinTooltip: Alt＋クリックで固定を解除
+	}
+
+	LumberJack: {
+		Biomes: {
+			Purity: {
+				Name: 森林
+				Description: 晴れた日に森で木を切って苗を植えるのは最高だ！森の木からは一番多くの種類の素材が落ちるって知ってたか？風が吹くとテントウムシが作業の邪魔をするんだ。欲しけりゃそんな日に来な、たくさんいるぞ。
+			}
+
+			Desert: {
+				Name: 砂漠
+				Description: サボテンは木じゃないって？おいおい、てっぺんに小さな花まで咲くんだぞ…まあ、木に入るかどうかは見る人次第だな、ガハハ！
+			}
+
+			Corrupt: {
+				Name: 不浄の地
+				Description: 不浄の地で立派な木を見つけて切り倒したら、細菌や病気にやられて中が空っぽだった時は本当にがっかりするよ。せっかくのエボンウッドがもったいない…だからこそ最高の一本に出会えた時は格別だ！
+			}
+
+			Crimson: {
+				Name: 真紅の地
+				Description: シェイドウッドを集めてたらカボチャをかぶった奴がやってきてダンテの『地獄篇』がどうとか語り始めたんだ。木が赤くて血まみれだからって中に人がいるとは限らないだろ！まあ、あいつにはそう言っといたよ。
+			}
+
+			Hallow: {
+				Name: 聖域
+				Description: 普通の木には切り株に年齢がわかる年輪があるだろ？パールウッドは輪の代わりに星があるんだ！面白いよな。夜はあそこの小動物を傷つけるなよ。あいつらを…とんでもなく大事にしてる奴がいるんだ。
+			}
+
+			Snow: {
+				Name: 雪原
+				Description: ボーリアルウッドは特に切るのが好きな木材だ！吹雪の中で切るのは大変だが、世界が抵抗してくるほどやりがいがあるってもんさ！
+			}
+
+			Jungle: {
+				Name: ジャングル
+				Description: ジャングルではハチ合わせに気をつけろよ。切るマホガニーを間違えると住人にハチの巣にされるぞ、ガハハ！夜はコウモリもいるからコウモリゃ大変だ。おいおい、そんなにスベったか？
+			}
+
+			Mushroom: {
+				Name: キノコ
+				Description: いいかい、菌類は生物学的には植物より人間に近いんだ。まあ、俺の斧は分け隔てしないけどな！地表にも植えてみろよ。誰がやって来るか楽しみだぞ！
+			}
+
+			Beach: {
+				Name: 海
+				Description: 海でヤシの木を切ってたら実が一つ落ちてきて頭に直撃したことがあってな！それから一週間ずっと目の前に星が飛んでたよ！カニにも気をつけろ。あの小さなハサミ、ヘルストーン並みに痛いぞ！
+			}
+
+			Caverns: {
+				Name: 洞窟
+				Description: 洞窟？岩に斧を振るえってのか？運がいいな、相棒！宝石なんて俺には使い道がないんだ。新しい斧すら作れないからな！しかしあの小動物たちはどうやって結晶になったんだろう…キラキラの皮を狙って密猟する奴がいないといいが。
+			}
+
+			Underworld: {
+				Name: 地下世界
+				Description: あんな下まで行ってほしいのか？心配するな、デーモンどもはもう二度と俺の仕事を邪魔しないさ。
+			}
+		}
+
+		Cost: 費用：
+		Empty: ここには何もない！
+		Biome: バイオーム
+		WoodTitle: 木材：
+		FruitTitle: 入手できる果物
+		CritterTitle: 入手できる小動物
+		Purchase: 購入
+		ItemHoverTitle: 入手できるアイテム：
+		ItemHoverRoll: ドロップ抽選を{0}回行う
+		MissingPylon: もっとパイロンを建てなければ！
+		Buy: 木のお宝を購入
+	}
+
+	SearchText: 検索...
 	BattleCryNone: なし
-	MaxSpeed: 最大速度: {0} mph
-	AttackSpeed: 攻撃速度: {0} %
-	WingNull: ???
-	WingTime: 飛行時間: {0}
-	WingTimeMoreThan60Sec: 計測不可
-	WingTimeActual: "{0} 秒"
-	WingMaxSpeed: 翼の最高速度: {0} mph
-	WingAscentModifier: 上昇補正: {0} %
-	WingHover: 滞空可能: {0}
-	WingHoverTrue: 可能
-	WingHoverFalse: 不可
+	SavedToSlot: カスタムセット {0} に切り替え設定を保存！
+	NoTogglesFound: カスタムセット {0} に切り替え設定が見つかりません。
+	TurnAllTogglesOff: すべての切り替えをオフにする
+	TurnAllTogglesOn: すべての切り替えをオンにする
+	SomeEffectsPreset: 一部の効果を有効にするプリセット
+	MinimalEffectsPreset: 最小限の効果だけを有効にするプリセット
+	CustomPreset: カスタムプリセット {0} (右クリックで保存)
+	DisplayAll: すべて表示
+	DisplayEquipped: 有効なものを表示
+	NoToggles: オン・オフを切り替えられる効果のある装備がありません！
+	InsertText: 鍛え直すアイテムをここに置く
+	ReforgeCost: 鍛え直しの費用
+	AutoStatus: "自動： "
+	ClearPrefixes: クリックで無効化
+	PlacementRange: 設置範囲：
+	ChizardItemInsert: 近くの宝箱にアイテムを収納
+
+	PotionCooler: {
+		EmptyInfo: ポーションを入れてください！
+		Maxed: このポーションはすでに上限に達しています！
+		Enabled: "[c/9999FF:{0}]の効果は現在[c/77FF77:有効]です"
+		Disabled: "[c/9999FF:{0}]の効果は現在[c/FF7777:無効]です"
+		Progress: 進行度（{0}%）
+		MaxEffect: 最大数まで集めると[c/9999FF:{0}]の効果を付与する
+		FlaskWarn: "[c/FFFF99:注意：] 同時に有効にできるフラスコは1種類だけです！（現在のフラスコ：{0}）"
+		Store: 収納
+		Completion: "完了まであと{0}個"
+		EnableAll: すべて有効にする
+		DisableAll: すべて無効にする
+	}
+
+	EnchantedTree: {
+		Insert: 右クリックで入れる
+		Reclaim: 右クリックで取り出す
+		Ingredients: 左クリックで複製できる素材を表示
+		Duplicate: 左クリックしたままドラッグして複製
+	}
 }
 
-MessageInfo: {
-	Common: {
-		Exclamation: ！
-		Period: 。
+Tiles: {
+	CrimsonAltarSheet: {
+		MapEntry: クリムゾンアルター
 	}
 
-	SiblingPylonNotNearSiblings: このパイロンはミュータントの兄弟たちが近くにいないと機能しません
-	NearbySiblingPylonNotNearSiblings: このパイロンは、ミュータントの兄弟たちが近くにいないと機能しません
-	NewItemUnlocked: 新しい商品が{0}の店に入荷した！
-	HaveAwoken: "{0} が目覚めた！"
-	CancelEvent: 襲撃者は去っていった！
-	CancelPumpkinMoon: パンプキンムーンは沈んでいった...
-	CancelFrostMoon: フロストムーンは沈んでいった...
-	CancelEclipse: 日蝕は無かったことにされた！
-	CancelBloodMoon: ブラッドムーンは沈んでいった...
-	CancelWindyDay: 風が止んだ！
-	CancelOOA: オールドワンズアーミーは撤退した！
-	CancelSandstorm: 砂嵐が止んだ！
-	CancelLunarEvent: 宇宙の侵略者たちはこの世界から直帰した！
-	CancelRain: 雨が止んだ！
-	StartWindyDay: 風が吹き始める...
-	StartSandStorm: 砂嵐が吹き荒れる...
-	StartLanternNight: ランタンナイトの発生確率が上がった！
-	StopLanternNight: ランタンナイトの確率は落ち着きを取り戻した。
-	StartLunarEvent: 宇宙の侵略者たちが現れた！
-	StartRain: 雨雲が世界を覆う...
-	AncientSeal: 古代の封印は解かれ、今ここに全てのボスが解き放たれた！
-	SeveralBossesAwoken: 複数のボスが目覚めた！
-	OverloadBee: 耳をつんざくような囂しい羽音があなたの耳を貫く！
-	OverloadBetsy: 本物のオールドワンズアーミーが攻めてくる！
-	OverloadBrain: たくさんの脳があなたをバカにしている！
-	OverloadCultist: 集いて重なった邪悪な聖歌があなたの脳を満たす！
-	OverloadDarkMage: あなたはまるで図書館にいるように感じた！
-	OverloadDeer: たくさんの怪物が世界を支配する！
-	OverloadDestroyer: この星の全てが震撼する！
-	OverloadEmpress: 弾幕地獄が始まる！
-	OverloadEye: 無数の視線が次元の幕を突き破り、一つの存在へと融合する！
-	OverloadFish: 海が恐怖に震えあがる！
-	OverloadGolem: 嫌な予感しかしない！
-	OverloadMoon: 世界が「死」の接近を警告する！
-	OverloadPlant: ジャングルが一つの鼓動となる！
-	OverloadPrime: 病的な冷気が世界を包みこむ！
-	OverloadQueenSlime: ようこそ！「より」真なるスライムレインへ！
-	OverloadSkele: ダンジョンから骨の蠢きが聞こえる！
-	OverloadSlimeCrown: ようこそ！真なるスライムレインへ！
-	OverloadTwins: その瞳に宿るのは、決意！
-	OverloadWall: 地の底より肉の要塞が立ち上がる！
-	OverloadWorm: 世界が移動している！
-	OverloadFrostMoonStop: 悠久のフロストムーンが消えていく！
-	OverloadFrostMoonStart: 悠久のフロストムーンが昇る...
-	OverloadFrostMoonWave20: Wave: 20: 全員集合！
-	OverloadPumpkinMoonStop: 悠久のパンプキンムーンが消えていく！
-	OverloadPumpkinMoonStart: 悠久のパンプキンムーンが昇る...
-	OverloadPumpkinMoonWave15: Wave: 15: 全員集合！
-	OverloadGoblinsStop: ゴブリンたちの興奮は収まった！
-	OverloadMartiansStop: 火星人は帰っていった！
-	OverloadPiratesStop: 海賊たちは退散した！
-	SwarmDefeated: 強化されたボスを倒した！
-}
-
-Buffs: {
-	Omnistation: {
-		DisplayName: オムニステーション
-		Description: あらゆるバニラ設置物の効果を受けている
+	CrucibleCosmosSheet: {
+		MapEntry: 宇宙のるつぼ
 	}
 
-	Semistation: {
-		DisplayName: セミステーション
-		Description: いくつかのバニラ設置物の効果を受けている
+	DemonAltarSheet: {
+		MapEntry: デーモンアルター
 	}
 
-	WoodDrop: {
-		DisplayName: 樹液
-		Description: Mods.Fargowiltas.BuffDescription.WoodDrop
+	ElementalAssemblerSheet: {
+		MapEntry: エレメンタル・アセンブラー
 	}
 
-	BigSuckBuff: {
-		DisplayName: ビッグサック
-		Description: あなたは全てを吸い込む
+	GoldenDippingVatSheet: {
+		MapEntry: 黄金のディップ桶
 	}
 
-	CoolCrabBuff: {
-		DisplayName: クールなカニ
-		Description: 彼はあなたがエルデン・リングをプレイするべきだと考えている
+	MultitaskCenterSheet: {
+		MapEntry: マルチタスクセンター
+	}
+
+	OmnistationSheet: {
+		MapEntry: オムニステーション
+	}
+
+	OmnistationSheet2: {
+		MapEntry: オムニステーション
+	}
+
+	RegalStatueSheet: {
+		MapEntry: 豪華な石像
+	}
+
+	SemistationSheet: {
+		MapEntry: セミステーション
+	}
+
+	SpacePylonTile: {
+		MapEntry: 宇宙のパイロン
+	}
+
+	PurityTotemSheet: {
+		MapEntry: 浄化のトーテム
+	}
+
+	EnchantedTreeSheet: {
+		MapEntry: 魔法の木
+	}
+
+	ChestWizardSheet: {
+		MapEntry: 宝箱の魔術師
+	}
+
+	LuminiteOmniforgeTile: {
+		MapEntry: ルミナイトの万能炉
 	}
 }
 
 Items: {
-	BoneQuiver: {
-		DisplayName: 無限骨の矢筒
-		Tooltip: ""
-	}
-
-	ChlorophyteQuiver: {
-		DisplayName: 無限クロロファイト矢筒
-		Tooltip: "{$ItemTooltip.ChlorophyteArrow}"
-	}
-
-	CursedQuiver: {
-		DisplayName: 無限呪われた矢筒
-		Tooltip: ""
-	}
-
-	FlameQuiver: {
-		DisplayName: 無限火の矢筒
-		Tooltip: ""
-	}
-
-	FrostburnQuiver: {
-		DisplayName: 無限吹雪の矢筒
-		Tooltip: ""
-	}
-
-	HellfireQuiver: {
-		DisplayName: 無限ヘルファイアの矢筒
-		Tooltip: ""
-	}
-
-	HolyQuiver: {
-		DisplayName: 無限聖なる矢筒
-		Tooltip: "{$ItemTooltip.HolyArrow}"
-	}
-
-	IchorQuiver: {
-		DisplayName: 無限霊液の矢筒
-		Tooltip: "{$ItemTooltip.IchorArrow}"
-	}
-
-	JesterQuiver: {
-		DisplayName: 無限道化師の矢筒
-		Tooltip: ""
-	}
-
-	LuminiteQuiver: {
-		DisplayName: 無限ルミナイトの矢筒
-		Tooltip: "{$ItemTooltip.MoonlordArrow}"
-	}
-
-	UnholyQuiver: {
-		DisplayName: 無限不浄の矢筒
-		Tooltip: ""
-	}
-
-	VenomQuiver: {
-		DisplayName: 無限猛毒の矢筒
-		Tooltip: "{$ItemTooltip.VenomArrow}"
-	}
-
-	BrittleBone: {
-		DisplayName: 脆い骨
-		Tooltip: ""
-	}
-
-	ChlorophytePouch: {
-		DisplayName: 無限クロロファイト弾ポーチ
-		Tooltip: "{$ItemTooltip.ChlorophyteBullet}"
-	}
-
-	CrystalPouch: {
-		DisplayName: 無限クリスタル弾ポーチ
-		Tooltip: "{$ItemTooltip.CrystalBullet}"
-	}
-
-	CursedPouch: {
-		DisplayName: 無限呪いの弾丸ポーチ
-		Tooltip: ""
-	}
-
-	ExplosivePouch: {
-		DisplayName: 無限爆発弾ポーチ
-		Tooltip: "{$ItemTooltip.ExplosiveBullet}"
-	}
-
-	GoldenPouch: {
-		DisplayName: 無限黄金の弾丸ポーチ
-		Tooltip: "{$ItemTooltip.GoldenBullet}"
-	}
-
-	IchorPouch: {
-		DisplayName: 無限霊液の弾丸ポーチ
-		Tooltip: "{$ItemTooltip.IchorBullet}"
-	}
-
-	LuminitePouch: {
-		DisplayName: 無限ルミナイトの弾ポーチ
-		Tooltip: "{$ItemTooltip.MoonlordBullet}"
-	}
-
-	MeteorPouch: {
-		DisplayName: 無限メテオ弾ポーチ
-		Tooltip: ""
-	}
-
-	NanoPouch: {
-		DisplayName: 無限ナノバレットポーチ
-		Tooltip: "{$ItemTooltip.NanoBullet}"
-	}
-
-	PartyPouch: {
-		DisplayName: 無限パーティー弾ポーチ
-		Tooltip: "{$ItemTooltip.PartyBullet}"
-	}
-
-	SilverPouch: {
-		DisplayName: 無限銀の弾丸ポーチ
-		Tooltip: ""
-	}
-
-	TungstenPouch: {
-		DisplayName: 無限タングステンの弾丸ポーチ
-		Tooltip: ""
-	}
-
-	VelocityPouch: {
-		DisplayName: 無限高速弾ポーチ
-		Tooltip: ""
-	}
-
-	VenomPouch: {
-		DisplayName: 無限猛毒の弾丸ポーチ
-		Tooltip: "{$ItemTooltip.VenomBullet}"
-	}
-
-	CopperCoinBag: {
-		DisplayName: 無限カッパー金庫
-		Tooltip: ""
-	}
-
-	GoldCoinBag: {
-		DisplayName: 無限ゴールド金庫
-		Tooltip: ""
-	}
-
-	PlatinumCoinBag: {
-		DisplayName: 無限プラチナ金庫
-		Tooltip: ""
-	}
-
-	SilverCoinBag: {
-		DisplayName: 無限シルバー金庫
-		Tooltip: ""
-	}
-
-	CrystalDartBox: {
-		DisplayName: 無限クリスタルダーツ箱
-		Tooltip: "{$ItemTooltip.CrystalDart}"
-	}
-
-	CursedDartBox: {
-		DisplayName: 無限呪いのダーツ箱
-		Tooltip: "{$ItemTooltip.CursedDart}"
-	}
-
-	IchorDartBox: {
-		DisplayName: 無限霊液のダーツ箱
-		Tooltip: "{$ItemTooltip.IchorDart}"
-	}
-
-	PoisonDartBox: {
-		DisplayName: 無限毒のダーツ箱
-		Tooltip: "{$ItemTooltip.PoisonDart}"
-	}
-
-	GelPack: {
-		DisplayName: 無限ジェルパック
-		Tooltip: ""
-	}
-
-	HoneyRocketBox: {
-		Tooltip: "{$ItemTooltip.HoneyRocket}"
-		DisplayName: 無限蜂蜜ロケット箱
-	}
-
-	DryRocketBox: {
-		Tooltip: "{$ItemTooltip.DryRocket}"
-		DisplayName: 無限乾燥ロケット箱
-	}
-
-	ClusterRocket2Box: {
-		Tooltip: "{$ItemTooltip.ClusterRocketII}"
-		DisplayName: 無限クラスターロケットⅡ箱
-	}
-
-	ClusterRocket1Box: {
-		Tooltip: "{$ItemTooltip.ClusterRocketI}"
-		DisplayName: 無限クラスターロケットⅠ箱
-	}
-
-	LavaRocketBox: {
-		DisplayName: 無限溶岩ロケット箱
-		Tooltip: "{$ItemTooltip.LavaRocket}"
-	}
-
-	MiniNuke1Box: {
-		DisplayName: 無限ミニ核爆弾Ⅰ箱
-		Tooltip: "{$ItemTooltip.MiniNukeI}"
-	}
-
-	MiniNuke2Box: {
-		DisplayName: 無限ミニ核爆弾Ⅱ箱
-		Tooltip: "{$ItemTooltip.MiniNukeII}"
-	}
-
-	Rocket1Box: {
-		DisplayName: 無限ロケットⅠ箱
-		Tooltip: "{$ItemTooltip.RocketI}"
-	}
-
-	Rocket2Box: {
-		DisplayName: 無限ロケットⅡ箱
-		Tooltip: "{$ItemTooltip.RocketII}"
-	}
-
-	Rocket3Box: {
-		DisplayName: 無限ロケットⅢ箱
-		Tooltip: "{$ItemTooltip.RocketIII}"
-	}
-
-	Rocket4Box: {
-		DisplayName: 無限ロケットⅣ箱
-		Tooltip: "{$ItemTooltip.RocketIV}"
-	}
-
-	WetRocketBox: {
-		DisplayName: 無限水ロケット箱
-		Tooltip: "{$ItemTooltip.WetRocket}"
-	}
-
-	StarPouch: {
-		DisplayName: 無限流れ星ポーチ
-		Tooltip: ""
-	}
-
 	AltarExterminator: {
 		DisplayName: アルター破壊機
 		Tooltip:
@@ -757,10 +256,10 @@ Items: {
 		DisplayName: 爆弾手裏剣
 		Tooltip:
 			'''
-			地形に当たると爆発し、ブロックを破壊する
-			インベントリの最も性能の高いつるはしの採掘力が適用される
-			投擲速度は、所持している最高のつるはしの採掘速度や他の採掘速度ボーナスに比例する
-			「いかなるときでも何かを掘り進む最速の方法は、爆破だ！」
+			地形に当たると即座に爆発し、ブロックを破壊する
+			所持する最強のツルハシの採掘力を使う
+			投げる速さはそのツルハシの採掘速度と採掘速度ボーナスに応じて上昇する
+			「何を掘るにも爆破が一番速い！」
 			'''
 	}
 
@@ -768,36 +267,26 @@ Items: {
 		DisplayName: シティ・バスター
 		Tooltip:
 			'''
-			広い範囲を問答無用で破壊する
-			壁は破壊しない
+			爆弾の上方128×128の範囲のブロックを破壊する
+			所持する最強のツルハシの採掘力を使う
+			起爆まで10秒　<right>で解除できる
 			使用は自己責任で
-			'''
-	}
-
-	DoubleObsidianInstabridge: {
-		DisplayName: 黒曜石の二重即席架橋装置
-		Tooltip:
-			'''
-			使用すると、カーソルの高さに1つ、カーソルから20マス上の位置に1つ
-			合計2つの高さの黒曜石の足場がワールドの両端まで作られる
-			また、2つの橋の間と、その上のエリア20マス内にあるものは消滅する
-			近くに重要な建物がある場合は使用しないこと
 			'''
 	}
 
 	GraveBuster: {
 		DisplayName: 墓荒らし装置
-		Tooltip: 広範囲の墓石を破壊する
+		Tooltip: 360×360の範囲にある墓石を破壊する
 	}
 
 	HalfInstavator: {
 		DisplayName: 即席ハーフヘルベーター
 		Tooltip:
 			'''
-			瞬時にロープ付きの縦穴を作る
-			エリア内にあるものは消滅する
-			一定の深さ以下は掘らない
-			下に重要な建物がある場合は使用しないこと
+			爆弾を落とし、地下世界への縦穴を途中まで瞬時に掘る
+			一定の深さより下には掘らない
+			所持する最強のツルハシの採掘力を使う
+			使用は自己責任で
 			'''
 	}
 
@@ -805,12 +294,8 @@ Items: {
 		DisplayName: 即席架橋装置
 		Tooltip:
 			'''
-			ワールドの両端まで木の足場の橋を架ける
-			足場の真上のエリア内にあるものは消滅する
-			橋はカーソルの高さに作成される
-			近くに重要な建物がある場合は使用しないこと
-			右クリックで橋を架けずにエリア内にあるものだけ消し去ることができる
-			使用は自己責任で
+			カーソルの位置に長さ制限なしで足場の橋を架ける
+			ブロックは破壊せず、固形ブロックに当たると止まる
 			'''
 	}
 
@@ -818,10 +303,8 @@ Items: {
 		DisplayName: トラックメーカー
 		Tooltip:
 			'''
-			ワールドの両端まで線路を設置する
-			線路の真上のエリア内にあるものは消滅する
-			線路はカーソルの高さに作成される
-			近くに重要な建物がある場合は使用しないこと
+			カーソルの位置に長さ制限なしで線路を敷く
+			ブロックは破壊せず、固形ブロックに当たると止まる
 			'''
 	}
 
@@ -829,10 +312,9 @@ Items: {
 		DisplayName: 即席ヘルベーター
 		Tooltip:
 			'''
-			瞬時にロープ付きの整備された縦穴を作る
-			エリア内にあるものは消滅する
-			マップの最下層まで貫通する
-			下に重要な建物がある場合は使用しないこと
+			爆弾を落とし、地下世界までの縦穴を瞬時に掘る
+			所持する最強のツルハシの採掘力を使う
+			使用は自己責任で
 			'''
 	}
 
@@ -840,9 +322,9 @@ Items: {
 		DisplayName: リザードの即席爆弾
 		Tooltip:
 			'''
-			リザードの祭壇の前に立った状態で使用すると、リザードの祭壇の周囲にあるものを消滅させる
-			リザードのレンガはアクチュエーター化し、他は破壊する
-			プランテラを倒した後のジャングル神殿で使用できる
+			リザードの祭壇の前で使うと周囲に空間を作る
+			リザードのレンガはアクチュエーターで無効化し、それ以外のブロックは破壊する
+			プランテラ撃破後、ジャングルの寺院内でのみ使用できる
 			'''
 	}
 
@@ -850,8 +332,8 @@ Items: {
 		DisplayName: 小さな即席架橋装置
 		Tooltip:
 			'''
-			カーソルの位置に木の足場の橋を架ける
-			ブロックを破壊しない
+			カーソルの位置に最大400ブロックの長さの足場の橋を架ける
+			ブロックは破壊せず、固形ブロックに当たると止まる
 			'''
 	}
 
@@ -859,10 +341,8 @@ Items: {
 		DisplayName: 黒曜石の即席架橋装置
 		Tooltip:
 			'''
-			ワールドの両端まで黒曜石の足場の橋を架ける
-			足場の真上のエリア内にあるものは消滅する
-			橋はカーソルの高さに作成される
-			近くに重要な建物がある場合は使用しないこと
+			カーソルの位置に長さ制限なしで黒曜石の足場の橋を架ける
+			ブロックは破壊せず、固形ブロックに当たると止まる
 			'''
 	}
 
@@ -871,8 +351,18 @@ Items: {
 		Tooltip:
 			'''
 			何度でも使用できる
-			足元の足場に等間隔でオムニステーションを設置する 
-			注：足場は付属しません！
+			足元の足場にオムニステーションを設置する
+			足場自体は作らない！
+			'''
+	}
+
+	OmniBridgifier2: {
+		DisplayName: 架橋用オムニステーション設置補助装置
+		Tooltip:
+			'''
+			何度でも使用できる
+			足元の足場にオムニステーションを設置する
+			足場自体は作らない！
 			'''
 	}
 
@@ -880,9 +370,10 @@ Items: {
 		DisplayName: 戦いの角笛
 		Tooltip:
 			'''
-			左クリックで敵の出現率を10倍にし、
-			右クリックで敵の出現率を低下させる
-			ゲームの進行に応じて低下効果が強くなる
+			左クリックで敵の出現率の上昇を切り替える
+			右クリックで敵の出現率の低下を切り替える
+			イベント中は効果が弱まる
+			インベントリ内でアイテムを右クリックしてもモードを切り替えられる
 			'''
 		Battle: 闘争
 		Calming: 平穏
@@ -895,9 +386,10 @@ Items: {
 		DisplayName: デスフルーツ
 		Tooltip:
 			'''
-			左クリックでライフクリスタルか、ライフフルーツの量を1回減らす
-			両方が0の場合、最大ライフを20減少させ、最低で20まで減少させる
-			右クリックで、この効果を1回分戻すことができる
+			[c/ff0000:デバッグアイテム]
+			左クリックで使用済みのライフクリスタルを1個分減らす（ライフフルーツを使用済みならそちらを優先）
+			両方とも0の場合は基本最大ライフを20減らす（下限20）
+			右クリックで基本最大ライフの減少を1回分取り消す　減少していない場合はライフフルーツの効果をすべて取り除く
 			'''
 	}
 
@@ -905,25 +397,27 @@ Items: {
 		DisplayName: 調査完了
 		Tooltip:
 			'''
-			デバッグアイテム
-			全てのアイテムを調査する
+			[c/ff0000:デバッグアイテム]
+			すべてのアイテムを調査する
 			'''
 		ResearchText: 調査済みのアイテム： {0}個
 	}
 
-
 	MapViewer: {
 		DisplayName: 失われし王の偉大なる祖先に伝わる古代の地図
-		Tooltip: マップ全体を開示する（マルチプレイの場合は一定範囲を表示する）
+		Tooltip:
+			'''
+			マップ全体を明らかにする
+			マルチプレイではマップの一部のみを明らかにする
+			'''
 	}
 
 	ModeToggle: {
 		DisplayName: 世界のトークン
 		Tooltip:
 			'''
-			何度でも使用できる
-			左クリックで難易度を切り替える、使用するごとに難易度が循環する
-			右クリックでジャーニーモードに切り替える（マルチプレイで問題が発生する可能性がある）
+			左クリックで難易度を順番に切り替える
+			右クリックでジャーニーモードを切り替える（マルチプレイでは問題が発生する場合がある）
 			'''
 		Journey: ジャーニーモードが有効になった！
 		Normal: ノーマルモードが有効になった！
@@ -935,12 +429,12 @@ Items: {
 		DisplayName: 携帯魔法の日時計
 		Tooltip:
 			'''
-			何度でも使用できる
-			左クリックで時間を変更する
-			夜明け、正午、夕暮れ、真夜中を順に切り替える  
-			右クリックで魔法の日時計の効果が発動する
-			夜明けになるごとに、旅商人の品揃えがリセットされる
-			ボスが出現中に使用するとクールダウンが発生する
+			左クリックで時刻を瞬時に変更する
+			夜明け、正午、夕暮れ、真夜中の順に切り替わる
+			右クリックで魔法の日時計の効果を発動する
+			魔法の日時計のクールダウンは1日
+			ボスがいる間は使用速度が低下する
+			夜明けに切り替えると旅商人の品揃えがリセットされる
 			'''
 	}
 
@@ -948,8 +442,8 @@ Items: {
 		DisplayName: パイロンクリーナー
 		Tooltip:
 			'''
-			全てのパイロン周辺を浄化する
-			聖域のパイロンには[i:781]青の環境変更液を、それ以外には[i:780]緑の環境変更液を使用する
+			すべてのパイロンの周囲を浄化する
+			聖域のパイロンには環境変更液（青）、他には環境変更液（緑）を使う
 			'''
 	}
 
@@ -958,10 +452,10 @@ Items: {
 		Tooltip:
 			'''
 			カーソルの位置に改良型ダミーを出現させる
-			通常のターゲットダミーと同じだが、ミニオンが敵と認識し、追尾効果のある武器は検知する
-			命中時の追加効果も発動する 
-			右クリックで設置した全ての改良型ダミーを削除できる
-			最大50体まで改良型ダミーを出現させることができる
+			ミニオンや追尾する飛び道具の標的になり、命中時の効果も発動する
+			<right>ですべての改良型ダミーを撤去する
+			同時に最大50体まで出現させられる
+			ボス戦中は改良型ダミーが無効になる
 			'''
 	}
 
@@ -981,7 +475,7 @@ Items: {
 	}
 
 	CrimsonRenewalSupreme: {
-		DisplayName:  究極の変更濃縮液（赤）
+		DisplayName: 究極の変更濃縮液（赤）
 		Tooltip: ワールド全体を真紅で汚染する
 	}
 
@@ -991,7 +485,7 @@ Items: {
 	}
 
 	HallowRenewalSupreme: {
-		DisplayName:  究極の変更濃縮液（青）
+		DisplayName: 究極の変更濃縮液（青）
 		Tooltip: ワールド全体を聖域に変化させる
 	}
 
@@ -1001,7 +495,7 @@ Items: {
 	}
 
 	MushroomRenewalSupreme: {
-		DisplayName:  究極の変更濃縮液（藍）
+		DisplayName: 究極の変更濃縮液（藍）
 		Tooltip: ワールドの全ての泥ブロックに光るキノコを発生させる
 	}
 
@@ -1011,7 +505,7 @@ Items: {
 	}
 
 	PurityRenewalSupreme: {
-		DisplayName:  究極の変更濃縮液（緑）
+		DisplayName: 究極の変更濃縮液（緑）
 		Tooltip: ワールド全体のブロックを正常にする
 	}
 
@@ -1021,7 +515,7 @@ Items: {
 	}
 
 	SnowRenewalSupreme: {
-		DisplayName:  究極の変更濃縮液（白）
+		DisplayName: 究極の変更濃縮液（白）
 		Tooltip: ワールド全体を雪原にする
 	}
 
@@ -1031,7 +525,7 @@ Items: {
 	}
 
 	SandRenewalSupreme: {
-		DisplayName:  究極の変更濃縮液（黄）
+		DisplayName: 究極の変更濃縮液（黄）
 		Tooltip: ワールド全体を砂漠にする
 	}
 
@@ -1041,13 +535,8 @@ Items: {
 	}
 
 	DirtRenewalSupreme: {
-		DisplayName:  究極の変更濃縮液（茶）
+		DisplayName: 究極の変更濃縮液（茶）
 		Tooltip: ワールド全体を森林にする
-	}
-
-	Abeemination2: {
-		DisplayName: 泣きっ面のハチ
-		Tooltip: どのバイオームでも女王蜂を召喚できる
 	}
 
 	Anemometer: {
@@ -1062,7 +551,11 @@ Items: {
 
 	BetsyEgg: {
 		DisplayName: ドラゴンの卵
-		Tooltip: ベッツィを召喚する
+		Tooltip:
+			'''
+			ベッツィを召喚する
+			エターニアの水晶台の近くでのみ使用できる
+			'''
 	}
 
 	FestiveOrnament: {
@@ -1125,14 +618,14 @@ Items: {
 		DisplayName: パーティーの招待状
 		Tooltip:
 			'''
-			パーティの時間だ！
-			5人以上のNPCが居住しているなら使用できる
+			パーティが始まる！
+			使用するにはタウンNPCが5人以上必要
 			'''
 	}
 
 	PillarSummon: {
 		DisplayName: 外なる者たちのポータル
-		Tooltip: 宇宙からピラーたちを召喚する
+		Tooltip: 天界の柱を召喚する
 	}
 
 	RunawayProbe: {
@@ -1170,53 +663,27 @@ Items: {
 
 	WeatherBalloon: {
 		DisplayName: 気象観測用バルーン
-		Tooltip: 雨が降り始める
-	}
-
-	CelestialSigil2: {
-		DisplayName: 宇宙のシジル
-		Tooltip: 即時にムーンロードを召喚する
-	}
-
-	DeerThing2: {
-		DisplayName: 異様なシカの頭骨
-		Tooltip: どのバイオームでもディアクロップスを召喚できる
+		Tooltip: 雷雨が始まる
 	}
 
 	AmalgamatedSkull: {
 		DisplayName: 融合した骸骨
-		Tooltip:
-			'''
-			スケルトン・ガンナーを召喚
-			夜間か地下で使用できる
-			'''
+		Tooltip: ダンジョンの銃を持つスケルトンの出現率が大幅に上昇する
 	}
 
 	AmalgamatedSpirit: {
 		DisplayName: 融合した霊魂
-		Tooltip:
-			'''
-			スケルトンメイジを召喚する
-			夜間か地下で使用できる
-			'''
+		Tooltip: ダンジョンの魔法を使うスケルトンの出現率が大幅に上昇する
 	}
 
 	AthenianIdol: {
 		DisplayName: アテネの偶像
-		Tooltip:
-			'''
-			メデューサを召喚する
-			夜間か地下で使用できる
-			'''
+		Tooltip: メデューサの出現率が大幅に上昇する
 	}
 
 	AttractiveOre: {
 		DisplayName: 魅力的な鉱石
-		Tooltip:
-			'''
-			アンデッドマイナーを召喚する
-			夜間か地下で使用できる
-			'''
+		Tooltip: アンデッドマイナーの出現率が大幅に上昇する
 	}
 
 	BloodSushiPlatter: {
@@ -1224,7 +691,7 @@ Items: {
 		Tooltip:
 			'''
 			ドレッドノーチラスを召喚する
-			ブラッドムーンの夜に使用できる
+			ブラッドムーン中のみ使用できる
 			'''
 	}
 
@@ -1233,121 +700,88 @@ Items: {
 		Tooltip:
 			'''
 			血液ウナギを召喚する
-			ブラッドムーンの夜に使用できる
+			ブラッドムーン中のみ使用できる
 			'''
 	}
 
 	CloudSnack: {
 		DisplayName: 雲のおやつ
-		Tooltip: ワイバーンを召喚する
+		Tooltip: ワイバーンの出現率が大幅に上昇する
 	}
 
 	ClownLicense: {
 		DisplayName: ピエロのライセンス
-		Tooltip:
-			'''
-			ピエロを召喚する
-			夜間か地下で使用できる
-			'''
+		Tooltip: ピエロの出現率が大幅に上昇する
 	}
 
 	CoreoftheFrostCore: {
 		DisplayName: フロストコアのコア
-		Tooltip: アイスゴーレムを召喚する
+		Tooltip: アイスゴーレムの出現率が大幅に上昇する
 	}
 
 	CorruptChest: {
-		DisplayName: 不浄のミミック
+		DisplayName: 不浄ミミック
 		Tooltip: 不浄ミミックを召喚する
 	}
 
 	CrimsonChest: {
-		DisplayName: 真紅のミミック
+		DisplayName: 真紅ミミック
 		Tooltip: 真紅ミミックを召喚する
 	}
 
 	DemonicPlushie: {
 		DisplayName: 悪魔のぬいぐるみ
-		Tooltip:
-			'''
-			レッドデビルを召喚する
-			地下世界で使用できる
-			'''
+		Tooltip: レッドデビルの出現率が大幅に上昇する
 	}
 
 	DilutedRainbowMatter: {
-		DisplayName: 希釈された虹色の物質
-		Tooltip: レインボースライムを召喚する
+		DisplayName: 希釈された虹の物質
+		Tooltip: レインボースライムの出現率が大幅に上昇する
 	}
 
 	Eggplant: {
 		DisplayName: なすび
-		Tooltip:
-			'''
-			ドクターボーンズを召喚する
-			夜間か地下で使用できる
-			'''
+		Tooltip: ドクターボーンズの出現率が大幅に上昇する
 	}
 
 	ForbiddenForbiddenFragment: {
 		DisplayName: 禁断の禁じられた破片
-		Tooltip: サンドエレメンタルを召喚する
+		Tooltip: サンドエレメンタルの出現率が大幅に上昇する
 	}
 
 	GnomeHat: {
 		DisplayName: ノームの帽子
-		Tooltip: ノームを召喚する
+		Tooltip: ノームの出現率が大幅に上昇する
 	}
 
 	GoblinScrap: {
-		DisplayName: ゴブリンのガラクタ
-		Tooltip: ゴブリンスカウトを召喚する
-	}
-
-	GoldenSlimeCrown: {
-		DisplayName: 黄金のスライムクラウン
-		Tooltip: ゴールデンスライムを召喚する
+		DisplayName: ゴブリンスカウトのクッキー
+		Tooltip: ゴブリンスカウトの出現率が大幅に上昇する
 	}
 
 	GrandCross: {
 		DisplayName: 聖十字
-		Tooltip:
-			'''
-			パラディンを召喚する
-			夜間か地下で使用できる
-			'''
+		Tooltip: パラディンの出現率が大幅に上昇する
 	}
 
 	HallowChest: {
-		DisplayName: 聖なるミミック
+		DisplayName: 聖域ミミック
 		Tooltip: 聖域ミミックを召喚する
 	}
 
 	HeartChocolate: {
 		DisplayName: ニンフの義理チョコレート
-		Tooltip:
-			'''
-			ニンフを召喚する
-			夜間か地下で使用できる
-			'''
+		Tooltip: ロストガールの出現率が大幅に上昇する
 	}
 
 	HemoclawCrab: {
 		DisplayName: ヘモクロウ・クラブ
-		Tooltip:
-			'''
-			ヘモゴブリンシャークを召喚する
-			ブラッドムーンの夜に使用できる
-			'''
+		Tooltip: ブラッドムーン中にエサとして使うとヘモゴブリンシャークか血液ウナギを召喚する
 	}
 
 	HolyGrail: {
 		DisplayName: 聖杯
-		Tooltip:
-			'''
-			ティムを召喚する
-			夜間か地下で使用できる
-			'''
+		Tooltip: ティムの出現率が大幅に上昇する
 	}
 
 	JungleChest: {
@@ -1357,44 +791,32 @@ Items: {
 
 	LeesHeadband: {
 		DisplayName: リーの鉢巻
-		Tooltip:
-			'''
-			ボーン・リーを召喚する
-			夜間か地下で使用できる
-			'''
+		Tooltip: ボーン・リーの出現率が大幅に上昇する
 	}
 
 	MothLamp: {
 		DisplayName: モス・ランプ
-		Tooltip: モスを召喚する
+		Tooltip: モスの出現率が大幅に上昇する
 	}
 
 	MothronEgg: {
 		DisplayName: モスロンの卵
-		Tooltip:
-			'''
-			モスロンを召喚する
-			日食中に使用できる
-			'''
+		Tooltip: モスロンの出現率が大幅に上昇する
 	}
 
 	Pincushion: {
 		DisplayName: 針クッション
-		Tooltip:
-			'''
-			ネイルヘッドを召喚する
-			日食中に使用できる
-			'''
+		Tooltip: ネイルヘッドの出現率が大幅に上昇する
 	}
 
 	PinkSlimeCrown: {
-		DisplayName: 桜桃のスライムクラウン
-		Tooltip: ピンキーを召喚する
+		DisplayName: ピンクのスライムティアラ
+		Tooltip: ピンキーの出現率が大幅に上昇する
 	}
 
 	PirateFlag: {
 		DisplayName: 海賊の旗
-		Tooltip: 海賊のキャプテンを召喚する
+		Tooltip: 海賊のキャプテンの出現率が大幅に上昇する
 	}
 
 	PlunderedBooty: {
@@ -1404,25 +826,17 @@ Items: {
 
 	RuneOrb: {
 		DisplayName: ルーン・オーブ
-		Tooltip:
-			'''
-			ルーンウィザードを召喚する
-			夜間か地下で使用できる
-			'''
+		Tooltip: ルーンウィザードの出現率が大幅に上昇する
 	}
 
-	ShadowflameIcon: {
+	ShadowflameIdol: {
 		DisplayName: シャドウフレイムの偶像
-		Tooltip:
-			'''
-			ゴブリンウォーロックを召喚する
-			ゴブリンの侵略中で使用できる
-			'''
+		Tooltip: ゴブリンウォーロックの出現率が大幅に上昇する
 	}
 
 	SlimyLockBox: {
 		DisplayName: ねっちょりした錠前
-		Tooltip: ダンジョンスライムを召喚する
+		Tooltip: ダンジョンスライムの出現率が大幅に上昇する
 	}
 
 	SuspiciousLookingChest: {
@@ -1430,59 +844,14 @@ Items: {
 		Tooltip:
 			'''
 			ミミックを召喚する
-			雪原だとアイスミミックを召喚する
+			雪原で使うとアイスミミックを召喚する
 			'''
 		HardmodeLock: ハードモードでのみ使用可能
 	}
 
 	SuspiciousLookingLure: {
 		DisplayName: 怪しげなルアー
-		Tooltip:
-			'''
-			ﾜﾝﾀﾞﾘﾝｸﾞｱｲﾌｨｯｼｭとゾンビマーマンを召喚する
-			夜間で使用できる
-			'''
-	}
-
-	WormSnack: {
-		DisplayName: ワームのおやつ
-		Tooltip:
-			'''
-			ジャイアントワームを召喚する
-			ハードモードだとディガーを召喚する
-			地下で使用できる
-			'''
-	}
-
-	GoreySpine: {
-		DisplayName: シミの目立つ脊椎
-		Tooltip: クトゥルフの脳を召喚する
-	}
-
-	MechEye: {
-		DisplayName: たぶん機械の目玉
-		Tooltip: ツインズを召喚する
-	}
-
-	MechSkull: {
-		DisplayName: おそらく機械の骸骨
-		Tooltip: スケルトロンプライムを召喚する
-	}
-
-	MechWorm: {
-		DisplayName: きっと機械のワーム
-		Tooltip: デストロイヤーを召喚する
-	}
-
-	AncientSeal: {
-		DisplayName: いにしえの封印
-		Tooltip:
-			'''
-			ムーンロードを倒すとミュータントから買うことができる
-			[c/FF0000:全てのボスとModボスを召喚する]
-			夜間で使用できる
-			[c/FF0000:使用は自己責任で]
-			'''
+		Tooltip: ブラッドムーン中にエサとして使うとゾンビマーマンかワンダリングアイフィッシュを召喚する
 	}
 
 	CultistSummon: {
@@ -1490,18 +859,7 @@ Items: {
 		Tooltip:
 			'''
 			狂気の崇拝者を召喚する
-			狂気の崇拝者を撃破済みなら、倒しても宇宙のピラーたちを召喚しない
-			'''
-	}
-
-	DeathBringerFairy: {
-		DisplayName: デスブリンガー・フェアリー
-		Tooltip:
-			'''
-			ハードモード前の全てのボスとModボスを召喚する
-			夜間で使用できる
-			一部のボスは、適したバイオームにいる場合にのみ召喚される
-			[c/FF0000:使用は自己責任で]
+			狂気の崇拝者をすでに倒したことがある場合、再び倒しても天界の柱は出現しない
 			'''
 	}
 
@@ -1510,26 +868,7 @@ Items: {
 		Tooltip:
 			'''
 			ウォールオブフレッシュを召喚する
-			[c/FF0000:必ず地下世界で使用すること]
-			'''
-	}
-
-	JellyCrystal: {
-		DisplayName: クリスタルスライムクラウン
-		Tooltip: クイーンスライムを召喚する
-	}
-
-	MechanicalAmalgam: {
-		DisplayName: 融合した機械
-		Tooltip: ツインズ、デストロイヤー、スケルトロンプライムを同時に召喚する
-	}
-
-	MutantVoodoo: {
-		DisplayName: ミュータントのブードゥー人形
-		Tooltip:
-			'''
-			全てのボスを召喚する
-			夜間で使用できる
+			必ず地下世界で使うこと
 			'''
 	}
 
@@ -1547,207 +886,197 @@ Items: {
 		DisplayName: 怪しい頭蓋骨
 		Tooltip:
 			'''
-			夜間に使うとスケルトロンを仕立屋を殺さずに召喚する
-			昼間に使うとダンジョンガーディアンを召喚する
+			夜間は仕立屋を殺さずにスケルトロンを召喚する
+			昼間はダンジョンガーディアンを召喚する
 			'''
-	}
-
-	SlimyCrown: {
-		DisplayName: ぬめった政令書
-		Tooltip: キングスライムを召喚する
-	}
-
-	SuspiciousEye: {
-		DisplayName: 間違いなく疑わしい目
-		Tooltip: クトゥルフの目を召喚する
 	}
 
 	EnergizerBee: {
-		DisplayName: ローヤルエネルゲイザー
+		DisplayName: ローヤルエナジャイザー
 		Tooltip:
 			'''
-			10個の{$OverloadBee.DisplayName}をまとめて使用すると入手できる
+			10個の膨れた幼虫をまとめて使用すると入手できる
 			「蜂蜜のような香り」
 			'''
 	}
 
 	EnergizerBetsy: {
-		DisplayName: 龍のエネルゲイザー
+		DisplayName: 龍のエナジャイザー
 		Tooltip:
 			'''
-			10個の{$OverloadBetsy.DisplayName}をまとめて使用すると入手できる
+			ドラゴンの卵トレイを10個まとめて使用すると入手できる
 			「三千年待った気分だ」
 			'''
 	}
 
 	EnergizerBrain: {
-		DisplayName: 天才的なエネルゲイザー
+		DisplayName: 天才的なエナジャイザー
 		Tooltip:
 			'''
-			10個の{$OverloadBrain.DisplayName}をまとめて使用すると入手できる
+			10個の台風の脳をまとめて使用すると入手できる
 			「You are a browser crusher! ahahaha ahaha a ahahaha...」
 			'''
 	}
 
 	EnergizerCultist: {
-		DisplayName: 狂気のエネルゲイザー
+		DisplayName: 狂気のエナジャイザー
 		Tooltip:
 			'''
-			10個の{$OverloadCultist.DisplayName}をまとめて使用すると入手できる
+			10個の狂信者の狂気をまとめて使用すると入手できる
 			「あなたはおそらく狂っている」
 			'''
 	}
 
 	EnergizerDarkMage: {
-		DisplayName: ミステリアスなエネルゲイザー
+		DisplayName: ミステリアスなエナジャイザー
 		Tooltip:
 			'''
-			10個の{$OverloadDarkMage.DisplayName}をまとめて使用すると入手できる
+			10個の本当に読んじゃダメな書をまとめて使用すると入手できる
 			「千年間待った気分だ」
 			'''
 	}
 
 	EnergizerDeer: {
-		DisplayName: シカトされたエネルゲイザー
+		DisplayName: シカトされたエナジャイザー
 		Tooltip:
 			'''
-			10個の{$OverloadDeer.DisplayName}をまとめて使用すると入手できる
+			10個の合併した鹿をまとめて使用すると入手できる
 			「おなか
 			  へた」
 			'''
 	}
 
 	EnergizerDestroy: {
-		DisplayName: 破壊のエネルゲイザー
+		DisplayName: 破壊のエナジャイザー
 		Tooltip:
 			'''
-			10個の{$OverloadDestroyer.DisplayName}をまとめて使用すると入手できる
+			10個の地震アクチュエータをまとめて使用すると入手できる
 			「子供たちを壊したくなる機械、デストロイヤッ！」
 			'''
 	}
 
 	EnergizerDG: {
-		DisplayName: 骨のあるエネルゲイザー・エクストラ
+		DisplayName: 骨のあるエナジャイザー・エクストラ
 		Tooltip:
 			'''
-			10個の{$OverloadSkele.DisplayName}をまとめて使用すると入手できる
+			10個の骸骨のネックレスをまとめて使用すると入手できる
 			「意地悪な牛を思い出す」
 			'''
 	}
 
 	EnergizerEmpress: {
-		DisplayName: 妖精のエネルゲイザー
+		DisplayName: 妖精のエナジャイザー
 		Tooltip:
 			'''
-			10個の{$OverloadEmpress.DisplayName}をまとめて使用すると入手できる
+			10個の瓶詰のプリズマカゲロウをまとめて使用すると入手できる
 			「部屋を明るくして、離れてみてください」
 			'''
 	}
 
 	EnergizerEye: {
-		DisplayName: 光学的なエネルゲイザー
+		DisplayName: 光学的なエナジャイザー
 		Tooltip:
 			'''
-			10個の{$OverloadEye.DisplayName}をまとめて使用すると入手できる
+			10個の融合した目玉をまとめて使用すると入手できる
 			「あなたと自宅を監視することが趣味です」
 			'''
 	}
 
 	EnergizerFish: {
-		DisplayName: とれたてピチピチのエネルゲイザー
+		DisplayName: とれたてピチピチのエナジャイザー
 		Tooltip:
 			'''
-			10個の{$OverloadFish.DisplayName}をまとめて使用すると入手できる
+			10個の特盛トリュフワームをまとめて使用すると入手できる
 			「とても満足しているようだ」
 			'''
 	}
 
 	EnergizerGolem: {
-		DisplayName: 電池のエネルゲイザー
+		DisplayName: 電池のエナジャイザー
 		Tooltip:
 			'''
-			10個の{$OverloadGolem.DisplayName}をまとめて使用すると入手できる
+			10個のリザードのスーパー電池をまとめて使用すると入手できる
 			「単三電池だったらよかったのに」
 			'''
 	}
 
 	EnergizerMoon: {
-		DisplayName: 月のエネルゲイザー
+		DisplayName: 月のエナジャイザー
 		Tooltip:
 			'''
-			10個の{$OverloadMoon.DisplayName}をまとめて使用すると入手できる
+			10個のルーンの碑文をまとめて使用すると入手できる
 			「ムンロは、チーズがたべたいだけなのです！」
 			'''
 	}
 
 	EnergizerPlant: {
-		DisplayName: 葉のエネルゲイザー
+		DisplayName: 葉のエナジャイザー
 		Tooltip:
 			'''
-			10個の{$OverloadPlant.DisplayName}をまとめて使用すると入手できる
+			10個のジャングルの核をまとめて使用すると入手できる
 			「いつか葉が茂って、根っこは大きく育って」
 			'''
 	}
 
 	EnergizerPrime: {
-		DisplayName: プレミアムエネルゲイザー
+		DisplayName: プレミアムエナジャイザー
 		Tooltip:
 			'''
-			10個の{$OverloadPrime.DisplayName}をまとめて使用すると入手できる
+			10個のプレミアム操縦チップをまとめて使用すると入手できる
 			「広告がなくなった気分」
 			'''
 	}
 
 	EnergizerQueenSlime: {
-		DisplayName: 水晶のエネルゲイザー
+		DisplayName: 水晶のエナジャイザー
 		Tooltip:
 			'''
-			10個の{$OverloadQueenSlime.DisplayName}をまとめて使用すると入手できる
+			10個の荒れ狂う女王の宝核をまとめて使用すると入手できる
 			「とてもぬるぬるする」
 			'''
 	}
 
 	EnergizerSkele: {
-		DisplayName: 骨のあるエネルゲイザー
+		DisplayName: 骨のあるエナジャイザー
 		Tooltip:
 			'''
-			10個の{$OverloadSkele.DisplayName}をまとめて使用すると入手できる
+			10個の骸骨のネックレスをまとめて使用すると入手できる
 			「牛を連想させる」
 			'''
 	}
 
 	EnergizerSlime: {
-		DisplayName: べとべとしたエネルゲイザー
+		DisplayName: べとべとしたエナジャイザー
 		Tooltip:
 			'''
-			10個の{$OverloadSlimeCrown.DisplayName}をまとめて使用すると入手できる
+			10個の王気取りのスライムクラウンをまとめて使用すると入手できる
 			「少しぬるぬるした感じがする」
 			'''
 	}
 
 	EnergizerTwins: {
-		DisplayName: 兄弟のエネルゲイザー
+		DisplayName: 兄弟のエナジャイザー
 		Tooltip:
 			'''
-			10個の{$OverloadTwins.DisplayName}をまとめて使用すると入手できる
+			10個の全焦点レンズをまとめて使用すると入手できる
 			「兄弟といえば赤と緑」
 			'''
 	}
 
 	EnergizerWall: {
-		DisplayName: ウォーリーのエネルゲイザー
+		DisplayName: ウォーリーのエナジャイザー
 		Tooltip:
 			'''
-			10個の{$OverloadWall.DisplayName}をまとめて使用すると入手できる
+			10個の在庫処分の人形セットをまとめて使用すると入手できる
 			「ウォールを探せ！」
 			'''
 	}
 
 	EnergizerWorm: {
-		DisplayName: うねうねエネルゲイザー
+		DisplayName: うねうねエナジャイザー
 		Tooltip:
 			'''
-			10個の{$OverloadWorm.DisplayName}をまとめて使用すると入手できる
+			10個のワームのご馳走をまとめて使用すると入手できる
 			「少し糸を引いている」
 			'''
 	}
@@ -1758,7 +1087,7 @@ Items: {
 	}
 
 	OverloadBetsy: {
-		DisplayName: ドラゴンの卵の10個セット
+		DisplayName: ドラゴンの卵トレイ
 		Tooltip: 圧縮強化されたベッツィを召喚する
 	}
 
@@ -1787,15 +1116,6 @@ Items: {
 		Tooltip: 圧縮強化されたデストロイヤーを召喚する
 	}
 
-	OverloadedSlimeRain: {
-		DisplayName: 超べとべとした気圧計
-		Tooltip:
-			'''
-			オーバーロードしたスライムレインを開始する。
-			もう一度使用するか中止されるまでスライムが降り注ぎ続ける
-			'''
-	}
-
 	OverloadEmpress: {
 		DisplayName: 瓶詰のプリズマカゲロウ
 		Tooltip: 圧縮強化された光の女帝を召喚する
@@ -1805,21 +1125,23 @@ Items: {
 		DisplayName: オーバーローダー
 		Tooltip:
 			'''
-			ボス圧縮召喚アイテムのクラフトに使用する
-			圧縮召喚アイテムは、使用するとスタックしている分をまとめて消費する(最大10個まで)
+			ボス圧縮召喚アイテムの作成に使用する
+			使用するとスタック内の召喚アイテムを最大10個までまとめて消費する
 			消費数が多いほどボスが強くなる
-			5個以上消費すると、ボスの行動スピードが速くなる
-			消費1つにつきトレジャーバッグを5個ドロップ
-			消費3つにつきトロフィーを1個ドロップ
-			10個消費でエネルゲイザーをドロップ
+			ボスによって段階に応じた移動制限を受ける
+			消費1個につきトレジャーバッグを5個ドロップする
+			消費3個につきトロフィーを1個ドロップする
+			消費10個につきエナジャイザーを1個ドロップする
 			'''
 	}
 
-	OverloaderRewards: 
-			'''	
-			ボスを倒すと、{0}個のトレジャーバッグ、{1}個のトロフィー、{2}個のエネルゲイザーをドロップする
-			（スタック数に応じて報酬が増加）
-			'''
+	OverloaderRewards:
+		'''
+		使用するとスタック内の召喚アイテムを最大10個までまとめて消費する
+		消費数が多いほどボスが強くなる
+		ボスによって段階に応じた移動制限を受ける
+		ボスを倒すとトレジャーバッグ{0}個、トロフィー{1}個、エナジャイザー{2}個をドロップする（スタック数に応じて報酬が増加）
+		'''
 
 	OverloadEye: {
 		DisplayName: 融合した目玉
@@ -1831,50 +1153,14 @@ Items: {
 		Tooltip: 圧縮強化されたデュークフィッシュロンを召喚する
 	}
 
-	OverloadFrostMoon: {
-		DisplayName: いけないプレゼント袋
-		Tooltip:
-			'''
-			オーバーロードしたフロストムーンを開始する
-			もう一度使用するか中止されるまで「プレゼント」は送られ続ける
-			'''
-	}
-
-	OverloadGoblins: {
-		DisplayName: ゴブリンの戦旗
-		Tooltip:
-			'''
-			オーバーロードしたゴブリンの軍団の襲来を開始する
-			もう一度使用するか中止されるまでゴブリンは攻撃をやめない
-			'''
-	}
-
 	OverloadGolem: {
 		DisplayName: リザードのスーパー電池
 		Tooltip: 圧縮強化されたゴーレムを召喚する
 	}
 
-	OverloadMartians: {
-		DisplayName: 火星との通信衛星
-		Tooltip:
-			'''
-			オーバーロードした火星の侵略を開始する。
-			もう一度使用するか中止されるまで火星人はあなたに興味を持ち続ける
-			'''
-	}
-
 	OverloadMoon: {
 		DisplayName: ルーンの碑文
 		Tooltip: 圧縮強化されたムーンロードを召喚する
-	}
-
-	OverloadPirates: {
-		DisplayName: 海賊のお宝
-		Tooltip:
-			'''
-			オーバーロードした海賊の襲撃を開始する
-			もう一度使用するか中止されるまで海賊は宝を諦められない
-			'''
 	}
 
 	OverloadPlant: {
@@ -1885,15 +1171,6 @@ Items: {
 	OverloadPrime: {
 		DisplayName: プレミアム操縦チップ
 		Tooltip: 圧縮強化されたスケルトロンプライムを召喚する
-	}
-
-	OverloadPumpkinMoon: {
-		DisplayName: 狂気のパンプキンムーンメダリオン
-		Tooltip:
-			'''
-			オーバーロードしたパンプキンムーンを開始する
-			もう一度使用するか中止されるまで収穫祭は終わらない
-			'''
 	}
 
 	OverloadQueenSlime: {
@@ -1931,18 +1208,13 @@ Items: {
 	}
 
 	TruffleWorm2: {
-		DisplayName: 香りの強いトリュフワーム
-		Tooltip: デュークフィッシュロンを釣りをせずに召喚できる
+		DisplayName: 濃縮トリュフワームオイル
+		Tooltip: 釣りをせずにデュークフィッシュロンを召喚できる
 	}
 
 	LihzahrdPowerCell2: {
 		DisplayName: リザードのバッテリーパック
-		Tooltip: ゴーレムをリザードの祭壇を使わずに召喚できる
-	}
-
-	WormyFood: {
-		DisplayName: おいしいワームのえさ
-		Tooltip: どのバイオームでもイーターオブワールドを召喚できる
+		Tooltip: リザードの祭壇を使わずにゴーレムを召喚できる
 	}
 
 	CrimsonAltar: {
@@ -1966,7 +1238,7 @@ Items: {
 
 	MutantToilet: {
 		DisplayName: ミュータントのトイレ
-		Tooltip: 「やめてくれ。」
+		Tooltip: 「やめてくれ」
 	}
 
 	EchPainting: {
@@ -1976,7 +1248,11 @@ Items: {
 
 	ElementalAssembler: {
 		DisplayName: エレメンタル・アセンブラー
-		Tooltip: 基本的な作業台として機能する
+		Tooltip:
+			'''
+			複数の特殊な作業台として機能する
+			「頭蓋骨に見られているようだ　怖い！」
+			'''
 	}
 
 	GoldenDippingVat: {
@@ -1986,7 +1262,11 @@ Items: {
 
 	MultitaskCenter: {
 		DisplayName: マルチタスクセンター
-		Tooltip: 基本的な作業台として機能する
+		Tooltip:
+			'''
+			複数の基本的な作業台として機能する
+			「生きているようにうなりを上げる」
+			'''
 	}
 
 	Omnistation: {
@@ -1994,9 +1274,8 @@ Items: {
 		Tooltip:
 			'''
 			何度でも使用できる
-			全てのバニラのバフを与える設置物の効果を付与する
-			触れると蜂蜜状態を与える
-			近くにいると運が大きく増加し、シュガー・ラッシュを得る
+			バニラのすべてのバフ設備の効果を得る
+			近くにいると運が大幅に上昇し、シュガー・ラッシュを得る
 			'''
 	}
 
@@ -2005,9 +1284,8 @@ Items: {
 		Tooltip:
 			'''
 			何度でも使用できる
-			全てのバニラのバフを与える設置物の効果を付与する
-			触れると蜂蜜状態を与える
-			近くにいると運が大きく上昇し、シュガー・ラッシュを得る
+			バニラのすべてのバフ設備の効果を得る
+			近くにいると運が大幅に上昇し、シュガー・ラッシュを得る
 			'''
 	}
 
@@ -2021,56 +1299,21 @@ Items: {
 		Tooltip:
 			'''
 			何度でも使用できる
-			一部のバニラのバフを与える設置物の効果を得る
+			バニラの一部のバフ設備の効果を得る
 			'''
 	}
 
-	SiblingPylon: {
-		DisplayName: 兄弟のパイロン
+	SpacePylon: {
+		DisplayName: 宇宙のパイロン
 		Tooltip:
 			'''
-			{$NPCs.Mutant.DisplayName}、{$NPCs.Abominationn.DisplayName}、{$NPCs.Deviantt.DisplayName}が近くにいる別のパイロンへテレポートできる
-			1種につき1つだけ設置することができる
+			近くにミュータント、アボミネーション、デビアントが揃っていると他のパイロンにテレポートできる
+			各種類につき1個だけ設置できる
 			'''
-	}
-
-	UnsafeBlueBrickWall: {
-		DisplayName: 危険な青いレンガの壁
-		Tooltip: エリア固有の敵を出現させる
-	}
-
-	UnsafeBlueSlabWall: {
-		DisplayName: 危険な青いスラブの壁
-		Tooltip: エリア固有の敵を出現させる
-	}
-
-	UnsafeBlueTileWall: {
-		DisplayName: 危険な青いタイルの壁
-		Tooltip: エリア固有の敵を出現させる
 	}
 
 	UnsafeGraniteWall: {
 		DisplayName: 危険な御影石の壁
-		Tooltip: エリア固有の敵を出現させる
-	}
-
-	UnsafeGreenBrickWall: {
-		DisplayName: 危険な緑レンガの壁
-		Tooltip: エリア固有の敵を出現させる
-	}
-
-	UnsafeGreenSlabWall: {
-		DisplayName: 危険な緑スラブの壁
-		Tooltip: エリア固有の敵を出現させる
-	}
-
-	UnsafeGreenTileWall: {
-		DisplayName: 危険な緑タイルの壁
-		Tooltip: エリア固有の敵を出現させる
-	}
-
-	UnsafeLihzahrdBrickWall: {
-		DisplayName: 危険なジャングル寺院の壁
 		Tooltip: エリア固有の敵を出現させる
 	}
 
@@ -2079,48 +1322,23 @@ Items: {
 		Tooltip: エリア固有の敵を出現させる
 	}
 
-	UnsafePinkBrickWall: {
-		DisplayName: 危険な桃レンガの壁
-		Tooltip: エリア固有の敵を出現させる
-	}
-
-	UnsafePinkSlabWall: {
-		DisplayName: 危険な桃スラブの壁
-		Tooltip: エリア固有の敵を出現させる
-	}
-
-	UnsafePinkTileWall: {
-		DisplayName: 危険な桃タイルの壁
-		Tooltip: エリア固有の敵を出現させる
-	}
-
-	UnsafeSpiderWall: {
-		DisplayName: 危険なクモの巣の壁
-		Tooltip: エリア固有の敵を出現させる
-	}
-
-	WalkingRick: {
-		DisplayName: 絵画『ウォーキング・リック』
-		Tooltip: 「キエン・R・オコ」
-	}
-
 	WoodenToken: {
 		DisplayName: 木のトークン
 		Tooltip: 「真の木材愛好家の証」
 	}
 
 	AbominationnBody: {
-		DisplayName: アボミネーションの体
+		DisplayName: アボミネーションのコート
 		Tooltip: ""
 	}
 
 	AbominationnMask: {
-		DisplayName: アボミネーションの頭
+		DisplayName: アボミネーションの中折れ帽
 		Tooltip: ""
 	}
 
 	AbominationnPants: {
-		DisplayName: アボミネーションのパンツ
+		DisplayName: アボミネーションのブーツ
 		Tooltip: ""
 	}
 
@@ -2129,19 +1347,14 @@ Items: {
 		Tooltip: ""
 	}
 
-	DevianttBody: {
-		DisplayName: デビアントの体
+	Bloodress: {
+		DisplayName: ブラッドレス
 		Tooltip: ""
 	}
 
-	DevianttMask: {
-		DisplayName: デビアントの頭
-		Tooltip: ""
-	}
-
-	DevianttPants: {
-		DisplayName: デビアントのパンツ
-		Tooltip: ""
+	MatthewVanity: {
+		DisplayName: マシュー
+		Tooltip: 「噛みつくかも」
 	}
 
 	LumberHat: {
@@ -2155,7 +1368,7 @@ Items: {
 	}
 
 	LumberjackMask: {
-		DisplayName: 木こりの頭
+		DisplayName: 木こりのマスク
 		Tooltip: ""
 	}
 
@@ -2165,17 +1378,17 @@ Items: {
 	}
 
 	MutantBody: {
-		DisplayName: ミュータントの体
+		DisplayName: 古代のミュータントの体
 		Tooltip: ""
 	}
 
 	MutantMask: {
-		DisplayName: ミュータントの頭
+		DisplayName: 古代のミュータントのマスク
 		Tooltip: ""
 	}
 
 	MutantPants: {
-		DisplayName: ミュータントのパンツ
+		DisplayName: 古代のミュータントのパンツ
 		Tooltip: ""
 	}
 
@@ -2183,69 +1396,69 @@ Items: {
 		DisplayName: ランバー・ジャックス
 		Tooltip:
 			'''
-			この武器で倒した敵が木材をドロップすることがある
+			この武器で攻撃を当てた敵は、倒された時に木材をドロップすることがある
 			「真の斧使いの英雄が使ったかつての武器」
 			'''
 	}
 
 	Abominationn: {
 		DisplayName: アボミネーション
-		Tooltip: 「俺もボスになれたらよかったんだがなぁ...」
+		Tooltip: 「相変わらず力ずくで突破できるまで危険に飛び込んでるみたいだな…」
 	}
 
 	Angler: {
 		DisplayName: 釣り人
-		Tooltip: 「君は役に立つ使いっパシリだ！」
+		Tooltip: 「キミは偉大なるパシリになれる！」
 	}
 
 	ArmsDealer: {
 		DisplayName: 武器商人
-		Tooltip: 「俺の銃に手を出すな、相棒！」
+		Tooltip: 「俺のエモノに触んなよ、相棒！」
 	}
 
 	Clothier: {
-		DisplayName: 仕立て屋
-		Tooltip: 「私を呪縛から解き放ってくれて、本当にありがとう」
+		DisplayName: 仕立屋
+		Tooltip: 「呪いから解放してくれてありがとう」
 	}
 
 	Cyborg: {
 		DisplayName: サイボーグ
-		Tooltip: 「かつては最高傑作とまで言われましたが、膝にある可動部に弾丸が衝突してしまい...」
+		Tooltip: 「アル発射物ガ運動機構ニ命中シタトキニ、探索効率ガ致命的ニ低下シテシマッタノデス」
 	}
 
 	Demolitionist: {
 		DisplayName: 爆破技師
-		Tooltip: 「死ぬにはいい日だ！」
+		Tooltip: 「吹き飛び日和だな！」
 	}
 
 	Deviantt: {
 		DisplayName: デビアント
-		Tooltip: 「苦しみを受け入れよ...ついでに買い物も受け入れて！」
+		Tooltip: 「私の倫理観が破産してるって？まさか、銀行には大人気だよ！」
 	}
 
 	Dryad: {
 		DisplayName: ドライアド
-		Tooltip: 「テラリアにはあなたが必要です！」
+		Tooltip: 「気をつけてね　テラリアにはあなたが必要なの！」
 	}
 
 	DyeTrader: {
 		DisplayName: 染料商人
-		Tooltip: 「あなたの着ている服は、あまりにも地味ですね...」
+		Tooltip: 「友よ、君の服はなんて地味なんだ」
 	}
 
 	GoblinTinkerer: {
-		DisplayName: ゴブリンのよろずや
-		Tooltip: 「リフォージの専門家をお探しですか？それなら僕にお任せください！少々お値段はしますが...」
+		DisplayName: ゴブリンのよろず屋
+		Tooltip: 「ガジェット通をお探しかい？このゴブリンにお任せを！」
 	}
 
 	Golfer: {
 		DisplayName: ゴルファー
-		Tooltip: 「早起きは三文の得、早ホールインはスコアの得です」
+		Tooltip: 「早起きは三文の得　早くホールを回ればバーディーをとれるしね」
 	}
 
 	Guide: {
 		DisplayName: ガイド
-		Tooltip: 「この土地で生き残る方法を教えてくれる人がいるというが...この環境ではあまりにも出番がないのではないのだろうか」
+		Tooltip: 「この土地で生き残る術を教えてくれる人がどこかにいるらしい」
 	}
 
 	LumberJack: {
@@ -2255,47 +1468,47 @@ Items: {
 
 	Mechanic: {
 		DisplayName: メカニック
-		Tooltip: 「ワイヤーは常に必要量より多めに買うこと！」
+		Tooltip: 「ワイヤーは余分に買っておくようにね！」
 	}
 
 	Merchant: {
 		DisplayName: 商人
-		Tooltip: 「今ゴールドっておっしゃいました？ぜひお支払いしてほしいものですね」
+		Tooltip: 「金貨ですって？ぜひともお支払い頂きたいですね」
 	}
 
 	Mutant: {
 		DisplayName: ミュータント
-		Tooltip: 「私が味方でよかったね、本当に。」
+		Tooltip: 「君のその強くなりたいという思い…そういうところが私は好きなんだ」
 	}
 
 	Nurse: {
 		DisplayName: ナース
-		Tooltip: 「痛いところを教えてくれ」
+		Tooltip: 「どこが痛いのか、見せてみなさい」
 	}
 
 	Painter: {
 		DisplayName: 画家
-		Tooltip: 「私はターコイズブルーとブルーグリーンの違いを知っている、けどそれを説明するには時間がいくらあっても足りないな...」
+		Tooltip: 「ターコイズと青緑色の違いは知ってるけど、教えないよ」
 	}
 
 	PartyGirl: {
 		DisplayName: パーティーガール
-		Tooltip: 「話があるんだ。パーティーのことで。」
+		Tooltip: 「パーティを開く相談をしなくっちゃ」
 	}
 
 	Pirate: {
 		DisplayName: 海賊
-		Tooltip: 「俺の戦利品に手を出すな、この野郎！」
+		Tooltip: 「俺の戦利品から離れろ、この三下め！」
 	}
 
 	SantaClaus: {
 		DisplayName: サンタクロース
-		Tooltip: 「私が実在しないと思ったのか？」
+		Tooltip: 「なに？わしが現実にはいないと思ってたじゃと？」
 	}
 
 	SkeletonMerchant: {
 		DisplayName: 骸骨の商人
-		Tooltip: 「俺を見ると、みんな信じられないようなものを投げかけてくるんだ...欲しいなら売ってやるが？」
+		Tooltip: 「目を疑うだろうが、皆が俺にこんなものを投げつけてくるんだ…欲しけりゃ売ってやるよ」
 	}
 
 	Squirrel: {
@@ -2305,66 +1518,66 @@ Items: {
 
 	Steampunker: {
 		DisplayName: スチームパンカー
-		Tooltip: 「そのギアを見せてくれ！」
+		Tooltip: 「アンタのギア、見せてよ！」
 	}
 
 	Stylist: {
 		DisplayName: スタイリスト
-		Tooltip: 「今日は髪をとかした？」
+		Tooltip: 「今日はちょっとでも髪を梳いてきてくれたのかしら？」
 	}
 
 	Tavernkeep: {
-		DisplayName: バーテンダー
-		Tooltip: 「俺はここで何をしているんだろう...」
+		DisplayName: 居酒屋
+		Tooltip: 「俺はここで何をしているんだ…」
 	}
 
 	TaxCollector: {
-		DisplayName: 収税使
-		Tooltip: 「またお前か...は！？まだ金が欲しいのか？ちょっとは待てんのか！」
+		DisplayName: 収税吏
+		Tooltip: 「また来たのか？もっと金が欲しいのか！？」
 	}
 
 	TravellingMerchant: {
-		DisplayName: 行商人
-		Tooltip: 「見たこともない場所の商品を売っているよ！」
+		DisplayName: 旅商人
+		Tooltip: 「見たこともないようなものを売ってるよ！」
 	}
 
 	Truffle: {
 		DisplayName: トリュフ
-		Tooltip: 「この町の誰もに違和感を感じている」
+		Tooltip: 「ここのみんなは変わってるね」
 	}
 
 	WitchDoctor: {
 		DisplayName: 呪術医
-		Tooltip: 「我がどの医者かだと？呪術医だ」
+		Tooltip: 「我は手術医に非ず　我は呪術医なり」
 	}
 
 	Wizard: {
 		DisplayName: 魔法使い
-		Tooltip: 「耳からコインを出そうか？なに、いらない？そうか...」
+		Tooltip: 「お前さんの耳の後ろからコインを出現させようかの？嫌だ？残念じゃ」
 	}
 
 	Zoologist: {
 		DisplayName: 動物学者
-		Tooltip: 「動物が大好きなんだ」
+		Tooltip: 「ワタシは動物が本当に好きでね！」
 	}
 
 	Princess: {
 		DisplayName: プリンセス
-		Tooltip: 「ピンクは誰もが求める最高の色ですわ」
+		Tooltip: 「ピンク色はこれ以上ないぐらい素晴らしい色ですわ！」
 	}
 
 	TownDog: {
-		DisplayName: タウンドッグ
+		DisplayName: 飼いイヌ
 		Tooltip: ワン！
 	}
 
 	TownCat: {
-		DisplayName: タウンキャット
+		DisplayName: 飼いネコ
 		Tooltip: にゃーん！
 	}
 
 	TownBunny: {
-		DisplayName: タウンバニー
+		DisplayName: 飼いウサギ
 		Tooltip: （うさぎの鳴き声）
 	}
 
@@ -2373,8 +1586,8 @@ Items: {
 		Tooltip:
 			'''
 			何度でも使用できる
-			プレイヤーの足元の足場ににセミステーションを設置する
-			※橋自体は生成しません！
+			足元の足場にセミステーションを設置する
+			足場自体は作らない！
 			'''
 	}
 
@@ -2389,28 +1602,22 @@ Items: {
 			'''
 	}
 
-	
 	InstaPond: {
 		DisplayName: 即席湖
 		Tooltip:
 			'''
-			カーソルの位置に150x50の湖を作る
-			エリア内にあるものは消滅する
-			下に重要な建物がある場合は使用しないこと
+			爆弾を落とし、その下に25×15の池を作る
+			所持する最強のツルハシの採掘力を使う
+			使用は自己責任で
 			'''
 	}
 
 	KohaCrystal: {
 		DisplayName: コハ・クリスタル
-		Tooltip: 自身の最大マナをマナクリスタル1個分減らす
-	}
-
-	BigSuckPotion: {
-		DisplayName: ビッグ・サック・ポーション
 		Tooltip:
 			'''
-			全てを吸い寄せる
-			手動で飲む必要がある
+			[c/ff0000:デバッグアイテム]
+			使用済みのマナクリスタルを1個分減らす
 			'''
 	}
 
@@ -2450,7 +1657,7 @@ Items: {
 
 	ClumsySlime: {
 		DisplayName: 不器用なスライム
-		Tooltip: "*気まずい沈黙*"
+		Tooltip: *気まずい沈黙*
 	}
 
 	DivaSlime: {
@@ -2472,417 +1679,1179 @@ Items: {
 		DisplayName: 騎士見習いスライム
 		Tooltip: ブクブク！ゴボゴボ！
 	}
+
+	EnrageWarning: {
+		QueenBee: 地表で激怒する
+	}
+
+	WormSnack: {
+		DisplayName: ワームのおやつ
+		Tooltip:
+			'''
+			ジャイアントワームの出現率が大幅に上昇する
+			ハードモードではディガーの出現率が大幅に上昇する
+			'''
+	}
+
+	EnchantedTree: {
+		DisplayName: 魔法の木
+		Tooltip:
+			'''
+			一部の複雑なアイテムや素材を複製できる
+			対象には[s:Fargowiltas/DuplicatableAtTree] [c/AAAAAA:{$Mods.Fargowiltas.ExpandedTooltips.EnchantedTreeDupable}]と表示される
+			複製できるアイテムを持って<right>
+			複雑さに応じてコインを消費する
+			'''
+	}
+
+	AutoSummoner: {
+		DisplayName: 魔術の杖
+		Tooltip:
+			'''
+			復活後やワールドに入った後、少しするとミニオンを自動で一斉に召喚する
+			インベントリや外見スロットに入れているだけで有効
+			ホットバーの一番左にあるミニオン召喚武器を使う
+			'''
+	}
+
+	ChestWizard: {
+		DisplayName: 宝箱の魔術師
+		Tooltip: 近くの宝箱から指定したアイテムを探して取り出す
+		Ruminate: "[c/FF3399:左Shiftキーを長押しで詳細を表示]"
+		Rumination:
+			'''
+			設置した装置を右クリックして使う
+			検索欄でアイテムを探す
+			アイテムを選んで取り出す
+			検索欄を右クリックすると入力内容を消去する
+			スロットにアイテムを入れると近くの宝箱に収納する
+			宝箱と同様にクイック移動で収納できる
+			'''
+	}
+
+	LuminiteOmniforge: {
+		DisplayName: ルミナイトの万能炉
+		Tooltip:
+			'''
+			複数の高度な作業台として機能する
+			「無[i:3460]限の可能性を生み出すのにふさわしい」
+			'''
+		SoulsTooltip: フォースとソウルの作成に使用する
+	}
+
+	BlackHolePotion: {
+		DisplayName: ブラックホールポーション
+		Tooltip: 広範囲のドロップアイテムを吸い寄せる
+	}
+
+	BridgeAtomizer: {
+		DisplayName: 架橋解体装置
+		Tooltip: 横につながった足場をすべて破壊する
+	}
+
+	PotionCooler: {
+		DisplayName: ポーションクーラー
+		Tooltip:
+			'''
+			インベントリ内で有効
+			<right>で開く
+			ポーションを持ってインベントリ内のクーラーを<right>すると直接収納できる
+			収納したポーションのバフを付与する
+			中のポーションは全プレイヤーで共有される
+			効果のオン・オフはプレイヤーごとに設定できる
+			バフの持続時間が2分未満のポーションは収納できない
+			「冷えた一本を開けよう」
+			'''
+	}
+
+	GizmoParts: {
+		DisplayName: からくり部品
+		Tooltip: 便利な道具や設備の作成に使用する
+	}
+
+	PotionCoolerInactive: {
+		DisplayName: ポーションクーラー（無効）
+		Tooltip:
+			'''
+			インベントリ内で有効
+			現在は無効、<right>で再び有効にする
+			収納したポーションのバフを付与する
+			「冷えた一本を開けよう」
+			'''
+	}
+
+	LucyTheAxe: {
+		Eaten: 待って、やめて　待って…やめて！！！
+	}
+
+	GalacticReformer: {
+		DisplayName: 銀河改造装置
+		Tooltip:
+			'''
+			超広範囲のブロックを破壊する
+			起爆まで12秒　<right>で解除できる
+			使用は自己責任で
+			'''
+	}
+
+	UniversalCollapse: {
+		DisplayName: 宇宙崩壊
+		Tooltip:
+			'''
+			宇宙を破壊する
+			起爆まで15秒　<right>で解除できる
+			使用は自己責任で
+			'''
+	}
+
+	HerbFertilizer: {
+		DisplayName: ハーブの肥料
+		Tooltip: ハーブを瞬時に成長させる
+	}
+
+	ShowtimeBow: {
+		DisplayName: ショータイムの弓
+		Tooltip: ""
+	}
+
+	MiniObsidianInstaBridge: {
+		DisplayName: 小さな黒曜石の即席架橋装置
+		Tooltip:
+			'''
+			カーソルの位置に黒曜石の足場で長い橋を架ける
+			ブロックは破壊せず、固形ブロックに当たると止まる
+			'''
+	}
+
+	ObsidianWreckingBall: {
+		DisplayName: 黒曜石の鉄球
+		Tooltip:
+			'''
+			何度でも使用できる
+			足元にある地下世界の家を地面の高さまで解体する
+			'''
+	}
+
+	WarHorn: {
+		DisplayName: 戦争の角笛
+		Tooltip:
+			'''
+			左クリックで敵の出現率の大幅上昇を切り替える
+			右クリックで敵の出現率の大幅低下を切り替える
+			インベントリ内でアイテムを右クリックしてもモードを切り替えられる
+			'''
+		War: 戦争
+		Peace: 平和
+		Activated: 有効化
+		Deactivated: 無効化
+		CryText2: "{2}が{0}の雄叫びを{1}{3}"
+	}
+
+	CopperCoinBag: {
+		DisplayName: 無限カッパー金庫
+		Tooltip: ""
+	}
+
+	SilverCoinBag: {
+		DisplayName: 無限シルバー金庫
+		Tooltip: ""
+	}
+
+	GoldCoinBag: {
+		DisplayName: 無限ゴールド金庫
+		Tooltip: ""
+	}
+
+	PlatinumCoinBag: {
+		DisplayName: 無限プラチナ金庫
+		Tooltip: ""
+	}
+
+	ShimmerDowser: {
+		DisplayName: エーテル探知棒
+		Tooltip: 手に持つと[s:Fargowiltas/Shimmer]エーテルの湖に近づくほど強く振動し、明るく光る
+		NoShimmer: "[c/AAAAAA:[このワールドでは] [s:Fargowiltas/Shimmer] [c/AAAAAA:エーテルを感知できないようだ…][c/AAAAAA:]]"
+	}
 }
 
-NPCs: {
-	Abominationn: {
-		DisplayName: アボミネーション
+Biome: {
+	Sky: 空
+}
 
-		TownNPCMood: {
-			Content: 私は満足しているよ。
-			NoHome: 家をくれたら値段を下げてあげるよ。
-			LoveSpace: 混雑していないのはいいことだね。
-			FarFromHome: 飛んで帰りたいけど見られている気がして好きじゃないんだ。
-			DislikeCrowded: 人間が多すぎるんだ、視線が痛いよ。
-			HateCrowded: これだけの人がいる中で、誰も切らずに鎌を運ぶのがどれだけ大変かわかる？
-			LikeBiome: "{BiomeName}は好きだよ。潮の音は落ち着くし、最近は釣りを学んだりしてる。"
-			LoveBiome: 私は宇宙がとても好きだ。上陸する前に最初に来たのはここだったから。とても静かだし。
-			DislikeBiome: "{BiomeName}には弱い敵が多すぎる。"
-			HateBiome: "{BiomeName}が大嫌いだ。"
-			LikeNPC: "{NPCName}は私の妹だよ...。私の方がたくさんイベントを攻略したけど、彼女はいい子だよ。"
-			LoveNPC: "{NPCName}は私の弟なんだ...。私の方がボスとは戦ってきたけど、彼は強いよ。"
-			DislikeNPC: "{NPCName}は好きじゃない。"
-			HateNPC: "{NPCName}は戦いの美学をわかってない...そばにいてほしくないよ。"
-			LikeNPC_Princess: "{NPCName}はいいよね。"
-			Princess_LovesNPC: "{$TownNPCMood_Princess.LoveNPC_Fargowiltas/Abominationn}"
-		}
+BuilderToggles: {
+	PlacementReachBuilderToggle: {
+		FullViewText: 設置範囲の表示（全体）
+		OutlineViewText: 設置範囲の表示（輪郭）
+		DisabledText: 設置範囲の表示（オフ）
+		NormalOpacityText: 右クリックで切り替え：通常の不透明度
+		InverseOpacityText: 右クリックで切り替え：不透明度を反転
+	}
+}
 
-		Chat: {
-			Defeat: これが敗北...悪くない感覚だね。今度はノーダメージに挑戦してみない？あ、使うのは銅のショートソードだけにしてくれるとうれしいなぁ...
-			MutantShimmer: 彼はリスに変身したね。今まで見た中で一番面白いよ。
-			StyxArmor: どんな懐かしい鎧を着てるんだ...いや、もう似合わないよ。それは充電に時間がかかりすぎるし。
-			Graveyard: この辺に転がっている墓が全部、キミのものでないことを願うよ。
-			Mechanic: "{0} に私のレーザーアームに触るのはやめてほしいって言ってもらえないかな？"
-			Formattable1: 鎌はどこで手に入れたんだっけ？ {0}
-			Formatter1PHM: 後で聞いてくれ。
-			Formatter1HM: そのうちわかるよ。
-			Normal1: どんな敵だって倒してやる！誰にも負けな...ゴホッゴホッ...のど飴もらえる？ちょっと喉が痛くてさ...
-			Normal2: この地のすべてを打ち倒してきた！動物図鑑？ああ、あれね...数えるのとか興味なかったんだよ。
-			Normal3: 武器を腕に移植したことある？すごく不便だよ。
-			Normal4: く...ちゅるー？なんのこと言ってるのかさっぱり。
-			Normal5: ボクみたいな格好がしてみたい？ハハ！実は...できるよ。
-			Normal6: 古典文学って読んだことある？戦いのシーンが最高なんだよね。
-			Normal7: 私は世界的な詩人なんだけど、私の破滅についての詩を読んだことはある？
-			Normal8: 『黄衣の王』って読んだことある？[検閲済]のシーンが最高でさ...いや、[削除済]の場面も...あーもう、やっぱ忘れて。
-			Normal9: この翼、かっこいいでしょ？ありがと。元の持ち主はあまり喜んでなかったけどね。
-			Normal10: 英雄なんて意味ないよ、この世界じゃね。代わりにピンポンでもしようよ。
-			Normal11: なにその目？キミのファッションセンスも大概だよ。
-			Normal12: ダメだよ、帽子はあげない。
-			Normal13: 苦しみを受け入れよ...って、それもう他の誰かが言ってる？
-			Normal14: 『葉っぱの家』って名前なのに出られないとか...マジで意味わかんないよね。
-			Normal15: みんなやってるなら犯罪じゃなくない？...ま、関係ないけど。今夜は映画ナイトだよ！
-			Normal16: 他人に苦しみを与えるのも楽しいけど～、6ポンドのバス釣ったことある？
-			Normal17: 皮肉って最高のユーモアだよね、皮肉にも。
-			Normal18: キャットが好き...あれ、キャットって誰？
-			Normal19: 必要なことがあればwiki見てね、スターが地道に更新してるからさ。
-			Normal20: 伝説のダイバーの話、聞いたことあるんだよね...で、巨大クラゲがどうとか言ってたっけ？
-			Normal21: オーバーロードイベント...？うん、かなりアツいよね。
-			Normal22: キミと話すのも嫌じゃないけど...そろそろ何か買ってくれない？
-			Canceled: イベントイベント飛んでいけ～！...ほ～ら、イベントが終わったよ！
-			CancelCD: 今は気分が乗らないから、 {0} 秒後にまた来てくれないかな。
-			NoEvent: 今停止可能なイベントはないと思うよ。
-		}
-
-		Census: {
-			SpawnCondition: ゴブリン軍団を退ける
-		}
-
-		CancelEvent: Cancel Event
+InfoDisplays: {
+	PinnedStatDisplay0: {
+		DisplayName: 固定ステータス表示0
+		Empty: 空き固定枠
 	}
 
-	Deviantt: {
-		DisplayName: デビアント
-
-		TownNPCMood: {
-			Content: 今日も元気だよ！
-			NoHome: 空いてる家ない？お願い！どこでもいいの！牢屋でも構わないから！
-			LoveSpace: 静かで落ち着く〜、こういうのが一番！
-			FarFromHome: たしか家はあっちだったような...それとも、どこかに連れて行こうとしてる？
-			DislikeCrowded: にぎやかなのは好きだけど、ちょっと人多すぎじゃない？
-			HateCrowded: 誰かにぶつかっちゃって足を伸ばしてくつろぐこともできないんだけど...
-			LikeBiome: ふふ、{BiomeName}ってなんだか無性に楽しくなっちゃうんだよね！
-			LoveBiome: 星がすごく綺麗で、ずっと見てても飽きないよ！
-			DislikeBiome: もっと暖かい場所に移動しない？
-			HateBiome: もうここイヤ！暑すぎて汗だくだよ〜！
-			LikeNPC: "{NPCName}は、私の“そこそこ”おっきいお兄ちゃんって感じ。結構イイやつだよ！"
-			LoveNPC: "{NPCName}だー！！あれが私の自慢のお兄ちゃん！最高にクールでしょ！？"
-			DislikeNPC: "{NPCName}みたいな子は苦手。なんか、特殊な人向けって感じでさ。"
-			HateNPC: "ここだけの話さ...{NPCName}って、拾った場所に戻したくなったことない？"
-			LikeNPC_Princess: "{NPCName}とはまた会いたいなー。あの子、話しやすいし分かってくれるの！"
-			Princess_LovesNPC: "{NPCName}さまはとても愉快な方ですの！永遠にしゃべってられそうですわ！"
-		}
-
-		Chat: {
-			GiveGifts: この世界、なんだかちょっと手強そうだよね？だから今回は特別にタダであげる！困ったらいつでも相談してね？
-			NTB: ヘンなミツバチの世界キターー！
-			NTBHA: はっ
-			NTBHEE: へっ
-			NTBHOO: ほ～
-			NTBHEH: ヘヘ
-			NTBHAH: アハ
-			EridanusArmor: うわっ！？あ、なんだ、キミか〜。びっくりさせないでよ〜！その後ろのやつ、なに！？
-			NekomiArmor: わっ、それ私のパーカーじゃん！着心地どう？ゲームとかにちょうどいいでしょ？ボスもノーダメで倒せちゃったりして〜♪
-			Defeat: うわ〜やられちゃった！でも、いい戦いだったよ！ちょっとは手こずった？まだまだ見せてね、キミの成長！
-			Stinky: うわっ、くっさ！最近シャワー浴びた？ホントに〜？
-			LoveStruck: ちょっとちょっと、ハート飛ばしすぎ！今の私たち、まだ絆レベル{0}だからね！？
-			BloodMoon: ブラッドムーン？私はもう人間じゃないから、ノー効果！
-			HM: ふと思ったんだけどさ、キミをミンチにして染料2個にして売ったら...私、大金持ちになれるかも！...な、なーんてね！？そんなことしないよ、キミには！
-			Mutant1: ねえ、{0}に服着ろって言っておいてよ〜！
-			Mutant2: いつか、自分の召喚アイテム売り出そうかな〜！なんてね、それは{0}の仕事！
-			Lumber: ん？{0}と戦いたいって？...さすがに私でもやめとくかな...
-			EternityMode: 苦しみを受け入れよ...ついでにお買い物もよろしくね♪
-			Formattable1: "{0}！今なんかネズミっぽいの見えたんだけど！？ハムスターの巣とか、ないよね？ねっ！？"
-			Normal1: べ、別にキミが目を逸らしてる間にラブポーション投げたりなんかしないんだからね！...う、それよりなんか買ってよ〜！
-			Normal2: 知ってた？真の音楽ジャンルって、デスメタルとアートコアだけなんだよ。
-			Normal3: モラル破綻してるって？失礼な！銀行は私のこと大好きだよ？
-			Normal4: もっと買ってくれたら、身長だって伸ばせるかも...！
-			Normal5: 見かけに騙されないでよね！私は身長140cmだけど、お金の上に立てば240cmだもん！
-			Normal6: えっ、キミがテラリアン？もっと...なんかこう、デカいの想像してた。
-			Normal7: そんな目で見ないでよ〜！人間やめただけだもん！
-			Normal8: ズバッと裂いて、ズバズバっと倒して、ついでに何か買ってってよ！
-			Normal9: 大事なのは身長よりも、クレジットスコアなんだって知ってた？
-			Normal10: ちょっと待って...この家って、もしかして...牢屋ってやつじゃないよね？
-			Normal11: デビアントが目覚めた！さあ、全財産を差し出して撃退しよう〜！
-			Normal12: いつか、自分用の召喚アイテム出すんだ〜！...うそうそ。
-			Normal13: ふふっ、分かるよ！いっぱい倒してきたみたいだけど...まだまだ足りないね！
-			Normal14: なんで余計な文字があるかって？一番強い兄弟だけが、自分の文字を外す権利があるの！
-			Normal15: レアな敵を倒すほど、売り物も増えるよ！簡単でしょ？
-			Normal16: あっ、ども〜！い、いまは臭いポーションなんて持ってないよ！？普段も持ってないし！たぶん！
-		}
-
-		HelpDialogue: {
-			DownedMutant: 本気で私と戦いたいって？...んー、私ひとりじゃあんまり強くないんだけど。
-			DownedAbom: もうほとんど終盤まで来たね！ソウルアクセサリーは全部準備できてる？え？お兄ちゃんと戦いたいって？...その気にさせる理由が用意できるならね。
-			DownedEridanus: お兄ちゃんと戦う準備はできた？今までの経験、ちゃんと活かしてね。パターンを見極めて、落ち着いて、焦らず...がんばって！
-			PostML: フォースを作りたいけどエンチャントが足りない？じゃあ{$Mods.FargowiltasSouls.Items.SigilOfChampions.DisplayName}を作ってみて！ちゃんと実力を見せれば、望むものをくれるはず！
-			MoonLord: 柱にはそれぞれ特効武器があるよ。あの月のヤバいヤツの弱点は...ころころ変わるから注意してね！
-			Cultist: ダンジョンのあの人みたいな強敵は、自分専用の戦場を作ることがあるよ。逃げられないから、その場でうまく立ち回ってね！
-			Fishron: あの魚豚ドラゴン倒した？攻撃されるたびに最大HPが減っちゃうし、防御も一撃で崩されるよ。あーあ、{$Mods.FargowiltasSouls.Items.ReinforcedPlating.DisplayName}とかあればいいのにね〜？
-			Betsy: 今こそベッツィに挑戦するチャンス！最後のウェーブまで行けば、負けても再挑戦できるよ！でも油断するとすぐやられるから、デバフには気をつけて！
-			Golem: あの寺院？祭壇まで行けたら配線も使えるようになるよ！ゴーレムは外に出すと怒るから、できれば中で戦ってね。足場は使えないけど、{$Items.LihzahrdInstactuationBomb.DisplayName}で整備できるかも！
-			Plantera: あの植物、おかしくなる毒を使ってくるよ。連続で当たると怒りMAXで超危険！まわりのクリスタルの葉っぱはミニオンなら通れるよ！
-			Destroyer: あのメカミミズ、ちょっと強化されてるけど、その代わり探査機が弱くなったよ。追尾する玉を撃ったり飛んだりするから、巻きつかれたら逃げようとしないで！
-			Twins: メカ目玉の片方がぐるぐる回りながらレーザー撃ってたの見たよ！どっちか倒しても、両方やっつけないと死なないから気をつけて！
-			Prime: あの金属ドクロ、腕じゃなくて頭を狙おう！回転攻撃は逃げないで、ちゃんと見て動きを覚えてね。
-			WOF: あいつの口、ほとんどダメージ通らないんだよね〜。狙うなら目だよ！...ただし、どっちか片方しか効かないから注意！あ、ちなみに“あいつ”って例の肉壁ボスのことね！
-			Deviantt: 次は私の番だね！どんな攻撃が来るか、ちゃんと見分けられるようにしておいてね。石化は防御したり、視線を外すと防げるよ！
-			Skeletron: ダンジョンの主は、分身を飛ばしてくるよ！回転してる時とそうじゃない時で攻撃が違うの！最後の抵抗をしてくるから、トドメを刺したらすぐ逃げる準備をして！
-			QueenBee: ハチの女王は子ハチを呼んでくるよ！その間は本体にダメージ通りにくいから、先に片付けちゃお！あ、女王は真上と真下には攻撃できないんだって！
-			Brain: 霊液の動きに集中して、焦らないようにね！怒ると数秒ごとに混乱させてくるよ。4つのリングで混乱、1つのリングでリセットって感じ！
-			Eater: 分裂するたびにワームが一気に突っ込んでくるよ！頭がめちゃ硬くなってるけど、溜まりすぎると厄介だから注意！
-			GoblinsCrimson: 2つ目のクリムゾンハートを壊すとゴブリンが襲撃してくるかも！壊すのは準備が整ってからがおすすめ！
-			GoblinsCorruption: 2つ目のシャドウオーブを壊すとゴブリンが襲撃してくるかも！壊すのは準備が整ってからがおすすめ！
-			EOC: あのデカ目玉、月の力を持ってるけど、見た目ばっかり派手でスキだらけ！本当に危ない部分だけに集中してね！
-			Slime: キングスライムと戦う予定？{$Items.MiniInstaBridge.DisplayName}が役立つかも！でも上に逃げすぎると怒っちゃうから注意〜！
-			Auras: 最近、オーラ出すの流行ってるみたい！粒子の動きで、近距離か遠距離かが分かるよ！
-			Debuffs: 状態異常対策アイテムって、ホントにもう山ほどあるよね！ぜーんぶ持てたら最高なんだけど...キミ、手が千本くらいあったりしない？
-			SoulToggle: 効果の切り替え、忘れないでね！インベントリ下の小さいレンチマークからできるよ！軽量モードのプリセットもあるよ♪
-			LifeCrystals: ライフクリスタルは持ってないけど、うちのお兄ちゃんがデカスライムの中に隠してたかも？倒せば分けてもらえるかも！
-			Fish: 魚には気をつけて！サメはこっちが手を出さなければ平気だけど、ピラニアは血の匂いで大暴れするからね！水から飛び出してくるよ！
-			Underwater: 水中で動きにくい？私は平気だけどなぁ...水で呼吸してみたら？
-			Underworld: 地底世界、前よりめっちゃ暑くなってる〜！でも黒曜石のドクロがあれば燃えずに済むらしいよ！
-			SpaceSuffocation: 息止め勝負してみない？宇宙空間なら勝負場所として完璧でしょ♪え？ずるなんてしないよ！空気の代わりに水を吸ったり、潜水具を使ったりしてごまかすつもりなんてないんだから！
-			UndergroundShadowHands: 暗闇が怖い？え、怖くないの？ 怖がるべきだよ！ 怪物が地下で人を捕まえようとしているという噂聞いたこと無い？暗闇から出れば捕まらないよ。
-			UndergroundHallow: その顔なに？地下の聖域がまぶしすぎる？暗い場所にいると効果弱まるから、ちょっと移動してみて！
-			LifeFruit: プランテラ、ちょっと太った気がしない？クロロファイト鉱石とライフフルーツばっか食べてるせいかも！ちょっとダイエット手伝ってあげて？
-			CactusDamage: サボテンって地味に痛いよね〜！トゲトゲでチクチクするなら、{$Mods.FargowiltasSouls.Items.CactusEnchant.DisplayName}で張り合ってみたら？
-			RainLightning: 雨のときは雷にも注意！傘持っておかないとビリビリになっちゃうよ〜！
-		}
-
-		Census: {
-			SpawnCondition: レアエネミーを1種類倒すか、ワールドをエタニティモードにする
-		}
-
-		HelpButton: ヘルプ
+	PinnedStatDisplay1: {
+		DisplayName: 固定ステータス表示1
+		Empty: 空き固定枠
 	}
 
-	LumberJack: {
-		DisplayName: 木こり
-
-		TownNPCMood: {
-			Content: 世界中に切るべき木がある限り、俺の心は穏やかさ。
-			NoHome: 丸太小屋なしじゃ木こりの名が廃る！
-			LoveSpace: 周りに誰もいなければ、思いっきり斧を振るえるんだ。最高だね。
-			FarFromHome: 小屋からずいぶん離れてしまったな...戻って斧でも研ぐか。
-			DislikeCrowded: ここ、ちょっと人が多すぎるな。
-			HateCrowded: 人だらけじゃ集中できん！せっかくの薪割りが台無しだ！
-			LikeBiome: "{BiomeName} は木が豊富で、木こり冥利に尽きる場所だな。"
-			LoveBiome: "{BiomeName} ほど伐採日和の土地はない！昔ながらのやり方でな！"
-			DislikeBiome: "{BiomeName} には切る木がないじゃないか...。"
-			HateBiome: "{BiomeName}  には切る木がないじゃないか...。"
-			LikeNPC: 俺が木を切り、{NPCName} が木を植える。まさに黄金のコンビだな。
-			LoveNPC: "{NPCName} は木を切る快感を理解してくれてる。話が合うやつは貴重だ。"
-			DislikeNPC: "{NPCName} に木を抱きしめろって言われたからさ...代わりに斧で木を抱きしめさせてやったよ。"
-			HateNPC: "{NPCName} はまるで分かっちゃいない。森を爆撃するのは伐採とは言わん！"
-			LikeNPC_Princess: "{NPCName}は意外にも斧のセンスがあるな！"
-			Princess_LovesNPC: "{NPCName} はとても力持ちね！いつか一緒に木を切ってみたいわ！"
-		}
-
-		Chat: {
-			Nurse: 仕事してるときに{0}がやけに俺の腕を見てくるんだよな...まさか俺の木材に興味が？
-			LucyTheAxe: あの世界のルーシーか...面白いことが起きそうだな。
-
-			
-			Normal1: 王朝の木材？内緒だけど、アレって本当の木材じゃないからな。
-			Normal2: サボテンは木じゃないが、俺の斧なら問題なく切れるさ。
-			Normal3: まさか...俺に惚れてたりしないよな？
-			Normal4: 朝食にはウッドチップスをひと皿。もちろん、ミルクはかけないぜ。
-			Normal5: timberとlumberの違い？話すと長くなるぞ？
-			Normal6: 木こりって言っても、ちゃんと寝て、ちゃんと働いてる。健全だろ？
-			Normal7: 俺がいれば、もう斧はいらないかもな。
-			Normal8: 魚つきのまま木を切るやつがいるらしいけど...正気か？
-			Normal9: 俺の木材で笑顔になってくれるなら、本望だ。
-			Normal10: 神樹って見たことあるか？
-			Normal11: は？何が欲しいって？...悪いけど、そういう“木材”は売ってないんだ。
-			Normal12: どんぐりを売らない理由？切った木は全部植え直してるんだ、当然だろ？
-			Normal13: 最高の木は何かって？...切れる木なら全部好きさ。
-			Normal14: 斧だけに、ちょっと“切り込んだ“質問してもいいか？...ハハ、冗談だ
-			Normal15: 後で木の下で昼寝するかな。よかったら一緒にどうだ？
-			Normal16: 木材のことなら、俺に聞いてくれ。
-			Normal17: 旅が終わっても、まだまだ伐る木があるのは嬉しいことだ。
-			Normal18: 赤は好きな色のひとつだ。木の次にな。
-			Normal19: フランネルの季節は年中無休さ。
-
-			Desert: サボテンを切ってたら、こいつらが飛び出してきた。代わりに処理してくれ。
-			Jungle: マホガニーの木は生命力がすごいけど、木の役目は切られることだろ？...そういや、これがさっきの木から落ちてきたぞ。
-			Hallow: ここは少し華やかすぎるが、木はどこでも切れるもんだ。夜になると面白い虫が出るんだ、いくつかやるよ。
-			GlowshroomHM: なんで光ってるのかは知らんが、お前どうせ食うんだろ？ついでにこれも持ってけ。
-			Evil: ここの木は枝の中でも別格だな...って、木だけに"枝"が違うってか？すまん、ダジャレだ。これ、拾っといたからやる。
-			Snow: この辺の森もなかなか悪くないな。俺のお気に入りの木材もある。これ、やるよ。
-			Beach: 休暇中でも木は切る主義だ。ヤシの木からうるさい鳥が落ちてきたんで、処理を頼む。焼いて食ってもいいぞ。
-			Underworld: しばらく探してたら、灰っぽい妙な木を見つけた。それと、変な生き物と野菜も拾った。どれも熱いから火傷するなよ。
-			DirtRockGem: まさか地下でこんな立派な木に出会うとはな。これ、見てみろよ。
-			DirtRockMouse: 今日は長旅だったけど、あの不思議な木は数が少なかったな。代わりにこれをたくさん見つけた。お前のとこで飼ってくれ。
-			CommonDayTimeWindy: 風にあおられて、こいつらがわんさか出てきた。一部じゃ幸運の象徴らしいが、俺に必要なのは切れ味のいい斧だけさ。
-			CommonDayTimeButterfly: 昔は蝶を鍛えて装備にしてたって話もあるが...今は忘れたい過去だな。ほら、見つけたのやるよ。
-			CommonDayTimeEucaluptusSap: 俺は感傷的なタチじゃねぇからな。これ、お前にやるよ。
-			CommonDayTimeCritter: 木を切ってると、こういう物がよく落ちてくるんだ。お前なら何かに使えるだろ？
-			CommonNightTime: 夜の伐採も悪くない...目玉が飛んでくるのを除けばな。こいつら、お前の相棒にでもしてくれ。
-			Rest: 今は休憩中だ。しばらくしたらまた来てくれよ、半日に1回は何か渡せるかもな。
-		}
-
-		Census: {
-			SpawnCondition: 木を木材400個分伐採すると、木から落ちてくることがある
-		}
-
-		TreeTreasures: 収穫を分けてもらう
+	PinnedStatDisplay2: {
+		DisplayName: 固定ステータス表示2
+		Empty: 空き固定枠
 	}
 
-	Mutant: {
-		DisplayName: ミュータント
-
-		TownNPCMood: {
-			Content: 家をくれて...まあ、感謝しておくよ。 
-			NoHome: 家があってもいいけど、まあ、どっちでもいいさ。
-			LoveSpace: ボス戦の合間に静かに過ごせるのは悪くない。人間が多いとそうもいかなくてね。
-			FarFromHome: スライムやゾンビを食うのも悪くないが、家で人間の食い物も食べるのもたまにはいい。 
-			DislikeCrowded: ここ、人が多すぎるよ。そしてみんな、にらめっこ競争で私が勝ち続けることに腹を立てているようだ。
-			HateCrowded: この狭苦しい町で、次誰か一人でも私の脳にぶつかってきたらそのときは...いややめておこう。
-			LikeBiome: "{BiomeName}で始めるのは定番だね。悪くない場所だ。"
-			LoveBiome: "ここで暮らすのも心地いいけど...私の神殿を探す気はあるのかい？"
-			DislikeBiome: "まさか{BiomeName}を私が気に入ると思った？あの大きな妖精は悪くないけど"
-			HateBiome: 私を{BiomeName}に住まわせるってことは、召喚アイテムのコストを上げたいってことかな？ 
-			LikeNPC: "{NPCName}がいつ家族に加わったのか忘れたけど、居場所を見つけられたようだね。 "
-			LoveNPC: "{NPCName}とは何度も戦場をくぐり抜けた...また共に戦える機会があればいいんだけどね。"
-			DislikeNPC: "{NPCName}...なんでここに？大丈夫...目を合わせなければ怖くない。 "
-			HateNPC: "{NPCName}にはそろそろ退いてもらいたいところだね。私の“ペネトレーター”が出る前に。"
-			LikeNPC_Princess: "{NPCName}は...感じのいい子だね。"
-			Princess_LovesNPC: "{NPCName}のアイテムはすごいわ！新しい友達を作るのにピッタリね！"
-		}
-
-		Chat: {
-			EternityDefeat: おめでとう。君は真に“永遠”を受け入れた...少なくとも、そう見えたよ？で、これからどうする？この世界を超越する？猫っぽい何かと戦う？世界を滅ぼす？力はすべて君の手の中にある。
-			Defeat: 私に勝ったか...まあ、よくやったよ。まだもうすこし羽を伸ばしていたい気分だけど...次は本気をだしてあげようか？
-			MutantArmor: いいスキンだね、すごくリアルなスキンだ。ところで...それ、貸してくれないか？君の肌って意味だけど。
-			SoulsPostML: あの大物を倒したんなら、そろそろ素材集めに取りかかる頃じゃないか？
-			DefeatCommon: ん？私と戦いたいって？...まあ、いいけど。
-			DefeatAbom: 私と戦いたいって？...理由があれば、ね。
-			SoulsModDisabled: 私と戦いたいって？...その程度じゃ無理だよ、ネズミくん。
-			PumpkinMoon: 今夜は少し...不気味だね。
-			FrostMoon: コートを借りたいところだけど、私のサイズは無さそうだ。
-			SlimeRain: 今日の天気、ちょっと変じゃないか？
-			BloodMoon1: 素敵な夜だね、そうは見えないかもしれないけど。
-			BloodMoon2: あちこちで聞こえる言い争い...私のせいじゃなければいいけど。
-			NightTime: 君について行ってもいいけど、今は座っていたい気分なんだ。
-			Party: "{0}が招待してくれたけど...理由はよく分からないな。"
-			PartyWithoutPartyGirl: 何をそんなに浮かれてるのか分からないけど、ピグロナータに間違われなければ、私は満足だよ。
-			Nurse: 二人きりになると、{0}が注射器を投げつけてくるんだ。やめてって何度言っても効かないんだよね。
-			WitchDoctor: "{0}に「神秘の術」みたいなのやめろって言ってきてくれない？水を汚すのが得意なのは分かったからさ。"
-			Dryad: "{0}の服装を見ると...なんだか羽がむずむずするんだけど。"
-			Stylist: "{0}にカツラをもらったことがあってね...長髪、私には似合わなかったよ。"
-			Truffle: あの突然変異キノコ...私の好みかも。
-			TaxCollector: "{0}が金を要求してくるけど、私の召喚アイテムじゃ受け取ってくれないんだよね。"
-			Guide: "{0}、私が近づくとなんであんなに怯えるんだ？"
-			WitchDoctorTruffleCyborg: "{0}と{1}と{2}で楽器が弾けたら、バンドを組むのも面白そうだね。"
-			PartyGirl: "{0}の紙吹雪が、羽にくっついて困ってるんだ。"
-			Demolitionist: "{0}が床に穴を空けてないのが意外だよ...いや、よく考えたら、それ面白そうだね。"
-			Tavernkeep: "{0}がビールを勧めてくるけど...酔った私、見たいとは思わないほうがいいよ。"
-			DyeTrader: "{0}が「青く染めてみたい」って言ってくるんだけど...どうリアクションしたらいいか分からない。"
-			Normal1: 野蛮、暴力性、血への渇望...そういうの、嫌いじゃないよ。
-			Normal2: 君が強くなればなるほど、私の商品も増えていく。理にかなってるだろ？
-			Normal3: 君たちにはあって、私にないものがある...「死の感覚」ってやつかな。
-			Normal4: 私自身を召喚するアイテムを売るとか、ちょっと面白くない？
-			Normal5: 強くなりたいなら、もっと買えばいい。まとめ買いでね。
-			Normal6: 何をそんな目で見てるんだい？ただリンゴを食べただけだよ。
-			Normal7: 他の連中なんて気にするな、私さえいれば充分だ。
-			Normal8: 君は運がいいよ、私が味方なんだから。
-			Normal9: ハムとスイスチーズのサンドイッチが食べたい気分だね。
-			Normal10: 私も服、着るべきかな？...いや、やっぱりいいか。
-			Normal11: 君が払ってる金、正直私には使い道がないんだよね。
-			Normal12: 暴力には暴力で。―それが獣の理さ。
-			Normal13: どの作品も最初のボスは砂漠テーマばかり、もうちょっと独自性を持とうよ。
-			Normal14: ミュータントとアボミネーションが兄弟な理由？知らない方が幸せだよ。
-			Normal15: 災厄には...私がいれば十分さ。
-			Normal16: 全てが私の前にひれ伏すだろう！...君がこの商品を買ってくれれば、だけどね。
-			Normal17: 私が手を貸してやってるのは明らかだよね。で...見返りは？家だって？君を朝食べたゾンビのようにしてやろうか？
-			Normal18: 跳べるのかって？無理だよ、「スペースキー」を持ってないからね。
-			Normal19: 鼻を取ったよ。ちょうど自分のが欲しかったところでね。
-			Normal20: テリーって何？
-			Normal21: 青くて奇妙な人形、なんであんなに多くのモンスターが持ってるんだろう？謎だね。
-			Normal22: 迫りくる終焉...買い物しないとね。
-			Normal23: “第三の次元”ってやつを聞いたことがある。見てみたいな。
-			Normal24: 今日の私は...ちょっと素敵だと思わない？
-			Normal25: 君の友達の数より、私の目の数の方が多いよ。
-			Normal26: 海って危険だよね。ダイバー、どこに行ってしまったんだろう。
-			Normal27: チキャウ？ってなんのことか知ってる？
-			Normal28: “アポテオーシス”って綴りすら知らないのに、意味まで理解しろって？
-			Normal29: モンスターたち、どこから金を持ってくるんだろうね...私はポケットなんて持ってないけど？
-			Normal30: 犬も悪くないけど、猫の方が私の脳をかじろうとしないから好きかな。
-			Normal31: 緑のドラゴンには気をつけて...って顔だね、それ。
-			Normal32: “オハイオ”って、どこにあるんだい？
-			Normal33: もう56回は言ったと思うけど、今は忙しい...あ、買い物？それなら時間はあるよ。
-			Normal34: 2015年にしか存在しない“ソウル・オブ・ソウルズ”って話を聞いたことあるよ。
-			Normal35: 何でも“EX”って付けると一気にややこしくなるよね。
-			Normal36: 現代アートって全部素晴らしいと思うよ、特に血まみれのやつとかね。
-			Normal37: ガイドって何人いれば電球を替えられるんだっけ？...知らないなら本人に聞いてみたら？
-			Normal38: ベッドを持ってなくてよかったよ、あったら多分一生出られなくなる。
-			Normal39: アップデート？それってレアなやつ？
-			Normal40: 私ならどこかでサボってるから、用があるなら探してね。
-			Normal41: 「Fargoって誰？」...本気で言ってるのかい？
-			Normal42: ech cat、見たことある？
-			Normal43: 最近の音楽ってよく分からないんだよね。私はスムーズジャズ...それかモンスターの断末魔を聞くのが好きかな。
-			Normal44: クトゥルフなんて私の敵じゃないよ。
-			Normal45: 無限に使えるボス召喚アイテムだって？...気持ち悪いな。
-		}
-
-		Census: {
-			SpawnCondition: なんでもいいのでボスを倒す
-		}
-
-		CycleShop: 商品切り替え
-		PreHM: ハードモード突入前
-		HM: ハードモード
-		PostML: ムーンロード討伐後
+	PinnedStatDisplay3: {
+		DisplayName: 固定ステータス表示3
+		Empty: 空き固定枠
 	}
 
-	Squirrel: {
-		DisplayName: リス
+	PinnedStatDisplay4: {
+		DisplayName: 固定ステータス表示4
+		Empty: 空き固定枠
+	}
 
-		TownNPCMood: {
-			Content: （キュッと満足げな鳴き声）
-			NoHome: （家がなくて悲しそうな鳴き声）
-			LoveSpace: （のびのびとした鳴き声）
-			FarFromHome: （きょろきょろ......迷子な鳴き声）
-			DislikeCrowded: （もじもじ......人が多くてイヤそうな鳴き声）
-			HateCrowded: （ぎゅうぎゅう......とってもイヤそうな鳴き声）
-			LikeBiome: （{BiomeName}っていいとこ！な鳴き声）
-			LoveBiome: （{BiomeName}最高！！な鳴き声）
-			DislikeBiome: （{BiomeName}やだなぁ......な鳴き声）
-			HateBiome: （{BiomeName}は絶対ムリ！な鳴き声）
-			LikeNPC: （{NPCName}大好き〜！って鳴き声）
-			LoveNPC: （{NPCName}最高〜！！って鳴き声）
-			DislikeNPC: （{NPCName}......ケッ）
-			HateNPC: （{NPCName}ゆるさないって鳴き声）
-			LikeNPC_Princess: （{NPCName}はかわいい！な鳴き声）
-			Princess_LovesNPC: "{NPCName}ってほんっっとうにかわいいですわ！！"
+	PinnedStatDisplay5: {
+		DisplayName: 固定ステータス表示5
+		Empty: 空き固定枠
+	}
+
+	PinnedStatDisplay6: {
+		DisplayName: 固定ステータス表示6
+		Empty: 空き固定枠
+	}
+
+	PinnedStatDisplay7: {
+		DisplayName: 固定ステータス表示7
+		Empty: 空き固定枠
+	}
+}
+
+GameTips: {
+	Squirrel: リスの技術はかなり進んでいる！からくり部品を手に入れたら便利な道具を作ってみよう
+	LumberJack: 木こりは木が大好き！たくさん切り倒していれば木から落ちてくるかも！
+	Deviantt: デビアントはモンスターをおびき寄せる便利な道具を売ってくれる　お値段は張るけどね…
+	Abominationn: ゴブリン軍団を倒すとカボチャ頭のアボミネーションが空から降ってくる！
+	Mutant: ミュータントはいつも強者を探している　力をつければ目に留まるかも…
+	UnlimitedPotions: 同じポーションを30個集めて無制限バフを有効にすると効果が永続する！
+	Minibridge: 即席架橋装置で戦闘用の足場をすぐに作れる！
+	SemiOmnistation: 戦闘用のバフ設備はセミステーションにまとめると設置が簡単！ハードモードならオムニステーションも使える！
+	DisableDash: 方向キーの2度押しによるダッシュはFargo’s Mutant Modの設定で切り替えられる！
+	BugNet: 虫取り網でタウンNPCをすぐに移動できる！
+}
+
+ExpandedTooltips: {
+	FountainOcean: 起動すると周囲のバイオームが「海」として扱われる
+	FountainDesert: 起動すると周囲のバイオームが「砂漠」として扱われる
+	FountainJungle: 起動すると周囲のバイオームが「ジャングル」として扱われる
+	FountainSnow: 起動すると周囲のバイオームが「雪原」として扱われる
+	FountainCorruption: 起動すると周囲のバイオームが「不浄の地」として扱われる
+	FountainCrimson: 起動すると周囲のバイオームが「真紅の地」として扱われる
+	FountainHallow: 起動すると周囲のバイオームが「聖域」として扱われる（ハードモードでのみ）
+	CatchNPCs: 住人（タウンNPC）を捕獲できる
+	ExtraLure1: 浮きが1個増える
+	Lures2: 浮きを同時に2個投げる
+	Lures3: 浮きを同時に3個投げる
+	Lures5: 浮きを同時に5個投げる
+	AutoTorch: 設置したたいまつを自動的に置き換え、運を増加させる
+	TrueTorchLuck: たいまつ置き換え時に“本来の運の補正”を参照（通常の自動選択とは異なる可能性あり）
+	UnlimitedBuff30: インベントリ、携帯収納、ポーションクーラーのいずれかに{0}個以上スタックするとバフが永続する
+	UnlimitedUse30: 30個以上あると、消費しなくなる
+	PermanentEffectNearby: 設置すると近くのプレイヤーに{0}のバフを永続的に付与する
+	WorksFromBanks: 所持効果は豚の貯金箱・金庫内でも有効
+	SoldBySquirrel: 入手するとリスが販売するようになる
+	SomeMaterialsSold: 入手するとリスが一部の素材を販売するようになる
+	CraftableMaterialsSold: 入手するとリスがクラフト素材を販売するようになる
+	SoldAtThirtyStack: 30個のスタックを入手するとリスが販売するようになる
+	SoldBy: 販売元：
+	SeveralVendors: 複数の販売者
+	SacrificablePlural: リスにあと{0}回与えられる
+	Sacrificable: リスにあと1回与えられる
+	SacrificeEvent: リスに与えると特別なイベントが発生する
+	SacrificeEventPlural: リスに{0}を与えると特別なイベントが発生する
+	EnchantedTreeDupable: 魔法の木で複製できる
+	ScopeViewToggle: スコープによる視点移動は無効
+	Shimmerable: シマーで変化する先
+	ShimmerableFrom: シマーで変化する前
+	ShimmerableBoth: シマーで相互変換可能
+	TreeTreasure: 木こりの木のお宝から入手可能
+	FasterBedSpeed: 熟睡すると時間の経過がさらに{0}倍になる
+	PermanentEffectNearbyPickup: 入手後に設置すると近くのプレイヤーに{0}のバフを永続的に付与する
+	HerbFertilizer: 取り出し機でハーブの肥料に変換できる
+}
+
+Emotes: {
+	AbominationnEmote: {
+		Command: abominationn
+	}
+
+	DevianttEmote: {
+		Command: deviantt
+	}
+
+	LumberJackEmote: {
+		Command: lumberjack
+	}
+
+	MutantEmote: {
+		Command: mutant
+	}
+
+	OmnistationEmote: {
+		Command: omnistation
+	}
+
+	SquirrelEmote: {
+		Command: squirrel
+	}
+
+	EchDeathEmote: {
+		Command: echdeath
+	}
+
+	EchEmote: {
+		Command: ech
+	}
+
+	SemistationEmote: {
+		Command: semistation
+	}
+
+	WiresEmote: {
+		Command: wires
+	}
+
+	ByeahEmote: {
+		Command: byeah
+	}
+}
+
+Configs: {
+	FargoServerConfig: {
+		DisplayName: サーバー設定
+
+		Headers: {
+			Gameplay: ゲームプレイの変更
+			Content: 新しいコンテンツ
+			WorldStates: ワールドの状態
+			StatMultipliers: ステータス倍率
+			Misc: その他
 		}
 
-		Chat: {
-			BloodMoon: "[c/FF0000:お ま え は 苦 し む こ と に な る]"
-			Normal1: （キュッ）
-			Normal2: （カリカリッ）
-			Normal3: （ポリポリ......）
+		UnlimitedAmmo: {
+			Label: "[i:771] ハードモードで弾薬を3996個以上所持すると消費しない"
+			Tooltip: ハードモードで弾薬を1スタックに3996個以上所持すると消費しません
 		}
 
-		Census: {
-			SpawnCondition: トロイのリスを倒す（Souls Mod導入時）
+		UnlimitedConsumableWeapons: {
+			Label: "[i:42] ハードモードで消耗型武器を3996個以上所持すると消費しない"
+			Tooltip: ハードモードで消耗型武器を1スタックに3996個以上所持すると消費しません
+		}
+
+		PotionCooler: {
+			Label: "[i:Fargowiltas/PotionCooler] ポーションクーラー"
+			Tooltip: ポーションを保管して全プレイヤーに永続バフを付与するポーションクーラーを有効にします
+		}
+
+		UnlimitedPotionBuffs: {
+			Label: "[i:292] 大量所持でポーションを無制限化"
+			Tooltip: 効果が2分以上続くポーションを一定数以上所持するかポーションクーラーに保管すると効果が永続します
+		}
+
+		UnlimitedPotionBuffsAmount: {
+			Label: "[i:292] ポーションの無制限化に必要な個数"
+			Tooltip: バフを永続させるために所持またはクーラーに保管する必要がある1スタックあたりの個数です
+		}
+
+		EasySummons: {
+			Label: "[i:Fargowiltas/SuspiciousSkull] ボス召喚の改善"
+			Tooltip: ボスやイベントの召喚アイテムが使用条件を無視し、必要な時間帯に時計を合わせます
+		}
+
+		BossZen: {
+			Label: "[i:3117] ボス戦中は雑魚敵が出現しない"
+			Tooltip: 自然出現を無効にしますが、ボスが召喚する雑魚敵には効果がありません
+		}
+
+		AnglerQuestInstantReset: {
+			Label: "[i:2374] 釣りクエストを即リセット"
+			Tooltip: 釣り人のクエストを達成するとすぐに次の依頼を受けられます
+		}
+
+		ExtraLures: {
+			Label: "[i:2373] 釣り竿の浮きを増やす"
+			Tooltip: 一部の高性能な釣り竿の浮きが増えます
+		}
+
+		FasterLavaFishing: {
+			Label: "[i:4881] 溶岩での釣りが早くなる"
+			Tooltip: 溶岩で魚がかかるまでの時間を短縮します
+		}
+
+		Fountains: {
+			Label: "[i:909] 噴水でバイオームを変更できる"
+			Tooltip: 噴水の周囲が対応するバイオームとして扱われます
+		}
+
+		PermanentStationsNearby: {
+			Label: "[i:3198] 近くのプレイヤーに家具のバフを自動的に付与する"
+			Tooltip: 魔術のテーブルや研ぎ機などが近くのプレイヤーに自動で永続バフを付与します
+		}
+
+		TorchGodEX: {
+			Label: "[i:5043] たいまつの神の恩恵：設置したたいまつを自動で交換"
+			Tooltip: 実際のたいまつの運補正に従うため、「たいまつの神の恩恵」と異なる場合があります。例えば、他のたいまつで運が上がらない場所では骨のたいまつに切り替えます
+		}
+
+		BannerRecipes: {
+			Label: "[i:1683] バナーを使うレシピ"
+			Tooltip: バナーを対応する敵のレアドロップ品に変換するレシピを追加します。石像から出現した敵はバナーの討伐数に含まれません
+		}
+
+		ContainerRecipes: {
+			Label: "[i:WoodenCrate] コンテナのレシピ"
+			Tooltip: 木箱、トレジャーバッグ、ハーブバッグなどを中身のアイテムに変換するレシピを追加します
+		}
+
+		MiscRecipes: {
+			Label: "[i:Wood] その他のレシピ"
+			Tooltip: さまざまなレシピを追加します
+		}
+
+		NPCSales: {
+			Label: "[i:267] タウンNPCが特別なアイテムを販売"
+			Tooltip: 各NPCの販売品を増やします
+		}
+
+		CatchNPCs: {
+			Label: "[i:267] タウンNPCを虫取り網で捕獲できる"
+			Tooltip: 虫取り網でNPCを捕まえ、インベントリに入れて好きな場所に移せます
+		}
+
+		Mutant: {
+			Label: "[h:Fargowiltas/Mutant] [c/ffffff:{$Mods.Fargowiltas.NPCs.Mutant.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+			Tooltip: ""
+		}
+
+		Abom: {
+			Label: "[h:Fargowiltas/Abominationn] [c/ffffff:{$Mods.Fargowiltas.NPCs.Abominationn.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+			Tooltip: ""
+		}
+
+		Devi: {
+			Label: "[s:Fargowiltas/Deviantt_Head_Hatless] [c/ffffff:{$Mods.Fargowiltas.NPCs.Deviantt.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+			Tooltip: ""
+		}
+
+		Lumber: {
+			Label: "[h:Fargowiltas/LumberJack] [c/ffffff:{$Mods.Fargowiltas.NPCs.LumberJack.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+			Tooltip: ""
+		}
+
+		Squirrel: {
+			Label: "[h:Fargowiltas/Squirrel] [c/ffffff:{$Mods.Fargowiltas.NPCs.Squirrel.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+			Tooltip: ""
+		}
+
+		Halloween: {
+			Label: "[i:1774] ハロウィン期間"
+			Tooltip: ""
+		}
+
+		Christmas: {
+			Label: "[i:1869] クリスマス期間"
+			Tooltip: ""
+		}
+
+		EnemyHealth: {
+			Label: "[i:29] 敵のライフ"
+			Tooltip: 全ての敵のライフに乗算補正をかけます
+		}
+
+		BossHealth: {
+			Label: "[i:29] ボスのライフ"
+			Tooltip:
+				'''
+				全てのボスのライフに乗算補正をかけます
+				「敵のライフ」と「ボスのライフ」のうち高い方の倍率が適用されます
+				'''
+		}
+
+		EnemyDamage: {
+			Label: "[i:3507] 敵のダメージ"
+			Tooltip: 全ての敵と飛び道具の「ダメージ軽減後のダメージ」に乗算補正をかけます
+		}
+
+		BossDamage: {
+			Label: "[i:3507] ボスのダメージ"
+			Tooltip:
+				'''
+				全てのボスの「ダメージ軽減後のダメージ」に乗算補正をかけます
+				「敵のダメージ」と「ボスのダメージ」のうち高い方の倍率が適用されます
+				'''
+		}
+
+		BossApplyToAllWhenAlive: {
+			Label: "[i:SuspiciousLookingEye] ボスの倍率をすべての敵に適用"
+			Tooltip: ボスが出現中は「ボスのライフ」と「ボスのダメージ」の設定がボスだけでなく全ての敵に適用されます
+		}
+
+		PiggyBankAcc: {
+			Label: "[i:87] 豚の貯金箱内の情報・建築アイテムが機能する"
+			Tooltip: PDAの素材やペイントスプレー、重すぎる石などの効果が豚の貯金箱の中でも発揮されます
+		}
+
+		ModdedPiggyBankAcc: {
+			Label: "[i:87] 豚の貯金箱内のModアイテムが機能する"
+			Tooltip: インベントリ内で有効なModアイテムの効果が豚の貯金箱の中でも発揮されます
+		}
+
+		StalkerMoneyTrough: {
+			Label: "[i:3213] お金入りのおけがプレイヤーを追いかける"
+			Tooltip: お金入りのおけがあなたについてきます
+		}
+
+		RottenEggs: {
+			Label: "[i:RottenEgg] 腐った卵とフライミールの強化"
+			Tooltip: 腐った卵とフライミールがNPCに与えるダメージが大幅に上昇します
+		}
+
+		SaferBoundNPCs: {
+			Label: "[i:1274] 救出を待つタウンNPCが敵からダメージを受けない"
+			Tooltip: 救出を待つタウンNPCが敵からダメージを受けたり倒されたりしなくなります
+		}
+
+		ExtractSpeed: {
+			Label: "[i:997] 取り出し機の速度を早くする"
+			Tooltip: 取り出し機でのアイテム処理速度が大幅に上昇します
+		}
+
+		PylonsIgnoreEvents: {
+			Label: "[i:4876] パイロンは進行中のイベントの影響を受けない"
+			Tooltip: イベント中でもパイロンを使えます
+		}
+
+		SafeTerraformers: {
+			Label: "[i:Fargowiltas/InstaBridge] 地形整備ツールのセーフティモード"
+			Tooltip:
+				'''
+				地形整備ツール（架橋装置やシティバスターなど）は、「重要な構造物リスト」に登録されたエリアの破壊を回避します
+				このオプションを有効にすると非常に慎重になり、洞窟内の家など一般的な生成物も破壊しないことがあります
+				'''
+		}
+
+		DisableTombstones: {
+			Label: "[i:Fargowiltas/GraveBuster] 墓石を出現させない"
+			Tooltip: プレイヤーが死亡しても墓石が出現しなくなります
+		}
+
+		ExtraBuffSlots: {
+			Label: "[i:IronskinPotion] バフ枠の追加"
+			Tooltip: 全プレイヤーのバフ枠を22個増やします
+		}
+
+		AnglerQuestPity: {
+			Label: "[i:AnglerTackleBag] 釣りクエストの報酬保証"
+			Tooltip: 釣り人から重要な報酬をまだ受け取っていない場合、特定のクエスト達成時に必ずもらえます
+		}
+
+		InstantItems: {
+			Label: "[i:Dynamite] 即時建築アイテム"
+			Tooltip: 家や橋、縦穴などを瞬時に作るアイテムの有効・無効を切り替えます
+		}
+
+		FasterBedSpeed: {
+			Label: "[i:Bed] 睡眠中の時間経過"
+			Tooltip: ベッドで寝ている間のゲーム速度の倍率を変更します
 		}
 	}
 
-	SuperDummy: {
-		DisplayName: "{$Items.SuperDummy.DisplayName}"
+	FargoClientConfig: {
+		DisplayName: クライアント設定
+
+		AutoReforge: {
+			Label: "[s:Fargowiltas/Reforge] 自動鍛え直し"
+			Tooltip: ゴブリンのよろず屋の鍛え直し画面に希望の修飾語が付くまで自動で鍛え直す機能を追加します
+		}
+
+		ExpandedTooltips: {
+			Label: "[i:171] 詳細ツールチップ（Mutant Modの変更点を表示）"
+			Tooltip:
+				'''
+				Fargo’s Mutantで効果が追加・変更されたアイテムに説明を追加します
+				タウンNPCが販売するアイテムにも説明を追加します
+				'''
+		}
+
+		ExactTooltips: {
+			Label: "[i:171] 正確なアイテム速度とノックバックを表示"
+			Tooltip:
+				'''
+				武器の正確な使用速度とノックバックを説明文に括弧付きで表示します
+				使用速度は使用時間で表すため、数値が大きいほど遅くなります
+				'''
+		}
+
+		DoubleTapDashDisabled: {
+			Label: "[i:3097] ダッシュのダブルタップを無効化"
+			Tooltip:
+				'''
+				ダブルタップによるダッシュを無効にします
+				この設定に関係なく「ダッシュキー」は使用できます
+				'''
+		}
+
+		DoubleTapSetBonusDisabled: {
+			Label: "[i:3776] セットボーナスのダブルタップを無効化"
+			Tooltip:
+				'''
+				ダブルタップによるセットボーナス効果の発動を無効にします
+				この設定に関係なく「セットボーナスキー」は使用できます
+				'''
+		}
+
+		DebuffOpacity: {
+			Label: "[i:1612] デバフ表示の最大不透明度"
+			Tooltip: デバフ表示の不透明度を調整します
+		}
+
+		DebuffFaderRatio: {
+			Label: "[i:1612] デバフ残り時間のフェード強度"
+			Tooltip:
+				'''
+				デバフが切れる直前の表示の不透明度を調整します
+				0にするとフェードしません
+				'''
+		}
+
+		HideTogglerWhenInventoryIsClosed: {
+			Label: "[s:Fargowiltas/SoulToggler] インベントリを開いている時だけ切り替えメニューを表示"
+			Tooltip: インベントリを閉じると切り替えメニューも自動で隠れます
+		}
+
+		ToggleSearchReset: {
+			Label: "[s:Fargowiltas/SoulToggler] 切り替えメニューを閉じた時に検索欄をリセット"
+			Tooltip: メニューを閉じた時に検索内容を残すか消すかを選べます
+		}
+
+		TransparentFriendlyProjectiles: {
+			Label: "[i:1309] プレイヤーの弾や魔法などの飛び道具を半透明にする"
+			Tooltip: バニラのクオリティ設定を中または低に設定すると最適に動作します
+		}
+
+		MultiplayerDeathSpectate: {
+			Label: "[i:3230] マルチプレイで死亡時に観戦"
+			Tooltip:
+				'''
+				マルチプレイで倒された後、他のプレイヤーを観戦できます
+				左クリックと右クリックで観戦するプレイヤーを切り替えます
+				'''
+		}
+
+		DisableAllScopeView: {
+			Label: "[i:RifleScope][i:SniperRifle] スコープによる視点移動の一括切り替え"
+			Tooltip: スコープによる視点移動を切り替えられます
+		}
+
+		Headers: {
+			UserInterface: ユーザーインターフェース
+			Misc: その他
+		}
+
+		AnimatedRecipeGroups: {
+			Label: "[i:9] アニメーションレシピグループ"
+			Tooltip: レシピグループに属する複数のアイテムを、表示時に順番に切り替えて見せるかどうかを設定します
+		}
+
+		HideUnlimitedBuffs: {
+			Label: "[i:292] 永続バフをバフスロットに表示しない"
+			Tooltip: 永続化されたバフをホットバー下のバフ一覧に表示しません
+		}
+
+		NoTransparentPets: {
+			Label: "[i:2019] ペットを半透明にしない"
+			Tooltip: 味方の飛び道具の透明度設定からペットを除外します
+		}
+
+		DebuffDisplayMode: {
+			Label: "[i:1612] デバフの表示方法"
+			Tooltip: ""
+		}
+
+		DebuffDisplayPosition: {
+			Label: "[i:1612] デバフの表示位置"
+			Tooltip: ""
+		}
 	}
+
+	SeasonSelections: {
+		Tooltip: ""
+
+		Normal: {
+			Label: バニラ仕様
+			Tooltip: ""
+		}
+
+		AlwaysOn: {
+			Label: 常に適用する
+			Tooltip: ""
+		}
+
+		AlwaysOff: {
+			Label: 常に停止する
+			Tooltip: ""
+		}
+	}
+
+	Common: {
+		CanSpawn: 出現可能
+	}
+
+	ScopedBinocularViews: {
+		Tooltip: スコープによる視点移動
+
+		AllDisabled: {
+			Label: すべて無効
+			Tooltip: ライフルスコープとスナイパーライフルの視点移動を無効にします
+		}
+
+		RifleScopeAccessoryDisabled: {
+			Label: ライフルスコープ
+			Tooltip: ライフルスコープの視点移動を無効にします
+		}
+
+		SniperRifleScopeDisabled: {
+			Label: スナイパーライフル
+			Tooltip: スナイパーライフルの視点移動を無効にします
+		}
+
+		AllEnabled: {
+			Label: すべて有効
+			Tooltip: スコープによる視点移動を変更しません
+		}
+	}
+
+	UnlimitedBuffSelections: {
+		Tooltip: ""
+
+		On: {
+			Label: 常時
+			Tooltip: ""
+		}
+
+		BossOnly: {
+			Label: ボス戦中
+			Tooltip: ボスが生きている間だけ有効になります
+		}
+
+		Off: {
+			Label: オフ
+			Tooltip: ""
+		}
+	}
+
+	DebuffDisplayMode: {
+		Tooltip: プレイヤーの近くにデバフを表示するかどうかを設定します
+
+		Disabled: {
+			Label: 無効
+			Tooltip: プレイヤーの近くにデバフを表示しません
+		}
+
+		Icon: {
+			Label: アイコンのみ
+			Tooltip: プレイヤーの近くにデバフを表示します
+		}
+
+		IconTimer: {
+			Label: アイコンとタイマー
+			Tooltip: プレイヤーの近くにデバフと残り時間を表示します
+		}
+	}
+
+	DebuffDisplayPosition: {
+		Tooltip: デバフの表示位置を設定します
+
+		Top: {
+			Label: 上
+			Tooltip: プレイヤーの上にデバフを表示します
+		}
+
+		Bottom: {
+			Label: 下
+			Tooltip: プレイヤーの下にデバフを表示します
+		}
+	}
+}
+
+Conditions: {
+	DownedBoss: ボスを一体倒した後
+	DutchmanDown: フライング・ダッチマンを倒した後
+	MageDown: ダークメイジを倒した後
+	OgreDown: オーガを倒した後
+	BetsyDown: ベッツィを倒した後
+	HorsemanDown: ヘッドレスホースマンを倒した後
+	PillarsDown: 天界の柱をすべて破壊した後
+	Downed: 倒した後:
+	WormDown: ジャイアントワームまたはディガーを倒した後
+	PinkyDown: ピンキーを倒した後
+	ScoutDown: ゴブリンスカウトを倒した後
+	DoctorDown: ドクターボーンズを倒した後
+	MinerDown: アンデッドマイナーを倒した後
+	TimDown: ティムを倒した後
+	GnomeDown: ノームを倒した後
+	GoldSlimeDown: ゴールデンスライムを倒した後
+	DungeonSlimeDown: ダンジョンスライムとスケルトロンを倒した後
+	MedusaDown: ハードモードでメデューサを倒した後
+	ClownDown: ハードモードでピエロを倒した後
+	NymphDown: ニンフを倒した後
+	MothDown: ハードモードでモスを倒した後
+	RainbowSlimeDown: ハードモードでレインボースライムを倒した後
+	WyvernDown: ハードモードでワイバーンを倒した後
+	RuneDown: ハードモードでルーンウィザードを倒した後
+	MimicDown: ハードモードでミミックを倒した後
+	MimicHallowDown: ハードモードで聖域ミミックを倒した後
+	MimicCorruptDown: ハードモードで不浄ミミックを倒した後
+	MimicCrimsonDown: ハードモードで真紅ミミックを倒した後
+	MimicJungleDown: ハードモードでジャングルミミックを倒した後
+	IceGolemDown: ハードモードでアイスゴーレムを倒した後
+	SandDown: ハードモードでサンドエレメンタルを倒した後
+	DevilDown: ハードモードでレッドデビルを倒した後
+	BloodFishDown: ワンダリングアイフィッシュかゾンビマーマンを倒した後
+	BloodFish2Down: ハードモードでヘモゴブリンシャークか血液ウナギを倒した後
+	BloodNautDown: ハードモードでドレッドノーチラスを倒した後
+	SummonerDown: ハードモードでゴブリンウォーロックを倒し、ゴブリンの侵略を撃退した後
+	PirateDown: ハードモードで海賊のキャプテンを倒し、海賊の襲来を撃退した後
+	NailheadDown: ネイルヘッドと全てのメカニカルボスを倒した後
+	MothronDown: モスロンと全てのメカニカルボスを倒した後
+	LeeDown: ボーン・リーとプランテラを倒した後
+	PaladinDown: パラディンとプランテラを倒した後
+	SkeleGunDown: プランテラを倒し、スケルトンスナイパー、タクティカルスケルトン、スケルトンコマンドのいずれかを倒した後
+	SkeleMagesDown: ネクロマンサー、ディアボリスト、ラギッドキャスターのいずれかを倒し、プランテラも倒した後
+	SiblingPylon: きょうだいが全員揃っているとき
+	BossDown: ボスを一体倒した後
+	DownedTheBoss: ボスを倒した後
+	Angler5: 釣りクエストを5回クリアした後
+	Angler10: 釣りクエストを10回クリアした後
+	Angler15: 釣りクエストを15回クリアした後
+	Angler20: 釣りクエストを20回クリアした後
+	Angler25: 釣りクエストを25回クリアした後
+	Angler30: 釣りクエストを30回クリアした後
+	InRockOrDirtLayerHeight: 地下にいるとき（ダンジョンと砂漠を除く）
+	Seeds: 弾薬に種を使用する武器を持っているとき
+	RedHusk: 赤色の甲虫殻を入手した後
+	OrangeBloodroot: オレンジ色のブラッドルートを入手した後
+	YellowMarigold: 黄色のマリーゴールドを入手した後
+	LimeKelp: ライム色のコンブを入手した後
+	GreenMushroom: 緑のキノコを入手した後
+	TealMushroom: 青緑のキノコを入手した後
+	CyanHusk: シアン色の甲虫殻を入手した後
+	SkyBlueFlower: 空色の花を入手した後
+	BlueBerries: ブルーベリーを入手した後
+	PurpleMucos: 紫色の粘液を入手した後
+	VioletHusk: すみれ色の甲虫殻を入手した後
+	PinkPricklyPear: ピンク色のサボテン果実を入手した後
+	BlackInk: 黒色のインクを入手した後
+	OwnsRegionalWood: その地域の木材を拾った後
+	BloodGoblinDown: Mods.Fargowiltas.Conditions.BloodGoblinDown
+}
+
+Buffs: {
+	Omnistation: {
+		DisplayName: オムニステーション
+		Description: あらゆるバニラ設置物の効果を受けている
+	}
+
+	Semistation: {
+		DisplayName: セミステーション
+		Description: いくつかのバニラ設置物の効果を受けている
+	}
+
+	WoodDrop: {
+		DisplayName: 樹液
+		Description: Mods.Fargowiltas.BuffDescription.WoodDrop
+	}
+
+	BigSuckBuff: {
+		DisplayName: ビッグサック
+		Description: あなたは全てを吸い込む
+	}
+
+	CoolCrabBuff: {
+		DisplayName: クールなカニ
+		Description: 彼はあなたがエルデン・リングをプレイするべきだと考えている
+	}
+
+	WormSnackBuff: {
+		DisplayName: ワームのおやつ
+		Description:
+			'''
+			ジャイアントワームの出現率が大幅に上昇する
+			ハードモードではディガーの出現率が大幅に上昇する
+			'''
+	}
+
+	AmalgamatedSkullBuff: {
+		DisplayName: 融合した骸骨
+		Description: ダンジョンの銃を持つスケルトンの出現率が大幅に上昇する
+	}
+
+	AmalgamatedSpiritBuff: {
+		DisplayName: 融合した霊魂
+		Description: ダンジョンの魔法を使うスケルトンの出現率が大幅に上昇する
+	}
+
+	AthenianIdolBuff: {
+		DisplayName: アテネの偶像
+		Description: メデューサの出現率が大幅に上昇する
+	}
+
+	AttractiveOreBuff: {
+		DisplayName: 魅力的な鉱石
+		Description: アンデッドマイナーの出現率が大幅に上昇する
+	}
+
+	CloudSnackBuff: {
+		DisplayName: 雲のおやつ
+		Description: ワイバーンの出現率が大幅に上昇する
+	}
+
+	ClownLicenseBuff: {
+		DisplayName: ピエロのライセンス
+		Description: ピエロの出現率が大幅に上昇する
+	}
+
+	CoreoftheFrostCoreBuff: {
+		DisplayName: フロストコアのコア
+		Description: アイスゴーレムの出現率が大幅に上昇する
+	}
+
+	CorruptChestBuff: {
+		DisplayName: 不浄ミミック
+		Description: 不浄の地の地下に不浄ミミックが出現するようになる
+	}
+
+	CrimsonChestBuff: {
+		DisplayName: 真紅ミミック
+		Description: 真紅の地の地下に真紅ミミックが出現するようになる
+	}
+
+	DemonicPlushieBuff: {
+		DisplayName: 悪魔のぬいぐるみ
+		Description: レッドデビルの出現率が大幅に上昇する
+	}
+
+	DilutedRainbowMatterBuff: {
+		DisplayName: 希釈された虹の物質
+		Description: レインボースライムの出現率が大幅に上昇する
+	}
+
+	EggplantBuff: {
+		DisplayName: なすび
+		Description: ドクターボーンズの出現率が大幅に上昇する
+	}
+
+	ForbiddenForbiddenFragmentBuff: {
+		DisplayName: 禁断の禁じられた破片
+		Description: サンドエレメンタルの出現率が大幅に上昇する
+	}
+
+	GnomeHatBuff: {
+		DisplayName: ノームの帽子
+		Description: ノームの出現率が大幅に上昇する
+	}
+
+	GoblinScrapBuff: {
+		DisplayName: ゴブリンスカウトのクッキー
+		Description: ゴブリンスカウトの出現率が大幅に上昇する
+	}
+
+	GrandCrossBuff: {
+		DisplayName: 聖十字
+		Description: パラディンの出現率が大幅に上昇する
+	}
+
+	HallowChestBuff: {
+		DisplayName: 聖域ミミック
+		Description: 聖域の地下に聖域ミミックが出現するようになる
+	}
+
+	HeartChocolateBuff: {
+		DisplayName: ニンフの義理チョコレート
+		Description: ロストガールの出現率が大幅に上昇する
+	}
+
+	HolyGrailBuff: {
+		DisplayName: 聖杯
+		Description: ティムの出現率が大幅に上昇する
+	}
+
+	JungleChestBuff: {
+		DisplayName: ジャングルミミック
+		Description: ジャングルの地下にジャングルミミックが出現するようになる
+	}
+
+	LeesHeadbandBuff: {
+		DisplayName: リーの鉢巻
+		Description: ボーン・リーの出現率が大幅に上昇する
+	}
+
+	MothLampBuff: {
+		DisplayName: モス・ランプ
+		Description: モスの出現率が大幅に上昇する
+	}
+
+	MothronEggBuff: {
+		DisplayName: モスロンの卵
+		Description: モスロンの出現率が大幅に上昇する
+	}
+
+	PincushionBuff: {
+		DisplayName: 針クッション
+		Description: ネイルヘッドの出現率が大幅に上昇する
+	}
+
+	PinkSlimeCrownBuff: {
+		DisplayName: ピンクのスライムティアラ
+		Description: ピンキーの出現率が大幅に上昇する
+	}
+
+	PirateFlagBuff: {
+		DisplayName: 海賊の旗
+		Description: 海賊のキャプテンの出現率が大幅に上昇する
+	}
+
+	RuneOrbBuff: {
+		DisplayName: ルーン・オーブ
+		Description: ルーンウィザードの出現率が大幅に上昇する
+	}
+
+	ShadowflameIdolBuff: {
+		DisplayName: シャドウフレイムの偶像
+		Description: ゴブリンウォーロックの出現率が大幅に上昇する
+	}
+
+	SlimyLockBoxBuff: {
+		DisplayName: ねっちょりした錠前
+		Description: ダンジョンスライムの出現率が大幅に上昇する
+	}
+
+	SuspiciousLookingChestBuff: {
+		DisplayName: 施錠された怪しい宝箱
+		Description:
+			'''
+			ミミックの出現率が大幅に上昇する
+			氷雪バイオームではアイスミミックの出現率が大幅に上昇する
+			'''
+	}
+
+	FairFightBuff: {
+		DisplayName: 正々堂々
+		Description: エナジャイザーの力で移動能力が制限される
+	}
+}
+
+Achievements: {
+	MultitaskCenterAchievement: {
+		FriendlyName: 第三の腕
+		Description: 基本的な作業台を一つにまとめて工作の腕を磨こう！
+	}
+
+	CrucibleofTheCosmosAchievement: {
+		FriendlyName: クラフトの達人
+		Description: すべての作業台を一つにまとめて鍛冶の腕を極めよう！
+	}
+
+	ElementalAssemblerAchievement: {
+		FriendlyName: アバター
+		Description: 特殊な作業台を便利な道具にまとめて職人の腕を磨こう！
+	}
+
+	LumberjaxeAchievement: {
+		FriendlyName: このカッコよさ、うらやましいだろ？
+		Description: 木こりの服を一式着てランバー・ジャックスを振るう
+	}
+
+	NPCSacrificeAchievement: {
+		FriendlyName: 禁断の生け贄
+		Description: ドライアドをリスの生け贄にする
+	}
+
+	OmnistationAchievement: {
+		FriendlyName: 希望の光
+		Description: セミステーションを戦場支援の最高峰、オムニステーションに強化する
+	}
+
+	SemistationAchievement: {
+		FriendlyName: なんて素敵な日だ
+		Description: セミステーションを入手する
+	}
+
+	T1TreeTreasureAchievement: {
+		FriendlyName: こんなの見つけたよ！
+		Description: 木こりから木のお宝を受け取る
+	}
+
+	T2TreeTreasureAchievement: {
+		FriendlyName: 世界の木を股にかけて
+		Description: すべてのバイオームの木のお宝を木こりから受け取る
+	}
+
+	WiresAchievement: {
+		FriendlyName: 中をのぞいてみよう
+		Description: ワイヤーだ
+	}
+
+	LuminiteOmniforgeAchievement: {
+		FriendlyName: 星の炎で鍛えしもの
+		Description: 高度な作業台を実用的な炉にまとめて鍛冶の効率を上げよう！
+	}
+}
+
+RecipeGroups: {
+	EvilWood: エボンウッドもしくはシェイドウッド
+	CommonFish: 一般的な魚
+	CaughtNPC: 捕まえたタウンNPC
+	CaughtSlime: 捕まえたタウンスライム
+	ArmoredBonesBanner: アーマードスケルトン系のバナー
+	FoodT2: 満足のいく食事
+	FoodT3: この上ない食事
+	GemRobe: 宝石のローブ
+	WoodenPlatform: 木の足場
+	WoodCrate: 木箱
+	IronCrate: 鉄の箱
+	GoldCrate: 黄金の箱
+	JungleCrate: ジャングルの木箱
+	SkyCrate: 大空の木箱
+	CorruptCrate: 不浄の木箱
+	CrimsonCrate: 真紅の木箱
+	HallowedCrate: 聖域の木箱
+	DungeonCrate: ダンジョンの木箱
+	FrozenCrate: 凍った木箱
+	SandCrate: オアシスの木箱
+	LavaCrate: 黒曜石の箱
+	OceanCrate: 海の木箱
+	Or: もしくは
 }
 
 Projectiles: {
 	CorruptNukeProj: {
-		DisplayName: "{$Items.CorruptRenewal.Displayname}"
+		DisplayName: Items.CorruptRenewal.Displayname
 	}
 
 	CorruptNukeSupremeProj: {
-		DisplayName: "{$Items.CorruptRenewalSupreme.Displayname}"
+		DisplayName: Items.CorruptRenewalSupreme.Displayname
 	}
 
 	CrimsonNukeProj: {
-		DisplayName: "{$Items.CrimsonRenewal.Displayname}"
+		DisplayName: Items.CrimsonRenewal.Displayname
 	}
 
 	CrimsonNukeSupremeProj: {
-		DisplayName: "{$Items.CrimsonRenewalSupreme.Displayname}"
-	}
-
-	DeathScythe: {
-		DisplayName: "{$Items.AbominationnScythe.Displayname}"
+		DisplayName: Items.CrimsonRenewalSupreme.Displayname
 	}
 
 	Explosion: {
@@ -2890,31 +2859,27 @@ Projectiles: {
 	}
 
 	AltarExterminatorProj: {
-		DisplayName: "{$Items.AltarExterminator.Displayname}"
+		DisplayName: Items.AltarExterminator.Displayname
 	}
 
 	AutoHouseProj: {
-		DisplayName: "{$Items.AutoHouse.Displayname}"
-	}
-
-	CityBuster: {
-		DisplayName: "{$Items.CityBuster.Displayname}"
+		DisplayName: Items.AutoHouse.Displayname
 	}
 
 	DoubleObsInstaBridgeProj: {
-		DisplayName: "{$Items.DoubleObsidianInstabridge.Displayname}"
+		DisplayName: Items.DoubleObsidianInstabridge.Displayname
 	}
 
 	GraveBuster: {
-		DisplayName: "{$Items.GraveBuster.Displayname}"
+		DisplayName: Items.GraveBuster.Displayname
 	}
 
 	HalfInstaProj: {
-		DisplayName: "{$Items.HalfInstavator.Displayname}"
+		DisplayName: Items.HalfInstavator.Displayname
 	}
 
 	InstabridgeProj: {
-		DisplayName: "{$Items.InstaBridge.Displayname}"
+		DisplayName: Items.InstaBridge.Displayname
 	}
 
 	InstaHouseVisual: {
@@ -3048,128 +3013,633 @@ Projectiles: {
 	CoolCrab: {
 		DisplayName: クールなカニ
 	}
-}
 
-Tiles: {
-	CrimsonAltarSheet: {
-		MapEntry: クリムゾンアルター
+	LumberJaxeProjectile: {
+		DisplayName: Lumber Jaxe
 	}
 
-	CrucibleCosmosSheet: {
-		MapEntry: "{$Items.CrucibleCosmos.DisplayName}"
+	BridgeAtomizerProj: {
+		DisplayName: Bridge Atomizer
 	}
 
-	DemonAltarSheet: {
-		MapEntry: デーモンアルター
+	AbominationnRocket: {
+		DisplayName: Styx Rocket
 	}
 
-	ElementalAssemblerSheet: {
-		MapEntry: "{$Items.ElementalAssembler.DisplayName}"
+	CityBusterBomb: {
+		DisplayName: City Buster
 	}
 
-	GoldenDippingVatSheet: {
-		MapEntry: "{$Items.GoldenDippingVat.DisplayName}"
+	GalacticReformerBomb: {
+		DisplayName: Galactic Reformer
 	}
 
-	MultitaskCenterSheet: {
-		MapEntry: "{$Items.MultitaskCenter.DisplayName}"
+	UniversalCollapseBomb: {
+		DisplayName: Universal Collapse
 	}
 
-	OmnistationSheet: {
-		MapEntry: "{$Items.Omnistation.DisplayName}"
+	HerbFertilizerProjectile: {
+		DisplayName: Herb Fertilizer Projectile
 	}
 
-	OmnistationSheet2: {
-		MapEntry: "{$Items.Omnistation2.DisplayName}"
+	MiniObsInstabridgeProj: {
+		DisplayName: Mini Obsidian Instabridge
 	}
 
-	RegalStatueSheet: {
-		MapEntry: "{$Items.RegalStatue.DisplayName}"
+	MiniObsInstaBridgeProj: {
+		DisplayName: Mini Obsidian Insta Bridge
 	}
 
-	SemistationSheet: {
-		MapEntry: "{$Items.Semistation.DisplayName}"
-	}
-
-	SiblingPylonTile: {
-		MapEntry: "{$Items.SiblingPylon.DisplayName}"
-	}
-
-	PurityTotemSheet: {
-		MapEntry: "{$Items.PurityTotem.DisplayName}"
+	ObsidianWreckingBallProj: {
+		DisplayName: Obsidian Wrecking Ball
 	}
 }
 
-Conditions: {
-	DownedBoss: ボスを一体倒した後
-	DutchmanDown: フライング・ダッチマンを倒した後
-	MageDown: ダークメイジを倒した後
-	OgreDown: オーガを倒した後
-	BetsyDown: ベッツィを倒した後
-	HorsemanDown: ヘッドレスホースマンを倒した後
-	PillarsDown: 柱を全て倒した後
-	Downed: "倒した後:"
-	WormDown: ジャイアントワームまたはディガーを倒した後
-	PinkyDown: ピンキーを倒した後
-	ScoutDown: ゴブリンスカウトを倒した後
-	DoctorDown: ドクターボーンズを倒した後
-	MinerDown: アンデッドマイナーを倒した後
-	TimDown: ティムを倒した後
-	GnomeDown: ノームを倒した後
-	GoldSlimeDown: ゴールデンスライムを倒した後
-	DungeonSlimeDown: ダンジョンスライムとスケルトロンを倒した後
-	MedusaDown: ハードモードでメデューサを倒した後
-	ClownDown: ハードモードでピエロを倒した後
-	NymphDown: ニンフを倒した後
-	MothDown: ハードモードでモスを倒した後
-	RainbowSlimeDown: ハードモードでレインボースライムを倒した後
-	WyvernDown: ハードモードでワイバーンを倒した後
-	RuneDown: ハードモードでルーンウィザードを倒した後
-	MimicDown: ハードモードでミミックを倒した後
-	MimicHallowDown: ハードモードで聖域ミミックを倒した後
-	MimicCorruptDown: ハードモードで不浄ミミックを倒した後
-	MimicCrimsonDown: ハードモードで真紅ミミックを倒した後
-	MimicJungleDown: ハードモードでジャングルミミックを倒した後
-	IceGolemDown: ハードモードでアイスゴーレムを倒した後
-	SandDown: ハードモードでサンドエレメンタルを倒した後
-	DevilDown: ハードモードでレッドデビルを倒した後
-	BloodFishDown: ﾜﾝﾀﾞﾘﾝｸﾞｱｲﾌｨｯｼｭかゾンビマーマンを倒した後
-	BloodEelDown: ハードモードで血液ウナギを倒した後
-	BloodGoblinDown: ハードモードでヘモゴブリンシャークを倒した後
-	BloodNautDown: ハードモードでドレッドノーチラスを倒した後
-	SummonerDown: ハードモードでゴブリンウォーロックを倒し、ゴブリンの侵略を撃退した後
-	PirateDown: ハードモードで海賊のキャプテンを倒し、海賊の襲来を撃退した後
-	NailheadDown: ネイルヘッドと全てのメカニカルボスを倒した後
-	MothronDown: モスロンと全てのメカニカルボスを倒した後
-	LeeDown: ボーン・リーとプランテラを倒した後
-	PaladinDown: パラディンとプランテラを倒した後
-	SkeleGunDown: プランテラを倒し、ネクロマンサー、ラギッドキャスター、ディアボリストのいずれかを倒した後
-	SkeleMagesDown: ネクロマンサー、ディアボリスト、ラギッドキャスターのいずれかを倒し、プランテラも倒した後
-	SiblingPylon: 全ての兄弟がいるとき
-	BossDown: ボスを一体倒した後
-	DownedTheBoss: ボスを倒した後
-	Angler5: 釣りクエストを5回クリアした後
-	Angler10: 釣りクエストを10回クリアした後
-	Angler15: 釣りクエストを15回クリアした後
-	Angler20: 釣りクエストを20回クリアした後
-	Angler25: 釣りクエストを25回クリアした後
-	Angler30: 釣りクエストを30回クリアした後
-	InRockOrDirtLayerHeight: 地下にいるとき
-	BrittleBone: 弾薬に{$Items.BrittleBone.DisplayName}を使用する武器を持っているとき
-	Seeds: 弾薬に種を使用する武器を持っているとき
-	RedHusk: 赤色の甲虫殻を入手した後
-	OrangeBloodroot: オレンジ色のブラッドルートを入手した後
-	YellowMarigold: 黄色のマリーゴールドを入手した後
-	LimeKelp: ライム色のコンブを入手した後
-	GreenMushroom: 緑のキノコを入手した後
-	TealMushroom: 青緑のキノコを入手した後
-	CyanHusk: シアン色の甲虫殻を入手した後
-	SkyBlueFlower: 空色の花を入手した後
-	BlueBerries: ブルーベリーを入手した後
-	PurpleMucos: 紫色の粘液を入手した後
-	VioletHusk: すみれ色の甲虫殻を入手した後
-	PinkPricklyPear: ピンク色のサボテン果実を入手した後
-	BlackInk: 黒色のインクを入手した後
+NPCs: {
+	Abominationn: {
+		DisplayName: アボミネーション
+		Bestiary: きょうだいで二番目の実力者。天候やイベントを操る力を手に入れ、ことあるごとに自慢してくる。誰も彼を見下していないのに、さまざまな挑戦で自分が上だと証明するのに夢中だ。
+		BestiarySoulsEnabled: きょうだいで二番目に強く、互角に戦える者は少ないが、ミュータントの力には遠く及ばない。いつもは自分でエリダヌスを撃退するが、今回はデビアントに任せた。
+
+		TownNPCMood: {
+			Content: まあ、ここなら十分だ。
+			NoHome: 家がなくても余裕で生きていけるが、さすがにこの縛りプレイはもう十分だ。
+			LoveSpace: 人がひしめいてないってのはいいもんだ。
+			FarFromHome: 移動用アクセサリーなしでも余裕で家に帰れるが、面倒なんだよ。
+			DislikeCrowded: なあ、こいつらを俺の邪魔にならない場所に移してくれないか？
+			HateCrowded: この混雑にはもう我慢ならねえ！静かに暮らせるようにしろよ。さもなきゃ俺が虫取り網で捕まえるぞ！
+			LoveBiome: ここは高くていいな。故郷を思い出すぜ。
+			LoveBiomePreEridanus: もう帰りてえよ。この星のボスは全員ノーダメージで倒したぞ。あの宇宙野郎はいつ倒すんだ？
+			LoveBiomePostEridanus: ここから俺の船が見えるぞ！宇宙野郎を片付けてくれてありがとな。妹も喜んでたぜ。もうしばらくここにいるか。
+			LikeBiome: "{BiomeName}はいいな。潮の満ち引きに癒やされるし、最近は釣りも覚え始めたんだ。"
+			DislikeBiome: こんなに寒いと炎を絶やさないようにするのも大変だぜ！
+			HateBiome: こんなに水だらけじゃ炎が消えちまう！お前のせいだからな。この値段で我慢しろ！
+			LoveNPC: ミュータントとはきょうだいで何度も共に戦った。最近はのんびりしてるが、一撃の重さは想像を絶するぜ。
+			LikeNPC: 妹のデビアントが家族になったのは割と最近だ。弱そうに見えても、いつか俺を超えるかもって期待してるんだ。
+			DislikeNPC: なんでみんな{NPCName}が好きなんだ？俺の方がずっと多くのイベントを攻略してるぞ。
+			HateNPC: "{NPCName}は大嫌いだ！店の稼ぎは全部あいつにつぎ込んだのに目当てのものが出ねえ。前なんか俺のスティクスゲイザーまで壊しやがった！"
+			LoveNPC_Fargowiltas/Mutant: ミュータントとはきょうだいで何度も共に戦った。最近はのんびりしてるが、一撃の重さは想像を絶するぜ。いつか決闘で勝ってやる！
+			LoveNPC_Fargowiltas/Deviantt: 妹のデビアントが家族になったのは割と最近だ。弱そうに見えても、いつか俺を超えるかもって期待してるんだ。大事にしてやれよ。
+			LikeNPC_Cyborg: "{NPCName}は役に立つぜ。人にぶっ放すロケット弾を山ほどくれるんだ。"
+			LikeNPC_SantaClaus: サンタ！祝日の力をよくわかってる男だ！プレゼントに才能を浪費してるのが惜しいけどな。
+			LikeNPC_Pirate: "{NPCName}は襲撃の指揮を心得てる。歯ごたえのある相手だぜ。"
+			LikeNPC_Bartender: この世界にも飽きてきたと思ったら、{NPCName}が地獄を引き連れて現れた！あいつが軍団を率いる古の存在なんだろ？
+			LikeNPC_Steampunker: "{NPCName}はイカしてるぜ。車に詳しくて俺の腕を改造するコツも教えてくれた。"
+			LikeNPC_SurlySlime: あのぶっきらぼうなスライムには親近感が湧くな。ブラッドムーンに釣りをして、おまけにあのかわいくておしゃれな帽子だろ？…きょうだいには絶対言うなよ。
+			DislikeNPC_PartyGirl: "{NPCName}がパーティーも立派なイベントだって言い張って俺まで参加させたんだ。帽子は脱がされるし敵は一匹も出やしない。"
+			DislikeNPC_Princess: なんでみんな{NPCName}が好きなんだ？俺の方がずっと多くのイベントを攻略してるぞ。
+			DislikeNPC_Angler: "{NPCName}の依頼は何回こなしたか覚えてねえよ。面倒なことは抜きで欲しいもんをくれりゃいいのに！"
+			HateNPC_Nurse: "{NPCName}は俺の信条に真っ向から反してる。せっかくの挑戦が台無しだ！あいつに近づくなよ。"
+			HateNPC_Mechanic: "{NPCName}はテレポーターがあれば楽になるってしつこいんだ。わからねえ奴には一生わからねえんだな。"
+			HateNPC_GoblinTinkerer: "{NPCName}は大嫌いだ！店の稼ぎは全部あいつにつぎ込んだのに目当てのものが出ねえ。前なんか俺のスティクスゲイザーまで壊しやがった！"
+			LikeNPC_Princess: "{NPCName}は好きだぜ。"
+			Princess_LovesNPC: アボミネーションは意地悪だってみんな言うけど、あんなにきょうだい思いなのは素敵だと思う！
+			Cyborg_LikesNPC: 個体「アボミネーション」は優良顧客と判明。結論、腕が大砲の者は皆カッコいい。
+			Angler_DislikesNPC: あのカボチャ頭、わけわかんないよ！クエストは全部やってくれるけど怖いし態度も悪いんだ！
+		}
+
+		Chat: {
+			NekomiArmor: その防具、似合ってねえぞ。
+			EridanusArmor: ああ、エリダヌスか。俺も倒したぜ。知らなかったのか？もうちょい周りを見ろよ。
+			StyxArmor: わざわざ当てつける必要があったか？
+			EternalArmor: 俺もそんな防具を持ってる。ミュータントがくれたんだ。どこかの誰かと違って俺には愛してくれる家族がいるからな。もう自慢できねえだろ？
+			Defeat: 情けをかけてやったんだ。礼はいらねえよ。
+			DefeatNohit: おい、マジかよ？いい加減難易度を上げろって。
+			EternityDefeat: 手加減してるんだぜ。俺が本気を出したらお前なんかひとたまりもねえ。
+			EternityNohit: …いいか、装備の調子が悪かったんだ。
+			MasochistDefeat: …でもお前、{0}回も食らったよな。本当に勝ったのはどっちだ？
+			MasochistNohit: …この$!@#野郎。
+			DownedDevi: 妹と戦っただと？あいつが言い出したんだろうな。
+			DownedWOF: あの肉の塊を倒してから、お前の星もずいぶん面白くなったな。
+			DownedML: クトゥルフを倒したって聞いたぞ。誰が言い出したか知らねえが、お前が倒したのはまるっきり別人だ。
+			DownedEridanus: 宇宙の野郎を倒したか。ずいぶんかかったな。
+			DownedAbom: 俺に勝てたのは俺が縛りプレイ中だったからだぞ。…どんな縛りかは教えねえ。
+			DownedMutant: はあ？うちの一番上に勝っただと？…必死すぎだろ。
+			EternityMode: なんだ、永遠を受け入れる気か？実際に見たら信じてやるよ。
+			MasochistMode: お前、歯ごたえのある挑戦が好きそうな顔してるな。
+			FrostMoon: 今こうして俺と話してる間に何点取り損ねてるかわかってんのか？
+			BloodMoon: あ、ブラッドムーンか？気づかなかったぜ。イベントと呼ぶのもおこがましいな。
+			PumpkinMoon: こういう天気を待ってたんだ。
+			FrostLegion: フロストレギオンってまだいたのか？存在すら忘れかけてたぜ。
+			GoblinArmy: ゴブリンが攻めてきた？鍛え直しの奴は俺が仕留めるからな。
+			OOA: なんで俺に話しかけてんだよ？あのクリスタルを守る気なんかねえぞ。
+			PirateInvasion: 車を海賊版にしたりはしないだろ。
+			Pillars: 忠告しとくぜ。この後お前、古代の得体の知れない化け物に殺されるかもな。
+			Martian: 火星人の船なんかより俺の宇宙船の方がずっとイカしてるぜ。
+			Party: パーティーをぶち壊しに来たんだろ？俺に任せな。
+			PartyWithoutPartyGirl: これがイベントって言えるか？誰も俺を殺しに来ねえ！退屈に殺されそうではあるがな。
+			Graveyard: この辺の墓、全部お前のか？情けねえな。
+			Generic1: 相変わらず力ずくで突破できるまで危険に飛び込んでるみたいだな…
+			Generic2: 俺が味方でよかったな。
+			Generic3: 古典は読むか？戦いの場面がたまらなく好きなんだ。
+			Generic4: 『黄衣の王』を読んだことあるか？俺は[削除済み]のところが…いや、[データ抹消済み]の…もういい、忘れろ。
+			Generic5: ニーチェがこのことを書いてたぜ。
+			Generic6: ダメだ、帽子はやらねえ。
+			Generic7: ダメだ、影のマントはやらねえ。
+			Generic8: 他人を苦しめるのもいいが、でかいオウムガイを釣ったことはあるか？
+			Generic9: 長くいればわかるさ…祝日には驚きがいっぱいだ。
+			Generic10: 名前に余計な一文字が付くのは嫌いだが、強くなる励みにはなるな。
+			Generic11: 当たらなけりゃ防御力なんていらねえ。
+			Generic12: 読書の邪魔だぞ。
+			Generic13: 一番難しい挑戦が何か知りたいか？社会だ。
+			Generic14: 実はゴブリン軍団を理解するには相当高いIQが必要なんだぜ。
+			Generic15: 俺の故郷じゃ召喚アイテムを買わずに話しかけるのはとんでもなく失礼なんだぞ。
+			Generic16: あっち行けよ。人付き合い最低限クリアに挑戦中なんだ。
+			Generic17: 俺の方がたくさんアイテムを持てると思うぜ。
+			NoDeaths: まだ死んでねえな。気が変わったら俺がいるぜ。
+			YesDeaths: お前は{0}回死んで俺は生きてる。どう考えても俺の方が上だな。
+			PostAbomDeaths: お前は{0}回死んだ。俺はお前に負けても死んじゃいねえ。やっぱり俺の方が上だな。
+			Mutant1: ミュータントは装備だけじゃ強くなれないっていつも言うんだ。わかってねえなあ…
+			Mutant2: ミュータントの姿は見るに堪えないとか言う奴がいる。最近はそう言われたらそいつの目玉を爆発させてる。
+			Deviantt1: 妹が恋愛の素晴らしさを延々と語ってくる。何がそんなにいいんだか。
+			Deviantt2: この星のいいところは妹が見つけられる装備と変な奴らが山ほどあることだな。
+			Golfer: ゴルフなんて腕もいらねえ偽スポーツ、普段なら絶対に勧めねえが、あのゴルフカートを一台手に入れてくれよ。いいな？
+			Matthew: なんで妹のアイテムをかぶってるんだ？名前はなんだっけ、ハシュー？
+			Canceled1: ちちんぷいぷい、イベント終了だ。
+			Canceled2: よし、撤収だ。
+			Canceled3: ああ、俺もいい加減うんざりしてた。
+			Canceled4: 腰抜け。
+			Canceled5: アブラカタブラ。イベントはおしまいだ。
+			Canceled6: なんだ、もう終わりか？
+			Canceled7: おい、マジか？もう少し楽しめよ。
+			Canceled8: ああ、好きにしろ。これで終わりだ。
+			Canceled9: よし、終わったぞ。
+			Canceled10: おいおい、もう諦めるなんて信じられねえ。
+			Canceled11: イベントは中止してやるが、ダサいって言わせてもらうぞ。
+			Canceled12: なんだ、難しすぎたか？
+			Canceled13: そろそろ金を取るべきだな。まあ、すげえ簡単だけどよ。
+			Canceled14: もうやめるみたいだな。
+			NoEvent1: 何を終わらせてほしいんだ？お前の人生か？
+			NoEvent2: 周りを見ろよ、相棒。
+			NoEvent3: まあ、終わらせたと言えなくもないな。
+			NoEvent4: おい、マヌケ。イベントなんか起きてねえぞ。
+			NoEvent5: 本当に何か起こってから出直してくれないか？
+			NoEvent6: 時間を無駄にさせるな。
+			PillarFail1: あの柱は消してやらねえぞ。お前の仕事だ。
+			PillarFail2: 柱くらい当然消せるが今はそんな気分じゃねえ。
+			PillarFail3: 嫌だね。自分の問題は自分で片付けろ。
+			PillarFail4: おい、自分で招いた事態だろ。
+			PillarFail5: なんだ、柱か？お断りだ。
+			PillarCancel1: ちちんぷいぷい、イベント終了だ。柱は残るけどな。
+			PillarCancel2: よし、撤収だ。柱は撤収しねえぞ。
+			PillarCancel3: ああ、俺もいい加減うんざりしてた。柱は残したいけどな。
+			PillarCancel4: 腰抜け。せめて柱くらいは自分で始末しろ。
+			PillarCancel5: アブラカタブラ。イベントはおしまいだ。柱ならまだたっぷりあるぜ。
+			PillarCancel6: なんだ、もう終わりか？柱はまだ終わってねえぞ。
+			PillarCancel7: おい、マジか？もう少し楽しめよ。ついでに柱は自分で壊してこい。
+			PillarCancel8: ああ、好きにしろ。これで終わりだ。柱の方は続けるぞ、残しとくからな。
+			PillarCancel9: よし、終わったぞ。柱は残るけどな。
+			PillarCancel10: おいおい、もう諦めるなんて信じられねえ。残念だが柱はそうはいかねえぞ。
+			PillarCancel11: イベントは中止してやるが、ダサいって言わせてもらうぞ。柱を片付けたら少しはマシになるかもな。残してやるよ。礼はいらねえ。
+			PillarCancel12: なんだ、難しすぎたか？せめて柱くらいは倒せるといいな。残しとくからよ。
+			PillarCancel13: そろそろ金を取るべきだな。まあ、すげえ簡単だけどよ。柱は金を積まれても消さねえぞ。
+			PillarCancel14: もうやめるみたいだな。柱は残しておくぜ。
+		}
+
+		WoTGDialogue: {
+			RiftEclipse1: 太陽も月もしょっちゅう変わるだろ。ブラッドムーンに日食、挙げ句にカボチャだぞ。今さらこれが許せないってのか！？
+			RiftEclipse2: 正直に言うと…俺もちょっとビビってる。あとの二人は平気そうでよかったよ。
+			RiftEclipse3: 現実が芸術をまねるってやつだな。迫り来る破滅について書いた俺の詩が現実になっちまった…
+			RiftEclipse4: まだ卓球する気はあるか？
+			RiftEclipse5: あー、悪いな。そいつは中止できねえ。お前なら方法を見つけられるだろ？
+			Solyn: この前ソリンがシナモンロールを一つくれたんだ。気持ち悪いくらい甘かった…本人には言うなよ。
+		}
+
+		Census: {
+			SpawnCondition: ゴブリン軍団を退ける
+		}
+
+		CancelEvent: イベントを中止する
+	}
+
+	Deviantt: {
+		DisplayName: デビアント
+		Bestiary: きょうだいの末っ子で、力は一番弱い。モンスターをおびき寄せる道具を売り、手助けもしてくれる。明るく元気な彼女は暴れることと同じくらいお金が大好き。生きた帽子のマシューと共生しているが、彼には逃げ出す癖がある。
+		BestiarySoulsEnabled: きょうだいの中で一番弱く、まだまだ修行中。家族の宇宙船をエリダヌスに盗まれ、テラリアの世界に降り立った。あいつをぶっ飛ばし、彼女の家を取り戻すのを手伝おう！
+
+		TownNPCMood: {
+			Content: とりあえず生きてるよ！
+			NoHome: 空き家はない？お願い、どこでもいいから！牢屋だっていいよ！
+			LoveSpace: 静かで落ち着いてるから思いっきり楽しめるよ！
+			FarFromHome: 旅芸人の一座も楽しそうだけど、先に一言言ってくれない？
+			DislikeCrowded: ご近所さんが少しならいいけど、どうすればここで静かに過ごせるの？
+			HateCrowded: この星にはまだ自分だけの空間って考えがないの？うちの変わり者たちをこんなところに住まわせられないよ…
+			LoveBiome: 空の星がすごくきれい！流れていくのを眺めるのが大好き！
+			LikeBiome: あはは、{BiomeName}ってなぜか笑いが止まらなくなるんだよね！
+			DislikeBiome: ここより暖かいところに行かない？
+			HateBiome: ジャングルの虫は気味が悪いのにペットにしたいほど珍しくもないし、ずっとうるさいし、臭いし。私のこと嫌いなの？
+			LoveNPC: ミュータントはきょうだいの一番上！いつも私を鍛えてくれて、最近すごく効果を実感してるんだ。あなたも言うこと聞いてみたら？
+			LikeNPC: アボミネーションは私のお兄ちゃん。最高にカッコいいでしょ？ミュータントほど強くはないけど、それでもすごいんだから！
+			DislikeNPC: "{NPCName}の魔法はどれも退屈で工夫がないし、服装も人まねばっかり。夢と魔法の名が泣くよ。"
+			HateNPC: もう一分でも{NPCName}の愚痴を聞いてたら頭がおかしくなりそう！そろそろ黙ってくれないかな！？
+			LikeNPC_Princess: 普段は王様とか好きじゃないけど、{NPCName}は本当に芸術を支えてくれるの。ついにショーの客席まで用意できるよ！
+			Princess_LovesNPC: "{NPCName}はすごく面白いよ。何時間でも話せちゃう！"
+		}
+
+		Chat: {
+			GiveGifts: 私がどれだけいい友達か見せてあげる。はい、これ…タダだよ。助言も無料だけど、これ以上の値引きはなしだからね！！
+			NTB: ヘンなミツバチの世界キターー！
+			NTBHA: はっ
+			NTBHEE: へっ
+			NTBHOO: ほ～
+			NTBHEH: ヘヘ
+			NTBHAH: アハ
+			NekomiArmor: わあ、かわいいパーカー！どこで作り方を覚えたの？
+			StyxArmor: わあ、おめでとう！その格好、お兄ちゃんもきっと気に入るよ！
+			EridanusArmor: うわあ！お願い、痛いことは…なんだ、あなただったの。驚かせないでよ！それになんであんなのがついてきてるの！？
+			EternalArmor: あなたを包む力…本当に勇気が湧いてくるよ！
+			Defeat: 楽しかった！次はもっと賭け金を上げようよ！
+			DefeatNohit: 見事に避けたね！本当にもっと本気を出さなくていいの？
+			EternityDefeat: いい演技だったよ！ご褒美、気に入ってくれるといいな！
+			EternityNohit: なんて素敵なショー！もう私の本当の力を見せてもいい頃だね！
+			MasochistDefeat: 楽しかった！思いっきり羽を伸ばせてよかったよ！
+			MasochistNohit: すごい！すごすぎる！！！私もあなたと渡り合えるくらい強くなりたいな！
+			DownedDevi: またショーをやりたくなったらいつでも来てね。お代も取らないかもよ！
+			DownedWOF: 光と闇の古代の精霊が解き放たれたんだって。一緒に遊んでくれるかな？
+			DownedEridanus: あの嫌な奴の鼻をへし折ってくれて、ありがとう、ありがとう、本当にありがとう！私も稼がなきゃいけないけど、そうじゃなかったら商品もチケットも全部値引きしてたよ！
+			DownedAbom: 私より先にお兄ちゃんを倒しちゃうなんて！怒ってないよ、むしろすっごくカッコいい。その調子！
+			DownedMutant: ねえ、この辺で一番強くなったことだし、名前と肖像の使用権を売ってくれない？…えっ？あなたの冒険をお芝居にするのかって？そっちの方がずっといいね！
+			MatthewMissing1: 私の帽子を見つけてくれたら、力を貸すよ！
+			MatthewMissing2: 帽子が戻ってこないと、何も手伝えないよ！辺りを探してきて！
+			MatthewMissing3: 私の帽子、そんなに遠くには行ってないはず…お願い、あの子を見つけてきて！
+			BloodMoon: うわあ、私にはあれが来なくてよかった。
+			Hardmode: 地下世界のあの肉の塊に何をされたか知らないけど、倒してくれたおかげで珍しいモンスターがいっぱい出てきたよ。ありがと！
+			EternityMode: 永遠を受け入れよ！ついでにもう一つお買い上げもよろしく！
+			MasochistMode1: 永遠を受け入れ…あれ、もうこれ使えないよ！みんな、新しいの考えなきゃ！
+			MasochistMode2: いくら危険な世界でも値引きはしないからね！
+			Matthew: マシューを大事にしてくれてありがとう！舞台で必要になったら声をかけるね！
+			Mutant1: ミュータントって最高にカッコいいよね！いつか私もあれくらい強くなるよ。その時はあなたがいくら払ってくれたか、きっちり覚えてるからね。
+			Abominationn1: お兄ちゃんは古典劇をやれって言うけど私の演出を全然わかってくれないの。ロミオとジュリエットがお互いの家族を殺せば済む話でしょ？簡単なのに！
+			Abominationn2: 天候イベントの敵の召喚アイテムをどっちが売るか、私とアボムで決めるのに何か月もかかったんだよ。
+			LumberJack1: えっ？{0}と戦いたいの？…さすがの私もやめておくよ。
+			LumberJack2: この前{0}がリンゴをくれたんだ…4時間かけて腐っていくのを見るの、楽しかった！
+			Clothier: "{0}は退屈なおじいちゃんだけど衣装を縫う腕は一流だよ。"
+			Generic1: 手っ取り早くお金持ちになれる、ちょっと後ろめたい方法を思いついたら教えてね…
+			Generic2: 今は話せないよ、舞台の技術リハーサルで大忙しなの！
+			Generic3: まさか！あなたが見てない隙にポーションを投げたりなんて絶対してないよ！
+			Generic4: 知ってた？本物の音楽ってアニメとゲームのサントラだけなんだよ！
+			Generic5: 知らないの？本物の音楽ってデスメタルとアートコアだけなんだよ！
+			Generic6: 私の倫理観が破産してるって？まさか、銀行には大人気だよ！
+			Generic7: 珍しい敵を倒せば倒すほど私の売る物も増えるの！簡単でしょ？
+			Generic8: 引き裂いて、ぶちのめして、もっと引き裂いてぶちのめす相手を私から買ってね！
+			Generic9: いつか私自身の召喚アイテムも売るよ！…なんてね、それはミュータントの担当だもん。
+			Generic10: 私とお兄ちゃんの名前の最後には余分な一文字が付いてるの。一番上のミュータントだけは最強だから付いてないんだよ！
+			Generic11: 私の帽子にはもう会った？
+			Generic12: すべての者よ、ショーの主宰者にひれ伏すがいい！…このお買い物が済んだらね。
+			Stinky: うわっ、くっさ！最近シャワー浴びた？ホントに〜？
+			LoveStruck: ちょっとちょっと、ハート飛ばしすぎ！今の私たち、まだ絆レベル{0}だからね！？
+		}
+
+		WoTGDialogue: {
+			RiftEclipse1: 誰が太陽を消したの？あなた？やり方を教えてくれる？
+			RiftEclipse2: 世界が終わる？値引きさせようったって、そうはいかないよ。
+			RiftEclipse3: "[{0}は周りを気にせず鼻歌を歌っている]"
+			RiftEclipse4: これ、マスの生息数にどう影響するのかな。
+			RiftEclipseAlien: 前にこんな現実と物語が入り混じった作品を読んだ気がする。宇宙人はどこ？{0}
+			RiftEclipseAlienExtension: あっ…もう戦ったんだね！
+			Solyn: もう一人の魔法少女？ああ、星の子？その子がどうしたの？まさかあっちで私の未来の金貨を…じゃなくて、あなたが苦労して稼いだお金を使ってないよね？
+		}
+
+		Census: {
+			SpawnCondition: いずれかのレアな敵を倒す
+		}
+
+		HelpButton: ヘルプ
+	}
+
+	LumberJack: {
+		DisplayName: 木こり
+		NPCName1: グリフ
+		NPCName2: ジャック
+		NPCName3: ブルース
+		NPCName4: ラリー
+		NPCName5: ウィル
+		NPCName6: ジェリー
+		NPCName7: リアム
+		NPCName8: スタン
+		NPCName9: リー
+		NPCName10: ウッディ
+		NPCName11: レイフ
+		NPCName12: ポール
+		Bestiary: 小動物を集め、あらゆる種類の木を切るのが好きな、ごく普通の木こり。だが見かけによらず何か秘密があるのかも？隠された神の力とか？…たぶんない。
+
+		TownNPCMood: {
+			Content: 世界中に切るべき木がある限り、俺の心は穏やかさ。
+			NoHome: 丸太小屋なしじゃ木こりの名が廃る！
+			LoveSpace: 周りに誰もいなければ、思いっきり斧を振るえるんだ。最高だね。
+			FarFromHome: 小屋からずいぶん離れてしまったな...戻って斧でも研ぐか。
+			DislikeCrowded: ここ、ちょっと人が多すぎるな。
+			HateCrowded: 人が多すぎる！木の代わりに誰かを切り倒しちまったら、せっかくの伐採が台無しだ！
+			LikeBiome: "{BiomeName} は木が豊富で、木こり冥利に尽きる場所だな。"
+			LoveBiome: "{BiomeName} ほど伐採日和の土地はない！昔ながらのやり方でな！"
+			DislikeBiome: "{BiomeName} には切る木がないじゃないか...。"
+			HateBiome: "{BiomeName}  には切る木がないじゃないか...。"
+			LikeNPC: 俺が木を切り、{NPCName} が木を植える。まさに黄金のコンビだな。
+			LoveNPC: "{NPCName} は木を切る快感を理解してくれてる。話が合うやつは貴重だ。"
+			DislikeNPC: "{NPCName} に木を抱きしめろって言われたからさ...代わりに斧で木を抱きしめさせてやったよ。"
+			HateNPC: "{NPCName} はまるで分かっちゃいない。森を爆撃するのは伐採とは言わん！"
+			LikeNPC_Princess: "{NPCName}は意外にも斧のセンスがあるな！"
+			Princess_LovesNPC: "{NPCName} はとても力持ちね！いつか一緒に木を切ってみたいわ！"
+		}
+
+		Chat: {
+			Nurse: 仕事してるときに{0}がやけに俺の腕を見てくるんだよな...まさか俺の木材に興味が？
+			LucyTheAxe: あの世界のルーシーか...面白いことが起きそうだな。
+			Normal1: 王朝の木材？内緒だけど、アレって本当の木材じゃないからな。
+			Normal2: サボテンは木じゃないが、俺の斧なら問題なく切れるさ。
+			Normal3: まさか...俺に惚れてたりしないよな？
+			Normal4: 朝食にはウッドチップスをひと皿。もちろん、ミルクはかけないぜ。
+			Normal5: 木が倒れるぞーーー！
+			Normal6: 木こりって言っても、ちゃんと寝て、ちゃんと働いてる。健全だろ？
+			Normal7: 俺がいれば、もう斧はいらないかもな。
+			Normal8: 魚を使って木を切る奴がいるって聞いたぞ。いったい誰がそんなことするんだ？
+			Normal9: 俺の木材で笑顔になってくれるなら、本望だ。
+			Normal10: 神樹って見たことあるか？
+			Normal11: は？何が欲しいって？...悪いけど、そういう“木材”は売ってないんだ。
+			Normal12: どんぐりを売らない理由？切った木は全部植え直してるんだ、当然だろ？
+			Normal13: 最高の木は何かって？...切れる木なら全部好きさ。
+			Normal14: 斧だけに、ちょっと“切り込んだ“質問してもいいか？...ハハ、冗談だ
+			Normal15: 後で木の下で昼寝するかな。よかったら一緒にどうだ？
+			Normal16: 木材のことなら、俺に聞いてくれ。
+			Normal17: 旅が終わっても、まだまだ伐る木があるのは嬉しいことだ。
+			Normal18: 赤は好きな色のひとつだ。木の次にな。
+			Normal19: フランネルの季節は年中無休さ。
+			Desert: サボテンを切ってたら、こいつらが飛び出してきた。代わりに処理してくれ。
+			Jungle: マホガニーの木は生命力がすごいけど、木の役目は切られることだろ？...そういや、これがさっきの木から落ちてきたぞ。
+			Hallow: ここは少し華やかすぎるが、木はどこでも切れるもんだ。夜になると面白い虫が出るんだ、いくつかやるよ。
+			GlowshroomHM: なんで光ってるのかは知らんが、お前どうせ食うんだろ？ついでにこれも持ってけ。
+			Evil: ここの木は枝の中でも別格だな...って、木だけに"枝"が違うってか？すまん、ダジャレだ。これ、拾っといたからやる。
+			Snow: この辺の森もなかなか悪くないな。俺のお気に入りの木材もある。これ、やるよ。
+			Beach: 休暇中でも木は切る主義だ。ヤシの木からうるさい鳥が落ちてきたんで、処理を頼む。焼いて食ってもいいぞ。
+			Underworld: しばらく探してたら、灰っぽい妙な木を見つけた。すごくもろかったぞ。それと、この小動物と野菜も見つけたんだ。持ってると熱いから、受け取ってくれ。
+			DirtRockGem: まさか地下でこんな立派な木に出会うとはな。これ、見てみろよ。
+			DirtRockMouse: 今日は長旅だったけど、あの不思議な木は数が少なかったな。代わりにこれをたくさん見つけた。お前のとこで飼ってくれ。
+			CommonDayTimeWindy: 風にあおられて、こいつらがわんさか出てきた。一部じゃ幸運の象徴らしいが、俺に必要なのは切れ味のいい斧だけさ。
+			CommonDayTimeButterfly: 昔は蝶を鍛えて装備にしてたって話もあるが...今は忘れたい過去だな。ほら、見つけたのやるよ。
+			CommonDayTimeEucaluptusSap: 俺は感傷的なタチじゃねぇからな。これ、お前にやるよ。
+			CommonDayTimeCritter: 俺が切った木からは、こいつらみたいな小動物がしょっちゅう落ちてくるんだ。お前なら何かに使えるか？
+			CommonNightTime: 夜の伐採はいつも心が安らぐよ…目玉が飛んでくるのを除けばな。相棒にこいつを一匹連れていけよ。
+			Rest: 今日はたっぷり木を切ったから休憩中だ。明日また来てくれ、何か渡せるかもな。
+		}
+
+		WoTGDialogue: {
+			RiftEclipse1: 空に裂け目だって？まあ、小さな動物たちに害がないなら俺には関係ないな。
+			RiftEclipse2: 山火事を防げるのは君だけだ。銀河をまたぐ大騒動もそうかもな。
+			RiftEclipse3: 神様だか何だかを倒し終わったらあの木の下で一緒に休まないか？どの木かって？そのうちわかるさ。
+			RiftEclipse4: 木が倒れても音を聞く者が誰もいなかったら…いや、まさかそんな日が来るとはね。
+			RiftEclipseSnow: 雪原にあるのはもうボーリアルウッドだけじゃないようだな。でも俺の仕事は変わらんよ！雪にも暑さにも雨にもみぞれにも負けず、だ！
+		}
+
+		Census: {
+			SpawnCondition: 木材を400個分伐採すると木から落ちてくることがある
+		}
+
+		TreeTreasures: 木のお宝
+	}
+
+	Mutant: {
+		DisplayName: ミュータント
+		Bestiary: 三きょうだいの一番上であり最強の存在。強敵を召喚するアイテムを提供してくれる。興味のあることはすべてやり尽くし、今では弟と妹を見守りながらのんびり過ごすのを好む。
+		BestiarySoulsEnabled: 三きょうだいの一番上であり最強の存在。永遠に到達してからはゆったりと日々の小さな喜びを味わっている。もう戦いに興味はない。十分に強い相手でも現れない限りは…
+
+		TownNPCMood: {
+			Content: まあ、悪くないかな。
+			NoHome: 家を用意してもらえる？一度住んでみたかったんだ。
+			LoveSpace: ボス戦の合間は静かに休めるといいね。人間が大勢いるとそうもいかないけど。
+			FarFromHome: ああ、迷子じゃないよ。この星の景色を楽しんでるんだ。
+			DislikeCrowded: こんなに大勢にじろじろ見られるのは嫌だな。私が見つめ返すと向こうもすごく嫌がるんだ。
+			HateCrowded: ねえ、何人か引っ越してもらわないと、私が食べ始めてしまうよ。頼むからそんなことをさせないでくれ。
+			LikeBiome: ここは落ち着くね。肌に日差しを浴びて髪が風になびく感覚が大好きなんだ。
+			LoveBiome: 高いところは好きだよ。故郷を思い出すね。
+			LoveBiomeSoulsEnabled: いい眺めだね。よく見るとここから私の神殿が見える。早く帰って何もしない日々に戻りたいな。
+			DislikeBiome: 聖域は一度にいろんなことが起きすぎて脳が痛いよ…
+			HateBiome: 召喚アイテムが高くなってもいいのかい？私を{BiomeName}に住まわせると高くなるよ。
+			HateNPC: 他に何か…？
+			DislikeNPC: "{NPCName}とはもっと仲良くなれると思ってたのに、やたら私に粉を振りかけようとするんだ。失礼だよね。"
+			LikeNPC: 妹のデビは弱そうに見えるけど、その力には驚くよ！
+			LoveNPC: アボムは大切な弟だ。長年一緒に多くの挑戦者を倒してきたし、今でも私の戦いについてこられるのは彼だけだ。
+			LoveNPC_Fargowiltas/Deviantt: 妹のデビは弱そうに見えるけど、その力には驚くよ！家族になって日は浅いけど、もう特別な絆で結ばれてるんだ。いつか私と互角に戦える日が楽しみだよ。
+			LoveNPC_Fargowiltas/Abominationn: アボムは大切な弟だ。長年一緒に多くの挑戦者を倒してきたし、今でも私の戦いについてこられるのは彼だけだ。あの乱暴者を怖がらないで。仲良くなると結構面倒見がいいんだよ！
+			LikeNPC_Princess: "{NPCName}はとても親切だね！ついさっき私の脳のしわを伸ばそうかって言ってくれたよ！"
+			LikeNPC_Cyborg: "{NPCName}は大抵の人がわかってくれないことを二つ理解してる。一つは機械部品の手入れの苦労。もう一つは青いってカッコいいってことだ。"
+			LikeNPC_Clothier: "{NPCName}は私に似た力を使いこなしていた。大したものだね。それにチョコレートオレンジをくれたんだ！"
+			DislikeNPC_Fargowiltas/LumberJack: ど、どうして{NPCName}がここに！？落ち着け、ミュータント。目さえ合わせなければ怖くない…
+			DislikeNPC_Dryad: "{NPCName}とはもっと仲良くなれると思ってたのに、やたら私に粉を振りかけようとするんだ。失礼だよね。"
+			Princess_LovesNPC: "{NPCName}は素敵なアイテムを持ってるね。新しい友達と出会うのにぴったりだ！"
+			Clothier_LovesNPC: あのミュータントには地獄をくぐり抜けて強くなった者の風格がある。そこは私と似た者同士だな。
+		}
+
+		Chat: {
+			NekomiArmor: その防具、かわいいね。ちょっと鼻につくくらいだ。妹からもらったんだろう？
+			EridanusArmor: その防具、どこかで見たような？
+			StyxArmor: 弟と見間違えるところだったよ。
+			EternalArmor: その防具、私より君の方が似合うね。
+			Defeat: よくやった。戦いはここまでにしよう。本当に君を傷つけたくはないんだ。もっと厳しい戦いに耐えられるようになったら本気でやろう。
+			DefeatNohit: お見事！よく避けたね。君の本当の実力を見てみたくなったよ…
+			EternityDefeat: おめでとう、君は本当に永遠を受け入れたんだね！さて、次はどうする？別の世界に行く？この世界を破壊する？今やすべての力は君の手にある。
+			EternityNohit: おめでとう！自分の戦いぶりを誇っていい。誰にでもできることじゃないし、ここまで来るのにすごい冒険をしてきたんだろう。さあ、胸を張って。
+			MasochistDefeat: おめでとう！！手加減なんてしなかったのに、今までで一番楽しかった！よくここまで来たね。君を誇りに思うよ。こんなに楽しい機会をくれてありがとう。君の勝利は忘れない。あらゆる存在が君の永遠をいつまでも認め続けるだろう。
+			MasochistNohit: …本当に、これほど心を揺さぶられたのはいつ以来だろう。なんという力だ！ここまで来るのに千回分の人生を費やしたんじゃないか。すごいよ…
+			DownedDevi: 妹はどうだった？うまくやれたかな？…ありがとう。
+			DownedWOF: 君があの肉の塊を倒した後、面白い小さな精霊がたくさん姿を現したよ。残念ながらまだみんな弱いけどね。
+			DownedMLSoulsEnabled: もうゴールは近いよ。フォースとソウルをいくつか集めればきっと倒せるさ…名前はなんだっけ？エリノダス？
+			DownedEridanus: エロ…エルド…宇宙の覇者を倒してくれてありがとう。彼は強くないかもしれないけどデビの笑顔は千の勝利に値するんだ。
+			DownedAbom: えっ？私と戦いたい？…そうだな、今の君なら十分強いかもしれない。
+			DownedMutant: えっ？もう一度戦いたい？いいよ、楽しかったからね。弟には内緒だよ、やきもちを焼くから。
+			SoulsModDisabled: えっ？私と戦いたい？いや、フェアじゃないよ。もっといい装備があれば考えるけどね。
+			EternityMode: 永遠を受け入れるのかい？いい出だしだね、その調子だ。
+			MasochistMode: 想像を絶する苦しみを味わいたいのかい？いいね、私もだ。
+			SellingSummon: 私自身の召喚アイテムを売れって？君と戦ったら私の商品を買ってくれる人がいなくなるよ。
+			SellingSummonSoulsPreMutant: 私自身の召喚アイテムを売れって？それは変だなあ。
+			SellingSummonSoulsPostMutant: やっぱり自分の召喚アイテムを売るのは変な気がするよ。
+			PumpkinMoon: 今夜はちょっと不気味だね。弟を思い出すよ…
+			FrostMoon: うう、頭がキーンとする…
+			SlimeRain: こんな天気になるといつも眠くなるんだ…
+			BloodMoon1: 君たちを苦しめてる「生理」って何者だい？戦ってみたいな。
+			BloodMoon2: ずっと言い争いが聞こえるけど、私のせいじゃないといいな…
+			NightTime: 夕食の時間だ！落ちた星はおいしいね。
+			Party: "{0}がこのパーティーに招いてくれたんだ。家族で私だけ帽子がないことに気づいたみたいだね。"
+			PartyWithoutPartyGirl: お祝いに理由はいらないよ。人生は短いんだから楽しまないと。まあ、私はかなり長生きだけど。
+			Nurse: "{0}を嫌う人がいるそうだね。あんなに大勢を助けてるのにどうしてだろう。"
+			WitchDoctor: "{0}は環境を変える噴水を持ってるらしいね。私の召喚アイテムでも同じことができるけど。"
+			Stylist: "{0}は私が好きじゃないみたいだ。何度もカツラを試してくれたけど全部脳から滑り落ちちゃったんだ。"
+			Truffle: あの変異したキノコと話すのは楽しいね。これからも変異するのかな？
+			ShimmeredTruffle: あのキノコ君と話すのが好きなんだ。大きな一つ目を持つ気持ちがわかる人は少ないからね！
+			TaxCollector: "{0}が妹の分も払えって言うから払おうとしたんだけど、私の口がコインを食べちゃって、彼は怖がって逃げ出したよ。"
+			Guide: "{0}がずっと私のお腹を見てるんだ。私に気があるのかな？"
+			PartyGirl: "{0}が紙吹雪をばらまくたびに脳のしわから取り出すのが大変だよ。"
+			Demolitionist: "{0}の爆弾はかなり強力だね。地下世界の下にあるものを壊すほどじゃないだろうけど。"
+			Tavernkeep: "{0}がビールをくれたんだけど、脳にかけたら困惑してたよ。この星では飲み方が違うなんて知らなくて、恥ずかしかったな。"
+			DyeTrader: "{0}が新しい染料の色を作るために私の肉のサンプルを欲しがるんだ。変だよね、いちいち許可を取らなくてもいいのに。"
+			Abominationn1: 弟と知り合ったそうだね。付き合いにくいところもあるけど君ならうまくやれると思うよ。
+			Abominationn2: 『辞書』って読んだことある？アボムが勧める本は大抵ピンとこないけどこれにはすっかり夢中だよ。
+			Deviantt1: 妹には会ったよね？あの…エリダンとかいう奴、もう倒せたか知ってる？名前はなんでもいいけど。
+			Deviantt2: えっ？デビの店は高すぎる？まあまあ、あの子もショーの資金を工面しなきゃいけないんだ。それに帽子のエサは高くてね。
+			Generic1: 考えてたんだけど…「ウサギ」なんて生き物が歩き回ってる星で、どうして私が目立つんだろう？
+			Generic2: 君が強くなるほど私が提供する品も増える。筋が通ってるだろう？
+			Generic3: 君たちにはあって私にはない感覚があるんだ…遠近感、いや、死の距離感って言うんだっけ？
+			Generic4: 弟も妹もおしゃれな服を着られるのに私には合うサイズが見つからないんだ…
+			Generic5: えっ？私たちがどうしてきょうだいなのかって？まあ、自分たちで選んだ家族みたいなものさ。
+			Generic6: 昔かわいい青い人形を持ってたんだ。どこかでなくしちゃったけど。
+			Generic7: モンスターがどこでお金を手に入れてるか考えたことはある？
+			Generic8: えっ？手を貸してほしい？いや、君ならできるよ。
+			Generic9: 最後に戦いがいのある相手に出会ってから永遠とも思える時間が流れたよ。
+			Generic10: 私の好きな音楽は自然の美しい音色だ。音を消してしまう人もいるけどね。
+			Generic11: 月の奴はもう倒した？名前はなんだっけ、カトゥルフ？
+			Generic12: ただであげてもいいんだけど、弟と妹の浪費癖を誰かが支えないとね。
+			Generic13: アボムの話に出てくる本を理解しようとはしてるけど、そもそも実在するのか疑いたくなる時があるよ。
+			Generic14: 君のその強くなりたいという思い…そういうところが私は好きなんだ。
+			Generic15: 名前に一文字足す決まりは弟と妹のやる気を引き出すために私が作ったんだ。どうせ読み方は同じだって気づいたのは後になってからさ。
+			Bed: ベッドがなくてよかった。あったら一日中寝てるよ。
+			BedSoulsEnabled: ベッドが恋しいな。どうして倒しちゃったの？まあいいか、天気がよくなったらまた手に入れよう。
+			Unfamiliar1: やあ、ええと…君。忘れちゃったんだけど、名前はあったっけ？
+			Unfamiliar2: …ああ、やあ。気づかなかったよ。
+			Unfamiliar3: ごめん、前に会ったことあったっけ？
+			Hardmode1: 名前は忘れたかもしれないけど、君のことは覚えてたんだから喜んでよ！
+			Hardmode2: 君には少し可能性を感じるね。まだまったく開花してないけど。
+			Hardmode3: ねえ、ウォールオブフレッシュを倒したのは君じゃなかった？人違いかな。
+			PostPlant1: こんにちは、ええと…これでも君の名前を思い出そうと頑張ってるんだよ。
+			PostPlant2: 君には目をつけてるよ。今はまだ大したことないけどいずれ大物になりそうだ。
+			PostPlantSouls: 強くなったら私が頼み事をしたがってたって教えてくれ。君と戦わせたい相手がいるんだ。
+			Matthew: マットに会ったみたいだね。彼を見るとうれしくなるよ。大きな一つ目同士、すっかり意気投合したんだ。
+		}
+
+		WoTGDialogue: {
+			RiftEclipse1: 終わるのが君の世界でよかったよ。私の世界は無事だからね。
+			RiftEclipse2: これからの戦いに助言が欲しい？ごめん、相手の名前を忘れちゃったみたいだ。気さくな奴だよ。先週の火曜に一緒にビールを飲んだんだ。
+			RiftEclipse3: 光が点滅しても平気だよね？
+			RiftEclipse4: 霜の祝福を受けたサラダは食べたことある？あれは…慣れが必要な味だね。
+			RiftEclipse5: 断然こっちの方がいいね。趣深い。比類なき美。あとはなんか大げさな褒め言葉。
+			Solyn: 今もソリンと一緒にいるの？{0}
+			SolynExtension1: あの子はよく厄介事に巻き込まれるからね。
+			SolynExtension2: …その顔はどういう意味だい？
+		}
+
+		Census: {
+			SpawnCondition: なんでもいいのでボスを倒す
+		}
+
+		CycleShop: 商品切り替え
+		PreHM: ハードモード突入前
+		HM: ハードモード
+		PostML: ムーンロード討伐後
+	}
+
+	Squirrel: {
+		DisplayName: リス
+		NPCName1: リック
+		NPCName2: どんぐり
+		NPCName3: パフ
+		NPCName4: ココ
+		NPCName5: トリュフ
+		NPCName6: ファーゴ
+		NPCName7: キュッキュ
+		Bestiary: このおしゃれな小動物はリステックの創業者にして最高経営責任者。リス文明の飛躍的な発展に貢献した。
+		BestiarySoulsEnabled: トレードマークの帽子でおなじみのこのリスは、たった一匹でリステックを立ち上げた。一見粗末な作りでもその便利さは侮れない。謎の支援者のおかげで最近は特に進歩が著しい。
+
+		TownNPCMood: {
+			Content: （キュッと満足げな鳴き声）
+			NoHome: （家がなくて悲しそうな鳴き声）
+			LoveSpace: （のびのびとした鳴き声）
+			FarFromHome: （きょろきょろ......迷子な鳴き声）
+			DislikeCrowded: （もじもじ......人が多くてイヤそうな鳴き声）
+			HateCrowded: （ぎゅうぎゅう......とってもイヤそうな鳴き声）
+			LikeBiome: （{BiomeName}っていいとこ！な鳴き声）
+			LoveBiome: （{BiomeName}最高！！な鳴き声）
+			DislikeBiome: （{BiomeName}やだなぁ......な鳴き声）
+			HateBiome: （{BiomeName}は絶対ムリ！な鳴き声）
+			LikeNPC: （{NPCName}大好き〜！って鳴き声）
+			LoveNPC: （{NPCName}最高〜！！って鳴き声）
+			DislikeNPC: （{NPCName}......ケッ）
+			HateNPC: （{NPCName}ゆるさないって鳴き声）
+			LikeNPC_Princess: （{NPCName}はかわいい！な鳴き声）
+			Princess_LovesNPC: "{NPCName}ってほんっっとうにかわいいですわ！！"
+			BestiaryGirl_LikesNPC: リスの{NPCName}を飼ってもいい？ずっとずーっと！お願い！
+		}
+
+		Chat: {
+			BloodMoon: "[c/FF0000:お ま え は 苦 し む こ と に な る]"
+			BloodMoonCritterCompanionship: ""
+			Normal1: （キュッ）
+			Normal2: （カリカリッ）
+			Normal3: （ポリポリ......）
+			CritterCompanionship1: ""
+			CritterCompanionship2: ""
+			CritterCompanionship3: ""
+			FeedSuccess: ＊カリッ＊
+			FeedFail: ＊がっかりした鳴き声＊
+		}
+
+		WoTGDialogue: "[{0}があなたを見上げている　その表情からは何も読み取れない]"
+		WoTGDialogueCritterCompanionship: ""
+
+		Census: {
+			SpawnCondition: シルクハットをかぶったリスをインベントリに入れる
+		}
+
+		Feed: 手に持っているアイテムを与える
+		BlackMarket: 闇市場
+	}
+
+	SuperDummyNPC: {
+		DisplayName: 改良型ダミー
+	}
+}
+
+MessageInfo: {
+	Common: {
+		Exclamation: ！
+		Period: 。
+	}
+
+	SpacePylonNotNearSiblings: そのパイロンを動かすには変異したきょうだいが必要です
+	NearbySpacePylonNotNearSiblings: 近くのパイロンを動かすには変異したきょうだいが必要です
+	NewItemUnlocked: 新しい商品が{0}の店に入荷した！
+	HaveAwoken: "{0} が目覚めた！"
+	CancelEvent: 襲撃者は去っていった！
+	CancelPumpkinMoon: パンプキンムーンは沈んでいった...
+	CancelFrostMoon: フロストムーンは沈んでいった...
+	CancelEclipse: 日食は起きていない！
+	CancelBloodMoon: ブラッドムーンは沈んでいった...
+	CancelWindyDay: 風が止んだ！
+	CancelOOA: オールドワンズ・アーミーが撤退していく！
+	CancelSandstorm: 砂嵐が止んだ！
+	CancelLunarEvent: 宇宙の侵略者たちはこの世界から直帰した！
+	CancelRain: 雨が止んだ！
+	StartWindyDay: 風が吹き始める...
+	StartSandStorm: 砂嵐が吹き荒れる...
+	StartLanternNight: ランタンナイトの発生確率が上がった！
+	StopLanternNight: ランタンナイトの確率は落ち着きを取り戻した。
+	StartLunarEvent: 天界の柱が目覚めた！
+	StartRain: 雨雲が世界を覆う...
+	OverloadBee: 耳をつんざくような囂しい羽音があなたの耳を貫く！
+	OverloadBetsy: 本物のオールドワンズ・アーミーが攻めてくる！
+	OverloadBrain: 銀河の頭脳が星々から降りてくる！
+	OverloadCultist: 集いて重なった邪悪な聖歌があなたの脳を満たす！
+	OverloadDarkMage: 司書を怒らせてしまった気がする！
+	OverloadDeer: コンスタントが世界を覆う！
+	OverloadDestroyer: 大地が計算どおり正確に動く！
+	OverloadEmpress: 弾幕地獄が始まる！
+	OverloadEye: 無数の視線が次元の幕を突き破り、一つの存在へと融合する！
+	OverloadFish: 海が恐怖に震えあがる！
+	OverloadGolem: 嫌な予感しかしない！
+	OverloadMoon: 風が死の接近をささやく！
+	OverloadPlant: ジャングルが一つの鼓動となる！
+	OverloadPrime: 病的な冷気が世界を包みこむ！
+	OverloadQueenSlime: ようこそ！「より」真なるスライムレインへ！
+	OverloadSkele: ダンジョンから骨の蠢きが聞こえる！
+	OverloadSlimeCrown: ようこそ！真なるスライムレインへ！
+	OverloadTwins: その瞳に宿るのは、決意！
+	OverloadWall: 地の底より肉の要塞が立ち上がる！
+	OverloadWorm: 惑星が核から震える！
+	SwarmDefeated: 強化されたボスを倒した！
+}
+
+Keywords: {
+	Sandstorm: {
+		Keyword: 砂嵐
+		Description: "[h:Fargowiltas/Abominationn]が販売する[i:Fargowiltas/ForbiddenScarab]で召喚可能"
+	}
 }
 
 Keybinds: {
@@ -3178,7 +3648,7 @@ Keybinds: {
 	}
 
 	Stat: {
-		DisplayName: ステータスシートを開く
+		DisplayName: ステータス一覧を開く
 	}
 
 	Dash: {
@@ -3188,32 +3658,9 @@ Keybinds: {
 	SetBonus: {
 		DisplayName: アーマーセットボーナスキー
 	}
-}
 
-ExpandedTooltips: {
-	FountainOcean: 起動すると周囲のバイオームが「海」として扱われる
-	FountainDesert: 起動すると周囲のバイオームが「砂漠」として扱われる
-	FountainJungle: 起動すると周囲のバイオームが「ジャングル」として扱われる
-	FountainSnow: 起動すると周囲のバイオームが「雪原」として扱われる
-	FountainCorruption: 起動すると周囲のバイオームが「不浄」として扱われる
-	FountainCrimson: 起動すると周囲のバイオームが「真紅」として扱われる
-	FountainHallow: 起動すると周囲のバイオームが「聖域」として扱われる（ハードモードでのみ）
-	CatchNPCs: 住人（タウンNPC）を捕獲できる
-	ExtraLure1: ルアーが1つ追加される
-	Lures2: この釣り竿はルアーを2本飛ばす
-	Lures3: この釣り竿はルアーを3本飛ばす
-	Lures5: この釣り竿はルアーを5本飛ばす
-	AutoTorch: 設置したたいまつを自動的に置き換え、運を増加させる
-	TrueTorchLuck: たいまつ置き換え時に“本来の運の補正”を参照（通常の自動選択とは異なる可能性あり）
-	UnlimitedBuff30: インベントリ、豚の貯金箱、または金庫内に30個以上あると、バフの持続時間が無限になる
-	UnlimitedUse30: 30個以上あると、消費しなくなる
-	PermanentEffectNearby: 設置すると周囲のプレイヤーに永続バフを付与する
-	WorksFromBanks: 所持効果は豚の貯金箱・金庫内でも有効
-	SoldBySquirrel: 所持していると、リスが販売するようになる
-	SomeMaterialsSold: 所持していると、リスが一部素材を販売するようになる
-	CraftableMaterialsSold: 所持していると、リスがクラフト素材を販売するようになる
-	SoldAtThirtyStack: 30個所持していると、リスが販売するようになる
-	SoldBy: "販売元："
-	SeveralVendors: 複数の販売者
+	PotionToggler: {
+		DisplayName: ポーション切り替えを開く
+	}
 }
 
