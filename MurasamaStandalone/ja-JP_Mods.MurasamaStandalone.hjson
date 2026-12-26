@@ -1,369 +1,78 @@
-Common.Notbound: "[未割り当てキー]"
-
-Configs: {
-	MuraSkinConfig: {
-		DisplayName: Murasama：カラーカスタマイズ
-		Headers.SkinSettings: カラー＆エフェクト設定
-
-		SkinTheme: {
-			Label: カラー
-			Tooltip: ""
-		}
-
-		SkinPreview: {
-			Label: カラープレビュー
-			Tooltip: 現在選択中のカラーによる刀身の発光、斬撃エフェクト、カラースウォッチをリアルタイムで確認できます
-		}
-
-		SkinSubtitle: {
-			Default: ジェットストリーム・サム：赤色の高周波ブレード
-			Vergil: バージル：蒼い閻魔刀＆バージルボイス
-			Audrey: コーラルピンク＆ピーチゴールド
-			AstralViolet: ダークバイオレット＆エレクトリックパープル
-			Angel: アイボリー＆ワインレッド
-			Amber: アンバーオレンジ＆ルビーレッド
-			Aqua: アクアマリン＆クリスタルシアン
-			Pinky: ネオンピンク＆桜ピンク
-			Rainbow: RGBレインボー
-			ExoPrism: フォトンプリズム＆ゴールド
-			LavenderGold: パステルラベンダー＆ゴールド
-			CyberNeon: ネオンマゼンタ＆エレクトリックシアン
-			Symphony: サファイアブルー＆スカイブルー
-			MagmaCoral: コーラルレッド＆ホワイト
-			SolarCorona: サンイエロー＆オレンジ
-			VoidObsidian: ブラック＆ダークグレー
-			Platinum: プラチナホワイト＆シルバー
-			EmeraldJade: エメラルドグリーン＆ミントグリーン
-			FrozenSnow: アイスブルー＆ホワイト
-		}
+Buffs: {
+	UndyingRageBuff: {
+		Description: 不死状態となり、行動妨害を無効化するが、ライフ回復を受けられない
+		DisplayName: 不死の激怒
 	}
 
-	MuraConfig: {
-		DisplayName: ムラサマ設定
-
-		Headers: {
-			UI: UIカスタマイズ
-			HUDWidget: インベントリ画面表示
-			Graphic: グラフィック
-			Progression: 進捗状況
-		}
-
-		TooltipStyle: {
-			Label: ツールチップ表示形式
-			Tooltip:
-				'''
-				Modern: Split Mod風の横に独立表示されるスキルカード形式
-				Classic: 元の1列表示による詳細説明形式
-				'''
-		}
-
-		MuraUIStyleType: {
-			Label: チャージUI表示形式
-			Tooltip:
-				'''
-				刀の構えとチャージゲージの表示デザインを設定：
-				1: Delicacy Overhead（プレイヤー頭上）
-				2: Delicacy Compact（HUD端）
-				3: Classical Overhead（レトロなドット絵UIをプレイヤー頭上に表示）
-				4: Classical Compact（レトロなドット絵UIをHUD隅に表示）
-				5: 非表示（UIを完全に隠す）
-				'''
-		}
-
-		MuraPosStyleType: {
-			Label: チャージUI HUD位置
-			Tooltip:
-				'''
-				コンパクト表示時のチャージUI位置を調整：
-				1: 右下（デフォルト）
-				2: 左下
-				3: 上部中央
-				'''
-		}
-
-		ShowMaxLevelMuraBadge: {
-			Label: 最大レベル時にジェットストリーム・サムのバッジを表示
-			Tooltip: 武器が最大試練レベルに到達した時、構えゲージ上部にジェットストリーム・サムの紋章バッジを表示する
-		}
-
-		ShowUnlockNotifications: {
-			Label: スキル解放通知
-			Tooltip: Murasamaのレベル上昇や新しいスキル解放時に、ゲーム内チャットと戦闘テキストで通知を表示する
-		}
-
-		MurasamaSpaceFragmentationBool: {
-			Label: 空間断裂エフェクト
-			Tooltip: 強力な斬撃や次元斬発動時に、画面破砕型の空間断裂シェーダー効果を有効化する
-		}
-
-		LensEasing: {
-			Label: 動的カメラレンズ補間
-			Tooltip: トリガーダッシュや次元斬発動時に、滑らかなカメラ追従と映画的な焦点移動を有効化する
-		}
-
-		LockWidgetPosition: {
-			Label: 試練ウィジェットの位置を固定
-			Tooltip: ムラサマ試練クエストのウィジェットボタンの位置を固定する。無効にするとマウスでウィジェットを移動できる
-		}
-
-		WidgetPositionX: {
-			Label: ウィジェット位置 X
-			Tooltip: ウィジェットボタンのX座標を指定する。ロック解除時に適用される
-		}
-
-		WidgetPositionY: {
-			Label: ウィジェット位置 Y
-			Tooltip: ウィジェットボタンのY座標を指定する。ロック解除時に適用される
-		}
-
-		ProgressionMode: {
-			Label: 進行モード
-			Tooltip: 試練に到達するまで今後登場するボスの名前とアイコンを非表示にする
-		}
-
-		ReducedVFX: {
-			Label: 軽量VFXモード
-			Tooltip: 武器アニメーションは維持したまま、パーティクルの光や衝撃粉塵、視覚エフェクトの密度を適度に減らし、フレームレートを安定させる
-		}
+	PrismaticConvergenceBuff: {
+		Description: 7種すべての宝石強化が最大レベル（各+15%）！ムラサマがプリズムの光を放ち、通常攻撃でナイトグロウのプリズムを発射する
+		DisplayName: プリズムの収束
 	}
 
-	MurasamaSkin: {
-		Tooltip: ""
-
-		Default: {
-			Label: Default
-			Tooltip: ""
-		}
-
-		Vergil: {
-			Label: Vergil
-			Tooltip: ""
-		}
-
-		Audrey: {
-			Label: Audrey
-			Tooltip: ""
-		}
-
-		AstralViolet: {
-			Label: Astral Violet
-			Tooltip: ""
-		}
-
-		Angel: {
-			Label: Angel
-			Tooltip: ""
-		}
-
-		Amber: {
-			Label: Amber
-			Tooltip: ""
-		}
-
-		Aqua: {
-			Label: Aqua
-			Tooltip: ""
-		}
-
-		Pinky: {
-			Label: Pinky
-			Tooltip: ""
-		}
-
-		Rainbow: {
-			Label: Rainbow
-			Tooltip: ""
-		}
-
-		ExoPrism: {
-			Label: Exo Prism
-			Tooltip: ""
-		}
-
-		LavenderGold: {
-			Label: Lavender Gold
-			Tooltip: ""
-		}
-
-		CyberNeon: {
-			Label: Cyber Neon
-			Tooltip: ""
-		}
-
-		Symphony: {
-			Label: Symphony
-			Tooltip: ""
-		}
-
-		MagmaCoral: {
-			Label: Magma Coral
-			Tooltip: ""
-		}
-
-		SolarCorona: {
-			Label: Solar Corona
-			Tooltip: ""
-		}
-
-		VoidObsidian: {
-			Label: Void Obsidian
-			Tooltip: ""
-		}
-
-		Platinum: {
-			Label: Platinum
-			Tooltip: ""
-		}
-
-		EmeraldJade: {
-			Label: Emerald Jade
-			Tooltip: ""
-		}
-
-		FrozenSnow: {
-			Label: Frozen Snow
-			Tooltip: ""
-		}
+	BloodbathFrenzyBuff: {
+		Description: 時間経過とともにライフを消費し、武器サイズが30%増加し、通常の斬撃で与えたダメージの5%分ライフを回復する（1ヒットにつき最大8ライフ）
+		DisplayName: ブラッドバス・フレンジー
 	}
 
-	MuraTooltipStyle: {
-		Tooltip: ""
-
-		Modern: {
-			Label: Modern
-			Tooltip: ""
-		}
-
-		Classic: {
-			Label: Classic
-			Tooltip: ""
-		}
+	OverheatStanceBuff: {
+		Description: 武器が超強化される！ダメージが20%増加し、必殺技ゲージを徐々に消費し、通常攻撃でプラズマ斬撃波を放つ
+		DisplayName: オーバーヒートスタンス
 	}
 
-	MuraServerConfig: {
-		UnlockAllSkills: {
-			Tooltip: ""
-			Label: 全スキル解放
-		}
+	BloodAegisBuff: {
+		Description: "{0}の遅延ダメージを{1}秒かけて受け、敵を倒すと残りの遅延ダメージが即座にすべて解除される"
+		DisplayName: ブラッドイージス
+	}
 
-		StrictBossOrder: {
-			Tooltip: • 有効にすると、ムラサマの進行度を進めるために、すべてのプレイヤーがボスをリストに記載された順序通りに撃破しなければならなくなります。
-			Label: ボスの順序通りの撃破を必須にする
-		}
-
-		Headers.Gameplay: ゲームプレイ設定
-		DisplayName: サーバー設定
+	NanoBarrierBuff: {
+		Description: 受けるダメージを吸収する：{0} / {1} ライフ、戦闘から離れて10秒経過すると再充填される
+		DisplayName: ナノバリア
 	}
 }
 
-Keybinds: {
-	Murasama_TriggerKey.DisplayName: ムラサマ：トリガーキー
-	Murasama_DownKey.DisplayName: ムラサマ：下降斬り
-	Murasama_KuuenzanKey.DisplayName: ムラサマ：空円斬
-	Murasama_QuestUIKey.DisplayName: ムラサマ：試練一覧
+RemakeItems: {
+	MurasamaOverride: {
+		Tooltip: ""
+		DisplayName: ムラサマ
+	}
 }
 
-UI: {
-	TrialQuestHUD: {
-		HeaderTitle: 試練の進行状況
-		ButtonTooltip:
-			'''
-			[c/e12834:ムラサマ試練クエストHUD]
-			クリックで試練の進行状況HUDを切り替え
-			'''
-		ButtonTooltipDrag: (左クリック長押しでドラッグ)
-		TrialProgress: 試練の進行状況：
-		AllTrialsCompleted: ✓ すべての試練を完了
-		NextTrial: 次の試練：
-		ActiveStatus: " [進行中]"
-		TargetStatus: ▶ 目標
-		LockedStatus: 未解放
-		Progression: 進行状況
-		AllTrialsComplete: 100%（すべての試練を完了）
-		MilestoneKuuenzan: "[ 空円斬 ]"
-		MilestoneRisingDragon: "[ バットウジュツ ]"
-		MilestoneGroundSmash: "[ 下降斬り ]"
-		MilestoneDimensionalExecution: "[ 次元斬 ]"
-		ProgressionModeBtnOn: 進行モード：ON（今後のボスを非表示）
-		ProgressionModeBtnOff: 進行モード：OFF（すべてのボスを表示）
-		ProgressionModeToggleHint: クリックで切り替え
-		PromptTitle: 試練の表示モード
-		PromptSubtitle: 試練の進行状況の表示方法を選択
-		PromptProgModeTitle: 進行モード（ネタバレ防止）
-		PromptProgModeDesc:
-			'''
-			今後登場するボスの名前とアイコンを非表示にする。完了した試練と現在の目標のみ表示される。
-			ネタバレを避けて進めたい場合におすすめ。
-			'''
-		PromptFullViewTitle: 全表示（すべて表示）
-		PromptFullViewDesc:
-			'''
-			最初から最後まで、すべてのボスと試練を表示する。
-			ボス戦や進行ルートを事前に計画したい場合におすすめ。
-			'''
-		PromptNote: HUD上部の切り替えボタンからいつでも変更可能
-		PromptSelectBtn: 選択
-		NextUnlockKuuenzan: 空円斬（レベル1で解放）
-		NextUnlockRisingDragon: バットウジュツ（レベル{0}で解放）
-		NextUnlockGroundSmash: 下降斬り（レベル{0}で解放）
-		NextUnlockDimensionalExecution: 次元斬（レベル{0}で解放）
-		NextUnlockAll: すべてのスキルを解放済み！
-	}
 
-	ModernTooltip: {
-		Desc1: 右クリックを長押しするか、左クリックの攻撃が命中すると、刀のエネルギーがチャージされる
-		Desc2: 近くに強大な敵がいる場合、刀のエネルギーが自然にゆっくりとチャージされる
-		Desc3: 試練を乗り越えると強化される
-		Quote: "[c/ff4500:「これがチェーンソーだったらもっとよかったんだが」]"
-		RisingDragonTitle: "[ バットウジュツ ]"
-		RisingDragonDesc:
-			'''
-			エネルギーが最大蓄積状態で[c/ffaf50:'{0}']を押すと刀身を放つ
-			射出中[c/ffaf50:{1}]で[c/cd2432:刀の元へ飛び]
-			その後に右クリックを押すと[c/cd2432:斬撃]を繰り出す
-			この[c/cd2432:斬撃]を敵に当てると、必殺技ゲージが蓄積する
-			'''
-		KuuenzanTitle: "[ 空円斬 ]"
-		KuuenzanDesc:
-			'''
-			空中で[c/ffaf50:'{0}']を押すとエネルギーを1/2消費し、
-			[c/ffaf50:投射物]を[c/ffaf50:弾き返しながら]空円斬を放つ
-			弾き返しに成功すると追加でエネルギーを消費する
-			'''
-		KuuenzanUpgrade1: + 空円斬の突進と斬撃の速度が上昇
-		KuuenzanUpgrade2:
-			'''
-			+ 空円斬の突進と斬撃の速度が上昇し、
-			下降斬りへ繋ぐと衝撃が25%増加する
-			'''
-		GroundSmashTitle: "[ 下降斬り ]"
-		GroundSmashDesc:
-			'''
-			[c/ffaf50:'{0}']を押すと必殺技ゲージを1消費し、
-			下方向へ斬り下ろす
-			'''
-		DimensionalExecutionTitle: "[ 次元斬 ]"
-		DimensionalExecutionDesc:
-			'''
-			必殺技ゲージが10に達した状態で、
-			[c/cd2432:バットウジュツ]の[c/cd2432:斬撃]を当てると次元斬が発動する
-			'''
-		StatusLocked: "[ 未解放 ]"
-		StatusAirborne: 空中時のみ
-		KeyPrefixKey: キー
-		KeyPrefixButton: ボタン
-		AttackBtnClick: 左クリック
-	}
+Legend: {
+	Tooltip_BladeMode: 必殺技ゲージが10に達したら[{0}]を押して斬撃モードに移行し、斬撃モード中に敵を斬奪するとライフが20%回復する {1}
+	Tooltip_Weightless_Sub: "  [c/ff9900:+ 必殺技ゲージを消費せず、クールダウン2.5秒]"
+	Tooltip_Weightless: "[KEY2]を押すと浮身落としを発動する（ダメージ40%低下、範囲30%縮小）、必殺技ゲージを消費せずクールダウン2.5秒 {0}"
+	Tooltip_BladeMirage_Sub: "  [c/ff9900:+ その場に留まり、正面からの投射物を弾き、次元斬で敵を処刑する]"
+	Tooltip_BladeMirage: "[KEY2]を押すと必殺技ゲージを1消費し、前方へ高速の斬撃を放つ {0}"
+	Tooltip_Reflex_Sub: "  [c/ff9900:+ 5秒間ブラッドバス・フレンジーを付与：ライフエッセンスを消費し、サイズが30%増加し、通常攻撃で与えたダメージの5%分ライフを回復（1ヒットにつき最大8ライフ）（ダメージ25%低下）]"
+	Tooltip_Reflex: 刀のエネルギーが満タンになると、自動的に前方へ踏み込み、強化された斬撃を放つ {0}
+	Tooltip_Overheat_Sub: "  [c/ff9900:+ 斬撃波を放ち、熱スタックを最大12まで蓄積し、再度[KEY1]を押すと爆発を起こす斬撃波を放つ（ダメージ20%増加）]"
+	Tooltip_Overheat: 刀のエネルギーが満タンの時に[KEY1]を押すと、巨大な斬撃波を放ち、10秒間オーバーヒートスタンスに入る {0}
+	Tooltip_EndlessCyclone_Sub: "  [c/00e0ff:+ 弾き返しに成功した場合、必殺技ゲージを消費せず、回転中はダメージを受けない（ダメージ25%低下）]"
+	Tooltip_EndlessCyclone: 必殺技ゲージが100%の状態で空中にて[KEY3]を押すと、エンドレスサイクロンを発動し、敵の周囲を回転し続ける {0}
+	Tooltip_ZeroDash_Sub: "  [c/00e0ff:+ 敵を倒すと刀のエネルギーを50%返還し、クールダウン中または対象がいない場合、ダッシュで刀のエネルギーを25%消費]"
+	Tooltip_ZeroDash: "[KEY3]を押すと刀のエネルギーを100%消費してゼロダッシュスラッシュを発動し、敵を切り裂き、発動中はダメージを受けない（クールダウン3秒） {0}"
+	CombatTextUnlocked: "{0}を解放！"
+	NotifyUnlockSkill3: 次元斬が解放される
+	NotifyUnlockSkill2: 下降斬りが解放され、空円斬が強化される
+	NotifyUnlockSkill1: バットウジュツが解放され、空円斬が強化される
+	NotifyUnlockKuuenzan: 空円斬が解放される
+	KuuenzanUpgrade2: + 空円斬の突進と斬撃速度が上昇し、下降斬りへ繋げると衝撃が25%強化される
+	KuuenzanUpgrade1: + 空円斬の斬撃速度が上昇する
+	Text_Lang_0: 試練：
+	TextKingSlime: ロック中（試練レベル1が必要）
+	Text1: ロック中（試練レベル{0}が必要）
+	Text0: 解放済み
+	World_Text0: 以前強化されたワールド：<{0}> | レベル：<{1}>
 }
 
 Items: {
 	MurasamaItem: {
-		DisplayName: ムラサマ
 		Tooltip:
 			'''
 			右クリックを長押しするか、左クリックの攻撃が命中すると、刀のエネルギーがチャージされる
 			近くに強大な敵がいる場合、刀のエネルギーが自然にゆっくりとチャージされる
-			空中で[KEY3]を押すと刀のチャージを1/2消費し、投射物を弾く空円斬を発動する [LangKuuenzan]
+			空中で[KEY3]を押すと刀のエネルギーを1/2消費し、投射物を弾く空円斬を発動する [LangKuuenzan]
 			刀のエネルギーが満タンの時に[KEY1]を押すと刃が射出され、
 			刃の射出中に左クリックをすると刀の元へ飛び、斬撃を繰り出すことができる [Lang1]
 			この斬撃が敵に命中すると必殺技ゲージがチャージされる
@@ -372,43 +81,544 @@ Items: {
 			[c/ff4500:「これがチェーンソーだったらもっとよかったんだが」]
 			[Lang4]
 			'''
+		DisplayName: ムラサマ (Murasama)
 	}
 }
 
-Legend: {
-	World_Text0: 以前強化されたワールド：<{0}> | レベル：<{1}>
-	Text0: 解放済み
-	Text1: ロック中（試練レベル{0}が必要）
-	TextKingSlime: ロック中（試練レベル1が必要）
-	Text_Lang_0: 試練：
-	KuuenzanUpgrade1: + 空円斬の斬撃速度が上昇する
-	KuuenzanUpgrade2: + 空円斬の突進と斬撃速度が上昇し、下降斬りへ繋げると衝撃が25%強化される
-	NotifyUnlockKuuenzan: 空円斬が解放される
-	NotifyUnlockSkill1: バットウジュツが解放され、空円斬が強化される
-	NotifyUnlockSkill2: 下降斬りが解放され、空円斬が強化される
-	NotifyUnlockSkill3: 次元斬が解放される
-	CombatTextUnlocked: Unlocked {0}!
+UI: {
+	SummaryFlameOn: ムラサマの鞘に炎をまとわせ、通常攻撃にヘルファイアを付与し、炎上中の敵が受けるダメージが10%増加
+	SummaryStealth: 攻撃していない間、徐々にステルス状態になり、移動速度が30%上昇して敵に狙われにくくなるが、攻撃または被ダメージで解除される
+	SummaryUndyingRage: 失ったライフに応じて最大40%ダメージが増加し、致死ダメージを受けると10秒間不死・行動妨害無効となるが回復不可（クールダウン2分）
+	SummaryPhantomBlink: 敵を倒すと、ムラサマの最大射程外にいる最も近い敵のもとへ瞬間移動し、短時間無敵になる
+	TitanCleaverUnmet: 防御力15以上が必要
+	TitanCleaverMet: 防御力15以上（達成）
+	SummaryTitanCleaver: 右クリック長押しで刀のエネルギーをチャージ（ダメージ35% / 80% / 150%、サイズ25% / 45% / 70%）、最大チャージで必ずクリティカル、チャージ中または攻撃中はノックバック無効、スキルにはクールダウンあり
+
+	ModernTooltip: {
+		AttackBtnClick: 左クリック
+		KeyPrefixButton: ボタン
+		KeyPrefixKey: キー
+		StatusAirborne: 空中時のみ
+		StatusLocked: "[ 未解放 ]"
+		ReflexKeyHint: "[ パッシブ：刀のエネルギー100%時に自動発動 ]"
+		WeightlessImpactDesc: 
+			'''
+			[c/ffaf50:'{0}']を押すと、下方向へ急降下して斬撃を放つ
+			（ダメージ40%低下、範囲30%縮小）
+			[c/ffaf50:必殺技ゲージを消費せず]に発動できる
+			（クールダウンは2.5秒）
+			'''
+		WeightlessImpactTitle: "[ 浮身落とし ]"
+		BladeMirageDesc:
+			'''
+			[c/ffaf50:'{0}']を押すと必殺技ゲージを1消費し、
+			前方へ斬撃を放ち正面からの投射物を弾き返す
+			さらに、次元斬で敵を処刑し、
+			空間に裂け目を刻み込む
+			'''
+		BladeMirageTitle: "[ ブレードミラージュ ]"
+		ReflexAscensionDesc: 
+			'''
+			刀のエネルギーが満タンになると、
+			自動的に前方へ踏み込んで強化された斬撃を放つ
+			（ダメージ25%低下）
+			5秒間ブラッドバス・フレンジーを付与：
+			ライフエッセンスを消費し、サイズが30%増加し、
+			通常攻撃で与えたダメージの5%分ライフを回復する
+			（1ヒットにつき最大8ライフ）
+			'''
+		ReflexAscensionTitle: "[ リフレックス・アセンション ]"
+		OverheatStanceDesc:
+			'''
+			刀のエネルギーが満タンの時に[c/ffaf50:'{0}']を押すと、
+			巨大な斬撃波を放ち、
+			10秒間オーバーヒートスタンスに入る
+			効果時間中、斬撃波を放つようになる
+			熱スタックを最大12まで蓄積し、
+			再度[c/ffaf50:'{0}']を押すと斬撃波が爆発を起こす
+			（ダメージ20%増加）
+			'''
+		OverheatStanceTitle: "[ オーバーヒートスタンス ]"
+		EndlessCycloneDesc:
+			'''
+			必殺技ゲージが[c/ffaf50:100%]の状態で空中にて[c/ffaf50:'{0}']を押すと、
+			エンドレスサイクロンを発動し、
+			敵の周囲を回転し続ける
+			（回転中はダメージを受けない）
+			弾き返した場合、必殺技ゲージを消費せず、
+			ボスの周囲に沿って移動する（ダメージ25%低下）
+			'''
+		EndlessCycloneTitle: "[ エンドレスサイクロン ]"
+		ZeroDashSlashDesc:
+			'''
+			刀のエネルギーを100%消費して前方へダッシュし、
+			[c/ffaf50:超高速の12連斬り]を放ち、
+			発動中はダメージを受けない（クールダウン3秒）
+			敵を倒すと刀のエネルギーを[c/ffaf50:50%]返還し、
+			クールダウン中または射程内に敵がいない場合は、
+			刀のエネルギーを[c/ffaf50:25%]消費してダッシュする
+			（空中では最大2回）
+			'''
+		ZeroDashSlashTitle: "[ ゼロダッシュスラッシュ ]"
+		BladeModeDesc: 
+			'''
+			必殺技ゲージが10に達した状態で、
+			[c/ffaf50:'{0}']を押すと斬撃モードに移行し、
+			斬撃モード中に敵を斬奪するとライフが20%回復する
+			'''
+		BladeModeTitle: "[ 斬撃モード：斬奪 ]"
+		DimensionalExecutionDesc:
+			'''
+			必殺技ゲージが10に達した状態で、
+			[c/cd2432:バットウジュツ]の[c/cd2432:斬撃]を当てると次元斬が発動する
+			'''
+		DimensionalExecutionTitle: "[ 次元斬 ]"
+		GroundSmashDesc:
+			'''
+			[c/ffaf50:'{0}']を押すと必殺技ゲージを1消費し、
+			下方向へ斬り下ろす
+			'''
+		GroundSmashTitle: "[ 下降斬り ]"
+		KuuenzanUpgrade2:
+			'''
+			+ 空円斬の突進と斬撃の速度が上昇し、
+			下降斬りへ繋ぐと衝撃が25%増加する
+			'''
+		KuuenzanUpgrade1: + 空円斬の突進と斬撃の速度が上昇
+		KuuenzanDesc:
+			'''
+			空中で[c/ffaf50:'{0}']を押すと刀のエネルギーを1/2消費し、
+			[c/ffaf50:投射物]を[c/ffaf50:弾き返しながら]空円斬を放つ
+			弾き返し成功時、刀のエネルギーを追加で消費する
+			'''
+		KuuenzanTitle: "[ 空円斬 ]"
+		RisingDragonDesc:
+			'''
+			刀のエネルギーが最大まで蓄積された状態で
+			[c/ffaf50:'{0}']を押すと刀身を放つ
+			射出中[c/ffaf50:{1}]で[c/cd2432:刀の元へ飛び]
+			その後に右クリックを押すと[c/cd2432:斬撃]を繰り出す
+			この[c/cd2432:斬撃]を敵に当てると、必殺技ゲージが蓄積する
+			'''
+		RisingDragonTitle: "[ バットウジュツ ]"
+		Quote: "[c/ff4500:「これがチェーンソーだったらもっとよかったんだが」]"
+		Desc3: 試練を乗り越えると強化される
+		Desc2: 近くに強大な敵がいる場合、刀のエネルギーが自然にゆっくりとチャージされる
+		Desc1: 右クリックを長押しするか、左クリックの攻撃が命中すると、刀のエネルギーがチャージされる
+	}
+
+	TrialQuestHUD: {
+		NextUnlockAll: すべてのスキルを解放済み！
+		NextUnlockDimensionalExecution: 次元斬（レベル{0}で解放）
+		NextUnlockGroundSmash: 下降斬り（レベル{0}で解放）
+		NextUnlockRisingDragon: バットウジュツ（レベル{0}で解放）
+		NextUnlockKuuenzan: 空円斬（レベル1で解放）
+		PromptSelectBtn: 選択
+		PromptNote: HUD上部の切り替えボタンからいつでも変更可能
+		PromptFullViewDesc:
+			'''
+			最初から最後まで、すべてのボスと試練を表示する。
+			ボス戦や進行ルートを事前に計画したい場合におすすめ。
+			'''
+		PromptFullViewTitle: 全表示（すべて表示）
+		PromptProgModeDesc:
+			'''
+			今後登場するボスの名前とアイコンを非表示にする。完了した試練と現在の目標のみ表示される。
+			ネタバレを避けて進めたい場合におすすめ。
+			'''
+		PromptProgModeTitle: 進行モード（ネタバレ防止）
+		PromptSubtitle: 試練の進行状況の表示方法を選択
+		PromptTitle: 試練の表示モード
+		ProgressionModeToggleHint: クリックで切り替え
+		ProgressionModeBtnOff: 進行モード：オフ（すべてのボスを表示）
+		ProgressionModeBtnOn: 進行モード：オン（今後のボスを非表示）
+		UIGuideTooltip:
+			'''
+			ムラサマUIガイド
+			[c/00FFAA:クリックでインタラクティブUIガイドを開く]
+			'''
+		AdaptWorldTooltip: 現在のワールド進行度に合わせる
+		MilestoneOverheat: "[ オーバーヒートスタンス ]"
+		MilestoneZeroDash: "[ ゼロダッシュスラッシュ ]"
+		MilestoneReflex: "[ リフレックス・アセンション ]"
+		MilestoneDimensionalAndZeroSlash: "[ 次元斬＆ゼロスラッシュ ]"
+		MilestoneDimensionalExecution: "[ 次元斬 ]"
+		MilestoneBladeMode: "[ 斬撃モード ]"
+		MilestoneBladeMirage: "[ ブレードミラージュ ]"
+		MilestoneWeightlessImpact: "[ 浮身落とし ]"
+		MilestoneGroundSmashOverheat: "[ 下降斬り＆オーバーヒート ]"
+		MilestoneGroundSmash: "[ 下降斬り ]"
+		MilestoneReflexAndZeroDash: "[ リフレックス＆ゼロダッシュ ]"
+		MilestoneRisingDragon: "[ バットウジュツ ]"
+		MilestoneEndlessCyclone: "[ エンドレスサイクロン ]"
+		MilestoneKuuenzan: "[ 空円斬 ]"
+		AllTrialsComplete: 100%（すべての試練を完了）
+		Progression: 進行状況
+		LockedStatus: 未解放
+		TargetStatus: ▶ 目標
+		ActiveStatus: " [進行中]"
+		NextTrial: 次の試練：
+		AllTrialsCompleted: ✓ すべての試練を完了
+		TrialProgress: 試練の進行状況：
+		ButtonTooltipDrag: (左クリック長押しでドラッグ)
+		ButtonTooltip:
+			'''
+			[c/e12834:ムラサマ試練クエストHUD]
+			クリックで試練の進行状況HUDを切り替え
+			'''
+		HeaderTitle: 試練の進行状況
+	}
 }
 
-Projectiles: {
-	MurasamaHeld.DisplayName: Murasama
-	MuraSlashDefault.DisplayName: Murasama Slash
-	MuraTriggerDash.DisplayName: Murasama Dash
-	MuraBreakerSlash.DisplayName: Rising Dragon Slash
-	MuraGroundSmash.DisplayName: Ground Smash
-	MuraKuuenzan.DisplayName: Kuuenzan
-	MuraDimensionSlash.DisplayName: Dimension Slash
-	MuraExecutionCut.DisplayName: Execution Cut
-	MuraExecutionCutOnSpan.DisplayName: Judgement Cut
-	MuraSlashArc.DisplayName: Slash Arc
-	MuraSlashLine.DisplayName: Slash Line
-	EndSkillEffectStart.DisplayName: Judgement Cut End
-	PowerSoundEgg.DisplayName: Vergil Power
+Keybinds: {
+	Murasama_BladeModeKey: {
+		DisplayName: ムラサマ：斬撃モード（斬奪）
+	}
+
+	Murasama_RadialKey: {
+		DisplayName: ムラサマ：プリセット選択ラジアルメニュー
+	}
+
+	Murasama_HubKey: {
+		DisplayName: ムラサマ：ハブメニュー
+	}
+
+	Murasama_KuuenzanKey: {
+		DisplayName: ムラサマ：空円斬
+	}
+
+	Murasama_DownKey: {
+		DisplayName: ムラサマ：下降斬り
+	}
+
+	Murasama_TriggerKey: {
+		DisplayName: ムラサマ：トリガーキー
+	}
 }
 
-RemakeItems: {
-	MurasamaOverride: {
-		DisplayName: ムラサマ
+Configs: {
+	MuraServerConfig: {
+		DebugNoCooldownFullCharge: {
+			Tooltip: ""
+			Label: デバッグ：クールダウンなし・フルチャージ
+		}
+
+		DisplayName: サーバー設定
+
+		Headers: {
+			Debug: デバッグ
+			Gameplay: ゲームプレイ設定
+		}
+
+		StrictBossOrder: {
+			Label: ボスの順序通りの撃破を必須にする
+			Tooltip: 有効にすると、ムラサマの進行度を進めるために、すべてのプレイヤーがボスをリストに記載された順序通りに撃破しなければならなくなります。
+		}
+
+		UnlockAllSkillsEarly: {
+			Label: 全スキルを早期解放
+			Tooltip: 通常のステータス進行を維持したまま、すべてのスキルを即座に解放する
+		}
+
+		UnlockAllSkills: {
+			Label: 全スキル解放
+			Tooltip: ""
+		}
+
+		EnableSocketSystem: {
+			Tooltip: 強化ソケットシステム、モジュール効果、プリセット選択ラジアルメニューを有効にし、無効にしても保存済みソケットは保持される
+			Label: ソケットシステムを有効化
+		}
+	}
+
+	MuraTooltipStyle: {
+		Classic: {
+			Tooltip: ""
+			Label: クラシック
+		}
+
+		Modern: {
+			Tooltip: ""
+			Label: モダン
+		}
+
 		Tooltip: ""
 	}
+
+	MurasamaSkin: {
+		MoonlitTwilight: {
+			Tooltip: ""
+			Label: ムーンライトトワイライト
+		}
+
+		ToxicOverdrive: {
+			Tooltip: ""
+			Label: トキシックオーバードライブ
+		}
+
+		AbyssalMatrix: {
+			Tooltip: ""
+			Label: アビサルマトリクス
+		}
+
+		FrozenSnow: {
+			Tooltip: ""
+			Label: フローズンスノウ
+		}
+
+		EmeraldJade: {
+			Tooltip: ""
+			Label: エメラルドジェイド
+		}
+
+		Platinum: {
+			Tooltip: ""
+			Label: プラチナ
+		}
+
+		VoidObsidian: {
+			Tooltip: ""
+			Label: ヴォイドオブシディアン
+		}
+
+		SolarCorona: {
+			Tooltip: ""
+			Label: ソーラーコロナ
+		}
+
+		MagmaCoral: {
+			Tooltip: ""
+			Label: マグマコーラル
+		}
+
+		Symphony: {
+			Tooltip: ""
+			Label: シンフォニー
+		}
+
+		CyberNeon: {
+			Tooltip: ""
+			Label: サイバーネオン
+		}
+
+		LavenderGold: {
+			Tooltip: ""
+			Label: ラベンダーゴールド
+		}
+
+		ExoPrism: {
+			Tooltip: ""
+			Label: エクソプリズム
+		}
+
+		Rainbow: {
+			Tooltip: ""
+			Label: レインボー
+		}
+
+		Pinky: {
+			Tooltip: ""
+			Label: ピンキー
+		}
+
+		Aqua: {
+			Tooltip: ""
+			Label: アクア
+		}
+
+		Amber: {
+			Tooltip: ""
+			Label: アンバー
+		}
+
+		Angel: {
+			Tooltip: ""
+			Label: エンジェル
+		}
+
+		AstralViolet: {
+			Tooltip: ""
+			Label: アストラルバイオレット
+		}
+
+		Audrey: {
+			Tooltip: ""
+			Label: オードリー
+		}
+
+		Vergil: {
+			Tooltip: ""
+			Label: バージル
+		}
+
+		Default: {
+			Tooltip: ""
+			Label: デフォルト
+		}
+
+		Tooltip: ""
+	}
+
+	MuraConfig: {
+		CustomMuraUIScale: {
+			Tooltip: ""
+			Label: ムラサマUIの倍率をカスタマイズ
+		}
+
+		StyleMeterPositionY: {
+			Tooltip: ""
+			Label: スタイルゲージ位置 Y
+		}
+
+		StyleMeterPositionX: {
+			Tooltip: ""
+			Label: スタイルゲージ位置 X
+		}
+
+		UseCustomStyleMeterPosition: {
+			Tooltip: 有効にすると、ミニマップ下への自動配置の代わりに、以下で指定したX/Y座標を使用する
+			Label: カスタムのスタイルゲージ位置を使用
+		}
+
+		LockStyleMeterPosition: {
+			Tooltip: ""
+			Label: スタイルゲージ位置を固定
+		}
+
+		ReducedVFX: {
+			Tooltip: 武器アニメーションは維持したまま、パーティクルの光や衝撃粉塵、視覚エフェクトの密度を適度に減らし、フレームレートを安定させる
+			Label: 軽量VFXモード
+		}
+
+		ProgressionMode: {
+			Tooltip: 試練に到達するまで今後登場するボスの名前とアイコンを非表示にする
+			Label: 進行モード
+		}
+
+		WidgetPositionY: {
+			Tooltip: ウィジェットボタンのY座標を指定する。ロック解除時に適用される
+			Label: ウィジェット位置 Y
+		}
+
+		WidgetPositionX: {
+			Tooltip: ウィジェットボタンのX座標を指定する。ロック解除時に適用される
+			Label: ウィジェット位置 X
+		}
+
+		LockWidgetPosition: {
+			Tooltip: ムラサマ試練クエストのウィジェットボタンの位置を固定する。無効にするとマウスでウィジェットを移動できる
+			Label: 試練ウィジェットの位置を固定
+		}
+
+		LensEasing: {
+			Tooltip: トリガーダッシュや次元斬発動時に、滑らかなカメラ追従と映画的な焦点移動を有効化する
+			Label: 動的カメラレンズ補間
+		}
+
+		MurasamaSpaceFragmentationBool: {
+			Tooltip: 強力な斬撃や次元斬発動時に、画面破砕型の空間断裂シェーダー効果を有効化する
+			Label: 空間断裂エフェクト
+		}
+
+		ShowUnlockNotifications: {
+			Tooltip: ムラサマのレベル上昇や新しいスキル解放時に、ゲーム内チャットと戦闘テキストで通知を表示する
+			Label: スキル解放通知
+		}
+
+		ShowMaxLevelMuraBadge: {
+			Tooltip: 武器が最大試練レベルに到達した時、構えゲージ上部にジェットストリーム・サムの紋章バッジを表示する
+			Label: 最大レベル時にジェットストリーム・サムのバッジを表示
+		}
+
+		MuraPosStyleType: {
+			Tooltip:
+				'''
+				コンパクト表示時のチャージUI位置を調整：
+				1: 右下（デフォルト）
+				2: 左下
+				3: 上部中央
+				'''
+			Label: チャージUI HUD位置
+		}
+
+		MuraUIStyleType: {
+			Tooltip:
+				'''
+				刀の構えとチャージゲージの表示デザインを設定：
+				1: デリケート・オーバーヘッド（プレイヤー頭上）
+				2: デリケート・コンパクト（HUD端）
+				3: クラシカル・オーバーヘッド（レトロなドット絵UIをプレイヤー頭上に表示）
+				4: クラシカル・コンパクト（レトロなドット絵UIをHUD隅に表示）
+				5: 非表示（UIを完全に隠す）
+				'''
+			Label: チャージUI表示形式
+		}
+
+		TooltipStyle: {
+			Tooltip:
+				'''
+				モダン：スキルカードを横並びで個別表示するSplit Mod風の形式
+				クラシック：元の1列表示による詳細説明形式
+				'''
+			Label: ツールチップ表示形式
+		}
+
+		Headers: {
+			UIScaling: UIスケーリング
+			StyleMeter: スタイルゲージ
+			Progression: 進捗状況
+			Graphic: グラフィック
+			HUDWidget: インベントリ画面表示
+			UI: UIカスタマイズ
+		}
+
+		DisplayName: ムラサマ設定
+	}
+
+	MuraSkinConfig: {
+		SkinSubtitle: {
+			MoonlitTwilight: アストラルライラック＆スターライト
+			ToxicOverdrive: シャルトリューズ＆ビリジアン
+			AbyssalMatrix: バイオシアン＆エメラルドグリーン
+			FrozenSnow: アイスブルー＆ホワイト
+			EmeraldJade: エメラルドグリーン＆ミントグリーン
+			Platinum: プラチナホワイト＆シルバー
+			VoidObsidian: ブラック＆ダークグレー
+			SolarCorona: サンイエロー＆オレンジ
+			MagmaCoral: コーラルレッド＆ホワイト
+			Symphony: サファイアブルー＆スカイブルー
+			CyberNeon: ネオンマゼンタ＆エレクトリックシアン
+			LavenderGold: パステルラベンダー＆ゴールド
+			ExoPrism: フォトンプリズム＆ゴールド
+			Rainbow: RGBレインボー
+			Pinky: ネオンピンク＆桜ピンク
+			Aqua: アクアマリン＆クリスタルシアン
+			Amber: アンバーオレンジ＆ルビーレッド
+			Angel: アイボリー＆ワインレッド
+			AstralViolet: ダークバイオレット＆エレクトリックパープル
+			Audrey: コーラルピンク＆ピーチゴールド
+			Vergil: バージル：蒼い閻魔刀＆バージルボイス
+			Default: ジェットストリーム・サム：高周波ブレード
+		}
+
+		SkinPreview: {
+			Tooltip: 現在選択中のカラーによる刀身の発光、斬撃エフェクトなどをリアルタイムで確認できます
+			Label: カラープレビュー
+		}
+
+		SkinTheme: {
+			Tooltip: ""
+			Label: カラー
+		}
+
+		Headers: {
+			SkinSettings: カラー＆エフェクト設定
+		}
+
+		DisplayName: ムラサマ：カラーカスタマイズ
+	}
+}
+
+Common: {
+	Notbound: "[未割り当てキー]"
 }
