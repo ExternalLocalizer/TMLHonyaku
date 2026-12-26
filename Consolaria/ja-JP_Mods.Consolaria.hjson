@@ -1,19 +1,19 @@
 OcramSummonCondition: ""
-EternalHorrorSummonCondition: in a Legendary world
-CantUseSusSkull: "このワールドでは使用できない"
-Credits: Consolaria Credits
-Credits_Terraria: Terraria Credits
-Ty: "[w/0:Thank you for playing!]"
+EternalHorrorSummonCondition: レジェンダリーのワールドで
+CantUseSusSkull: "「このワールドでは効果がない」"
+Credits: Consolaria クレジット
+Credits_Terraria: Terraria クレジット
+Ty: "[w/0:プレイしてくれてありがとう！]"
 
 ConsolariaCreditsRollCategory_Creators: {
-	1: Developers
+	1: 開発者
 	2: has2r
 	3: peege.on
 	4: Serork
 }
 
 ConsolariaCreditsRollCategory_Contributors1: {
-	1: Contributors
+	1: 貢献者
 	2: KondiU
 	3: DrunkenCat
 	4: Synoxsis
@@ -56,15 +56,17 @@ ConsolariaCreditsRollCategory_Contributors5: {
 	5: HenryChe
 	6: htoya23
 	7: alinahvoshch
-	8: Auraz
-	9: Ningunomas
-	10: KaffaZ
+	8: Kraken00011
+	9: Auraz
+	10: Ningunomas
+	11: KaffaZ
 }
 
 DownloadRoA: Consolariaチームによる「Rise of Ages」をチェックしよう！
 DownloadRoA2: （非表示）
 DownloadThorium: Consolaria × Thorium Mod のコラボアップデートが配信開始！
 DownloadThorium2: （非表示）
+HeartShrineGenerationMessage: 愛を注いでいます
 LepusDropCondition: レパスが存在しない場合にドロップ
 ValentineRingTooltip1: 特別な誰かに贈ろう！
 ValentineRingTooltip2:
@@ -837,7 +839,7 @@ AncientPhantasmalHeadgear: {
 
 	OcramBag: {
 		DisplayName: トレジャーバッグ（オクラム）
-		DisplayName_Legendary: トレジャーバッグ（闇の帝王）
+		DisplayName_Legendary: トレジャーバッグ（闇の皇帝）
 		Tooltip: <right>で開く
 	}
 
@@ -865,8 +867,8 @@ AncientPhantasmalHeadgear: {
 		DisplayName: 影縛の外骨格
 		Tooltip:
 			'''
-			{0} 近接ダメージ
-			{1} をダブルタップでロケットジャンプができるようになる
+			ロケットジャンプができるようになる
+			{1} をダブルタップ
 			'''
 	}
 
@@ -919,7 +921,7 @@ AncientPhantasmalHeadgear: {
 		Tooltip:
 			'''
 			ほとんどのブロックを破壊する大爆発
-			「神に選ばれし武器」
+			「なんてこった」
 			'''
 	}
 
@@ -1612,7 +1614,7 @@ OldSeraphimChestplate: {
 			最大マナが90増加
 			回復魔法によるライフ回復量が4増加
 			'''
-		SetBonus: 防具能力キーを押すと「天使の抱擁」が発動し、{0}秒間、無限に飛行できるようになり、接触した味方を回復する
+		SetBonus: 「アーマーアビリティ」キーを押すと「天使の抱擁」が発動し、{0}秒間、無限に飛行できるようになり、接触した味方を回復する
 	}
 
 	SeraphimLegs: {
@@ -1741,7 +1743,7 @@ OldSeraphimChestplate: {
 		DisplayName: ファンタズマサイズ
 		Tooltip:
 			'''
-			幻影の大鎌を素早く回転させる
+			幻影の大鎌を自分の周囲で素早く回転させる
 			直接ダメージを与えると、追尾する霊体を召喚することがある
 			'''
 	}
@@ -1750,7 +1752,7 @@ OldSeraphimChestplate: {
 		DisplayName: スパインクラッカー
 		Tooltip:
 			'''
-			闇の大鎌を素早く回転させる
+			その場で回転し、影の大鎌を撒き散らす
 			この武器を使いすぎると疲労し、与えるダメージが大幅に減少する
 			敵を倒すと疲労が一部回復する
 			'''
@@ -1772,7 +1774,7 @@ OldSeraphimChestplate: {
 
 	PortableSpecialCorn: {
 		DisplayName: 携帯用スペシャルコーン
-		Tooltip: 4回目の旋律攻撃を、その50%のダメージで再現する
+		Tooltip: 4回目ごとの旋律攻撃を、その50%のダメージで再現する
 	}
 
 	UtensilPoker: {
@@ -1816,7 +1818,7 @@ OldSeraphimChestplate: {
 	}
 
 	SuspiciousLookingSkull_EternalHorror: {
-		DisplayName: あやしげなドクロ
+		DisplayName: あやしいドクロ
 		Tooltip:
 			'''
 			？？？を召喚する
@@ -2048,7 +2050,7 @@ AlbinoSwarmer: {
 
 		BossChecklistIntegration: {
 			EntryName: 闇の皇帝
-			SpawnInfo: "[i:Consolaria/SuspiciousLookingSkull_EternalHorror]を使用する。"
+			SpawnInfo: "いつでも [i:Consolaria/SuspiciousLookingSkull_EternalHorror] を使用する。"
 			DespawnMessage: "{0}は深淵へと姿を消した..."
 		}
 	}
@@ -2187,14 +2189,14 @@ Configs: {
 		DisplayName: 設定
 
 		Headers: {
-			SeasonalEvents: 季節イベント
+			SeasonalEvents: 季節のイベント
 			Miscellaneous: その他
 			WorldGeneration: ワールド生成
 			Special: 特殊
 		}
 
 		easterEnabled: {
-			Label: システムの日付に基づいて季節イベントを制限する（イースター）
+			Label: システムの日付に基づいて季節のイベントを制限する（イースター）
 			Tooltip:
 				'''
 				有効にすると、イースター期間中のみ、関連するアイテムや敵が出現します
@@ -2203,7 +2205,7 @@ Configs: {
 		}
 
 		thanksgivingEnabled: {
-			Label: システムの日付に基づいて季節イベントを制限する（感謝祭）
+			Label: システムの日付に基づいて季節のイベントを制限する（感謝祭）
 			Tooltip:
 				'''
 				有効にすると、感謝祭期間中のみ、関連するアイテムや敵が出現します
@@ -2212,7 +2214,7 @@ Configs: {
 		}
 
 		smallEventsEnabled: {
-			Label: システムの日付に基づいて季節イベントを制限する（その他のイベント）
+			Label: システムの日付に基づいて季節のイベントを制限する（その他のイベント）
 			Tooltip: 有効にすると、関連するアイテムや敵は、対応する祝祭期間中またはウィッシュボーンの使用時のみ出現します。
 		}
 
@@ -2223,7 +2225,7 @@ Configs: {
 
 		tizonaZenithIntegrationEnabled: {
 			Label: ティソナのゼニスへの統合
-			Tooltip: 有効にすると、ゼニスのクラフトレシピにティソナが追加されます。
+			Tooltip: 有効にすると、ゼニスのクラフトレシピとその投射物にティソナが追加されます。
 		}
 
 		oktoberLocksEnabled: {
@@ -2233,12 +2235,12 @@ Configs: {
 
 		heartbeatariaIntegrationEnabled: {
 			Label: Heartbeataria Modとの連携
-			Tooltip: 有効にすると、Red EnvelopeからHeartbeataria Mod専用のアイテムを入手できるようになります。
+			Tooltip: 有効にすると、赤い封筒からHeartbeataria Mod専用のアイテムを入手できるようになります。
 		}
 
 		originalAncientHeroSetRecipeEnabled: {
 			Label: 古代の勇者セットのオリジナルクラフトレシピ
-			Tooltip: 有効にすると、古代の勇者セットをシマーの代わりに、織機で絹糸と紫糸を使って作成できるようになります。
+			Tooltip: 有効にすると、古代の勇者セットをシマーの代わりに、織機でシルクと紫の糸を使って作成できるようになります。
 		}
 
 		pyramidEnabled: {
@@ -2261,7 +2263,7 @@ Configs: {
 Achievements: {
 	LepusKillAchievement: {
 		FriendlyName: 野ウサギの絶望
-		Description: イースター最大の厄介者、レプスを倒す。
+		Description: イースター最大の厄介者、レパスを倒す。
 	}
 
 	OcramKillAchievement: {
@@ -2270,7 +2272,7 @@ Achievements: {
 	}
 
 	TurkorKillAchievement: {
-		FriendlyName: ケンタッキー風フライドターキー
+		FriendlyName: ケンタッキーフライドターキー
 		Description: 感謝祭の燃え盛る怪物、おんしらずタルコルを倒す。
 	}
 
@@ -2291,7 +2293,7 @@ Achievements: {
 
 	HeartShrineAchievement: {
 		FriendlyName: 寒さの中のぬくもり
-		Description: 凍てつく洞窟でハートの祠を発見する
+		Description: 凍てつく洞窟でハートの祠を発見する。
 	}
 }
 
