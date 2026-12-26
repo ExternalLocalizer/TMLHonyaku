@@ -1,0 +1,917 @@
+Changelog: {
+	Version: Stable 2026.4.X
+	Lines: "[+] 現在はDiscord限定。"
+}
+
+UI: {
+	MenuSelector: {
+		Title: "[ メニュースタイル ]"
+		StyleGoliath: ゴライアス・エターナル（デフォルト）
+		Style2024: ベルゼバブの帰還 2024
+		Style2022: アルファ 2022 v0.4 ビルド
+		StyleHalloween: ハロウィン 2026
+		StyleAuto: 自動
+	}
+}
+
+DamageClasses.MagicSummonDamage.DisplayName: 召喚または魔法ダメージ
+
+Configs: {
+	ArmorDashMode: {
+		AutoOverride: {
+			Label: 自動
+			Tooltip: ""
+		}
+
+		Disabled: {
+			Label: 無効
+			Tooltip: ""
+		}
+
+		AlwaysActive: {
+			Label: 常に有効
+			Tooltip: ""
+		}
+
+		Tooltip: ""
+
+		OverrideByAccessories: {
+			Tooltip: ""
+			Label: アクセサリーによる上書き
+		}
+
+		Stack: {
+			Tooltip: ""
+			Label: 重ねがけ
+		}
+	}
+
+	ClientConfig: {
+		PlagueArmorDash: {
+			Label: プレイグオペレーター防具のダッシュモード
+			Tooltip: バニラまたはCalamityのアクセサリーによる他のダッシュで、防具セット固有のダッシュを上書きできる。ダッシュ自体を完全に無効化することも可能。
+		}
+
+		PlagueIcon: {
+			Label: 疫病アイコン
+			Tooltip: Calamity Modの旧式の疫病デバフアイコンを選択できる。
+		}
+
+		IrradiatedIcon: {
+			Label: 放射能汚染アイコン
+			Tooltip: Calamity Modの旧式の放射能汚染デバフアイコンを選択できる。
+		}
+
+		RadioVoiceLanguage: {
+			Label: 無線音声の言語
+			Tooltip: ボス戦およびラプターからの無線通信に使用する音声言語を選択する。
+		}
+
+		DisplayName: クライアント設定
+	}
+
+	RadioVoiceMode: {
+		Tooltip: ""
+
+		Auto: {
+			Label: 自動（ゲームの言語に合わせる）
+			Tooltip: ""
+		}
+
+		English: {
+			Label: 英語（Classic Generals）
+			Tooltip: ""
+		}
+
+		Russian: {
+			Label: ロシア語（Ghost Prod.）
+			Tooltip: ""
+		}
+	}
+
+	PlagueIconStyle: {
+		CalamityDefault: {
+			Label: デフォルト（Calamity）
+			Tooltip: ""
+		}
+
+		LegacyV1: {
+			Label: 旧バージョン（1.4.4.001）
+			Tooltip: ""
+		}
+
+		LegacyV2: {
+			Label: 旧バージョン（1.2.2.005）
+			Tooltip: ""
+		}
+
+		LegacyV3: {
+			Label: 旧バージョン（1.1.7.805）
+			Tooltip: ""
+		}
+
+		LegacyV4: {
+			Label: 旧バージョン（1.1.4.44）
+			Tooltip: ""
+		}
+
+		Tooltip: ""
+	}
+
+	IrradiatedIconStyle: {
+		CalamityDefault: {
+			Label: デフォルト（Calamity）
+			Tooltip: ""
+		}
+
+		LegacyV1: {
+			Label: 旧バージョン（1.5.0.001）
+			Tooltip: ""
+		}
+
+		LegacyV2: {
+			Label: 旧バージョン（1.3.4.103）
+			Tooltip: ""
+		}
+
+		LegacyV3: {
+			Label: 旧バージョン（1.1.7.911）
+			Tooltip: ""
+		}
+
+		Tooltip: ""
+	}
+
+	MenuConfig: {
+		DisplayName: メニュー設定
+		Headers.Appearance: 外観
+
+		SelectedStyle: {
+			Label: メインメニューのスタイル
+			Tooltip: 好みのスタイルを選択できる
+		}
+	}
+
+	MenuStyle: {
+		Tooltip: ""
+
+		GoliathEternal: {
+			Label: Goliath Eternal (Main)
+			Tooltip: ""
+		}
+
+		Legacy2024: {
+			Label: Legacy 2024
+			Tooltip: ""
+		}
+
+		Legacy2022: {
+			Label: Legacy 2022 v0.4 Build
+			Tooltip: ""
+		}
+
+		Halloween: {
+			Label: Halloween Style
+			Tooltip: ""
+		}
+
+		AutoSeasonal: {
+			Label: Auto Seasonal
+			Tooltip: ""
+		}
+	}
+}
+
+Buffs: {
+	CorrosionBuff: {
+		DisplayName: 腐食
+		Description: 腐食の影響で体と防具が溶けていく
+	}
+
+	TotalRotting: {
+		DisplayName: 完全腐敗
+		Description: 絶対的な腐敗
+	}
+
+	Anthrax: {
+		DisplayName: 炭疽菌
+		Description: 炭疽菌に感染している！
+	}
+
+	AnthraxBeta: {
+		DisplayName: 炭疽菌ベータ
+		Description: 炭疽菌ベータに感染している！
+	}
+
+	AnthraxGamma: {
+		DisplayName: 炭疽菌ガンマ
+		Description: 炭疽菌ガンマに感染している！
+	}
+
+	Mycoplagueosis: {
+		DisplayName: 真菌疫病
+		Description: EeOneGuyだか何だか
+	}
+
+	BlackoutCooldownBuff: {
+		DisplayName: ブラックアウトのクールダウン
+		Description: ナノマシンによる回復には時間がかかる
+	}
+
+	TarkhunBuff: {
+		DisplayName: タラゴン液
+		Description:
+			'''
+			すべての炭疽菌株を完全に無力化する
+			核由来の新鮮さによって胃が保護されている
+			'''
+	}
+
+	DroneOperatorBuff: {
+		Description: ドローンを操縦中。防御力が25、ダメージ耐性が40%増加する
+		DisplayName: ドローン操縦中
+	}
+}
+
+Items: {
+	PlagueOperatorHelmet: {
+		DisplayName: プレイグオペレーター・タクティカルヘルメット
+		Tooltip:
+			'''
+			遠距離または召喚ダメージが10%増加し、クリティカル率が[c/2FFF00:8%]上昇
+			[c/2FFF00:25%]の確率で弾薬を消費しない
+			適応型：遠距離武器を所持していない場合、召喚系の強化効果を付与する
+			カスタマイズ：設定で任意のキーを割り当てると、バイザーの色を選択できる
+			'''
+		SetBonusRanged:
+			'''
+			プレイグオペレータープロトコル：ヴィリリが火力支援を行う（遠距離ダメージ+15%）
+			疫病状態の敵が受けるダメージが10%増加 
+			飛行時間が5%増加
+			[セットボーナスキーを押すとブラックアウトが発動する（5秒間、ダメージが49%、クリティカル率が20%上昇）]
+			左または右のキーを2回連続で押すと、ヴィリリのようにダッシュする
+			壁越しに敵を視認できる
+			[c/FF002F:「潜入開始」]
+			'''
+		SetBonusSummoner:
+			'''
+			プレイグオペレータープロトコル：ヴィリリがH.I.V.E.プロトコルを起動する（ミニオン数+2、召喚ダメージ+15%）
+			疫病状態の敵が受けるダメージが10%増加 
+			飛行時間が5%増加
+			[セットボーナスキーを押すとブラックアウトが発動する（5秒間、ダメージが49%、クリティカル率が20%上昇）]
+			左または右のキーを2回連続で押すと、ヴィリリのようにダッシュする
+			壁越しに敵を視認できる
+			[c/FF002F:「潜入開始」]
+			'''
+	}
+
+	PlagueOperatorChestplate: {
+		DisplayName: プレイグオペレーター・プレートキャリア
+		Tooltip:
+			'''
+			遠距離または召喚ダメージが[c/2FFF00:16%]増加
+			[c/2FFF00:疫病]への耐性を付与
+			適応型：遠距離武器を所持していない場合、召喚系の強化効果を付与する
+			'''
+	}
+
+	PlagueOperatorGreaves: {
+		DisplayName: プレイグオペレーター・NBCグリーヴ
+		Tooltip:
+			'''
+			移動速度が[c/2FFF00:15%]上昇
+			遠距離または召喚クリティカル率が[c/2FFF00:8%]上昇
+			適応型：遠距離武器を所持していない場合、召喚系の強化効果を付与する
+			'''
+	}
+
+	# --- MODULES ---
+	HeavyBleedingModule: {
+		DisplayName: 出血モジュール
+		Tooltip: 
+			'''
+			投射物を変化させ、敵に傷口を作る
+			取り付けにはアタッチメントステーションが必要
+			'''
+	}
+
+	LacerationModule: {
+		DisplayName: キヤナトモジュール
+		Tooltip: 
+			'''
+			鋭利な高性能投射物で深い出血を引き起こす
+			取り付けにはアタッチメントステーションが必要
+			'''
+	}
+
+	WetModule: {
+		DisplayName: 浸水モジュール
+		Tooltip: 
+			'''
+			命中した対象を水浸しにする
+			ショートを引き起こすのに最適
+			取り付けにはアタッチメントステーションが必要
+			'''
+	}
+
+	PlagueModule: {
+		DisplayName: 疫病モジュール
+		Tooltip: 
+			'''
+			弾丸に疫病ナノウイルスを注入する
+			取り付けにはアタッチメントステーションが必要
+			'''
+	}
+
+	RadioactiveModule: {
+		DisplayName: クルチャトフモジュール
+		Tooltip: 
+			'''
+			ウランコア弾で対象を汚染する
+			疫病モジュールとの相性が抜群
+			取り付けにはアタッチメントステーションが必要
+			'''
+
+	}
+
+	ElectrifiedModule: {
+		DisplayName: デフィブモジュール
+		Tooltip: 
+			'''
+			弾丸に高電圧の電荷を流し込む
+			取り付けにはアタッチメントステーションが必要
+			'''
+	}
+
+	AbsorberAfflictionModule: {
+		DisplayName: 枯渇モジュール
+		Tooltip: 
+			'''
+			命中時に敵の生命力を蝕む
+			取り付けにはアタッチメントステーションが必要
+			'''
+	}
+
+	ArmorCrunchModule: {
+		DisplayName: トポトモジュール
+		Tooltip: 
+			'''
+			重装甲貫通弾で、敵の与ダメージを0.85倍に低下させると同時に、対象プレイヤーの防御力を抑制する
+			取り付けにはアタッチメントステーションが必要
+			'''
+	}
+
+	ConfusedModule: {
+		DisplayName: 混乱モジュール
+		Tooltip: 
+			'''
+			ナノマシンを注入した弾薬で対象を混乱させる
+			取り付けにはアタッチメントステーションが必要
+			'''
+	}
+
+	CursedInfernoModule: {
+		DisplayName: 呪炎モジュール
+		Tooltip: 
+			'''
+			呪炎で対象を燃やす
+			取り付けにはアタッチメントステーションが必要
+			'''
+	}
+
+	# --- WEAPONS ---
+	CorruptedExterminator: {
+		DisplayName: 不浄の駆逐者
+		Tooltip: 「待て、これってクラフトできるのか？」
+	}
+
+	Dragoneer: {
+		DisplayName: ドラゴニア
+		Tooltip: 「竜を確実に葬るための武器」
+	}
+
+	LiquidatorX1: {
+		DisplayName: リクイデーターX1
+		Tooltip:
+			'''
+			「HK416をベースにしたアサルトライフル」
+			[c/bbff00:放射能汚染]デバフを付与する
+			右クリックでアンダーバレル式グレネードランチャーを使用する
+			'''
+	}
+
+	NuclearRifle: {
+		DisplayName: ニュークリアライフル
+		Tooltip: "[c/bbff00:放射能汚染]デバフを付与する"
+	}
+
+	PoisonousDigitalSunrise: {
+		DisplayName: トキシックサンライズ
+		Tooltip: 濃縮された[c/00ff00:炭疽菌]のレーザーを発射する
+	}
+
+	PresentOfIrradiatedSeas: {
+		DisplayName: 汚染された海からの贈り物
+		Tooltip:
+			'''
+			ウラン弾を発射しながら、定期的にガンマ弾を放出する
+			「海そのものが報いてくれた…その仇を討て！」
+			'''
+	}
+
+	AK74SU: {
+		DisplayName: AKS-74U
+		Tooltip: 「ヴォズロジデニヤ島のことは決して忘れない」
+	}
+
+	ErlikKhan: {
+		DisplayName: エルリク・ハン
+		Tooltip: 「東のどこかから……」
+	}
+
+	KlyatokatBeta: {
+		DisplayName: クリャトカットベータ
+		Tooltip: 
+			'''
+			腺ペスト弾を絶え間なく連射する
+			弾丸の破片は対象に跳ね返り、再び命中する
+			'''
+	}
+
+	QBZXT: {
+		DisplayName: QBZ-XT
+		Tooltip: 
+			'''
+			[c/0063ff:ナノマシン]弾を2発同時に発射する
+			「中国製の実験的な試作銃」
+			'''
+	}
+
+	AttachmentStation: {
+		DisplayName: アタッチメントステーション
+		Tooltip: お気に入りの銃にモジュールを取り付けるための作業台
+	}
+
+	Vertebrator: {
+		DisplayName: バーテブレーター
+		Tooltip: ナパームロケットを絶え間なく連射する
+	}
+
+	DoubleTaintedPlagueSMGs: {
+		DisplayName: デュアルインフェクターサブマシンガン
+		Tooltip: 「1つでもいいが、2つならもっといい」
+	}
+
+	XenytiumBar: {
+		DisplayName: ゼニチウムインゴット
+		Tooltip: 「信じられないだろう？」
+	}
+
+	PlaguedShroomite: {
+		DisplayName: 汚染されたシュルーマイトインゴット
+		Tooltip: 「ナノ疫病とキノコの集合精神の力を組み合わせた不安定な素材」
+	}
+
+	Uranium: {
+		DisplayName: ウラン
+		Tooltip: 「ウランは緑色じゃないって知ってるよな？」
+	}
+
+	SintyniumBar: {
+		DisplayName: シンティニウムインゴット
+		Tooltip:
+			'''
+			「活動が弱まったナノボットが疫病感染によって再利用され、この黒い防弾素材へと作り変えられる 
+			内部の機械が活性化すれば、インゴット1つで生態系全体を汚染しかねない」
+			'''
+	}
+
+	RedLazerBlock: {
+		DisplayName: レーザーサイト（赤色）
+		Tooltip: 「ああ、これだ」
+	}
+
+	NekyiniumBar: {
+		DisplayName: ネキニウムインゴット
+		Tooltip: 
+			'''
+			「魂でできたケーキを濃縮した一切れ
+			比喩ではなく本物のケーキで、同じように甘く柔らかい」
+			'''
+	}
+
+	GreenLazerBlock: {
+		DisplayName: レーザーサイト（緑色）
+		Tooltip: 「赤じゃダメなのか？」
+	}
+
+	EssenceOfIntoxication: {
+		DisplayName: 陶酔のエッセンス
+		Tooltip:
+			'''
+			「毒に侵された殉教者たちの魂…口に入れるなよ！」
+			[c/00ff00:「ほら、見ればわかるだろ、うーん！肉が骨から剥がれ落ちる頃がちょうどいい」]
+			'''
+	}
+
+	CarbonPlate: {
+		DisplayName: カーボンプレート
+		Tooltip: 「ヤーロンよ、炭素繊維とポリマーに祝福を」
+	}
+
+	BullBapParts: {
+		DisplayName: ブルパップ部品
+		Tooltip: 「標準部品と同じだが、おそらく人間工学に基づいている」
+	}
+
+	AMassageOfHelp: {
+		DisplayName: 助けを求める声
+		Tooltip: 「ここにはドラゴン愛好家と、Dで始まる名前の技術者を風刺した絵しかない」
+	}
+
+	IrisBody: {
+		DisplayName: アイリスボディ
+		Tooltip: ""
+	}
+
+	HecklerPedant: {
+		DisplayName: ヘッケラーペダント
+		Tooltip:
+			'''
+			右クリックでバースト射撃を行う
+			「おい、建物の中でフルオート射撃するな！」
+			'''
+	}
+
+	ScorpionEvo: {
+		DisplayName: CZスコーピオン EVO III
+		Tooltip: 「いったいどうやってベルギー製をチェコ製に変えたんだ！？」
+	}
+
+	Verdict: {
+		DisplayName: ヴァーディクト
+		Tooltip: 「濃縮された[c/ff0000:煉獄]のエネルギーが頭蓋骨めがけて一直線に飛んでくる」
+	}
+
+	Verdict_XT: {
+		DisplayName: ヴァーディクト XT
+		Tooltip: 
+			'''
+			[c/ff0000:ヴァーディクト]の強化版
+			ダメージ、クリティカル率、射撃速度が向上
+			'''
+	}
+
+	Quarantine14: {
+		DisplayName: マス・クアランティン-14
+		Tooltip:
+			'''
+			[c/0000ff:真菌疫病]を付与する高速弾を発射する
+			また、誘導ミサイルを無力化できる
+			「疫病……待て、[c/0000ff:キノコ]だと？ 」
+			'''
+	}
+
+	SHAK: {
+		DisplayName: ニュークリアShAK
+		Tooltip: 
+			'''
+			[c/ff0000:警告：]急速にオーバーヒートする
+			「大口径弾を2発同時に発射する大型アサルトライフル」
+			'''
+	}
+
+	ScorpionScrap: {
+		DisplayName: スコーピオンの残骸
+		Tooltip: ""
+	}
+
+	Tarkhun: {
+		DisplayName: タルフナ
+		Tooltip: 勝者の飲み物
+	}
+
+	Grenada: {
+		Tooltip:
+			'''
+			リロード機構を備えた40mm口径の4連装グレネードランチャー
+			グレネードは跳ね返らず、地面や壁などに触れると爆発する
+			[c/800044:炭疽菌ガンマ]株を付与する
+			右クリックでリロードする
+			「真のナマコにのみ扱える」
+			'''
+		DisplayName: グレナダ
+	}
+
+	PlagueSample: {
+		DisplayName: 疫病サンプル
+		Tooltip: 「素手で触るな！」
+	}
+
+	RayOfDiseases: {
+		DisplayName: レーザーポインター
+		Tooltip:
+			'''
+			[c/ff1155:ラプター]の無線指令を傍受するための装置
+			航空掃射を要請したい場所に緑色の照準を合わせる
+			航空掃射は敵に[c/00ff00:炭疽菌]株と[c/00ff00:疫病]株を付与する
+			特定の敵を、ほかのミニオンの攻撃対象に指定できる
+			[c/ff1111:「これで解決」]
+			'''
+	}
+
+	Diagnosis: {
+		DisplayName: ダイアグノーシス
+		Tooltip:
+			'''
+			誘導式FPV特攻ドローンを発射する
+			爆発時に周囲を[c/00ff00:炭疽菌]と[c/00ff00:疫病]で汚染する
+			[W]で加速、[A]と[D]で旋回する
+			FPVゴーグルを使用すると操作しやすくなる
+			クワッドレーシングドローンと同じ操作方式を採用している
+			ゲームパッド／コントローラーに完全対応
+			「現代戦における主要な兵器」
+			'''
+	}
+
+	PlagueMudItem: {
+		DisplayName: 疫病に侵された泥
+		Tooltip: ""
+	}
+
+	PlagueSeedsItem: {
+		DisplayName: 疫病の種
+		Tooltip: ""
+	}
+
+	PlagueMudWallItem: {
+		DisplayName: 疫病に侵された泥の壁
+		Tooltip: ""
+	}
+
+	Legacy74M: {
+		Tooltip: v2022.0.4旧版
+		DisplayName: 74M
+	}
+
+	GrozaLegacy: {
+		Tooltip:
+			'''
+			v2022.0.4旧版
+			右クリックでグレネードランチャーを使用
+			'''
+		DisplayName: グローザ
+	}
+
+	QBU88Legacy: {
+		DisplayName: QBU-88
+		Tooltip: v2022.0.4旧版
+	}
+
+	QBZLegacy: {
+		DisplayName: QBZ-97
+		Tooltip: v2022.0.4旧版
+	}
+
+	SaigaLegacy: {
+		DisplayName: サイガ
+		Tooltip: v2022.0.4旧版
+	}
+
+	Vanector: {
+		DisplayName: ヴァネクター
+		Tooltip:
+			'''
+			反動が逆向きに働くサブマシンガン
+			'''
+	}
+
+	ContagiousFlareGun: {
+		DisplayName: 伝染性のフレアガン
+		Tooltip:
+			'''
+			巡回中のXT-017：スコーピオンの注意を引くために使用する 
+			フレアを弾薬として使用する
+			硫黄海でのみ使用できる
+			'''
+		SulphurousSeaWarning: "[c/00ff00:XT-017は硫黄海の近くでのみ迎撃できる]"
+	}
+
+	IrradiatedCache: {
+		DisplayName: 汚染された保管箱
+		Tooltip: 右クリックで開く
+	}
+
+	QJC88: {
+		DisplayName: QJC-88
+		Tooltip: 「哀れで無害な戦車から容赦なく引き剥がした大口径機関銃」
+	}
+
+	XT017ScorpionRelicItem: {
+		Tooltip: ""
+		DisplayName: XT-017：スコーピオンのレリック
+	}
+
+	XT017CapsuleItem: {
+		DisplayName: ミュージックカプセル（スコーピオン）
+		Tooltip:
+			'''
+			曲名：Forever
+			アーティスト：Brandon McKagan（別名：bXmMusic）
+			'''
+	}
+
+	BeelzebubCapsuleItem: {
+		DisplayName: ミュージックカプセル（メインメニュー）
+		Tooltip:
+			'''
+			曲名：Fly of Beelzebub（リミックス）
+			アーティスト：kXpkX（原曲：DM DOKURO）
+			'''
+	}
+
+	GoliathPianoCapsuleItem: {
+		DisplayName: ミュージックカプセル（メインメニュー - 2024）
+		Tooltip:
+			'''
+			曲名：Fly of Beelzebub（ピアノカバー）
+			アーティスト：kXpkX（原曲：DM DOKURO）
+			'''
+	}
+
+	HalloweenCapsuleItem: {
+		DisplayName: ミュージックカプセル（ハロウィンメニュー）
+		Tooltip: アーティスト：kXpkX
+	}
+
+	LabAmbientCapsuleItem: {
+		DisplayName: ミュージックカプセル（研究所 - ティア1）
+		Tooltip: アーティスト：kXpkX
+	}
+
+	NuclearTerrorCapsuleItem: {
+		DisplayName: ミュージックカプセル（ニュークリアテラー）
+		Tooltip:
+			'''
+			曲名：Nuclear Terror
+			アーティスト：tanat1cos
+			'''
+	}
+
+	PlagueCapsuleItem: {
+		DisplayName: ミュージックカプセル（疫病ジャングル）
+		Tooltip:
+			'''
+			曲名：Quarantine Zone
+			アーティスト：kXpkX
+			'''
+	}
+
+	ModuleCache: {
+		DisplayName: モジュールの保管箱
+		Tooltip: いくつかのモジュールが入っている
+	}
+
+	PaintingAyaTyanItem: {
+		Tooltip: 
+			'''
+			「アヤちゃん」
+			キャラクターの権利はAya Chan（Ая Тян）に帰属する
+			'''
+		DisplayName: '''「酸の輝き I」'''
+	}
+
+	PaintingFinItem: {
+		Tooltip: 
+			'''
+			「Fiona Mermutany」
+			キャラクターの権利はFin（Fiona Mermutany）に帰属する
+			'''
+		DisplayName: '''「酸の輝き II」'''
+	}
+
+	PlagueRiotShield: {
+		Tooltip:
+			'''
+			右クリックで盾を構え、受けるダメージを防ぐ
+			盾を構えた状態で左クリックするとシールドバッシュを繰り出す
+			シールドバッシュのダメージは基本ダメージの半分のみ
+			盾を構えている間は移動能力が低下し、盾には固有の耐久値がある
+			スタミナが最大の時、ゴライアスタックルを発動できる
+			[c/ff0000:「抑圧のための究極の道具]
+			[c/ff0000:メランコリーは君のメス、クレピュスキュルは君のセーフティだ」]
+			'''
+		DisplayName: メランコリー＆クレピュスキュル
+	}
+}
+
+Keybinds: {
+	"Phosphor Blackout.DisplayName": ブラックアウト
+	"Switch NVG Lens Color.DisplayName": プレイグオペレーターの暗視ゴーグル外側レンズ色を切り替え
+	"Plague Operator Dash.DisplayName": プレイグオペレーターのダッシュ
+}
+
+BossChecklist: {
+	XT017Scorpion: {
+		SpawnInfo: 硫黄の海の上空に伝染性のフレアガンでフレアを撃ち上げる。
+		DespawnMessage: "[XT-017 'Scorpion']: 目標を撃破。基地へ帰投せよ。"
+	}
+}
+
+NPCs: {
+	XT017Scorpion: {
+		FireSupportAlert: 火力支援を要請する。
+		Bestiary:
+			'''
+			HAZARDICATE INC.の設計図を基に開発された、ドレイドン製の大型二重ローター攻撃ヘリコプター。
+			重装甲と機雷敷設システムを備え、ラプター支援戦闘機と直接データリンクで接続されている。
+			XT-017は硫黄海沿岸を巡回し、スカージやニュークリアテラーを捜索、排除する巨大な戦闘兵器。
+			スコーピオンはニュークリアテラーから核燃料を摂取し、亜原子崩壊を引き起こす。
+			「XT」は「Experimental Tiltrotor（実験型ティルトローター）」の略称。
+			ドレイドンのナノテクノロジーを基盤とする初期の機体の一つであり、生体有機素材を基盤とする従来の設計思想から脱却している。
+			'''
+		DisplayName: XT-017：スコーピオン
+		ScorpionAwake1: ガンシップ、状況を報告する。
+		ScorpionAwake2: 捜索し、排除する。
+		ScorpionAwake3: 作戦を開始する。
+		ScorpionAwake4: あれは俺の獲物だ。
+		ScorpionDown1: 敵の攻撃を受けている！
+		ScorpionDown2: 機体を抑えきれない！
+		ScorpionDown3: 機体の制御を失った！
+		ScorpionDown4: 墜落する……！
+		RaptorQuote1: こいつは俺たちがやる。
+		RaptorQuote2: そいつは俺の獲物だ。
+		RaptorQuote3: 了解。
+		RaptorQuote4: 制圧した。
+		RaptorQuote5: 攻撃態勢に入る！
+		RaptorQuote6: 了解。
+		RaptorQuote7: 了解した。
+		RaptorQuote8: ラジャー。
+		RaptorQuote9: こちらラプター。
+		RaptorQuote10: 状況はどうだ？
+		IntroTitle: 伝染型ドレッドノート
+		IntroName: XT-017 スコーピオン
+		IntroTrack: FOREVER
+		IntroComposer: ～ Brandon McKagan
+	}
+
+	PilotVane: {
+		DisplayName: 砲撃で心に傷を負ったパイロット
+		CapsuleShop: ミュージックカプセル
+
+		Names: {
+			Vane: Vane
+			McKagan: McKagan
+			Hunter: Hunter
+			Sparrow: Sparrow
+			Eagle: Eagle
+			Falcon: Falcon
+		}
+
+		Dialogue: {
+			Line1: また君からの贈り物を忘れていた。本当にすまない。
+			Line2: ヴィリリ？ひどく聞き覚えのある言葉だ。何かの…名前だったか。よく覚えていない。
+			Line3: このイカれた機械の口から救い出してくれて感謝している…ところで、君の名前は何だったか？
+			Line4: もうあの汚染された戦闘機に乗ることはないだろうな。
+			Line5: 俺は何歳だ？硫黄の海のキラーをどれくらい続けていた？うう……ミドルネームすら思い出せない……
+			BiomeHint: 俺に万全の状態で働いてほしいなら、ジャングルか故郷の有毒な海岸の近くに拠点を用意してくると助かる…発光キノコからは遠ざけてくれ。
+			MushroomHate: 冗談だろ？このキノコだらけの場所から出してくれ…
+		}
+
+		TownNPCMood: {
+			Content: （ため息）ああ、たまらない！
+			NoHome: 外は……凍えるような寒さだ。少なくとも俺のジェット機のコックピットには暖房があった。
+			FarFromHome: こんな状況に付き合うくらいなら、故郷で熱いコーヒーを飲みたいものだ。
+			LoveSpace: だが、ようやく翼を広げられる部屋が見つかった。
+			DislikeCrowded: ここは少し窮屈になってきたと思わないか？
+			HateCrowded: この狭い物置じゃ翼を広げることすらできない。
+			LoveBiome: 新鮮な空気に適度な湿気、厄介なキノコもいない。俺にぴったりだ。
+			HateBiome: キノコだらけで吐きそうだ。ここから出してくれ！
+			HateNPC: "{NPCName}を俺に近づけるな！あの歩くキノコを見るだけで本当に気分が悪くなる。"
+			LikeNPC_Princess: "{NPCName}は本当に素晴らしい人だ。"
+			Princess_LovesNPC: "{NPCName}は人を惹きつける活気に満ちています！"
+		}
+
+		Census.SpawnCondition: 出現条件不明
+	}
+
+	ScorpionThermalTrapNPC.DisplayName: サーマルトラップ
+	WTZ97.DisplayName: WTZ-97：シャルガタンク
+}
+
+Biomes: {
+	PlagueJungleBiome: {
+		DisplayName: 疫病ジャングル
+		TownNPCDialogueName: 疫病ジャングル
+	}
+}
+
+Conditions: {
+	IsVane: 名前がVaneである
+	IsMcKagan: 名前がMcKaganである
+}
+
+Tiles: {
+	PaintingAyaTyan.MapEntry: アヤ・チャンの絵画
+	PaintingFin.MapEntry: フィンの絵画
+}
