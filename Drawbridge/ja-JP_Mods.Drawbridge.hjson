@@ -21,7 +21,7 @@ DeathReason.SpikedPallisade: 尖った柵に貫かれた！
 
 Configs: {
 	DrawbridgeConfig: {
-		DisplayName: Drawbridge 設定
+		DisplayName: The Castle Era 設定
 
 		DisableEasterEgg: {
 			Label: イースターエッグを無効化
@@ -29,13 +29,13 @@ Configs: {
 		}
 
 		MuteClockSound: {
-			Label: 時計音を消去
-			Tooltip: 有効にした際、時計が毎時の音を鳴らさなくなります
+			Label: 時計の時報をミュート
+			Tooltip: 有効にすると、時計の時報が鳴らなくなります。
 		}
 
 		MuteStableNoises: {
-			Label: 馬小屋の音を消去
-			Tooltip: 有効にした際、馬小屋が音を鳴らさなくなります
+			Label: 馬小屋の音をミュート
+			Tooltip: 有効にすると、馬小屋の音が鳴らなくなります。
 		}
 
 		DisableHorseStablePooping: {
@@ -48,7 +48,7 @@ Configs: {
 			Tooltip:
 				'''
 				落とし格子が上下する速さを調整します
-				数値が高いほど早くなります
+				数値が高いほど速くなります
 				'''
 		}
 
@@ -60,6 +60,7 @@ Configs: {
 
 	HorseMountSlotPosition: {
 		Tooltip: ""
+
 		Default: {
 			Label: デフォルト
 			Tooltip: デフォルトのスロット位置：バニラのマウントスロットの右側
@@ -103,17 +104,23 @@ NPCs: {
 
 	Haulox: {
 		DisplayName: ハウロックス
-		Entry: 開けた静かな森にまれに現れる、大型の荷役獣。穏やかそうに見えるが、油断は禁物。いくつかの亜種がいる。
+		Entry: 開けた静かな森でまれに見かける大型の荷役獣。一見おとなしそうだが、油断は禁物。いくつかの種類がいる。
 	}
 }
 
 "Keybinds.Cycle Mount Armor Overlay.DisplayName": マウント装備表示の切り替え
-Mods.Drawbridge.Tiles.ClockTile: Mods.Drawbridge.Mods.Drawbridge.Tiles.ClockTile
+Mods.Drawbridge.Tiles.ClockTile: 時計
+
+Slots: {
+	HorseArmor: 馬鎧
+	HorseVanity: 衣装
+	HorseDye: 染料
+}
 
 Buffs: {
 	GoldenResonance: {
 		DisplayName: 黄金の共鳴
-		Description: ライフ自然回復を増進し移動速度を上昇
+		Description: ライフ自然回復を増進し、移動速度が上昇する
 	}
 
 	SpiritVeil: {
@@ -150,7 +157,7 @@ Buffs: {
 Items: {
 	DrawbridgeItem: {
 		DisplayName: 跳ね橋
-		Tooltip: ""
+		Tooltip: "右クリックで跳ね橋を上げ下げできる\n動いている間にもう一度右クリックすると動きが反転する"
 	}
 
 	WheelItem: {
@@ -185,7 +192,7 @@ Items: {
 
 	HorseStableItem: {
 		DisplayName: 馬小屋の門
-		Tooltip: シングルプレイで1頭の馬を収納可能。マルチプレイでは装飾用
+		Tooltip: シングルプレイではマウントを1つ収納できる。マルチプレイでは装飾用
 	}
 
 	BlackCulvertWallItem: {
@@ -203,17 +210,17 @@ Items: {
 
 	HorseStableExtendedItem: {
 		DisplayName: 馬小屋の門(拡張)
-		Tooltip: シングルプレイで最大4頭の馬を収納可能。マルチプレイでは装飾用
+		Tooltip: シングルプレイではマウントを最大4つ収納できる。マルチプレイでは装飾用
 	}
 
 	HellDrawbridgeItem: {
 		DisplayName: 地獄の跳ね橋
-		Tooltip: ""
+		Tooltip: "右クリックで跳ね橋を上げ下げできる\n動いている間にもう一度右クリックすると動きが反転する"
 	}
 
 	LionDrawbridgeItem: {
-		DisplayName: 王家の跳ね橋
-		Tooltip: ""
+		DisplayName: 獅子の跳ね橋
+		Tooltip: "右クリックで跳ね橋を上げ下げできる\n動いている間にもう一度右クリックすると動きが反転する"
 	}
 
 	EquineArmatureItem: {
@@ -307,7 +314,7 @@ Items: {
 	}
 
 	DemolitionistSignItem: {
-		DisplayName: 爆破屋の看板
+		DisplayName: 爆破技師の看板
 		Tooltip: ""
 	}
 
@@ -347,7 +354,7 @@ Items: {
 	}
 
 	PrincessSignItem: {
-		DisplayName: 王女の看板
+		DisplayName: プリンセスの看板
 		Tooltip: ""
 	}
 
@@ -378,7 +385,7 @@ Items: {
 
 	HookItem: {
 		DisplayName: フック
-		Tooltip: 魚を吊り下げられる丈夫な掛け具
+		Tooltip: 右クリックで魚を吊り下げられる
 	}
 
 	SkyLionCloak: {
@@ -428,7 +435,7 @@ Items: {
 
 	CursedHorseshoeItem: {
 		DisplayName: 呪われし蹄鉄
-		Tooltip: 呪いによって蘇った骸骨馬を召喚する
+		Tooltip: 騎乗できる骸骨馬を召喚する
 	}
 
 	CursedHorseshoe: {
@@ -504,7 +511,7 @@ Items: {
 	}
 
 	GingerHauloxYoke: {
-		DisplayName: くびき（斑点）
+		DisplayName: くびき（赤茶）
 		Tooltip:
 			'''
 			くびきを持った状態でハウロックスを左クリックすると、ハウロックスを引き連れられる
@@ -741,82 +748,144 @@ Items: {
 			テーブルクロスは、テーブルを右クリックするか破壊すると取り外せる
 			'''
 	}
+
+	DoorcaseCommon:
+		'''
+		右クリックで開閉できる
+		開口部を右クリックすると信号を送信する
+		信号を受信すると扉枠間を移動できる
+		'''
+
+	GothicDoorcaseItem: {
+		DisplayName: ゴシック調の扉枠
+		Tooltip:
+			'''
+			右クリックで開閉できる
+			開口部を右クリックすると信号を送信する
+			信号を受信すると扉枠間を移動できる
+			'''
+	}
+
+	WoodenDoorcaseItem: {
+		DisplayName: 木の扉枠
+		Tooltip:
+			'''
+			右クリックで開閉できる
+			開口部を右クリックすると信号を送信する
+			信号を受信すると扉枠間を移動できる
+			'''
+	}
+
+	BlueDungeonDoorcaseItem: {
+		DisplayName: ダンジョンの扉枠（青）
+		Tooltip:
+			'''
+			右クリックで開閉できる
+			開口部を右クリックすると信号を送信する
+			信号を受信すると扉枠間を移動できる
+			'''
+	}
+
+	GreenDungeonDoorcaseItem: {
+		DisplayName: ダンジョンの扉枠（緑）
+		Tooltip:
+			'''
+			右クリックで開閉できる
+			開口部を右クリックすると信号を送信する
+			信号を受信すると扉枠間を移動できる
+			'''
+	}
+
+	PinkDungeonDoorcaseItem: {
+		DisplayName: ダンジョンの扉枠（ピンク）
+		Tooltip:
+			'''
+			右クリックで開閉できる
+			開口部を右クリックすると信号を送信する
+			信号を受信すると扉枠間を移動できる
+			'''
+	}
 }
 
 Tiles: {
-	DrawbridgeTile.MapEntry: Drawbridge Tile
-	DrawbridgeHorizontalTile.MapEntry: Drawbridge Horizontal Tile
-	WheelTile.MapEntry: Wheel Tile
-	WheelAnchorTile.MapEntry: Wheel Anchor Tile
-	WheelHorizontalTile.MapEntry: Wheel Horizontal Tile
-	PortcullisDownTile.MapEntry: Portcullis Down Tile
-	PortcullisUpTile.MapEntry: Portcullis Up Tile
-	DrawbridgeHorizontalFlippedTile.MapEntry: Drawbridge Horizontal Flipped Tile
-	DrawbridgeVerticalFlippedTile.MapEntry: Drawbridge Vertical Flipped Tile
-	SpikedPallisadeTile.MapEntry: Spiked Pallisade Tile
-	SpikedPallisadeFlippedTile.MapEntry: Spiked Pallisade Flipped Tile
-	GoldBellTile.MapEntry: Gold Bell Tile
-	ClockTile.MapEntry: Clock
-	GraveyardBellTile.MapEntry: Graveyard Bell Tile
-	HorseStableTile.MapEntry: Horse Stable
+	DrawbridgeTile.MapEntry: 跳ね橋
+	DrawbridgeHorizontalTile.MapEntry: 跳ね橋
+	WheelTile.MapEntry: 車輪
+	WheelAnchorTile.MapEntry: 車輪
+	WheelHorizontalTile.MapEntry: 車輪
+	PortcullisDownTile.MapEntry: 落とし格子
+	PortcullisUpTile.MapEntry: 落とし格子
+	DrawbridgeHorizontalFlippedTile.MapEntry: 跳ね橋
+	DrawbridgeVerticalFlippedTile.MapEntry: 跳ね橋
+	SpikedPallisadeTile.MapEntry: 尖った柵
+	SpikedPallisadeFlippedTile.MapEntry: 尖った柵
+	GoldBellTile.MapEntry: 黄金の鐘
+	ClockTile.MapEntry: 時計
+	GraveyardBellTile.MapEntry: 墓地の鐘
+	HorseStableTile.MapEntry: 馬小屋
 	Tile.CulvertDecorationTile: カルバートの装飾
 
 	CulvertDecorationTile: {
 		$parentVal: Mods.Drawbridge.Tiles.CulvertDecorationTile.$parentVal
-		MapEntry: カルバートの装飾 Tile
+		MapEntry: カルバートの装飾
 	}
 
-	HorseStableExtendedTile.MapEntry: Horse Stable Extended Tile
-	HellDrawbridgeHorizontalFlippedTile.MapEntry: Hell Drawbridge Horizontal Flipped Tile
-	HellDrawbridgeHorizontalTile.MapEntry: Hell Drawbridge Horizontal Tile
-	HellDrawbridgeTile.MapEntry: Hell Drawbridge Tile
-	HellDrawbridgeVerticalFlippedTile.MapEntry: Hell Drawbridge Vertical Flipped Tile
-	LionDrawbridgeHorizontalFlippedTile.MapEntry: Lion Drawbridge Horizontal Flipped Tile
-	LionDrawbridgeHorizontalTile.MapEntry: Lion Drawbridge Horizontal Tile
-	LionDrawbridgeTile.MapEntry: Lion Drawbridge Tile
-	LionDrawbridgeVerticalFlippedTile.MapEntry: Lion Drawbridge Vertical Flipped Tile
-	EquineArmatureTile.MapEntry: Equine Armature Tile
-	TwinarchTile.MapEntry: Twinarch Tile
-	DoorcaseTile.MapEntry: Doorcase Tile
-	Fish_Sign_Placed.MapEntry: Fish Sign
-	Anvil_Sign_Placed.MapEntry: Anvil Sign
-	Spear_Tiles.MapEntry: Spear_ Tiles
-	Sword_Hang_TIle.MapEntry: Sword_ Hang_ T Ile
-	Trident_Tiles.MapEntry: Trident_ Tiles
-	SpearSignTile.MapEntry: Spear Sign Tile
-	SwordSignTile.MapEntry: Sword Sign Tile
-	TridentSignTile.MapEntry: Trident Sign Tile
-	AnvilSignTile.MapEntry: Anvil Sign Tile
-	BlankSignTile.MapEntry: Blank Sign Tile
-	ClothierSignTile.MapEntry: Clothier Sign Tile
-	CyberSignTile.MapEntry: Cyber Sign Tile
-	DemolitionistSignTile.MapEntry: Demolitionist Sign Tile
-	DryadSignTile.MapEntry: Dryad Sign Tile
-	DyeSignTile.MapEntry: Dye Sign Tile
-	GolfSignTile.MapEntry: Golf Sign Tile
-	GunSignTile.MapEntry: Gun Sign Tile
-	MechanicSignTile.MapEntry: Mechanic Sign Tile
-	MerchantSignTile.MapEntry: Merchant Sign Tile
-	PirateSignTile.MapEntry: Pirate Sign Tile
-	PrincessSignTile.MapEntry: Princess Sign Tile
-	SteamSignTile.MapEntry: Steam Sign Tile
-	StylistSignTile.MapEntry: Stylist Sign Tile
-	TinkererSignTile.MapEntry: Tinkerer Sign Tile
-	TruffleSignTile.MapEntry: Truffle Sign Tile
-	ZooSignTile.MapEntry: Zoo Sign Tile
-	HookTile.MapEntry: Hook
-	MacchicolationTile.MapEntry: Machicolation
-	MacchicolationTile_F.MapEntry: Macchicolation Tile_ F
-	HookTileNew.MapEntry: Hook Tile New
-	StakeTile.MapEntry: Stake Tile
-	CrouchingGargoyle.MapEntry: Gargoyle
-	AnglerSignTile.MapEntry: Angler Sign Tile
-	NurseSignTile.MapEntry: Nurse Sign Tile
-	PainterSignTile.MapEntry: Painter Sign Tile
-	PartySignTile.MapEntry: Party Sign Tile
-	TavernSignTile.MapEntry: Tavern Sign Tile
-	TaxSignTile.MapEntry: Tax Sign Tile
-	WitchDoctorSignTile.MapEntry: Witch Doctor Sign Tile
-	WoodenTableBase.MapEntry: Wooden Table Base
-	WoodenTablePlatform.MapEntry: Wooden Table Platform
+	HorseStableExtendedTile.MapEntry: 馬小屋（拡張）
+	HellDrawbridgeHorizontalFlippedTile.MapEntry: 地獄の跳ね橋
+	HellDrawbridgeHorizontalTile.MapEntry: 地獄の跳ね橋
+	HellDrawbridgeTile.MapEntry: 地獄の跳ね橋
+	HellDrawbridgeVerticalFlippedTile.MapEntry: 地獄の跳ね橋
+	LionDrawbridgeHorizontalFlippedTile.MapEntry: 獅子の跳ね橋
+	LionDrawbridgeHorizontalTile.MapEntry: 獅子の跳ね橋
+	LionDrawbridgeTile.MapEntry: 獅子の跳ね橋
+	LionDrawbridgeVerticalFlippedTile.MapEntry: 獅子の跳ね橋
+	EquineArmatureTile.MapEntry: 馬用装甲
+	TwinarchTile.MapEntry: 双弧の門
+	DoorcaseTile.MapEntry: 扉枠
+	Fish_Sign_Placed.MapEntry: 魚の看板
+	Anvil_Sign_Placed.MapEntry: 金床の看板
+	Spear_Tiles.MapEntry: 槍の展示台
+	Sword_Hang_TIle.MapEntry: 剣の壁掛け
+	Trident_Tiles.MapEntry: トライデントの展示台
+	SpearSignTile.MapEntry: 槍の看板
+	SwordSignTile.MapEntry: 剣の看板
+	TridentSignTile.MapEntry: トライデントの看板
+	AnvilSignTile.MapEntry: 金床の看板
+	BlankSignTile.MapEntry: 無地の看板
+	ClothierSignTile.MapEntry: 仕立屋の看板
+	CyberSignTile.MapEntry: 電子標識
+	DemolitionistSignTile.MapEntry: 爆破技師の看板
+	DryadSignTile.MapEntry: ドライアドの看板
+	DyeSignTile.MapEntry: 染料屋の看板
+	GolfSignTile.MapEntry: ゴルフ場の看板
+	GunSignTile.MapEntry: 銃の看板
+	MechanicSignTile.MapEntry: メカニックの看板
+	MerchantSignTile.MapEntry: 商人の看板
+	PirateSignTile.MapEntry: 海賊の看板
+	PrincessSignTile.MapEntry: プリンセスの看板
+	SteamSignTile.MapEntry: スチームの看板
+	StylistSignTile.MapEntry: スタイリストの看板
+	TinkererSignTile.MapEntry: よろず屋の看板
+	TruffleSignTile.MapEntry: トリュフの看板
+	ZooSignTile.MapEntry: 動物園の看板
+	HookTile.MapEntry: フック
+	MacchicolationTile.MapEntry: 石落とし
+	MacchicolationTile_F.MapEntry: 石落とし
+	HookTileNew.MapEntry: フック
+	StakeTile.MapEntry: 地杭
+	CrouchingGargoyle.MapEntry: ガーゴイル
+	AnglerSignTile.MapEntry: 釣り人の看板
+	NurseSignTile.MapEntry: ナースの看板
+	PainterSignTile.MapEntry: 画家の看板
+	PartySignTile.MapEntry: パーティーガールの看板
+	TavernSignTile.MapEntry: 居酒屋の看板
+	TaxSignTile.MapEntry: 収税吏の看板
+	WitchDoctorSignTile.MapEntry: 呪術医の看板
+	WoodenTableBase.MapEntry: 木製テーブルパーツ（脚）
+	WoodenTablePlatform.MapEntry: 木製テーブルパーツ（足場）
+	GothicDoorcase.MapEntry: ゴシック調の扉枠
+	WoodenDoorcase.MapEntry: 木の扉枠
+	BlueDungeonDoorcase.MapEntry: ダンジョンの扉枠（青）
+	GreenDungeonDoorcase.MapEntry: ダンジョンの扉枠（緑）
+	PinkDungeonDoorcase.MapEntry: ダンジョンの扉枠（ピンク）
 }
