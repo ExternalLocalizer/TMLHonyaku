@@ -87,7 +87,7 @@ Runes: ルーン
 
 # Blood Mage
 BloodMage_P_Name: 血管断裂
-BloodMage_P_Prev: 魔法武器で攻撃を当てると、一定確率で敵の血管を切り裂き、手に持っている武器の攻撃力に応じた追加ダメージを与える。
+BloodMage_P_Prev: 魔法武器で攻撃を当てると、一定確率で敵の血管を切り裂き、手に持っている武器のダメージの一定割合に基づく追加ダメージを与える。
 BloodMage_A1_Name: 輸血
 BloodMage_A1_Prev: 自分の血の塊を投げる。血の塊は最も近い敵を追尾してダメージを与え、敵の血を少し奪って戻り、自分のライフを回復する。
 BloodMage_A2_Name: 血のエンチャント
@@ -111,8 +111,8 @@ Crusader_P_Name: 不屈
 Crusader_P_Prev: 受けるダメージが3%減少する。回復バフの効果中はさらに4%減少する。
 Crusader_A1_Name: 加護
 Crusader_A1_Prev: プレイヤー全員に回復バフを付与する。毎秒、それぞれの最大ライフの1%が回復する。
-Crusader_A2_Name: 聖なるハンマー
-Crusader_A2_Prev: カーソルに向かって聖なるハンマーを投げ、軌道上のすべての敵にダメージを与える。
+Crusader_A2_Name: 神聖なハンマー
+Crusader_A2_Prev: カーソルに向かって神聖なハンマーを投げ、軌道上のすべての敵にダメージを与える。
 Crusader_Ult_Name: 守護天使
 Crusader_Ult_Prev: 守護天使の加護により、10秒間、プレイヤー全員が受けるダメージが減少する。
 Crusader_Aghanims: a
@@ -135,7 +135,7 @@ Soulmancer_P_Prev_1: 魔法武器で攻撃を当てると、一定確率で敵�
 Soulmancer_P_Prev_2: 魂の断片による攻撃でもクリティカルが発生する。
 Soulmancer_A1_Name: 魂喰らい
 Soulmancer_A1_Prev: 短時間、魂の断片が敵に当たるたびに、その断片を自分のもとに呼び戻して取り込む。
-Soulmancer_A1_Prev_2: 断片を1つ取り込むごとに、最大ライフに応じてライフが少し回復する。
+Soulmancer_A1_Prev_2: 断片を1つ取り込むごとに、最大ライフの一定割合分だけライフが回復する。
 Soulmancer_A2_Name: 魂の粉砕
 Soulmancer_A2_Prev: 周囲の敵の魂を砕いて大ダメージを与え、砕いた魂1つにつき断片を追加で1つ引き剥がす。
 Soulmancer_Ult_Name: 自己犠牲
@@ -158,7 +158,7 @@ Gambler_P_Feedback_Enabled: クリックでパッシブの視覚効果をオフ�
 Gambler_P_Feedback_Disabled: クリックでパッシブの視覚効果をオンにする。
 Gambler_A1_Name: ダイスロール
 Gambler_A1_Prev: ダイスを3個振る。ダイスはそれぞれ敵を狙って攻撃する。
-Gambler_A2_Name: 連勝街道
+Gambler_A2_Name: 幸運の連続
 Gambler_A2_Prev: パッシブによるダメージの下限と上限が一時的に上昇する。
 Gambler_Ult_Name: ジャックポット
 Gambler_Ult_Prev: 一定時間、攻撃速度とアビリティ威力が上昇し、[ダイスロール]のクールダウンが短くなる。
@@ -224,7 +224,7 @@ Buffs: {
 	}
 
 	LuckyStreak: {
-		DisplayName: 連勝街道
+		DisplayName: 幸運の連続
 		Description: パッシブによるダメージの下限と上限が上昇
 	}
 
@@ -820,7 +820,7 @@ Config: {
 	}
 
 	HiddenAccStats: {
-		Label: クラス非表示時にステータス補正を無効化
+		Label: アクセサリ非表示時にステータス補正を無効化
 		Tooltip:
 			'''
 			有効な場合、クラスを装備したアクセサリースロットを非表示にすると、そのクラスのステータス補正が無効になります。
