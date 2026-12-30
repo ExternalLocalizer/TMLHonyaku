@@ -10,18 +10,18 @@ SetBonuses: {
 		樹脂で覆われた敵は移動速度が低下し、ミニオンから受けるダメージが3増加する
 		'''
 	LeatherArmor: 落下ダメージを無効化
-	ScubaArmor: 水・溶岩・蜂蜜内で減速しない
-	TrailhunterArmor: ブラッドラストの杭の最大本数が1つ増加
+	ScubaArmor: 液体内を自由に移動できる
+	TrailhunterArmor: ブラッドラストの杭の最大本数が1本増える
 	HerbArmor:
 		'''
 		バフポーションを使うと
 		全ステータスが大きく強化される
 		'''
-	PurifiedArmor: セントリースロットを1つ追加
+	PurifiedArmor: 召喚できるミニオンの数が1体増える
 	GlacialArmor:
 		'''
-		凍えを無効化し、氷系ブロックで滑らなくなり、
-		薄氷の上に落ちても割れない
+		凍えを無効化し、氷上で滑らなくなり、
+		落下時に氷が壊れない
 		'''
 	MetalsmithArmor: ダメージが2増加
 	OccultArmor:
@@ -33,17 +33,8 @@ SetBonuses: {
 	MoonMothArmor: 光の近くにいると召喚ダメージが最大で30%増加
 	ShadewitchArmor: 悪意ダメージが10%増加
 	EbonwitchArmor: 悪意クリティカル率が10%上昇
-	AntlionArmorHood:
-		'''
-		ミニオンの攻撃のノックバックが増加
-		砂漠の強力な風を無効化
-		'''
-	AntlionArmorHelmet:
-		'''
-		移動速度が7%上昇
-		遠距離クリティカル率が7%上昇
-		砂漠の強力な風を無効化
-		'''
+	AntlionArmorHood: 鞭の攻撃が当たると、一定確率で砂の塊を放つ
+	AntlionArmorHelmet: 遠距離武器で4回攻撃するごとに砂の破片を発射する
 	RobinArmor:
 		'''
 		矢のダメージが5%増加
@@ -53,7 +44,7 @@ SetBonuses: {
 	GeraniumArmor: 敵を攻撃し、毒を与える花を召喚する
 	OlympianArmor:
 		'''
-		被ダメージの50%を吸収することがある
+		受けたダメージの50%を吸収することがある
 		ダメージを吸収するとダメージが一時的に20%増加
 		'''
 	GlowshroomArmor:
@@ -64,7 +55,7 @@ SetBonuses: {
 	GeoformedArmor:
 		'''
 		ノックバックを無効化
-		接地中は防御力が8増加
+		接地時、防御力が8増加
 		'''
 	ArcaneGoldArmor:
 		'''
@@ -79,7 +70,7 @@ SetBonuses: {
 	ChaosArmor:
 		'''
 		マナ自然回復を大幅に増進
-		マナがなくなるとマナポーションを自動的に使用する
+		マナポーションを自動で使用してくれる
 		'''
 	HallowedArmorHeaddress:
 		'''
@@ -93,7 +84,7 @@ SetBonuses: {
 		'''
 	MosquitoArmor:
 		'''
-		飛行と低速落下ができ、落下ダメージを無効化
+		空を飛ぶことができ、落下速度が低下
 		ブラッドラストの獲得量が75%増加
 		'''
 	ArcticArmor:
@@ -104,7 +95,7 @@ SetBonuses: {
 	ChlorophyteArmorHat:
 		'''
 		近くにいる敵を攻撃する強力なリーフクリスタルを召喚する
-		ミニオンスロットを2つ追加
+		召喚できるミニオンの数が2体増える
 		'''
 	SpiritKnightArmor:
 		'''
@@ -314,7 +305,7 @@ Buffs: {
 
 	LeapingBuff: {
 		DisplayName: 跳躍
-		Description: ジャンプ高度が上昇し、自動ジャンプができる
+		Description: ジャンプ高度が上昇し、オートジャンプが可能になる
 	}
 
 	LivingGemStaffBuff: {
@@ -394,7 +385,7 @@ Buffs: {
 
 	RitualKnifeRecharge: {
 		DisplayName: 魂の出血
-		Description: ブラッドラストの杭の最大本数が3つまでに制限されている
+		Description: ブラッドラストの杭の最大本数が3本までに制限されている
 	}
 
 	TranquillityBuff: {
@@ -975,6 +966,7 @@ Tiles: {
 	ShimmerCrateTile.MapEntry: シマーの箱
 	WaspCrateTile.MapEntry: ワスプの箱
 	KitchenCounterTile.MapEntry: キッチンカウンター
+	SugarCaneTile.MapEntry: サトウキビ
 }
 
 Items: {
@@ -1045,7 +1037,7 @@ Items: {
 		DisplayName: 古代の神聖な頭飾り
 		Tooltip:
 			'''
-			ブラッドラストの杭の最大本数が3つ増加
+			ブラッドラストの杭の最大本数が3本増える
 			悪意ダメージが13%増加し、悪意クリティカル率が13%上昇
 			'''
 	}
@@ -1063,7 +1055,7 @@ Items: {
 		DisplayName: ブラッドキーパーの兜
 		Tooltip:
 			'''
-			ブラッドラストの杭の最大本数が4つ増加
+			ブラッドラストの杭の最大本数が4本増える
 			悪意ダメージが10%増加
 			悪意クリティカル率が5%上昇
 			'''
@@ -1082,7 +1074,7 @@ Items: {
 		DisplayName: クロロファイトの頭飾り
 		Tooltip:
 			'''
-			ブラッドラストの杭の最大本数が3つ増加
+			ブラッドラストの杭の最大本数が3本増える
 			悪意ダメージが17%増加
 			'''
 	}
@@ -1101,7 +1093,7 @@ Items: {
 		DisplayName: ダークブラッドの兜
 		Tooltip:
 			'''
-			ブラッドラストの杭の最大本数が4つ増加
+			ブラッドラストの杭の最大本数が4本増える
 			悪意ダメージが12%増加し、悪意クリティカル率が12%上昇
 			'''
 	}
@@ -1243,7 +1235,7 @@ Items: {
 	}
 
 	ShadewitchHat: {
-		Tooltip: ブラッドラストの杭の最大本数が1つ増加
+		Tooltip: ブラッドラストの杭の最大本数が1本増える
 		DisplayName: シェイドウィッチの帽子
 	}
 
@@ -1258,14 +1250,14 @@ Items: {
 	}
 
 	OccultHood: {
-		Tooltip: ブラッドラストの杭の最大本数が2つ増加
+		Tooltip: ブラッドラストの杭の最大本数が2本増える
 		DisplayName: オカルトのフード
 	}
 
 	MosquitoMask: {
 		Tooltip:
 			'''
-			ブラッドラストの杭の最大本数が3つ増加
+			ブラッドラストの杭の最大本数が3本増える
 			悪意ダメージが13%増加し、悪意クリティカル率が13%上昇
 			'''
 		DisplayName: モスキートの仮面
@@ -1288,7 +1280,7 @@ Items: {
 	HallowedHeaddress: {
 		Tooltip:
 			'''
-			ブラッドラストの杭の最大本数が3つ増加
+			ブラッドラストの杭の最大本数が3本増える
 			悪意ダメージが13%増加し、悪意クリティカル率が13%上昇
 			'''
 		DisplayName: 神聖な頭飾り
@@ -1304,7 +1296,7 @@ Items: {
 	}
 
 	EbonwitchHat: {
-		Tooltip: ブラッドラストの杭の最大本数が1つ増加
+		Tooltip: ブラッドラストの杭の最大本数が1本増える
 		DisplayName: エボンウィッチの帽子
 	}
 
@@ -1318,7 +1310,7 @@ Items: {
 		Tooltip:
 			'''
 			そこそこの射程
-			装備中は血のオーブを生成
+			選択中は血のオーブを生成
 			左クリックを押し続けるとオーブが敵を追尾する
 			ブラッドラストの杭を[c/FFA000:1]本消費すると全ての血のオーブが大ダメージの爆発を起こす
 			'''
@@ -1562,7 +1554,7 @@ Items: {
 		DisplayName: 複合レンズ
 		Tooltip:
 			'''
-			弓を装備中、右クリックで視界を広げることができる
+			弓を選択中、右クリックで視界を広げることができる
 			矢が重力の影響を受けなくなる
 			'''
 	}
@@ -1571,7 +1563,7 @@ Items: {
 		DisplayName: 複合矢筒
 		Tooltip:
 			'''
-			弓を装備中、右クリックで視界を広げることができる
+			弓を選択中、右クリックで視界を広げることができる
 			矢のダメージが10%増加し、矢の速度が大幅に上昇
 			20%の確率で矢を消費しない
 			矢が重力の影響を受けなくなる
@@ -1654,7 +1646,7 @@ Items: {
 		DisplayName:  マシンガンのジェットパック
 		Tooltip:
 			'''
-			飛行と低速落下ができ、落下ダメージを無効化
+			空を飛ぶことができ、落下速度が低下
 			飛行中に弾丸を撃つ
 			衣装スロットに装備するとダメージを与えない
 			'''
@@ -1862,7 +1854,7 @@ Items: {
 
 	AnarchyWings: {
 		DisplayName: 無法の翼
-		Tooltip: 飛行と低速落下ができ、落下ダメージを無効化
+		Tooltip: 空を飛ぶことができ、落下速度が低下
 	}
 
 	ArcaneGoldBar: {
@@ -1893,7 +1885,7 @@ Items: {
 		DisplayName: 神秘の金のヘッドピース
 		Tooltip:
 			'''
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			召喚ダメージが10%増加
 			'''
 	}
@@ -1907,7 +1899,7 @@ Items: {
 		DisplayName: 神秘の金のすね当て
 		Tooltip:
 			'''
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			召喚ダメージが10%増加
 			'''
 	}
@@ -1982,7 +1974,7 @@ Items: {
 		Tooltip:
 			'''
 			敵か地形に当たるとボルトに分裂するアークティックエネルギーを発射する
-			霜焼けを与えることがある
+			霜焼けを与える
 			'''
 	}
 
@@ -2015,7 +2007,7 @@ Items: {
 		DisplayName: シバーの胸当て
 		Tooltip:
 			'''
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			召喚ダメージが15%増加
 			鞭の射程が20%伸びる
 			'''
@@ -2025,7 +2017,7 @@ Items: {
 		DisplayName: シバーの兜
 		Tooltip:
 			'''
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			召喚ダメージが15%増加
 			鞭の攻撃速度が20%上昇
 			'''
@@ -2035,7 +2027,7 @@ Items: {
 		DisplayName: シバーのすね当て
 		Tooltip:
 			'''
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			召喚ダメージが15%増加
 			移動速度が20%上昇
 			'''
@@ -2192,7 +2184,7 @@ Items: {
 			'''
 			セントリースロットを使用するトーテムを召喚する
 			範囲は狭く、1分間持続する
-			効果範囲にいるとミニオンスロットが1つ追加される
+			効果範囲にいると召喚できるミニオンが1体増える
 			'''
 	}
 
@@ -2402,7 +2394,7 @@ Items: {
 
 	ChaosWings: {
 		DisplayName: 混沌の翼
-		Tooltip: 飛行と低速落下ができ、落下ダメージを無効化
+		Tooltip: 空を飛ぶことができ、落下速度が低下する
 	}
 
 	TotemofChaos: {
@@ -2433,7 +2425,7 @@ Items: {
 		DisplayName: クロロファイトの帽子
 		Tooltip:
 			'''
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			召喚ダメージが17%増加
 			'''
 	}
@@ -2465,7 +2457,7 @@ Items: {
 
 	CrystalWings: {
 		DisplayName: クリスタルの翼
-		Tooltip: 飛行と低速落下ができ、落下ダメージを無効化
+		Tooltip: 空を飛ぶことができ、落下速度が低下
 	}
 
 	CoreOfWrath: {
@@ -2664,7 +2656,7 @@ Items: {
 
 	ForbiddenWings: {
 		DisplayName: 禁断の翼
-		Tooltip: 飛行と低速落下ができ、落下ダメージを無効化
+		Tooltip: 空を飛ぶことができ、落下速度が低下
 	}
 
 	AmberPickaxe: {
@@ -2802,7 +2794,7 @@ Items: {
 
 	GeraniumBoomerang: {
 		DisplayName: ゼラニウムのブーメラン
-		Tooltip: 敵を攻撃すると花で追撃することがある
+		Tooltip: その場に留まる胞子雲を発生させる
 	}
 
 	GeraniumBow: {
@@ -2846,29 +2838,29 @@ Items: {
 
 	GeraniumShortsword: {
 		DisplayName: ゼラニウムの短剣
-		Tooltip: 敵を攻撃すると花で追撃することがある
+		Tooltip: 敵を攻撃すると敵を追尾する胞子を大量に放つ
 	}
 
 	GeraniumStaff: {
 		DisplayName: ゼラニウムの杖
 		Tooltip:
 			'''
-			敵か地形に当たると分裂するゼラニウムの結晶を複数発射する
-			敵に当たると花で追撃することがある
+			消滅時に小さな結晶に分裂するゼラニウムの結晶を複数発射する
+			小さな結晶は消滅時に胞子雲を発生させる
 			'''
 	}
 
 	GeraniumTrident: {
 		DisplayName: ゼラニウムのトライデント
-		Tooltip: 敵を攻撃すると花で追撃することがある
+		Tooltip: 攻撃時にトゲの蔓を放つ
 	}
 
 	GeraniumWand: {
 		DisplayName: ゼラニウムの短杖
 		Tooltip:
 			'''
-			敵か地形に当たると分裂するゼラニウムの結晶を発射する
-			敵に当たると花で追撃することがある
+			敵か地形に当たると小さな結晶に分裂するゼラニウムの結晶を発射する
+			小さな結晶は消滅時に胞子雲を発生させる
 			'''
 	}
 
@@ -2937,7 +2929,7 @@ Items: {
 
 	AntlionChestplate: {
 		DisplayName: アントリオンの胸当て
-		Tooltip: 遠距離ダメージが5%増加
+		Tooltip: ダメージが5%増加
 	}
 
 	AntlionDiggingClaw: {
@@ -2951,7 +2943,11 @@ Items: {
 
 	AntlionGreaves: {
 		DisplayName: アントリオンのすね当て
-		Tooltip: 遠距離ダメージが5%増加
+		Tooltip:
+			'''
+			ダメージが5%増加
+			移動速度が15%上昇
+			'''
 	}
 
 	AntlionHammer: {
@@ -2978,8 +2974,8 @@ Items: {
 		DisplayName: アントリオンのフード
 		Tooltip:
 			'''
-			召喚ダメージが10%増加
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
+			鞭の攻撃速度が10%上昇
 			'''
 	}
 
@@ -3107,7 +3103,7 @@ Items: {
 
 	LivingWoodBreastplate: {
 		DisplayName: リビングウッドの胸当て
-		Tooltip: ミニオンスロットを1つ追加
+		Tooltip: 召喚できるミニオンの数が1体増える
 	}
 
 	LivingWoodHood: {
@@ -3177,7 +3173,7 @@ Items: {
 
 	RollingPin: {
 		DisplayName: 麺棒
-		Tooltip: クリティカル時のダメージの増加度合いが他より高い
+		Tooltip: クリティカルのダメージ倍率が高い
 	}
 
 	TinySprinklyTurtle: {
@@ -3295,7 +3291,7 @@ Items: {
 
 	MoonMothAntennae: {
 		DisplayName: ムーンモスの触角
-		Tooltip: ミニオンスロットを1つ追加
+		Tooltip: 召喚できるミニオンの数が1体増える
 	}
 
 	MoonMothPants: {
@@ -3305,7 +3301,7 @@ Items: {
 
 	MoonMothShirt: {
 		DisplayName: ムーンモスのシャツ
-		Tooltip: ミニオンスロットを1つ追加
+		Tooltip: 召喚できるミニオンの数が1体増える
 	}
 
 	SirLoinPainting: {
@@ -3320,7 +3316,7 @@ Items: {
 
 	GhastlyWings: {
 		DisplayName: ガーストリィーウィング
-		Tooltip: 飛行と低速落下ができ、落下ダメージを無効化
+		Tooltip: 空を飛ぶことができ、落下速度が低下
 	}
 
 	PaladinSpiritBossBag: {
@@ -3368,7 +3364,7 @@ Items: {
 		Tooltip:
 			'''
 			ノックバックを無効化する
-			ライフが25%以上の際、チームメンバーの被ダメージを25%肩代わりする
+			ライフが25%以上の際、チームプレイヤーの被ダメージを25%肩代わりする
 			10%の確率で攻撃を回避する
 			'''
 	}
@@ -3944,7 +3940,7 @@ Items: {
 
 	LeapingPotion: {
 		DisplayName: 跳躍のポーション
-		Tooltip: ジャンプ高度が上昇し、自動ジャンプができる
+		Tooltip: ジャンプ高度が上昇し、オートジャンプが可能になる
 	}
 
 	LifeJuice: {
@@ -3973,7 +3969,7 @@ Items: {
 		Tooltip:
 			'''
 			召喚ダメージが10%増加
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			'''
 	}
 
@@ -3993,17 +3989,17 @@ Items: {
 
 	ScubaHelmet: {
 		DisplayName: スキューバヘルメット
-		Tooltip: 息がとても長く続く
+		Tooltip: 水中にとても長く居られる
 	}
 
 	ScubaLeggings: {
 		DisplayName: スキューバのレギンス
-		Tooltip: 液体内で無限にジャンプできる
+		Tooltip: 泳げるようになる
 	}
 
 	ScubaSuit: {
 		DisplayName: スキューバスーツ
-		Tooltip: とても弱い光を放ち、水と蜂蜜内だとより強い光を放つ
+		Tooltip: とても微弱な光を放ち、水の中でより鮮やかに光る
 	}
 
 	ShroomiteDartBlaster: {
@@ -4393,7 +4389,11 @@ Items: {
 
 	BloomBuster: {
 		DisplayName: ブルームバスター
-		Tooltip: 鋭い葉を複数発射する
+		Tooltip:
+			'''
+			鋭い葉を複数発射する
+			毒を与えることがある
+			'''
 	}
 
 	BookofHammers: {
@@ -4529,7 +4529,7 @@ Items: {
 
 	TomeofTheElements: {
 		DisplayName: 元素の本
-		Tooltip: 炎・氷・胞子のボルトを発射する
+		Tooltip: 炎、氷、胞子のボルトを発射する
 	}
 
 	TopazTrident: {
@@ -4644,7 +4644,7 @@ Items: {
 
 	SporeSpreader: {
 		DisplayName: スポアスプレッダー
-		Tooltip: ランダムな方向に胞子の雲を放つ
+		Tooltip: ランダムな方向に胞子雲を放つ
 	}
 
 	SwordofSparking: {
@@ -5001,7 +5001,11 @@ Items: {
 
 	UnholyStar: {
 		DisplayName: アンホーリースター
-		Tooltip: 矢が通ったところに不浄の星が残る
+		Tooltip:
+			'''
+			矢が通ったところに不浄の星が残る
+			不浄の星の代わりに敵を追尾し、呪炎を与える呪いの星が残ることがある
+			'''
 	}
 
 	CorruptMimicStaff: {
@@ -5148,7 +5152,7 @@ Items: {
 		Tooltip:
 			'''
 			ノックバックを無効化する
-			ライフが25%以上の際、チームメンバーの被ダメージを25%肩代わりする
+			ライフが25%以上の際、チームプレイヤーの被ダメージを25%肩代わりする
 			チームメンバーのライフが200以下になるとライフ回復アイテム強化を与え、
 			ライフ回復アイテムの回復量を50増加させる
 			'''
@@ -5312,7 +5316,7 @@ Items: {
 
 	DarkbloodWings: {
 		DisplayName: ダークブラッドの翼
-		Tooltip: 飛行と低速落下ができ、落下ダメージを無効化
+		Tooltip: 空を飛ぶことができ、落下速度が低下
 	}
 
 	DarkbloodDrill: {
@@ -5525,9 +5529,9 @@ Items: {
 		DisplayName: 輝くキノコの帽子
 		Tooltip:
 			'''
-			ブラッドラストの杭の最大本数が2つ増加
+			ブラッドラストの杭の最大本数が2本増える
 			悪意ダメージが6%増加し、悪意クリティカル率が6%上昇
-			とても弱い光を放つ
+			光をわずかに放つ
 			'''
 	}
 
@@ -5537,7 +5541,7 @@ Items: {
 			'''
 			悪意ダメージが6%増加し、悪意クリティカル率が6%上昇
 			移動速度が10%上昇
-			とても弱い光を放つ
+			光をわずかに放つ
 			'''
 	}
 
@@ -6540,8 +6544,8 @@ Items: {
 		DisplayName: 星のお守り
 		Tooltip:
 			'''
-			昼間にダメージが10%増加
-			夜間にクリティカル率が10%上昇
+			昼間にダメージが15%増加
+			夜間にクリティカル率が15%上昇
 			'''
 	}
 
@@ -6791,7 +6795,7 @@ Items: {
 		DisplayName: スポアパファー
 		Tooltip:
 			'''
-			胞子の雲を発射する
+			胞子雲を発射する
 			弾薬を必要とせず、弾薬を消費しない
 			'''
 	}
@@ -7135,9 +7139,9 @@ Items: {
 		DisplayName: 対溶岩潜水具
 		Tooltip:
 			'''
-			液体内で無限にジャンプでき、息が長く続く
-			氷系ブロックで滑らなくなる
-			とても弱い光を放ち、水と蜂蜜内だとより強い光を放つ
+			泳げるようになり、水中にとても長く居られる
+			氷上で滑らなくなる
+			とても微弱な光を放ち、水の中でより鮮やかに光る
 			溶岩と燃えるブロックのダメージを無効化
 			溶岩の中にいると、溶岩内の様子が見えやすくなる
 			'''
@@ -7156,7 +7160,7 @@ Items: {
 
 	JadeDragonWings: {
 		DisplayName: ジェイドドラゴンの翼
-		Tooltip: 飛行と低速落下ができ、落下ダメージを無効化
+		Tooltip: 空を飛ぶことができ、落下速度が低下
 	}
 
 	DragonJade: {
@@ -7225,7 +7229,7 @@ Items: {
 		DisplayName: 鶏のサラダ
 		Tooltip:
 			'''
-			{$CommonItemTooltip.MediumStats}
+			{$CommonItemTooltip.MediumStats}され、
 			{$Mods.VitalityMod.Common.Tooltips.FoodBonuses.Protein}中程度強化
 			'''
 	}
@@ -7234,7 +7238,7 @@ Items: {
 		DisplayName: ブルーベリーパイ
 		Tooltip:
 			'''
-			{$CommonItemTooltip.MajorStats}
+			{$CommonItemTooltip.MajorStats}され、
 			{$Mods.VitalityMod.Common.Tooltips.FoodBonuses.Sweet}大きく強化
 			'''
 	}
@@ -7243,7 +7247,7 @@ Items: {
 		DisplayName: 生パスタ
 		Tooltip:
 			'''
-			{$CommonItemTooltip.MediumStats}
+			{$CommonItemTooltip.MediumStats}され、
 			{$Mods.VitalityMod.Common.Tooltips.FoodBonuses.Filling}中程度強化
 			'''
 	}
@@ -7261,6 +7265,16 @@ Items: {
 	CropSeedBag: {
 		DisplayName: 農作物の種袋
 		Tooltip: "{$CommonItemTooltip.RightClickToOpen}"
+	}
+
+	SugarCane: {
+		DisplayName: サトウキビ
+		Tooltip: ""
+	}
+
+	WheatDough: {
+		DisplayName: 小麦の生地
+		Tooltip: ""
 	}
 }
 
@@ -7695,38 +7709,38 @@ NPCs: {
 			LobsterTail: これは高級食材、ロブスターの尾だ！自分で捕まえて料理するのは面倒だから、お前がやってくれるのを楽しみにしてるぞ！ロブスターの調理なんて大したことないはずだ、期待してるからな！
 			FruitJuice: 今日は何か飲み物が欲しい気分だな……フルーツジュースを用意してくれ！サラダより使う果物も少なくて済むはずだ。……あ、間違っても唐辛子なんか入れるなよ。バレるからな……
 			Lemonade: 「人生がレモンをくれるなら、レモネードを作ればいい」……って言葉を知ってるか？そう、お前にレモネードを作ってほしいんだ！レモンを絞ってボトルに入れるだけ、失敗するほうが難しいだろう！
-			FrozenBananaDaiquiri: 今日は南国気分だ？バナナを集めて、冷たーいバナナダイキリを作ってくれ！ 
+			BananaDaiquiri: 今日は南国気分だ？バナナを集めて、冷たーいバナナダイキリを作ってくれ！ 
 			AppleJuice: 「1日1個のリンゴは医者を遠ざける」って言うだろ……ちょっと試してみたいことがある。リンゴジュースを作ってくれないか？……できれば空のスプレーボトルも一緒にな。まあ、ボトルはあってもなくてもいいが。
 			CookedMarshmallow: 運がいいな、これなら失敗はありえないな！キャンプファイヤーでマシュマロを焼いてみろ。それだけだ！
 			PeachSangria: 今日はのんびり過ごす日……俺にとってはな！というわけで、ピーチサングリアを作ってもらうよ。桃の果汁をボトルに絞り入れるだけでいいから。
-			PiñaColada: ピニャ・コラーダって知ってるか？……知らないのか？まあ、驚きはしないが……。パイナップルとココナッツのジュースをボトルに入れるだけだ。
+			PinaColada: ピニャ・コラーダって知ってるか？……知らないのか？まあ、驚きはしないが……。パイナップルとココナッツのジュースをボトルに入れるだけだ。
 			TropicalSmoothie: 今は南国気分なんだ。マンゴーとパイナップルを使ったスムージーを作ってくれ！
 			Teacup: お茶の時間にしないか？そう、ただのお茶でいい。
-			FreshPasta: 今日はスパゲッティを作るから、その手伝いとして生パスタを作ってくれないか？余ったら、分けてやるかもしれないな。
-			ChickenSoup: 今日はちょっと体調が悪くてな……そんな時はチキンスープに限るよな？
-			FishSalad: 調理した魚に、レタスとトマトを添えるのはどうだ？そう、今日の課題は魚のサラダだ！
-			FowlSalad: 調理した鶏肉に、レタスとトマトを添えるのはどうだ？そう、今日の課題は鶏のサラダだ！
-			Bread: パンを焼いてくれ！それだけだ！切らしてしまったからサンドイッチが作れないんだ。気が向いたら少し分けてやるかもしれないな！
-			TinySprinklyTurtle: 何て名前かは知らないけど、お店で見かけてな。あれを再現してほしいんだ！スプリンクルがかかった、小さなカメの形をしたクッキーだ。どう作るかは、お前に任せる！
-			BakedPotato: ジャガイモを焼いてくれ。フライドポテトの新しいレシピを試してみたいんだ！うまくいったら、お前にも分けてやるよ！
+			VitalityMod/FreshPasta: 今日はスパゲッティを作るから、その手伝いとして生パスタを作ってくれないか？余ったら、分けてやるかもしれないな。
+			VitalityMod/ChickenSoup: 今日はちょっと体調が悪くてな……そんな時はチキンスープに限るよな？
+			VitalityMod/FishSalad: 調理した魚に、レタスとトマトを添えるのはどうだ？そう、今日の課題は魚のサラダだ！
+			VitalityMod/FowlSalad: 調理した鶏肉に、レタスとトマトを添えるのはどうだ？そう、今日の課題は鶏のサラダだ！
+			VitalityMod/Bread: パンを焼いてくれ！それだけだ！切らしてしまったからサンドイッチが作れないんだ。気が向いたら少し分けてやるかもしれないな！
+			VitalityMod/TinySprinklyTurtle: 何て名前かは知らないけど、お店で見かけてな。あれを再現してほしいんだ！スプリンクルがかかった、小さなカメの形をしたクッキーだ。どう作るかは、お前に任せる！
+			VitalityMod/BakedPotato: ジャガイモを焼いてくれ。フライドポテトの新しいレシピを試してみたいんだ！うまくいったら、お前にも分けてやるよ！
 			ChickenNugget: チキンナゲットが好きなら、付き合ってくれるか？チキンナゲットに正解も不正解もないのだから。さあ、調理してくれ。
 			SeafoodDinner: ただの焼き魚より、もっといいものがあるって知ってるか？調理済みの魚を2匹、これに決まりだ！最高の食事になること間違いなしだ！
 			PotatoChips: 何か小腹が空いたな……そうだ、ポテトチップスにしよう！どうやって作るかは任せるから、とにかく用意してくれ！
 			PumpkinPie: パンプキンパイなんて過大評価されすぎだが……まあいい、作ってくれ！
 			ChocolateChipCookie: クッキーをくれ！
 			MonsterLasagna: モンスターラザニアの作り方って、とんでもないな。本来なら成立しないはず！本当に作れるのか、証明してみてくれ！
-			Coffee: 今日はエネルギーが必要なんだ。コーヒーを一杯作ってくれないか……。
+			CoffeeCup: 今日はエネルギーが必要なんだ。コーヒーを一杯作ってくれないか……。
 			SmoothieofDarkness: 今日の課題は、とびきり「闇」を感じるスムージーを作ること。クロフサスグリやニワトコの実を使えば、いい感じになるはずだ！
 			BloodyMoscato: 今日の課題は、とびきり「赤い」スムージーを作ること。ブラッドオレンジやランブータンを使えば、うまくいくはずだ！
-			Cheese: 1年も待たずに熟成チーズを作る方法ってないのか……。1日以内にチーズを作って、確かめてみろ！気が向いたらナチョスも作るつもりだ。余ったら、分けてやるよ。
-			ChocolateMilk: 俺って最高だろ？そう思うなら、チョコレートミルクを持ってきてくれるか？
+			VitalityMod/Cheese: 1年も待たずに熟成チーズを作る方法ってないのか……。1日以内にチーズを作って、確かめてみろ！気が向いたらナチョスも作るつもりだ。余ったら、分けてやるよ。
+			VitalityMod/ChocolateMilk: 俺って最高だろ？そう思うなら、チョコレートミルクを持ってきてくれるか？
 			Spaghetti: 俺もスパゲッティを作ったことがあるが、お前のと食べ比べてみたいんだが。俺の方が上手いと思うけどね！
 			Pizza: ピザって最高だよな。作ってくれ。そう、それだけだ！
 			Burger: 今日はハンバーガーの気分だ。お前が作るものに期待はしていないが、とにかくハンバーガーが食べたいんだ！
 			BananaSplit: バナナスプリットを作ってくれ！……いや、作り方は自分で考えてみろ！
 			IceCream: 今日はアイスクリームを作ってもらうぞ！上にチェリーを乗せるのを忘れるなよ！
-			StrawberryPie: 美味しいストロベリーパイの時間だ！イチゴを忘れるなよ。そうしないと、ただのパイになってしまうからな！
-			BlueberryPie: 美味しいブルーベリーパイの時間だ！「そのベリーは食べられるのか？」だって？それは俺が確かめるからいい！
+			VitalityMod/StrawberryPie: 美味しいストロベリーパイの時間だ！イチゴを忘れるなよ。そうしないと、ただのパイになってしまうからな！
+			VitalityMod/BlueberryPie: 美味しいブルーベリーパイの時間だ！「そのベリーは食べられるのか？」だって？それは俺が確かめるからいい！
 			ApplePie: お前が噂通りのテラリアンなのか、アップルパイを作って証明してみろ！
 			Milkshake: ミルクシェイクっていうのは、ただ牛乳パックを振ればいいってもんじゃないんだ。一度作り、その違いを確かめてみろ！
 			GingerbreadCookie: 今日はとてもいい気分だ！ジンジャーブレッド・クッキーを焼いて、俺に渡してくれ！
@@ -8561,6 +8575,13 @@ Projectiles: {
 	MeteorShowerProj.DisplayName: メテオシャワー
 	ThunderStrikerZapProj.DisplayName: エレクトロスフィア
 	Jollylash3Proj.DisplayName: ジョリーラッシュ
+	UnholyStar2Proj.DisplayName: 呪いの星
+	AntlionArmorShardProj.DisplayName: 砂の破片
+	AntlionArmorBallProj.DisplayName: 砂の塊
+	GeraniumShortswordSporeProj.DisplayName: 胞子雲
+	GeraniumTridentThornProj.DisplayName: ゼラニウムのトライデント
+	GeraniumTridentThornSpawnProj.DisplayName: ゼラニウムのトライデント
+	GeraniumBoomerangSporeProj.DisplayName: 胞子雲
 }
 
 Prefixes: {

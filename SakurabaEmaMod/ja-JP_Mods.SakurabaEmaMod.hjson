@@ -9,7 +9,7 @@ Menu: {
 	GalleryText: ギャラリー
 	Options: 設定
 	SwitchManosabaBackground: ""
-	ModVersion: Ver. 1.3.4.1
+	ModVersion: Ver. 1.3.5.4
 	LogoCanPlay: メインタイトル画面のロゴをクリックすると、Bloom(PV)を再生できます！
 	InGameContext: 右クリックでスキップ
 	ButtonStart: ""
@@ -89,15 +89,55 @@ Configs: {
 				デフォルトはオフ
 				'''
 		}
+
+		UseDefaultFont: {
+			Label: "[i:AlphabetStatue0] デフォルトのフォントを使用する"
+			Tooltip:
+				'''
+				テキストボックスのフォントをMod独自のものではなく、
+				terrariaのデフォルトのフォントにします
+				デフォルトはオフ
+				'''
+		}
+
+		MinimalLoading: {
+			Label: "[i:ArrowSign]Minimal Loading"
+			Tooltip:
+				'''
+				可能な限り、メモリの使用量を抑えてModを読み込みます
+				これをオンにするとメインタイトル画面の背景オプションにおける、
+				Bloom（PV）の読み込みが停止されます
+				ただし、桜庭エマ、二階堂ヒロ、夏目アンアンの背景は例外として読み込まれます
+				パフォーマンス向上のためにメモリ使用量を減らしたい場合に役立ちます
+				デフォルトはオフ
+				'''
+		}
+	}
+}
+
+NPCs: {
+	YukiNPC: {
+		DeathMessage: Mods.SakurabaEmaMod.NPCs.YukiNPC.DeathMessage
+		DisplayName: ユキ
+		TownNPCMood: {
+			Content: とても満足しています。
+			NoHome: 家がないのは嫌です。 
+			FarFromHome: 家から遠すぎます。 
+			LoveSpace: このような広い空間はとても気に入っています。 
+			DislikeCrowded: 混雑しているのは好きではありません。 
+			HateCrowded: 混雑しているのは嫌いです。
+			LikeNPC_Princess: "{NPCName}さんが好きです。"
+			Princess_LovesNPC: "{NPCName}さんが好きですわ。"
+		}
 	}
 }
 
 Items: {
-	SakurabaEmma: {
+	SakurabaEmaItem: {
 		DisplayName: 異界のベレー帽
 		Tooltip: これにカーソルを合わせてミドルクリックで効果音を切り替える
-		FlavorTooltip: "[-忌み嫌われるもの-]"
-		RealTooltip:
+		SinnerType: "[-忌み嫌われるもの-]"
+		SinnerTooltip:
 			'''
 			彼女は嫌悪感を抱かれるべき人物だ。
 			そして、誰よりも彼女を憎んでいるのは…彼女自身だ。
@@ -160,4 +200,23 @@ Items: {
 			事件も、人々も、そして自らの心さえも。
 			'''
 	}
+
+	KurobeNanokaItem: {
+		DisplayName: 黒いライフル
+		Tooltip: ""
+		SinnerType: 過去からの狙撃手
+		SinnerTooltip:
+			'''
+			彼女の目的は、過去への復讐。
+			かつて無力だった自分自身の仇を討つため、
+			彼女は再び銃を手に取る。
+			'''
+	}
+
+	HikamiMeruruItem: {
+		DisplayName: 氷上メルルのアイテム
+		Tooltip: ""
+	}
 }
+
+Misc.TachibanaSherryApple.DisplayName: 橘シェリーのりんご
