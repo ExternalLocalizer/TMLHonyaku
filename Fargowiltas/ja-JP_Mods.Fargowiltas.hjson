@@ -31,7 +31,7 @@ UI: {
 		Utility: その他
 		Luck: 運：{0}
 		BattleCry: 戦いの角笛：{0}
-		FishingQuests: 釣りクエスト：{0}
+		FishingQuests: 釣りクエスト完了数：{0}
 		MiningSpeed: 採掘速度：{0}%
 		ExtraPlacementRange: 追加設置範囲：{0}
 		PlacementSpeed: 設置速度：{0}%
@@ -257,7 +257,7 @@ Items: {
 		Tooltip:
 			'''
 			地形に当たると即座に爆発し、ブロックを破壊する
-			所持する最強のツルハシの採掘力を使う
+			所持している最強のつるはしの採掘力を使う
 			投げる速さはそのツルハシの採掘速度と採掘速度ボーナスに応じて上昇する
 			「何を掘るにも爆破が一番速い！」
 			'''
@@ -268,8 +268,8 @@ Items: {
 		Tooltip:
 			'''
 			爆弾の上方128×128の範囲のブロックを破壊する
-			所持する最強のツルハシの採掘力を使う
-			起爆まで10秒　<right>で解除できる
+			所持している最強のつるはしの採掘力を使う
+			起爆まで10秒で、起爆する前に<right>で解除できる
 			使用は自己責任で
 			'''
 	}
@@ -285,7 +285,7 @@ Items: {
 			'''
 			爆弾を落とし、地下世界への縦穴を途中まで瞬時に掘る
 			一定の深さより下には掘らない
-			所持する最強のツルハシの採掘力を使う
+			所持している最強のつるはしの採掘力を使う
 			使用は自己責任で
 			'''
 	}
@@ -294,8 +294,8 @@ Items: {
 		DisplayName: 即席架橋装置
 		Tooltip:
 			'''
-			カーソルの位置に長さ制限なしで足場の橋を架ける
-			ブロックは破壊せず、固形ブロックに当たると止まる
+			カーソルの位置に無限に続く足場の橋を架ける
+			固形ブロックに当たると止まり、設置できなかった分の足場は返還される
 			'''
 	}
 
@@ -303,8 +303,8 @@ Items: {
 		DisplayName: トラックメーカー
 		Tooltip:
 			'''
-			カーソルの位置に長さ制限なしで線路を敷く
-			ブロックは破壊せず、固形ブロックに当たると止まる
+			カーソルの位置に無限に続く線路を敷く
+			固形ブロックに当たると止まり、設置できなかった分の線路は返還される
 			'''
 	}
 
@@ -313,7 +313,7 @@ Items: {
 		Tooltip:
 			'''
 			爆弾を落とし、地下世界までの縦穴を瞬時に掘る
-			所持する最強のツルハシの採掘力を使う
+			所持している最強のつるはしの採掘力を使う
 			使用は自己責任で
 			'''
 	}
@@ -333,7 +333,7 @@ Items: {
 		Tooltip:
 			'''
 			カーソルの位置に最大400ブロックの長さの足場の橋を架ける
-			ブロックは破壊せず、固形ブロックに当たると止まる
+			固形ブロックに当たると止まり、設置できなかった分の足場は返還される
 			'''
 	}
 
@@ -342,7 +342,7 @@ Items: {
 		Tooltip:
 			'''
 			カーソルの位置に長さ制限なしで黒曜石の足場の橋を架ける
-			ブロックは破壊せず、固形ブロックに当たると止まる
+			固形ブロックに当たると止まり、設置できなかった分の足場は返還される
 			'''
 	}
 
@@ -352,7 +352,7 @@ Items: {
 			'''
 			何度でも使用できる
 			足元の足場にオムニステーションを設置する
-			足場自体は作らない！
+			足場自体は作りません！
 			'''
 	}
 
@@ -362,7 +362,7 @@ Items: {
 			'''
 			何度でも使用できる
 			足元の足場にオムニステーションを設置する
-			足場自体は作らない！
+			足場自体は作りません！
 			'''
 	}
 
@@ -1275,7 +1275,7 @@ Items: {
 			'''
 			何度でも使用できる
 			バニラのすべてのバフ設備の効果を得る
-			近くにいると運が大幅に上昇し、シュガー・ラッシュを得る
+			近くにいると運が大幅に増加し、シュガー・ラッシュを得る
 			'''
 	}
 
@@ -1285,7 +1285,7 @@ Items: {
 			'''
 			何度でも使用できる
 			バニラのすべてのバフ設備の効果を得る
-			近くにいると運が大幅に上昇し、シュガー・ラッシュを得る
+			近くにいると運が大幅に増加し、シュガー・ラッシュを得る
 			'''
 	}
 
@@ -1357,38 +1357,18 @@ Items: {
 		Tooltip: 「噛みつくかも」
 	}
 
-	LumberHat: {
+	LumberJackHat: {
 		DisplayName: 木こりの帽子
 		Tooltip: ""
 	}
 
-	LumberjackBody: {
+	LumberJackBody: {
 		DisplayName: 木こりの体
 		Tooltip: ""
 	}
 
-	LumberjackMask: {
-		DisplayName: 木こりのマスク
-		Tooltip: ""
-	}
-
-	LumberjackPants: {
+	LumberJackPants: {
 		DisplayName: 木こりのパンツ
-		Tooltip: ""
-	}
-
-	MutantBody: {
-		DisplayName: 古代のミュータントの体
-		Tooltip: ""
-	}
-
-	MutantMask: {
-		DisplayName: 古代のミュータントのマスク
-		Tooltip: ""
-	}
-
-	MutantPants: {
-		DisplayName: 古代のミュータントのパンツ
 		Tooltip: ""
 	}
 
@@ -1587,7 +1567,7 @@ Items: {
 			'''
 			何度でも使用できる
 			足元の足場にセミステーションを設置する
-			足場自体は作らない！
+			足場自体は作りません！
 			'''
 	}
 
@@ -1607,7 +1587,7 @@ Items: {
 		Tooltip:
 			'''
 			爆弾を落とし、その下に25×15の池を作る
-			所持する最強のツルハシの採掘力を使う
+			所持している最強のつるはしの採掘力を使う
 			使用は自己責任で
 			'''
 	}
@@ -1626,7 +1606,7 @@ Items: {
 		Tooltip:
 			'''
 			カーソルの位置に小さな土の橋を作る
-			ブロックは破壊しない
+			固形ブロックに当たると止まり、設置できなかった分の土は返還される
 			'''
 	}
 
@@ -1756,7 +1736,7 @@ Items: {
 			インベントリ内で有効
 			<right>で開く
 			ポーションを持ってインベントリ内のクーラーを<right>すると直接収納できる
-			収納したポーションのバフを付与する
+			一定数収納したポーションのバフを付与する
 			中のポーションは全プレイヤーで共有される
 			効果のオン・オフはプレイヤーごとに設定できる
 			バフの持続時間が2分未満のポーションは収納できない
@@ -1767,6 +1747,11 @@ Items: {
 	GizmoParts: {
 		DisplayName: からくり部品
 		Tooltip: 便利な道具や設備の作成に使用する
+	}
+
+	MonsterMash: {
+		DisplayName: モンスターの餌
+		Tooltip: レアモンスターの出現率を上昇させるアイテムの作成に使用する
 	}
 
 	PotionCoolerInactive: {
@@ -1789,17 +1774,17 @@ Items: {
 		Tooltip:
 			'''
 			超広範囲のブロックを破壊する
-			起爆まで12秒　<right>で解除できる
+			起爆まで12秒で、起爆する前に<right>で解除できる
 			使用は自己責任で
 			'''
 	}
 
 	UniversalCollapse: {
-		DisplayName: 宇宙崩壊
+		DisplayName: 宇宙崩壊装置
 		Tooltip:
 			'''
 			宇宙を破壊する
-			起爆まで15秒　<right>で解除できる
+			起爆まで15秒で、起爆する前に<right>で解除できる
 			使用は自己責任で
 			'''
 	}
@@ -1819,7 +1804,7 @@ Items: {
 		Tooltip:
 			'''
 			カーソルの位置に黒曜石の足場で長い橋を架ける
-			ブロックは破壊せず、固形ブロックに当たると止まる
+			固形ブロックに当たると止まり、設置できなかった分の足場は返還される
 			'''
 	}
 
@@ -1838,6 +1823,7 @@ Items: {
 			'''
 			左クリックで敵の出現率の大幅上昇を切り替える
 			右クリックで敵の出現率の大幅低下を切り替える
+			イベント中は効果が低下する
 			インベントリ内でアイテムを右クリックしてもモードを切り替えられる
 			'''
 		War: 戦争
@@ -1871,6 +1857,23 @@ Items: {
 		DisplayName: エーテル探知棒
 		Tooltip: 手に持つと[s:Fargowiltas/Shimmer]エーテルの湖に近づくほど強く振動し、明るく光る
 		NoShimmer: "[c/AAAAAA:[このワールドでは] [s:Fargowiltas/Shimmer] [c/AAAAAA:エーテルを感知できないようだ…][c/AAAAAA:]]"
+	}
+
+	SpawnBooster.ConditionTooltip: 出現条件を満たすと、バフのアイコンが紫色に変わる
+
+	Fintail: {
+		DisplayName: フィンテール
+		Tooltip: ""
+	}
+
+	PolyphemicLens: {
+		DisplayName: 巨大なレンズ
+		Tooltip: ""
+	}
+
+	StomachMouthVest: {
+		DisplayName: 胃・口・ベスト
+		Tooltip: 「噛みつく」
 	}
 }
 
@@ -2210,13 +2213,13 @@ Configs: {
 		}
 
 		StalkerMoneyTrough: {
-			Label: "[i:3213] お金入りのおけがプレイヤーを追いかける"
-			Tooltip: お金入りのおけがあなたについてきます
+			Label: "[i:3213] 空飛ぶブタの貯金箱がプレイヤーを追いかける"
+			Tooltip: お金入りのおけを使用すると召喚できる、空飛ぶブタの貯金箱があなたについてきます
 		}
 
 		RottenEggs: {
 			Label: "[i:RottenEgg] 腐った卵とフライミールの強化"
-			Tooltip: 腐った卵とフライミールがNPCに与えるダメージが大幅に上昇します
+			Tooltip: 腐った卵とフライミールがNPCに与えるダメージが大幅に増加します
 		}
 
 		SaferBoundNPCs: {
@@ -2290,7 +2293,7 @@ Configs: {
 			Label: "[i:171] 正確なアイテム速度とノックバックを表示"
 			Tooltip:
 				'''
-				武器の正確な使用速度とノックバックを説明文に括弧付きで表示します
+				武器の正確な使用速度とノックバックをツールチップに括弧付きで表示します
 				使用速度は使用時間で表すため、数値が大きいほど遅くなります
 				'''
 		}
@@ -2835,23 +2838,24 @@ RecipeGroups: {
 	LavaCrate: 黒曜石の箱
 	OceanCrate: 海の木箱
 	Or: もしくは
+	Pearl: 真珠
 }
 
 Projectiles: {
 	CorruptNukeProj: {
-		DisplayName: Items.CorruptRenewal.Displayname
+		DisplayName: 変更濃縮液（紫）
 	}
 
 	CorruptNukeSupremeProj: {
-		DisplayName: Items.CorruptRenewalSupreme.Displayname
+		DisplayName: 究極の変更濃縮液（紫）
 	}
 
 	CrimsonNukeProj: {
-		DisplayName: Items.CrimsonRenewal.Displayname
+		DisplayName: 変更濃縮液（赤）
 	}
 
 	CrimsonNukeSupremeProj: {
-		DisplayName: Items.CrimsonRenewalSupreme.Displayname
+		DisplayName: 究極の変更濃縮液（赤）
 	}
 
 	Explosion: {
@@ -2859,27 +2863,27 @@ Projectiles: {
 	}
 
 	AltarExterminatorProj: {
-		DisplayName: Items.AltarExterminator.Displayname
+		DisplayName: アルター破壊機
 	}
 
 	AutoHouseProj: {
-		DisplayName: Items.AutoHouse.Displayname
+		DisplayName: どこでもハウス
 	}
 
 	DoubleObsInstaBridgeProj: {
-		DisplayName: Items.DoubleObsidianInstabridge.Displayname
+		DisplayName: 黒曜石の二重即席架橋装置
 	}
 
 	GraveBuster: {
-		DisplayName: Items.GraveBuster.Displayname
+		DisplayName: 墓荒らし装置
 	}
 
 	HalfInstaProj: {
-		DisplayName: Items.HalfInstavator.Displayname
+		DisplayName: 即席ハーフヘルベーター
 	}
 
 	InstabridgeProj: {
-		DisplayName: Items.InstaBridge.Displayname
+		DisplayName: 即席架橋装置
 	}
 
 	InstaHouseVisual: {
@@ -3015,43 +3019,43 @@ Projectiles: {
 	}
 
 	LumberJaxeProjectile: {
-		DisplayName: Lumber Jaxe
+		DisplayName: ランバー・ジャックス
 	}
 
 	BridgeAtomizerProj: {
-		DisplayName: Bridge Atomizer
+		DisplayName: 架橋解体装置
 	}
 
 	AbominationnRocket: {
-		DisplayName: Styx Rocket
+		DisplayName: アボミネーションのロケット
 	}
 
 	CityBusterBomb: {
-		DisplayName: City Buster
+		DisplayName: シティ・バスター
 	}
 
 	GalacticReformerBomb: {
-		DisplayName: Galactic Reformer
+		DisplayName: 銀河改造装置
 	}
 
 	UniversalCollapseBomb: {
-		DisplayName: Universal Collapse
+		DisplayName: 宇宙崩壊装置
 	}
 
 	HerbFertilizerProjectile: {
-		DisplayName: Herb Fertilizer Projectile
+		DisplayName: ハーブの肥料
 	}
 
 	MiniObsInstabridgeProj: {
-		DisplayName: Mini Obsidian Instabridge
+		DisplayName: 小さな黒曜石の即席架橋装置
 	}
 
 	MiniObsInstaBridgeProj: {
-		DisplayName: Mini Obsidian Insta Bridge
+		DisplayName: 小さな黒曜石の即席架橋装置
 	}
 
 	ObsidianWreckingBallProj: {
-		DisplayName: Obsidian Wrecking Ball
+		DisplayName: 黒曜石の鉄球
 	}
 }
 
@@ -3599,7 +3603,7 @@ MessageInfo: {
 	CancelEvent: 襲撃者は去っていった！
 	CancelPumpkinMoon: パンプキンムーンは沈んでいった...
 	CancelFrostMoon: フロストムーンは沈んでいった...
-	CancelEclipse: 日食は起きていない！
+	CancelEclipse: 日食は無かったことにされた！
 	CancelBloodMoon: ブラッドムーンは沈んでいった...
 	CancelWindyDay: 風が止んだ！
 	CancelOOA: オールドワンズ・アーミーが撤退していく！
