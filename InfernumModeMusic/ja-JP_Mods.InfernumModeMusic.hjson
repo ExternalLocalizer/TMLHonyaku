@@ -1,8 +1,4 @@
-Projectiles: {
-	SoulDrivenHeadphonesProj: {
-		DisplayName: ソウルドリブンのヘッドホン
-	}
-}
+Projectiles.SoulDrivenHeadphonesProj.DisplayName: ソウルドリブンのヘッドホン
 
 Items: {
 	SoulDrivenHeadphones: {
@@ -13,6 +9,45 @@ Items: {
 			持っていると、わずかに神秘的な存在を感じられ、楽器が情熱的に演奏される音も聞こえてくる...
 			'''
 	}
+}
+
+HeadphonesText: {
+	1: 「{0}」を再生中！
+	2: ボス戦のBGMを「{0}」に設定！
+}
+
+BossName: {
+	// DO NOT change the - to any other symbol or the code that displays "Now playing X" won't work
+	TitleScreen: Sky After Rain - Infernum
+	KingSlime: Gelatinous Dynasty - キングスライム
+	EyeOfCthulhu: Seer of the Night - クトゥルフの目
+	EaterOfWorlds: Maw of the Corruption - イーターオブワールド
+	BrainOfCthulhu: Intellect of the Crimson - クトゥルフの脳
+	QueenBee: Royal Retaliation - 女王蜂
+	Skeletron: Warden of the Damned - スケルトロン
+	WallOfFlesh: One's Ending, Another's Beginning - ウォールオブフレッシュ
+	Minibosses: Misanthropic Encounters - ミニボス
+	QueenSlime: Crowned before One's End - クイーンスライム
+	MechBosses: Inferior Fabrications - メカボス三体
+	Plantera: Floral Animosity - プランテラ
+	Golem: Icon of the Sun - ゴーレム
+	DukeFishron: Razorblade Typhoon - デュークフィッシュロン
+	EmpressOfLight: Shining Kaleidoscope - エンプレスオブライト
+	LunaticCultist: Eidolic Ancestry - 狂気の崇拝者
+	BereftVassal: Duel for a Lost Kingdom - 遺された臣下
+	MoonLord: The End of an Olden Era - ムーンロード
+	PrimordialWyrm: Vocitus Terminus - 原初の竜
+	ExoMechsOld: Inferior Fabrications (Exo Remix) - エクソメカ
+	ExoMechs: Catastrophic Fabrications - エクソメカ
+	ExoMechsAlt: Zenith Fabrications - エクソメカ
+	Draedon: Their Fabricator - ドレイドン
+	Calamitas: Scars of Calamity - カラミタス
+	StormBeforeDawn: Storm Before Dawn - Infernum
+}
+
+Errors: {
+	1: エラー：関数名が指定されていません。第1引数に関数名を指定してください。
+	2: エラー：第1引数には文字列で関数名を指定してください。
 }
 
 Configs: {
@@ -100,7 +135,7 @@ Configs: {
 		}
 
 		OverrideDukeFishronTheme: {
-			Label: デュークフィシュロン
+			Label: デュークフィッシュロン
 			Tooltip: 有効にすると、「Razorblade Monsoon」が再生されます。
 		}
 
@@ -150,7 +185,6 @@ Configs: {
 		}
 	}
 }
-
 
 MusicDisplay: {
 	AdultEidolonWyrm: {
@@ -213,6 +247,11 @@ MusicDisplay: {
 		Author: by PinpinNeon
 	}
 
+	Dreadnautilus: {
+		DisplayName: Misanthropic Encounters (Dreadnautilus Variant)
+		Author: by PinpinNeon
+	}
+
 	MoonLord: {
 		DisplayName: The End Of An Olden Era
 		Author: by PinpinNeon
@@ -248,6 +287,11 @@ MusicDisplay: {
 		Author: by PinpinNeon
 	}
 
+	ExoMechBossesOld: {
+		DisplayName: Inferior Fabrications (Exo Remix)
+		Author: by PinpinNeon
+	}
+
 	ExoMechBosses: {
 		DisplayName: Catastrophic Fabrications
 		Author: by PinpinNeon
@@ -255,6 +299,11 @@ MusicDisplay: {
 
 	ZenithFabrications: {
 		DisplayName: Zenith Fabrications
+		Author: by PinpinNeon
+	}
+
+	BereftVassal: {
+		DisplayName: Duel for a Lost Kingdom
 		Author: by PinpinNeon
 	}
 
@@ -268,4 +317,3 @@ MusicDisplay: {
 		Author: by PinpinNeon
 	}
 }
-
