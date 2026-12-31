@@ -26,7 +26,7 @@ SetBonus: {
 		水銀加速の持続時間が2倍になる
 		水銀中毒の持続時間を半分にする
 		'''
-	QuartzArmor: 鞭の攻撃速度が35%上昇し、射程が35%伸びる
+	QuartzArmor: 鞭の攻撃速度が35%上昇し、鞭の射程が35%伸びる
 	OnyxRobeWizard:
 		'''
 		2 防御力
@@ -225,7 +225,7 @@ Buffs: {
 
 	FlaskofMercury: {
 		DisplayName: 水銀付与
-		Description: 近接攻撃と鞭で水銀中毒を与える
+		Description: 近接攻撃と鞭攻撃で水銀中毒を与える
 	}
 
 	FreezingWater: {
@@ -393,17 +393,17 @@ Items: {
 
 	GeodeChestplate: {
 		DisplayName: ジオードの胸当て
-		Tooltip: ミニオンスロットを1つ追加
+		Tooltip: 召喚できるミニオンの数が1体増える
 	}
 
 	GeodeHelmet: {
 		DisplayName: ジオードの兜
-		Tooltip: ミニオンスロットを1つ追加
+		Tooltip: 召喚できるミニオンの数が1体増える
 	}
 
 	GeodeLeggings: {
 		DisplayName: ジオードのすね当て
-		Tooltip: ミニオンスロットを1つ追加
+		Tooltip: 召喚できるミニオンの数が1体増える
 	}
 
 	Geode: {
@@ -517,7 +517,7 @@ Items: {
 
 	LargeOnyx: {
 		DisplayName: 大きなオニキス
-		Tooltip: 争奪戦で使用する宝石。死亡するとその場にドロップする
+		Tooltip: 争奪戦に使用する宝石。死亡時にその場に落とす
 	}
 
 	OnyxHook: {
@@ -588,7 +588,6 @@ Items: {
 		DisplayName: ジェムフォージ
 		Tooltip:
 			'''
-			通常のかまどで作成できるアイテムに加え、
 			アルケライトを製錬でき、
 			深淵に関するアイテムを作成できる
 			'''
@@ -616,7 +615,7 @@ Items: {
 
 	OnyxGemLock: {
 		DisplayName: オニキスの錠
-		Tooltip: <right>で大きなオニキスを着脱し、オンオフを切り替える
+		Tooltip: <right>で大きなオニキスを着脱
 	}
 
 	PetrifiedWood: {
@@ -749,7 +748,7 @@ Items: {
 
 	DiamondBolt: {
 		DisplayName: ダイアモンドボルト
-		Tooltip: 地形に当たると跳ね返り、たくさんの敵を貫通する
+		Tooltip: 地形に当たると跳ね返り、敵をたくさん貫通する
 	}
 
 	LivingShadowStaff: {
@@ -1016,7 +1015,7 @@ Items: {
 		DisplayName: 耐水銀タックルバッグ
 		Tooltip:
 			'''
-			釣り糸が切られなくなり、餌を消費しにくくなり、フィッシング・パワーが10上昇する
+			釣り糸を切られなくなり、餌を消費しにくくなり、フィッシング・パワーが10向上する
 			水銀で釣りができる
 			'''
 	}
@@ -1098,7 +1097,7 @@ Items: {
 		Tooltip:
 			'''
 			耳を澄ますと儀式的な詠唱が聞こえてくる
-			使用すると深淵にテレポートできる
+			使用すると深淵に行ける
 			'''
 	}
 
@@ -1107,7 +1106,7 @@ Items: {
 		Tooltip:
 			'''
 			全ての情報を表示する
-			使用すると深淵にテレポートする
+			使用すると深淵に行ける
 			<right>で行き先を切り替える
 			「耳を澄ますと車両保険がナントカって聞こえてくる」
 			'''
@@ -1524,7 +1523,7 @@ Items: {
 		DisplayName: 苔の浮き（水銀）
 		Tooltip:
 			'''
-			フィッシング・パワーが10上昇する
+			フィッシング・パワーが10向上する
 			浮きが光るようになる
 			'''
 	}
@@ -1745,7 +1744,7 @@ Items: {
 
 	QuartzLeggings: {
 		DisplayName: 石英のレギンス
-		Tooltip: ミニオンスロットを1つ追加
+		Tooltip: 召喚できるミニオンの数が1体増える
 	}
 
 	QuartzWinterCoat: {
@@ -2165,7 +2164,7 @@ Liquids.Quicksilver.MapEntry: 水銀
 
 ItemTooltip.TerrasparkBoots:
 	'''
-	氷の上ですべらなくなり、飛行と超高速走行ができ、
+	氷上で滑らなくなり、飛行と超高速走行が可能
 	移動速度が8%上昇
 	水、蜂蜜、溶岩、シマー、水銀の上を歩行可能
 	燃えるブロックと有毒なブロックのダメージを無効化

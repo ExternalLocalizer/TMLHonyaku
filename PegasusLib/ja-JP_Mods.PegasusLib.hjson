@@ -226,13 +226,13 @@ StackableAccessory.Tooltip: スタック可能
 SecretTitle: Terraria: 今ならウマフリー0%！
 
 ItemTooltip: {
-	FlaskofVenom: 近接攻撃と鞭の攻撃で[buffhint:Venom]を与える
-	FlaskofCursedFlames: 近接攻撃と鞭の攻撃で[buffhint/dn呪炎:CursedInferno]を与える
-	FlaskofFire: 近接攻撃と鞭の攻撃で[buffhint/dn炎上:OnFire]を与える
-	FlaskofGold: 近接攻撃と鞭の攻撃で敵に[buffhint/dn強欲:Midas]を与え、ドロップするコインを増やす
-	FlaskofIchor: 近接攻撃と鞭の攻撃で[buffhint/dn敵の防御減少:Ichor]を与える
-	FlaskofNanites: 近接攻撃と鞭の攻撃で[buffhint/dn混乱:Confused]させる
-	FlaskofPoison: 近接攻撃と鞭の攻撃で[buffhint/dn毒:Poisoned]を与える
+	FlaskofVenom: 近接攻撃と鞭攻撃で[buffhint:Venom]を与える
+	FlaskofCursedFlames: 近接攻撃と鞭攻撃で[buffhint/dn呪炎:CursedInferno]を与える
+	FlaskofFire: 近接攻撃と鞭攻撃で[buffhint/dn炎上:OnFire]を与える
+	FlaskofGold: 近接攻撃と鞭攻撃で敵に[buffhint/dn強欲:Midas]を与え、ドロップするコインを増やす
+	FlaskofIchor: 近接攻撃と鞭攻撃で[buffhint/dn敵の防御減少:Ichor]を与える
+	FlaskofNanites: 近接攻撃と鞭攻撃で[buffhint/dn混乱:Confused]させる
+	FlaskofPoison: 近接攻撃と鞭攻撃で[buffhint/dn毒:Poisoned]を与える
 	VenomArrow: 敵に[buffhint:Venom]を与える
 	VenomBullet: 敵に[buffhint:Venom]を与える
 	NanoBullet: 敵を[buffhint/dn混乱:Confused]させ、壁に当たると跳ね返る
@@ -281,7 +281,8 @@ ArmorSetBonus: {
 	HuntressTier3:
 		'''
 		召喚できるセントリーの数が増える
-		爆発罠を大幅に[buffhint/dn :Oiled]強化する
+		爆発罠を大幅に強化し、敵に[buffhint/dnオイル:Oiled]を与えるようになる
+		オイル状態の敵は炎上による被ダメージが増加する
 		'''
 }
 

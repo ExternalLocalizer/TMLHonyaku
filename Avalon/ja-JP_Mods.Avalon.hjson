@@ -614,7 +614,7 @@ SetBonuses: {
 	Aeroforce:
 		'''
 		空の祝福を受ける
-		ミニオンスロットを1つ追加
+		召喚できるミニオンの数が1体増える
 		ミニオンが敵にダメージを与えたとき、空の記章をドロップすることがある
 		'''
 	Xanthophyte:
@@ -696,7 +696,7 @@ TooltipEdits: {
 	EvilPickaxe: ロジウム、オスミウム、イリジウムを採掘できる
 	FishingLine:
 		'''
-		釣り糸が切られなくなる
+		釣り糸を切られなくなる
 		衣装スロットでも機能する
 		'''
 	Blowpipes: 吹き筒と併用して使う
@@ -1006,7 +1006,7 @@ Items: {
 		Tooltip:
 			'''
 			召喚ダメージが6%増加
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			[c/C39FDD:[10周年記念コンテスト受賞者 - Crabby][c/C39FDD:]]
 			'''
 	}
@@ -1016,7 +1016,7 @@ Items: {
 		Tooltip:
 			'''
 			召喚ダメージが10%増加
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			[c/C39FDD:[10周年記念コンテスト受賞者 - Crabby][c/C39FDD:]]
 			'''
 	}
@@ -1035,7 +1035,7 @@ Items: {
 		DisplayName: シャドウフォン (スポーンポイント)
 		Tooltip:
 			'''
-			全ての情報を表示する
+			すべての情報を表示する
 			使用するとスポーンポイントに戻る
 			<right>で行き先を切り替える
 			'''
@@ -1045,7 +1045,7 @@ Items: {
 		DisplayName: シャドウフォン (地表)
 		Tooltip:
 			'''
-			全ての情報を表示する
+			すべての情報を表示する
 			使用すると地表に行ける
 			横の位置は変わらない
 			<right>で行き先を切り替える
@@ -1056,8 +1056,8 @@ Items: {
 		DisplayName: シャドウフォン (海)
 		Tooltip:
 			'''
-			全ての情報を表示する
-			使用すると左右どちらかの海にテレポートする
+			すべての情報を表示する
+			使用すると海に行ける
 			<right>で行き先を切り替える
 			'''
 	}
@@ -1066,8 +1066,8 @@ Items: {
 		DisplayName: シャドウフォン (地下世界)
 		Tooltip:
 			'''
-			全ての情報を表示する
-			使用すると地下世界にテレポートする
+			すべての情報を表示する
+			使用すると地下世界に行ける
 			<right>で行き先を切り替える
 			'''
 	}
@@ -1076,8 +1076,8 @@ Items: {
 		DisplayName: シャドウフォン (荒野)
 		Tooltip:
 			'''
-			全ての情報を表示する
-			使用するとジャングルかサバンナにテレポートする
+			すべての情報を表示する
+			使用するとジャングルかサバンナに行ける
 			<right>で行き先を切り替える
 			'''
 	}
@@ -1086,7 +1086,7 @@ Items: {
 		DisplayName: シャドウフォン (ランダム)
 		Tooltip:
 			'''
-			全ての情報を表示する
+			すべての情報を表示する
 			使用するとランダムな場所にテレポートする
 			<right>で行き先を切り替える
 			'''
@@ -1096,8 +1096,8 @@ Items: {
 		DisplayName: シャドウフォン (現スポーンポイント)
 		Tooltip:
 			'''
-			全ての情報を表示する
-			使用すると現在のスポーン地点に戻る
+			すべての情報を表示する
+			使用すると現在のスポーンポイントに戻る
 			<right>で行き先を切り替える
 			'''
 	}
@@ -1106,8 +1106,8 @@ Items: {
 		DisplayName: シャドウフォン (ダンジョン)
 		Tooltip:
 			'''
-			全ての情報を表示する
-			使用するとダンジョンにテレポートする
+			すべての情報を表示する
+			使用するとダンジョンに行ける
 			<right>で行き先を切り替える
 			'''
 	}
@@ -1259,17 +1259,17 @@ Items: {
 
 	LargePeridot: {
 		DisplayName: 大きなペリドット
-		Tooltip: 争奪戦で使用する宝石。死亡するとその場にドロップする
+		Tooltip: 争奪戦に使用する宝石。死亡時にその場に落とす
 	}
 
 	LargeTourmaline: {
 		DisplayName: 大きなトルマリン
-		Tooltip: 争奪戦で使用する宝石。死亡するとその場にドロップする
+		Tooltip: 争奪戦に使用する宝石。死亡時にその場に落とす
 	}
 
 	LargeZircon: {
 		DisplayName: 大きなジルコン
-		Tooltip: 争奪戦で使用する宝石。死亡するとその場にドロップする
+		Tooltip: 争奪戦に使用する宝石。死亡時にその場に落とす
 	}
 
 	Blackberry: {
@@ -1690,17 +1690,17 @@ Items: {
 
 	BronzeWatch: {
 		DisplayName: 青銅の時計
-		Tooltip: ゲーム内の時刻を表示（1時間単位）
+		Tooltip: ゲーム内時刻を表示（1時間単位）
 	}
 
 	ZincWatch: {
 		DisplayName: 亜鉛の時計
-		Tooltip: ゲーム内の時刻を表示（30分単位）
+		Tooltip: ゲーム内時刻を表示（30分単位）
 	}
 
 	BismuthWatch: {
 		DisplayName: ビスマスの時計
-		Tooltip: ゲーム内の時刻を表示（1分単位）
+		Tooltip: ゲーム内時刻を表示（1分単位）
 	}
 
 	SixSidedDie: {
@@ -1713,7 +1713,7 @@ Items: {
 		Tooltip:
 			'''
 			最大スタミナが90増加
-			スタミナがなくなるとスタミナポーションを自動で使用する
+			スタミナポーションを自動で使用してくれる
 			'''
 	}
 
@@ -2486,10 +2486,7 @@ Items: {
 
 	BloodBarrage: {
 		DisplayName: ブラッドバラージ
-		Tooltip:
-			'''
-			<right>でライフを80消費して強化する
-			'''
+		Tooltip: <right>でライフを80消費して強化する
 	}
 
 	Beak: {
@@ -2733,7 +2730,7 @@ Items: {
 
 	GPSPotion: {
 		DisplayName: GPSポーション
-		Tooltip: 一時的に現在位置と時刻がわかる
+		Tooltip: 一時的に現在位置と時刻を表示する
 	}
 
 	InvincibilityPotion: {
@@ -2852,7 +2849,7 @@ Items: {
 
 	AdvCratePotion: {
 		DisplayName: 箱のエリクサー
-		Tooltip: 箱を釣り上げる確率が上昇する
+		Tooltip: 箱を釣り上げやすくなる
 	}
 
 	AdvAuraPotion: {
@@ -2877,12 +2874,12 @@ Items: {
 
 	AdvFishingPotion: {
 		DisplayName: 釣りのエリクサー
-		Tooltip: フィッシング・パワーが上昇する 
+		Tooltip: フィッシング・パワーが向上する
 	}
 
 	AdvFlipperPotion: {
 		DisplayName: 遊泳のエリクサー
-		Tooltip: 液体内を素早く移動できる
+		Tooltip: 液体の中を速く泳げる
 	}
 
 	AdvForceFieldPotion: {
@@ -2976,18 +2973,18 @@ Items: {
 	}
 
 	AdvMiningPotion: {
-		DisplayName: 採掘のエリクサー
+		DisplayName: 掘削のエリクサー
 		Tooltip: 採掘速度が上昇
 	}
 
 	AdvNightOwlPotion: {
 		DisplayName: 夜目のエリクサー
-		Tooltip: 暗くても視界が利くようになる
+		Tooltip: 暗視能力の向上
 	}
 
 	AdvObsidianSkinPotion: {
 		DisplayName: 黒曜石の肌のエリクサー
-		Tooltip: 溶岩のダメージを無効化
+		Tooltip: 溶岩耐性が付く
 	}
 
 	AdvRagePotion: {
@@ -2996,7 +2993,7 @@ Items: {
 	}
 
 	AdvRegenerationPotion: {
-		DisplayName: 自然回復のエリクサー
+		DisplayName: 自然回復エリクサー
 		Tooltip: ライフ自然回復を増進
 	}
 
@@ -3022,7 +3019,7 @@ Items: {
 
 	AdvSonarPotion: {
 		DisplayName: 魚探知のエリクサー
-		Tooltip: 釣り針に食いついたものがわかる
+		Tooltip: 食いついた魚を見抜く
 	}
 
 	AdvSpelunkerPotion: {
@@ -3042,7 +3039,7 @@ Items: {
 
 	AdvSummoningPotion: {
 		DisplayName: 召喚のエリクサー
-		Tooltip: ミニオンスロットを2つ追加 
+		Tooltip: 召喚できるミニオンの数が2体増える 
 	}
 
 	AdvSupersonicPotion: {
@@ -4007,7 +4004,7 @@ Items: {
 		Tooltip:
 			'''
 			空中での機動性が大幅に上昇
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			'''
 	}
 
@@ -4645,7 +4642,7 @@ Items: {
 
 	FlaskOfPathogens: {
 		DisplayName: 病原体のフラスコ
-		Tooltip: 近接攻撃と鞭の攻撃で病原体を与える
+		Tooltip: 近接攻撃と鞭攻撃で病原体を与える
 	}
 
 	PurpleHaze: {
@@ -5364,17 +5361,17 @@ Items: {
 
 	PeridotGemLock: {
 		DisplayName: ペリドットの錠
-		Tooltip: 右クリックで大きなペリドットを着脱し、オンオフを切り替える
+		Tooltip: 右クリックで大きなペリドットを着脱
 	}
 
 	TourmalineGemLock: {
 		DisplayName: トルマリンの錠
-		Tooltip: 右クリックで大きなトルマリンを着脱し、オンオフを切り替える
+		Tooltip: 右クリックで大きなトルマリンを着脱
 	}
 
 	ZirconGemLock: {
 		DisplayName: ジルコンの錠
-		Tooltip: 右クリックで大きなジルコンを着脱し、オンオフを切り替える
+		Tooltip: 右クリックで大きなジルコンを着脱
 	}
 
 	BrownTorch: {
@@ -5399,7 +5396,7 @@ Items: {
 
 	PathogenTorch: {
 		DisplayName: 病原体のたいまつ
-		Tooltip: 水中に設置できる
+		Tooltip: 水中に設置可能
 	}
 
 	AmberChest: {
@@ -5529,12 +5526,12 @@ Items: {
 
 	ContagionCampfire: {
 		DisplayName: 伝染のキャンプファイア
-		Tooltip: 近くに設置するとライフ自然回復が増進
+		Tooltip: キャンプファイアの近くではライフ自然回復が増進
 	}
 
 	PathogenCampfire: {
 		DisplayName: 病原体のキャンプファイア
-		Tooltip: 近くに設置するとライフ自然回復が増進
+		Tooltip: キャンプファイアの近くではライフ自然回復が増進
 	}
 
 	ClearCutter: {
@@ -5759,10 +5756,7 @@ Items: {
 
 	Longbone: {
 		DisplayName: ロングボーン
-		Tooltip:
-			'''
-			矢が敵か地形に当たると爆発し、跳ね返るアクアフレイムボールをばら撒く
-			'''
+		Tooltip: 矢が敵か地形に当たると爆発し、跳ね返るアクアフレイムボールをばら撒く
 	}
 
 	MoonlightLongbow: {
@@ -5772,10 +5766,7 @@ Items: {
 
 	Moonforce: {
 		DisplayName: ムーンフェンス
-		Tooltip:
-			'''
-			月のエネルギーが矢に力を与える
-			'''
+		Tooltip: 月のエネルギーが矢に力を与える
 	}
 
 	Longbow: {
@@ -5849,10 +5840,7 @@ Items: {
 
 	CaesiumForge: {
 		DisplayName: セシウムのかまど
-		Tooltip:
-			'''
-			高性能な鉱石の製錬に使用する
-			'''
+		Tooltip: 強力な鉱石の精錬に使用する
 	}
 
 	CaesiumMace: {
@@ -6553,7 +6541,7 @@ Items: {
 
 	FleshPants: {
 		DisplayName: 肉のパンツ
-		Tooltip: ミニオンスロットを2つ追加
+		Tooltip: 召喚できるミニオンの数が2体増える
 	}
 
 	VisionPotion: {
@@ -6685,18 +6673,12 @@ Items: {
 
 	NaquadahAnvil: {
 		DisplayName: ナクアダの金床
-		Tooltip:
-			'''
-			ミスリル、オリハルコン、ナクアダ、アダマンタイト、チタン、トロキシニウムのインゴットからアイテムを作成できる
-			'''
+		Tooltip: ミスリル、オリハルコン、ナクアダ、アダマンタイト、チタン、トロキシニウムのアイテムを作成可能
 	}
 
 	TroxiniumForge: {
 		DisplayName: トロキシニウムのかまど
-		Tooltip:
-			'''
-			アダマンタイト、チタン、トロキシニウムの鉱石の製錬に使用する
-			'''
+		Tooltip: アダマンタイト、チタン、トロキシニウムの製錬に使用する
 	}
 
 	DurataniumChainsaw: {
@@ -7084,7 +7066,7 @@ Items: {
 			'''
 			召喚ダメージが17%増加
 			ミニオンの攻撃のノックバックが増加
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			'''
 	}
 
@@ -7092,7 +7074,7 @@ Items: {
 		DisplayName: ピグミーの盾
 		Tooltip:
 			'''
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			ノックバックを無効化
 			'''
 	}
@@ -7101,7 +7083,7 @@ Items: {
 		DisplayName: ディオニュソスのアミュレット
 		Tooltip:
 			'''
-			ミニオンスロットを2つ追加
+			召喚できるミニオンの数が2体増える
 			召喚ダメージが8%増加
 			敵の防御力を5無視する
 			ノックバックを無効化
@@ -7271,8 +7253,7 @@ Items: {
 		DisplayName: 回復の指輪
 		Tooltip:
 			'''
-			マナがなくなるとマナポーションを、
-			スタミナがなくなるとスタミナポーションを自動的に使用する
+			マナポーションとスタミナポーションを自動で使用してくれる
 			最大スタミナが60増加
 			ライフ回復アイテムの再使用時間が短縮される
 			ライフ、マナ、スタミナの自然回復を増進
@@ -7448,7 +7429,7 @@ Items: {
 		Tooltip:
 			'''
 			マナ消費量が30%減少
-			ミニオンスロットを12個追加
+			召喚できるミニオンの数が12体増える
 			最大マナが800増加
 			'''
 	}
@@ -7467,7 +7448,7 @@ Items: {
 		Tooltip:
 			'''
 			被ダメージを5%軽減し、落下ダメージを無効化
-			スライム系から攻撃されない
+			スライム系から攻撃を受けない
 			'''
 	}
 
@@ -7524,7 +7505,6 @@ Items: {
 			七段ジャンプが可能
 			ジャンプ高度が上昇し、落下ダメージを無効化
 			翼を装備している場合、追加ジャンプ回数を飛行時間に変換する
-			運が増加
 			'''
 	}
 
@@ -7535,7 +7515,6 @@ Items: {
 			二段ジャンプが可能
 			ジャンプ高度が上昇し、落下ダメージを無効化
 			翼を装備している場合、追加ジャンプ回数を飛行時間に変換する
-			運が増加
 			'''
 	}
 
@@ -7595,7 +7574,7 @@ Items: {
 		DisplayName: 古代のすね当て
 		Tooltip:
 			'''
-			ミニオンスロットを6つ追加
+			召喚できるミニオンの数が6体増える
 			最大マナが100増加
 			'''
 	}
@@ -7654,7 +7633,7 @@ Items: {
 
 	SwimmingScroll: {
 		DisplayName: 泳ぎの巻物
-		Tooltip: スタミナを消費して液体内で無限にジャンプできる
+		Tooltip: スタミナを消費して泳げるようになる
 	}
 
 	EggCannon: {
@@ -8060,7 +8039,7 @@ Items: {
 		Tooltip:
 			'''
 			マナ消費量が20%減少し、最大マナが40増加
-			マナがなくなるとマナポーションを自動的に使用する
+			マナポーションを自動で使用してくれる
 			魔法ダメージが15%増加
 			'''
 	}
@@ -8081,7 +8060,6 @@ Items: {
 			二段ジャンプが可能
 			ジャンプ高度が上昇し、落下ダメージを無効化
 			翼を装備している場合、追加ジャンプ回数を飛行時間に変換する
-			運が増加
 			「他人を不快な気持ちにさせるかもしれない」
 			'''
 	}
@@ -8120,10 +8098,7 @@ Items: {
 
 	CloakofAssists: {
 		DisplayName: 支援のクローク
-		Tooltip:
-			'''
-			ダメージを受けると蜂を放ち、星と雷が落ち、移動速度が上昇
-			'''
+		Tooltip: ダメージを受けると蜂を放ち、星と雷が落ち、移動速度が上昇
 	}
 
 	LightninginaBottle: {
@@ -8186,7 +8161,7 @@ Items: {
 		DisplayName: ゴブリンのツールベルト
 		Tooltip:
 			'''
-			ブロックの設置範囲が2広がり、現在位置と時刻を表示する
+			ブロックの設置範囲が2マス広がり、現在位置と時刻を表示する
 			どこでも作業台と修理屋の工作台が必要なものを作成できる
 			'''
 	}
@@ -8402,7 +8377,7 @@ Items: {
 		Tooltip:
 			'''
 			召喚ダメージが4%増加
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			'''
 	}
 
@@ -8411,7 +8386,7 @@ Items: {
 		Tooltip:
 			'''
 			召喚ダメージが4%増加
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			'''
 	}
 
@@ -8420,7 +8395,7 @@ Items: {
 		Tooltip:
 			'''
 			召喚ダメージが4%増加
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			'''
 	}
 
@@ -8663,10 +8638,9 @@ Items: {
 			'''
 			採掘速度が25%上昇
 			ブロックと壁の設置速度が上昇
-			ブロックの設置範囲と道具の届く範囲が3広がる
+			ブロックの設置範囲と道具の届く範囲が3マス広がる
 			アイテムの取得範囲が広がる
-			物を設置した際、ペンキやコーティングを所持しているなら、
-			それを消費して自動で塗ってくれる
+			設置した物に自動で塗装やコーティングをする
 			上入力を続けている間、高い位置に移動できる
 			空中や溶岩の中にブロックや壁を設置できるようになる
 			'''
@@ -8813,7 +8787,7 @@ Items: {
 
 	AdvArtilleryPotion: {
 		DisplayName: 大砲のエリクサー
-		Tooltip: セントリースロットを2つ追加
+		Tooltip: 召喚できるセントリーの数が2体増える
 	}
 
 	AdvAssassinPotion: {
@@ -9240,7 +9214,7 @@ Items: {
 		Tooltip:
 			'''
 			魔法ダメージが12%減少するが、マナ消費量が8%減少
-			マナがなくなるとマナポーションを自動的に使用する
+			マナポーションを自動で使用してくれる
 			マナ酔いを無効化する
 			'''
 	}
@@ -9264,7 +9238,7 @@ Items: {
 		DisplayName: 建築家のツールベルト
 		Tooltip:
 			'''
-			ブロックの設置範囲と道具の届く範囲が10広がる
+			ブロックの設置範囲と道具の届く範囲が10マス広がる
 			ブロックと壁の設置速度が上昇
 			現在位置と時刻を表示する
 			どこでも作業台、修理屋の工作台、かまど、金床が必要なものを作成できる
@@ -10006,7 +9980,7 @@ Items: {
 		DisplayName: 耐酸タックルバッグ
 		Tooltip:
 			'''
-			釣り糸が切られなくなり、餌を消費しにくくなり、フィッシング・パワーが10上昇する
+			釣り糸を切られなくなり、餌を消費しにくくなり、フィッシング・パワーが10向上する
 			溶岩と酸で釣りができる
 			'''
 	}
@@ -11098,7 +11072,7 @@ Buffs: {
 	}
 
 	AdvEndurance: {
-		DisplayName: 強化耐久
+		DisplayName: 強化忍耐
 		Description: 被ダメージを15%軽減
 	}
 
@@ -11113,7 +11087,7 @@ Buffs: {
 
 	AdvFishing: {
 		DisplayName: 強化釣り
-		Description: フィッシング・パワーが上昇する 
+		Description: フィッシング・パワーが向上する 
 	}
 
 	AdvFlipper: {
@@ -11212,7 +11186,7 @@ Buffs: {
 	}
 
 	AdvMining: {
-		DisplayName: 強化採掘
+		DisplayName: 強化掘削
 		Description: 採掘速度が35%上昇
 	}
 
@@ -11223,7 +11197,7 @@ Buffs: {
 
 	AdvObsidianSkin: {
 		DisplayName: 強化黒曜石の肌
-		Description: 溶岩のダメージを無効化
+		Description: 溶岩のダメージを無効化する
 	}
 
 	AdvRage: {
@@ -11232,7 +11206,7 @@ Buffs: {
 	}
 
 	AdvRegeneration: {
-		DisplayName: 強化再生
+		DisplayName: 強化ライフ自然回復増進
 		Description: ライフ自然回復を増進
 	}
 
@@ -11247,7 +11221,7 @@ Buffs: {
 	}
 
 	AdvShine: {
-		DisplayName: 強化発光
+		DisplayName: 強化光源
 		Description: 発光する
 	}
 
@@ -11258,7 +11232,7 @@ Buffs: {
 
 	AdvSonar: {
 		DisplayName: 強化ソナー
-		Description: 釣り針に食いついたものがわかる
+		Description: 釣り針に食いついているものが見える
 	}
 
 	AdvSpelunker: {
@@ -11282,7 +11256,7 @@ Buffs: {
 
 	AdvSummoning: {
 		DisplayName: 強化召喚
-		Description: ミニオンスロットを2つ追加 
+		Description: 召喚できるミニオンの数が2体増える 
 	}
 
 	AdvSupersonic: {
@@ -11421,7 +11395,7 @@ Buffs: {
 
 	ImbuePathogen: {
 		DisplayName: 病原体付与
-		Description: 近接攻撃と鞭で病原体を与える
+		Description: 近接攻撃と鞭攻撃で病原体を与える
 	}
 	IcySlowdown: {
 		DisplayName: 氷による減速
@@ -11579,7 +11553,7 @@ Buffs: {
 
 	AdvArtillery: {
 		DisplayName: 強化砲兵
-		Description: セントリースロットを2つ追加
+		Description: 召喚できるミニオンの数が2体増える
 	}
 
 	AdvAssassin: {

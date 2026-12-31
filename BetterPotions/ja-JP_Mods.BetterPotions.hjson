@@ -41,7 +41,7 @@ Buffs: {
 
 	LeapingBuff: {
 		DisplayName: 跳躍
-		Description: ジャンプ速度が50%上昇し、自動ジャンプができる
+		Description: ジャンプ速度が50%上昇し、オートジャンプが可能になる
 	}
 
 	OrichalcumskinBuff: {
@@ -131,7 +131,7 @@ Items: {
 
 	LeapingPotion: {
 		DisplayName: 跳躍のポーション
-		Tooltip: ジャンプ速度が50%上昇し、自動ジャンプができる
+		Tooltip: ジャンプ速度が50%上昇し、オートジャンプが可能になる
 	}
 
 	OrichalcumskinPotion: {
@@ -208,8 +208,8 @@ VanillaChanges: {
 	BuffManaRegeneration: 毎秒マナを4回復する
 	ObsidianSkinPotion: 燃えるブロック、溶岩、呪炎、霊液を無効化する
 	BuffObsidianSkin: 燃えるブロック、溶岩、呪炎、霊液を無効化する
-	SummoningPotion: ミニオンスロットとセントリースロットを1つ追加し、召喚ダメージが10%増加
-	BuffSummoning: ミニオンスロットとセントリースロットを1つ追加し、召喚ダメージが10%増加
+	SummoningPotion: 召喚できるミニオンとセントリーの数が1体増え、召喚ダメージが10%増加
+	BuffSummoning: 召喚できるミニオンとセントリーの数が1体増え、召喚ダメージが10%増加
 	BattlePotion: 敵の出現率と出現上限が100%上昇
 	BuffBattle: 敵の出現率と出現上限が100%上昇
 	CalmingPotion: 敵の出現率が17%低下し、出現上限が20%低下
@@ -217,7 +217,7 @@ VanillaChanges: {
 	CratePotion: 箱を釣り上げる確率が10%上昇
 	BuffCrate: 箱を釣り上げる確率が10%上昇
 	TrapsightPotion: 周囲の罠などの危険物が光って見える
-	BuffDangersense: 罠などの危険物が光って見える
+	BuffDangersense: 周囲の罠などの危険物が光って見える
 	FeatherfallPotion:
 		'''
 		落下速度が低下
@@ -229,17 +229,11 @@ VanillaChanges: {
 		上下入力で落下速度を調整できる
 		'''
 	FishingPotion: フィッシング・パワーが15向上する
-	BuffFishing: フィッシング・パワーが15上昇する
+	BuffFishing: フィッシング・パワーが15向上する
 	FlipperPotion: 液体内で素早く泳げるようになる
 	BuffFlipper: 液体内を素早く泳げる
-	GillsPotion:
-		'''
-		水中で呼吸できるようになる
-		'''
-	BuffGills:
-		'''
-		水中で呼吸できるようになる
-		'''
+	GillsPotion: 水中で呼吸できるようになる
+	BuffGills:水中で呼吸できるようになる
 	GravitationPotion:
 		'''
 		重力を制御できる
@@ -355,7 +349,7 @@ Configs: {
 
 		PotionChanges_Summoning: {
 			Label: "[i:2328] 召喚のポーションの変更"
-			Tooltip: 既存の効果に加え、セントリースロットを1つ追加し、召喚ダメージが10%増加するようになります
+			Tooltip: 既存の効果に加え、召喚できるセントリーの数が1体増え、召喚ダメージが10%増加するようになります
 		}
 
 		PotionsAdded_Grave: {
@@ -437,7 +431,7 @@ Configs: {
 			Label: "[i:BetterPotions/LeapingPotion] 跳躍のポーションを有効にする"
 			Tooltip:
 				'''
-				ジャンプ速度が50%上昇し、自動ジャンプができるようになります
+				ジャンプ速度が50%上昇し、オートジャンプが可能になります
 				瓶詰めの水、雲、プリンクルート、ウォータリーフで作成できます
 				'''
 		}

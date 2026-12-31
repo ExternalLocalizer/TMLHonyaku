@@ -925,31 +925,31 @@ Items: {
 	}
 
 	CobaltHood: {
-		SetBonus: ミニオンスロットを1つ追加
+		SetBonus: 召喚できるミニオンの数が1体増える
 		DisplayName: コバルトのフード
 		Tooltip:
 			'''
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			召喚ダメージが10%増加
 			'''
 	}
 
 	AdamantiteVisor: {
-		SetBonus: ミニオンスロットを1つ追加
+		SetBonus: 召喚できるミニオンの数が1体増える
 		DisplayName: アダマンタイトのバイザー
 		Tooltip:
 			'''
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			召喚ダメージが10%増加
 			'''
 	}
 
 	MythrilMask: {
-		SetBonus: ミニオンスロットを1つ追加
+		SetBonus: 召喚できるミニオンの数が1体増える
 		DisplayName: ミスリルの仮面
 		Tooltip:
 			'''
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			召喚ダメージが10%増加
 			'''
 	}
@@ -957,13 +957,13 @@ Items: {
 	OrichalcumVisor: {
 		SetBonus:
 			'''
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			花びらが攻撃対象に追加のダメージを与える
 			'''
 		DisplayName: オリハルコンのバイザー
 		Tooltip:
 			'''
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			召喚ダメージが10%増加
 			'''
 	}
@@ -971,13 +971,13 @@ Items: {
 	PalladiumHat: {
 		SetBonus:
 			'''
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			敵を攻撃すると、ライフ自然回復を大幅に増進
 			'''
 		DisplayName: パラジウムの帽子
 		Tooltip:
 			'''
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			召喚ダメージが10%増加
 			'''
 	}
@@ -985,13 +985,13 @@ Items: {
 	TitaniumHood: {
 		SetBonus:
 			'''
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			攻撃を命中させるとチタンの欠片の防護を生成
 			'''
 		DisplayName: チタンのフード
 		Tooltip:
 			'''
-			ミニオンスロットを1つ追加
+			召喚できるミニオンの数が1体増える
 			召喚ダメージが10%増加
 			'''
 	}
@@ -1486,7 +1486,7 @@ Items: {
 			無限飛行、超高速走行、氷の上で滑らない
 			飛行と空中での機動力を強化
 			移動速度が大きく上昇し、液体の上を歩ける
-			シマー中を無効化し、落下・燃えるブロック・溶岩のダメージを無効化
+			シマー中を無効化し、落下、燃えるブロック、溶岩のダメージを無効化
 			採掘速度とブロックと壁の配置速度が50%上昇
 			ブロックの配置範囲と道具が届く範囲が5マス広がる
 			アイテムの取得範囲が広がる
@@ -1494,6 +1494,7 @@ Items: {
 			それを消費して自動で塗ってくれる
 			ワイヤーが見えるようになる
 			ブロック設置時に距離と厚さを測れる
+			「どうやってこれを手に入れたの？」
 			'''
 		DisplayName: チートアクセサリ
 	}
@@ -1637,7 +1638,7 @@ Items: {
 		Tooltip:
 			'''
 			セントリーを召喚する
-			シャドウフレイムを与えるオーラを放つランタン
+			シャドウフレイムを与えるオーラを放つランタンを召喚する
 			'''
 		DisplayName: シャドウフレイムのランタン
 	}
@@ -1656,7 +1657,7 @@ Items: {
 		Tooltip:
 			'''
 			セントリーを召喚する
-			星を撃ち出す星を撃ち出す星
+			星を撃ち出す星を召喚する
 			'''
 		DisplayName: スターマーカー
 	}
@@ -1780,8 +1781,8 @@ Items: {
 		Tooltip:
 			'''
 			落下ダメージを無効化
-			氷系ブロックで滑らなくなる
-			薄氷の上に落ちても割れない
+			氷上で滑らなくなる
+			落下時に氷が壊れない
 			'''
 		DisplayName: 幸運のスケート靴
 	}
@@ -1791,8 +1792,8 @@ Items: {
 			'''
 			落下ダメージを無効化
 			燃えるブロックのダメージを無効化
-			氷系ブロックで滑らなくなる
-			薄氷の上に落ちても割れない
+			氷上で滑らなくなる
+			落下時に氷が壊れない
 			'''
 		DisplayName: 氷の黒曜石の蹄鉄
 	}
@@ -1801,8 +1802,9 @@ Items: {
 		Tooltip:
 			'''
 			燃えるブロックのダメージを無効化
-			氷系ブロックで滑らなくなる
-			薄氷の上に落ちても割れない
+			氷上で滑らなくなり、
+			氷上で滑らなくなる
+			落下時に氷が壊れない
 			'''
 		DisplayName: 氷のドクロ
 	}
@@ -1894,7 +1896,7 @@ Items: {
 			'''
 			魔法攻撃速度が12%上昇
 			マナ消費量が8%減少
-			マナがなくなるとマナポーションを自動的に使用する
+			マナポーションを自動で使用してくれる
 			'''
 	}
 
@@ -1915,7 +1917,7 @@ Items: {
 
 	CheatDeathRay: {
 		DisplayName: チートデスレイ
-		Tooltip: ""
+		Tooltip: 「どうやってこれを手に入れたの？」
 	}
 
 	EndlessBaitBag: {
@@ -1937,7 +1939,7 @@ Items: {
 		DisplayName: 魔法の潜水具
 		Tooltip:
 			'''
-			水・溶岩・蜂蜜・シマーの上を歩行できる
+			水、溶岩、蜂蜜、シマーの上を歩行できる
 			水中を泳ぐのが上手くなり、息が長く保つ
 			とても微弱な光を放ち、水の中でより鮮やかに光る
 			溶岩のダメージを7秒間無効化
@@ -1952,7 +1954,7 @@ Items: {
 			'''
 			魔法攻撃速度が12%上昇
 			マナ消費量が8%減少
-			マナがなくなるとマナポーションを自動的に使用する
+			マナポーションを自動で使用してくれる
 			マナスターの取得範囲が広がる
 			'''
 	}
@@ -1966,6 +1968,207 @@ Items: {
 			20%の確率で弾薬を消費しない
 			「あらゆる国で禁止されている」
 			'''
+	}
+
+	LihzahrdLohckBohx: {
+		DisplayName: リザードの鍵付き箱
+		Tooltip:
+			'''
+			右クリックで開く
+			寺院の鍵が必要
+			'''
+	}
+
+	CorruptionLockBox: {
+		DisplayName: 不浄の鍵付き箱
+		Tooltip:
+			'''
+			右クリックで開く
+			不浄の鍵が必要
+			'''
+	}
+
+	CrimsonLockBox: {
+		DisplayName: 真紅の鍵付き箱
+		Tooltip:
+			'''
+			右クリックで開く
+			真紅の鍵が必要
+			'''
+	}
+
+	DesertLockBox: {
+		DisplayName: 砂漠の鍵付き箱
+		Tooltip:
+			'''
+			右クリックで開く
+			砂漠の鍵が必要
+			'''
+	}
+
+	HallowedLockBox: {
+		DisplayName: 聖域の鍵付き箱
+		Tooltip:
+			'''
+			右クリックで開く
+			聖域の鍵が必要
+			'''
+	}
+
+	IceLockBox: {
+		DisplayName: 氷の鍵付き箱
+		Tooltip:
+			'''
+			右クリックで開く
+			氷の鍵が必要
+			'''
+	}
+
+	JungleLockBox: {
+		DisplayName: ジャングルの鍵付き箱
+		Tooltip:
+			'''
+			右クリックで開く
+			ジャングルの鍵が必要
+			'''
+	}
+
+	CheatCannon: {
+		DisplayName: チートキャノン
+		Tooltip: 「どうやってこれを手に入れたの？」
+	}
+
+	UnderworldKey: {
+		DisplayName: 地下世界の鍵
+		Tooltip: ダンジョンにある地下世界の宝箱を開けるのに使う
+	}
+
+	UnderworldChest: {
+		DisplayName: 地下世界の宝箱
+		Tooltip: ""
+	}
+
+	UnderworldLockBox: {
+		DisplayName: 地下世界の鍵付き箱
+		Tooltip:
+			'''
+			右クリックで開く
+			地下世界の鍵が必要
+			'''
+	}
+
+	NeptunesTrident: {
+		DisplayName: 海神のトライデント
+		Tooltip: 水を落とし、敵地形に当たると爆発する水のオーブを発射する
+	}
+
+	Gigaflare: {
+		DisplayName: ギガフレア
+		Tooltip: 25%の確率で照明弾を消費しない
+	}
+
+	OceanKey: {
+		DisplayName: 海の鍵
+		Tooltip: ダンジョンにある海の宝箱を開けるのに使う
+	}
+
+	OceanLockBox: {
+		DisplayName: 海の鍵付き箱
+		Tooltip:
+			'''
+			右クリックで開く
+			海の鍵が必要
+			'''
+	}
+
+	OceanChest: {
+		DisplayName: 海の宝箱
+		Tooltip: ""
+	}
+
+	BrimstoneBlaster: {
+		DisplayName: ブリムストーンブラスター
+		Tooltip: 弾丸を地形に張り付く地獄の炎に変換する
+	}
+
+	WoodenAxeAsh: {
+		DisplayName: アッシュウッドの斧
+		Tooltip: ""
+	}
+
+	WoodenAxeBoreal: {
+		DisplayName: ボーリアルウッドの斧
+		Tooltip: ""
+	}
+
+	WoodenAxeEbonwood: {
+		DisplayName: エボンウッドの斧
+		Tooltip: ""
+	}
+
+	WoodenAxeMahogany: {
+		DisplayName: マホガニーの斧
+		Tooltip: ""
+	}
+
+	WoodenAxePalm: {
+		DisplayName: ヤシの木の斧
+		Tooltip: ""
+	}
+
+	WoodenAxePearlwood: {
+		DisplayName: パールウッドの斧
+		Tooltip: ""
+	}
+
+	WoodenAxeShadewood: {
+		DisplayName: シェイドウッドの斧
+		Tooltip: ""
+	}
+
+	WoodenAxeSpooky: {
+		DisplayName: 不気味な木の斧
+		Tooltip: ""
+	}
+
+	WoodenPickaxeAsh: {
+		DisplayName: アッシュウッドのつるはし
+		Tooltip: ""
+	}
+
+	WoodenPickaxeBoreal: {
+		DisplayName: ボーリアルウッドのつるはし
+		Tooltip: ""
+	}
+
+	WoodenPickaxeEbonwood: {
+		DisplayName: エボンウッドのつるはし
+		Tooltip: ""
+	}
+
+	WoodenPickaxeMahogany: {
+		DisplayName: マホガニーのつるはし
+		Tooltip: ""
+	}
+
+	WoodenPickaxePalm: {
+		DisplayName: ヤシの木のつるはし
+		Tooltip: ""
+	}
+
+	WoodenPickaxePearlwood: {
+		DisplayName: パールウッドのつるはし
+		Tooltip: ""
+	}
+
+	WoodenPickaxeShadewood: {
+		DisplayName: シェイドウッドのつるはし
+		Tooltip: ""
+	}
+
+	WoodenPickaxeSpooky: {
+		DisplayName: 不気味な木のつるはし
+		Tooltip: ""
 	}
 }
 
@@ -2077,6 +2280,13 @@ Projectiles: {
 	StarmakerSentry.DisplayName: スターマーカー
 	WoodenSpearProjectile.DisplayName: 木の槍
 	DeathRay.DisplayName: デスレイ
+	ScreamerProjectile.DisplayName: スクリーマーの弾
+	ScreamerDrop.DisplayName: スクリーマーのドロップ
+	LuminiteOrb.DisplayName: ルミナイトのオーブ
+	CheatRocket.DisplayName: チートロケット
+	NeptuneWave.DisplayName: 海神の波
+	BrimstoneProjectile.DisplayName: ブラスターの地獄の炎
+	NeptuneDrop.DisplayName: 海神の雫
 }
 
 Tiles: {
@@ -2121,6 +2331,16 @@ Tiles: {
 	DemoniteAltar.MapEntry: デモナイトの祭壇
 	HallowedAnvil.MapEntry: 聖なる金床
 	HallowedAltar.MapEntry: 聖なる祭壇
+
+	UnderworldChest: {
+		MapEntry: 地下世界の宝箱
+		MapEntry1: ロックされた地下世界の宝箱
+	}
+
+	OceanChest: {
+		MapEntry: 海の宝箱
+		MapEntry1: ロックされた海の宝箱
+	}
 }
 
 Buffs: {
@@ -2130,7 +2350,7 @@ Buffs: {
 	}
 
 	WeaponImbueSlime: {
-		Description: 近接攻撃と鞭でスライムを与える
+		Description: 近接攻撃と鞭攻撃でスライムを与える
 		DisplayName: スライム付与
 	}
 
@@ -2176,7 +2396,7 @@ Buffs: {
 
 	WeaponImbueFrost: {
 		DisplayName: 凍え付与
-		Description: 近接攻撃で敵の移動速度を低下させる
+		Description: 近接攻撃と鞭攻撃で敵の移動速度を低下させる
 	}
 
 	CureBuff: {
@@ -2318,7 +2538,7 @@ Configs: {
 		}
 
 		NewModifiers: {
-			Label: 接頭辞を追加
+			Label: 接頭辞を追加（現在不具合あり）
 			Tooltip: オンにすると接頭辞が追加されます
 		}
 
@@ -2333,10 +2553,10 @@ Configs: {
 		}
 
 		MeleeSpeedModifiersAffectRangedAndMagic: {
-			Label: 近接攻撃速度の接頭辞が遠距離と魔法にも有効
+			Label: 近接攻撃速度の接頭辞が遠距離と魔法にも有効（現在不具合あり）
 			Tooltip:
 				'''
-				オンにするとアクセサリに付く荒々しい・向こう見ずの・恐れ知らずの・乱暴者の接頭辞が、
+				オンにするとアクセサリに付く荒々しい、向こう見ずの、恐れ知らずの、乱暴者の接頭辞が、
 				近接武器だけでなく、遠距離武器と魔法武器にも影響するようになります
 				ツールチップには反映されません！
 				'''
@@ -2367,3 +2587,5 @@ Prefixes: {
 
 	WildChange.DisplayName: 荒々しい変化
 }
+
+Common.UnderworldKeyCondition: Mods.ExcessEquipment.Common.UnderworldKeyCondition
