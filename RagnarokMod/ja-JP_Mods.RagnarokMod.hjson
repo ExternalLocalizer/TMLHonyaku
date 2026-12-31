@@ -1,1011 +1,687 @@
-Buffs: {
-	AntarcticCreativityBuff: {
-		DisplayName: 南極の創造力
-		Description: インスピレーションの再生速度＋15％、演奏速度＋10％
-	}
-
-	AntarcticReinforcementBuff: {
-		DisplayName: 南極の加護
-		Description: 防御力+8、自分の回復魔法はさらにライフを2回復する
-	}
-
-	AntarcticExhaustionDebuff: {
-		DisplayName: 南極の消耗
-		Description: もうバフをかけることはできない
-	}
-
-	GuardianHealerBeamBuff: {
-		DisplayName: 癒し手の守護
-		Description: 20秒間、ダメージ10%軽減とライフ5回復の追加効果
-	}
-
-	UniversalBlessing: {
-		DisplayName: 普遍的な祝福
-		Description: Mods.RagnarokMod.Buffs.UniversalBlessing.Description
-	}
-
-	ElementalScytheCooldown: {
-		DisplayName: エレメンタルサイスのクールダウン
-		Description: Mods.RagnarokMod.Buffs.ElementalScytheCooldown.Description
-	}
-
-	ScytheAirBuff: {
-		DisplayName: エアサイスのバフ
-		Description: Mods.RagnarokMod.Buffs.ScytheAirBuff.Description
-	}
-
-	ScytheBrimstoneBuff: {
-		DisplayName: ブリムストーンサイスのバフ
-		Description: Mods.RagnarokMod.Buffs.ScytheBrimstoneBuff.Description
-	}
-
-	ScytheEarthBuff: {
-		DisplayName: サイスアースのバフ
-		Description: Mods.RagnarokMod.Buffs.ScytheEarthBuff.Description
-	}
-
-	ScytheOasisBuff: {
-		DisplayName: サイスオアシスのバフ
-		Description: Mods.RagnarokMod.Buffs.ScytheOasisBuff.Description
-	}
-
-	ScytheSandBuff: {
-		DisplayName: サンドサイスのバフ
-		Description: Mods.RagnarokMod.Buffs.ScytheSandBuff.Description
-	}
-
-	ScytheWaterBuff: {
-		DisplayName: ウォーターサイスのバフ
-		Description: Mods.RagnarokMod.Buffs.ScytheWaterBuff.Description
-	}
-
-	AuricSurge: {
-		DisplayName: Auric Surge
-		Description: Mods.RagnarokMod.Buffs.AuricSurge.Description
-	}
-
-	KellyPetBuff: {
-		DisplayName: ケリー!
-		Description: ケリーがあなたについてくる
-	}
-
-	NightfallenDebuff: {
-		DisplayName: 黄昏
-		Description: Mods.RagnarokMod.Buffs.NightfallenDebuff.Description
-	}
-
-	LeviathanHeartBubble: {
-		DisplayName: リヴァイアサンのハートバブル
-		Description: リヴァイアサンのバブルはダメージ軽減が5%増加
-	}
-
-	LeviathanHeartBubbleCorrupted: {
-		DisplayName: リヴァイアサンの腐敗したハートバブル
-		Description:
-			'''
-			リヴァイアサンの腐敗した泡はダメージが10%増加する
-			ただし被ダメージが5%増加する
-			'''
+Tiles: {
+	MenuMusicBoxTile: {
+		MapEntry: オルゴール
 	}
 }
 
-Tooltips: {
-	WhiteDwarfSetBonus:
-		'''
-		クリティカルヒット時、宇宙からフレアを解き放つ
-		象牙のフレアは対象の接触ダメージをそのまま返し、
-		それが武器の基本ダメージ未満の場合は、代わりに基本ダメージを与える
-		'''
+DamageClasses: {
+	RogueRanger: {
+		DisplayName: ローグ遠距離ダメージ
+	}
 
-	LeviathanHeart: {
-		NormalTooltip:
-			'''
-			回復系スペルの回復量が25%増加
-			回復系スペルは対象に保護バブルを付与し、
-			5秒間ダメージ軽減が5%増加
-			神聖攻撃速度が25%上昇
-			'''
-		CorruptTooltip:
-			'''
-			「リヴァイアサンの泡が闇エネルギーに反応している...」
-			すべてのライフ消費が1減少
-			ライフを消費すると腐敗した泡に包まれ、
-			ダメージが10%増加するが、被ダメージが5%増加する
-			神聖攻撃速度が25%上昇
-			'''
+	RadiantMagic: {
+		DisplayName: 神聖魔法ダメージ
+	}
+
+	MeleeSummoner: {
+		DisplayName: 召喚近接ダメージ
+	}
+
+	ThoriumRogueClass: {
+		DisplayName: ローグダメージ
 	}
 }
 
-Compat: {
-	TechPoints: テクニカルポイントの最大値が増加
-	Recharge: および回復速度が
-	BasicDamage: 基本ダメージ
-	DupeDamage: ローグダメージのうちが複製される
-	DupeCap: 複製ダメージの上限は
-	NoGuideStack: 他のガイドとは効果が重複しない
-	Power: % パワー
-	Smited: は天罰を受けた
-	Darkness: は闇に落ちた
-	TurnedToAmmo: は弾薬に変換された
-	Recoil: は反動に耐えられなかった
+Riffs: {
+	EmpowermentsHeader: リフ・エンパワーメント:
+	Cooldown: リフのクールダウン
+}
+
+DisableMe: "[i:Wrench][c/FFFF0A:これらのメッセージを表示したくない場合は、ポーズメニューの設定から無効化できます！][i:Wrench]"
+
+PatreonAd: "[i:LuckyCoin][c/96FF96:このModが気に入ったら、Patreonでの支援を検討してください:][c/3898FF:patreon.com/c/DevTeamRagnarok][i:LuckyCoin]"
+
+DiscordInvite: "[i:WireKite][c/9696FF:公式 ][c/B428FF:Ragnarok Mod][c/9696FF: Discordに参加しよう！][c/3898FF:discord.gg/UBAQwtKCbf][i:WireKite]"
+
+FandomWarning: "[i:GolfCupFlagRed][c/B428FF:Ragnarok Mod][c/FF2929:にはFandom Wikiは存在しません。Fandomの情報は不正確な可能性があります！][i:GolfCupFlagRed]"
+
+WikiMessage: "[i:RagnarokMod/EquivalentExchange][c/FF2929:公式][c/B428FF:Ragnarok Mod][c/FF2929:Wikiの完成にご協力ください！][c/3898FF:ragnarokmod.wiki.gg][c/FF2929:!][i:RagnarokMod/CorrosiveFlux]"
+
+Configs: {
+	MissSoundPreset: {
+		Clang: {
+			Tooltip: ""
+			Label: ガキン
+		}
+
+		Meow: {
+			Tooltip: ""
+			Label: ニャー
+		}
+
+		Bounce: {
+			Tooltip: ""
+			Label: バウンド
+		}
+
+		Custom: {
+			Tooltip: ""
+			Label: カスタム
+		}
+
+		Percussion: {
+			Tooltip: ""
+			Label: パーカッション
+		}
+
+		Softer: {
+			Tooltip: ""
+			Label: ソフト
+		}
+
+		Default: {
+			Tooltip: ""
+			Label: デフォルト
+		}
+
+		Tooltip: ""
+	}
+
+	AprilChaos: {
+		RiffWeights: {
+			Tooltip: ""
+			Label: リフの重み
+		}
+
+		OwnRiffWeight: {
+			Tooltip: ""
+			Label: 自分のリフの重み
+		}
+
+		ObBard: {
+			Tooltip: リフが……リフらしくなくなる
+			Label: 迷惑な吟遊詩人
+		}
+
+		RogRan: {
+			Tooltip:
+				'''
+				ローグは本来の姿を取り戻す。
+				レンジャーを吸収することで。
+				彼らは元々、同じ存在だった。
+				片方の靴が少し良かっただけだ。
+				'''
+			Label: ローグレンジャー
+		}
+
+		MelSum: {
+			Tooltip:
+				'''
+				召喚士には進行度に不自然な空白があった。
+				そこで修正した。
+				近接クラスの要素をすべて召喚士に与えることで。
+				ミニオンはあなたを認めるようになる。
+				剣は別だが。
+				'''
+			Label: 近接召喚士
+		}
+
+		RadMage: {
+			Tooltip:
+				'''
+				ヒーラーは魔法使いの延長にすぎないように感じられた。
+				そこで修正した。
+				魔法使いをヒーラーに置き換えることで。
+				強く信じれば、すべての魔法は回復になる。
+				あるいは、十分に強く殴ればいい。
+				'''
+			Label: 神聖魔法使い
+		}
+
+		MasterToggle: {
+			Tooltip: 以下のすべての項目を有効／無効にする
+			Label: 一括切り替え
+		}
+
+		Headers: {
+			ObnoxiousBard: 迷惑な吟遊詩人
+			RogueRanger: ローグレンジャー
+			MeleeSummoner: 近接召喚士
+			RadiantMage: 神聖魔法使い
+			AprilChaos: エイプリルカオス
+		}
+
+		DisplayName: エイプリルカオス
+	}
+
+	DebugConfig: {
+		ItemHoldPerpendicular: {
+			Tooltip: ""
+			Label: アイテム保持（垂直）
+		}
+
+		ShootOffsetPerpendicular: {
+			Tooltip: ""
+			Label: 射出垂直位置
+		}
+
+		ShootOffsetForward: {
+			Tooltip: ""
+			Label: 射出前方位置
+		}
+
+		ItemUseStylePerpendicular: {
+			Tooltip: ""
+			Label: アイテム使用スタイル（垂直）
+		}
+
+		ItemHoldOffsetY: {
+			Tooltip: ""
+			Label: アイテム保持位置 Y位置
+		}
+
+		ItemHoldOffsetX: {
+			Tooltip: ""
+			Label: アイテム保持位置 X位置
+		}
+
+		Headers: {
+			Debugging: デバッグ
+		}
+
+		DisplayName: デバッグ設定
+	}
+
+	ClientConfig: {
+		RiffsOverrideBossMusic: {
+			Tooltip: リフの音楽でボス戦の音楽を上書きするか切り替える
+			Label: リフでボス戦の音楽を上書き
+		}
+
+		RiffsOverrideEventMusic: {
+			Tooltip: リフの音楽でイベントの音楽を上書きするか切り替える
+			Label: リフでイベントの音楽を上書き
+		}
+
+		MeterOffsetY: {
+			Tooltip: ""
+			Label: メーターのY位置
+		}
+
+		MeterOffsetX: {
+			Tooltip: ""
+			Label: メーターのX位置
+		}
+
+		PlaySoundDuringRiff: {
+			Tooltip:
+				'''
+				リフ発動中に楽器の音を再生するかどうかを設定
+				1にすると常に再生し、-1にすると再生しない
+				0にすると、真菌のカスタネットなど、再生が想定されている特定のアイテムでのみ再生する
+				'''
+			Label: リフ中に楽器の音を再生
+		}
+
+		MissSoundDuringRiff: {
+			Tooltip: リフ発動中にタイミングを外した際の効果音を再生するかどうかを設定
+			Label: リフ中のミス効果音
+		}
+
+		MissSoundVolume: {
+			Tooltip: タイミングを外した際の効果音の音量を設定
+			Label: ミス効果音の音量
+		}
+
+		CustomMissSoundPath: {
+			Tooltip:
+				'''
+				使用したいカスタムミス効果音のMod内サウンドパスを入力
+				例：'RagnarokMod/Sounds/bonk'
+				ModのSoundsフォルダ内に対応する.oggファイルが必要。存在しない場合、クラッシュしたり正常に動作しなかったりする可能性がある
+				ミス効果音のプリセットが「カスタム」に設定されていない場合、この設定は反映されない
+				'''
+			Label: カスタムミス効果音のパス
+		}
+
+		MissSoundPreset: {
+			Tooltip: タイミングを外した際の効果音に使用するプリセットを選択
+			Label: ミス効果音のプリセット
+		}
+
+		RiffScreenEffectIntensity: {
+			Tooltip: リフ演奏時の画面エフェクトの強さを設定する。0に設定すると無効になる。
+			Label: リフ画面エフェクト強度
+		}
+
+		StartText: {
+			Tooltip: ワールド入場時のウェルカムテキストを表示するかどうかを切り替える。
+			Label: 開始テキスト
+		}
+
+		RiffMusicVolume: {
+			Tooltip:
+				'''
+				リフの音楽の音量を設定する
+				0に設定するとリフの音楽が無効になり、リフ開始時に再生中の音楽もフェードアウトしなくなる
+				'''
+			Label: リフの音量
+		}
+
+		BardEmpowermentBarOffsetY: {
+			Tooltip: ""
+			Label: 吟遊詩人エンパワーメントバー Y位置
+		}
+
+		BardEmpowermentBarOffsetX: {
+			Tooltip: ""
+			Label: 吟遊詩人エンパワーメントバー X位置
+		}
+
+		Headers: {
+			VisFluxMeter: ヴィスフラックスメーター
+			Visual: 表示設定
+			WelcomeText: ウェルカムテキスト
+			UITweaks: UI調整
+			Audio: オーディオ
+		}
+
+		DisplayName: クライアント設定
+	}
+
+	ThoriumBossRework_selection_mode: {
+		Auto: {
+			Tooltip: ""
+			Label: 自動
+		}
+
+		ThoriumBossRework: {
+			Tooltip: ""
+			Label: Thorium Boss Rework
+		}
+
+		Ragnarok: {
+			Tooltip: ""
+			Label: Ragnarok
+		}
+
+		Off: {
+			Tooltip: ""
+			Label: 無効
+		}
+
+		Tooltip: ""
+	}
+
+	BossConfig: {
+		beholder: {
+			Tooltip: 使用するAIリワークを選択する。Offでは通常の挙動になり、Autoでは他のリワークが検出されなかった場合にRagnarokのAIを使用する。
+			Label: フォールンビホルダーのAI
+		}
+
+		strider: {
+			Tooltip: 使用するAIリワークを選択する。Offでは通常の挙動になり、Autoでは他のリワークが検出されなかった場合にRagnarokのAIを使用する。
+			Label: ボレアンストライダーのAI
+		}
+
+		scouter: {
+			Tooltip: 使用するAIリワークを選択する。Offでは通常の挙動になり、Autoでは他のリワークが検出されなかった場合にRagnarokのAIを使用する。
+			Label: スタースカウターのAI
+		}
+
+		champion: {
+			Tooltip: 使用するAIリワークを選択する。Offでは通常の挙動になり、Autoでは他のリワークが検出されなかった場合にRagnarokのAIを使用する。
+			Label: 埋もれた英雄のAI
+		}
+
+		granite: {
+			Tooltip: 使用するAIリワークを選択する。Offでは通常の挙動になり、Autoでは他のリワークが検出されなかった場合にRagnarokのAIを使用する。
+			Label: グラニットエナジーストームのAI
+		}
+
+		viscount: {
+			Tooltip: 使用するAIリワークを選択する。Offでは通常の挙動になり、Autoでは他のリワークが検出されなかった場合にRagnarokのAIを使用する。
+			Label: ヴァイカウントのAI
+		}
+
+		bossrush: {
+			Tooltip: どのボスラッシュモードを使用するかを選択する。無効でボスラッシュを無効化する。
+			Label: Thoriumボスラッシュ
+		}
+
+		bossstatstweak: {
+			Tooltip: ThoriumのボスにCalamity向けのステータス調整（攻撃力・ライフ・防御力・ダメージ軽減）を適用するか選択
+			Label: ボスステータス調整
+		}
+
+		jelly: {
+			Tooltip: 使用するAIリワークを選択する。Offでは通常の挙動になり、Autoでは他のリワークが検出されなかった場合にRagnarokのAIを使用する。
+			Label: 女王クラゲのAI
+		}
+
+		bird: {
+			Tooltip: 使用するAIリワークを選択する。Offでは通常の挙動になり、Autoでは他のリワークが検出されなかった場合にRagnarokのAIを使用する。
+			Label: グランドサンダーバードのAI
+		}
+
+		Headers: {
+			BossChanges: ボス変更
+		}
+
+		DisplayName: ボス設定
+	}
+
+	CalamityBardHealer_selection_mode: {
+		CalamityBardHealer: {
+			Tooltip: ""
+			Label: Calamity Bard＆Healer
+		}
+
+		Ragnarok: {
+			Tooltip: ""
+			Label: Ragnarok
+		}
+
+		Off: {
+			Tooltip: ""
+			Label: 無効
+		}
+
+		Tooltip: ""
+	}
+
+	ModCompatConfig: {
+		item_deduplication_mode: {
+			Tooltip: 重複アイテムのレシピをどちらを読み込むか選択できる 無効で両方のMod版を有効化する
+			Label: Calamity Bard＆Healerのアイテム重複排除
+		}
+
+		Headers: {
+			ModCompat: Mod互換性
+		}
+
+		DisplayName: Mod互換性設定
+	}
+
+	UIConfig: {
+		BardEmpowermentBarOffsetY: {
+			Tooltip: 吟遊詩人強化バーのY位置を調整する デフォルト値でCalamityのアイテムクールダウンとの重なりを解消する
+			Label: 吟遊詩人強化バーのY位置
+		}
+
+		BardEmpowermentBarOffsetX: {
+			Tooltip: 吟遊詩人強化バーのX位置を調整する デフォルト値でCalamityのアイテムクールダウンとの重なりを解消する
+			Label: 吟遊詩人強化バーのX位置
+		}
+
+		Headers: {
+			Debug: デバッグ
+			UITweaks: UI調整
+		}
+
+		DisplayName: UI設定
+	}
+
+	ItemBalancerConfig: {
+		genericweaponchanges: {
+			Tooltip: 全般的な武器のバランス調整を適用
+			Label: 汎用武器調整
+		}
+
+		OmegaCore: {
+			Tooltip: ゲーム進行に合わせたバランスのため、オメガのコアの移動速度ボーナスを弱体化
+			Label: オメガのコア
+		}
+
+		Headers: {
+			ItemBalanceChanges: アイテムバランス調整
+		}
+
+		DisplayName: アイテムバランス設定
+	}
+
+	ClassBalancerConfig: {
+		MistimedDamagePen: {
+			Tooltip:
+				'''
+				Thoriumにおける、大型楽器の攻撃でタイミングを外した際のダメージペナルティ
+				Thoriumのデフォルト値は0.75で、タイミングを外した攻撃のダメージが75%減少する
+				Ragnarokのデフォルト値は0.6で、タイミングを外した攻撃のダメージが60%減少する
+				[c/7C0A02:他のModが独自のバランス調整のため、この値を別の数値に強制変更する場合がある]
+				'''
+			Label: タイミングを外した攻撃のダメージ減少率
+		}
+
+		RiffsRequireRiffInstrumentToBeHeld: {
+			Tooltip: 武器を持っていない状態になると、リフが自動的に終了する。
+			Label: リフはリフ用楽器を装備していないと使用できない
+		}
+
+		HealingBonusModifier: {
+			Tooltip: 回復ボーナスの倍率を設定する。他のすべての変更が適用された後に、この倍率が適用される。
+			Label: 回復ボーナス修正値
+		}
+
+		MeleeDamageModifier: {
+			Tooltip: 近接ダメージの倍率を変更する。他のすべての変更が適用された後に、この倍率が適用される。
+			Label: 近接ダメージ倍率
+		}
+
+		SummonDamageModifier: {
+			Tooltip: 召喚ダメージの倍率を変更する。他のすべての変更が適用された後に、この倍率が適用される。
+			Label: 召喚ダメージ倍率
+		}
+
+		MagicDamageModifier: {
+			Tooltip: 魔法ダメージの倍率を変更する。他のすべての変更が適用された後に、この倍率が適用される。
+			Label: 魔法ダメージ倍率
+		}
+
+		RangedDamageModifier: {
+			Tooltip: 遠隔ダメージの倍率を変更する。他のすべての変更が適用された後に、この倍率が適用される。
+			Label: 遠隔ダメージ倍率
+		}
+
+		RogueDamageModifier: {
+			Tooltip: ローグ/投擲ダメージの倍率を変更する。他のすべての変更が適用された後に、この倍率が適用される。
+			Label: ローグダメージ倍率
+		}
+
+		BardDamageModifier: {
+			Tooltip: 吟遊詩人ダメージの倍率を変更する。他のすべての変更が適用された後に、この倍率が適用される。
+			Label: 吟遊詩人ダメージ倍率
+		}
+
+		HealerDamageModifier: {
+			Tooltip: ヒーラーダメージの倍率を変更する。他のすべての変更が適用された後に、この倍率が適用される。
+			Label: ヒーラーダメージ倍率
+		}
+
+		Headers: {
+			ClassMechanicChanges: クラスメカニクス調整
+			ClassBalanceChanges: クラスバランス調整
+		}
+
+		DisplayName: クラスバランス設定
+	}
+
+	BossProgressionConfig: {
+		RuneOfKos: {
+			Tooltip: ルーン・オブ・コスのレシピに神聖なジオードと原初のエッセンスを要求し、プロビデンスからドロップしなくなる。デフォルトで有効
+			Label: プロビデンスの出現条件変更
+		}
+
+		DoomSayerCoin: {
+			Tooltip: ドゥームセイヤーコインのレシピにエルドリッチの殻の破片と災厄の灰を要求する。デフォルトで有効
+			Label: 原初の存在のレシピ変更
+		}
+
+		DeathWhistle: {
+			Tooltip: デスホイッスルのレシピに呪われた布を要求する。デフォルトで有効
+			Label: ラヴェジャーの召喚アイテムのレシピ変更
+		}
+
+		EyeOfDesolation: {
+			Tooltip: アイ・オブ・デソレーションのレシピに虚の捜索者の真珠を要求する。デフォルトで有効
+			Label: カラミタス・クローンの召喚アイテムのレシピ変更
+		}
+
+		Seafood: {
+			Tooltip: シーフードのレシピにクイーンゼリーを要求する。デフォルトで有効
+			Label: アクアティック・スカージの召喚アイテムのレシピ変更
+		}
+
+		CharredIdol: {
+			Tooltip: チャードアイドルのレシピに虚の捜索者の真珠を要求する。デフォルトで有効
+			Label: ブリムストーンエレメンタルの召喚アイテムのレシピ変更
+		}
+
+		Lich: {
+			Tooltip: リッチの召喚にカボチャではなくハヴォックのエッセンスを要求するよう、エンシェント・ファイラクトリーの仕様を変更する。デフォルトで有効
+			Label: リッチの召喚方法変更
+		}
+
+		MechBosses: {
+			Tooltip: メカニカルアイ、メカニカルワーム、メカニカルスカルの各レシピに奇妙なエイリアンのマザーボードを要求する。デフォルトで有効
+			Label: メカニカルボスの召喚アイテムのレシピ変更
+		}
+
+		CryoKey: {
+			Tooltip: クライオキーのレシピにストライダーの牙を使用する。デフォルトで有効
+			Label: クライオジェンの召喚アイテムのレシピ変更
+		}
+
+		StarCaller: {
+			Tooltip: スターコーラーのレシピにエアリアライトバーを使用する。デフォルトで有効
+			Label: スタースカウターの召喚アイテムのレシピ変更
+		}
+
+		OverloadedSludge: {
+			Tooltip: オーバーロードスラッジのレシピに魔法の大理石と強化された御影石を使用する。デフォルトで有効
+			Label: スライムゴッドの召喚アイテムのレシピ変更
+		}
+
+		MarbleGranite: {
+			Tooltip: エンシェントブレードと不安定なコアのレシピにエアリアライトバーとドラキュラの牙を要求する。デフォルトで有効
+			Label: グラニットエナジーコアと埋もれた英雄の召喚アイテムのレシピ変更
+		}
+
+		DecapoditaSprout: {
+			Tooltip: デカポディタスプラウトのレシピに真珠の欠片、嵐の羽、クイーンゼリーを使用する。デフォルトで有効
+			Label: クラブロンの召喚アイテムのレシピ変更
+		}
+
+		DesertMedallion: {
+			Tooltip: デザートメダリオンのレシピにグランドサンダーバードから入手できる嵐の羽を使用する。デフォルトで有効
+			Label: デザートスカージの召喚アイテムのレシピ変更
+		}
+
+		GrandFlareGun: {
+			Tooltip: グランドフレアガンとストームフレアのレシピにハゲワシの羽ではなくストームライオンの大顎を要求する。デフォルトで有効
+			Label: グランドサンダーバードの召喚アイテムのレシピ変更
+		}
+
+		Headers: {
+			BossProgressionChanges: ボス進行度の変更
+		}
+
+		DisplayName: ボス進行度設定
+	}
 }
 
 Items: {
-	DrumStick: {
-		DisplayName: ドラムスティック
-		Tooltip: 敵をドラムだと思え！
-	}
-
-	AerospecBard: {
-		DisplayName: エアロスペックのショベルハット
-		Tooltip:
-			'''
-			演奏速度とインスピレーションの再生速度が5% 増加
-			強化持続時間+2秒
-			'''
-		SetBonus:
-			'''
-			1回の攻撃で25以上のダメージを受けると、追尾する羽を放つ
-			より素早く落下できるようになり、落下ダメージを無効化する
-			旋律ダメージが6%増加
-			移動速度が7%増加
-			'''
-	}
-
-	AerospecHealer: {
-		DisplayName: エアロスペックのフード
-		Tooltip:
-			'''
-			非神聖ダメージ20%減少
-			神聖ダメージ20%増加
-			最大マナ+20 
-			'''
-		SetBonus:
-			'''
-			一撃で25以上のダメージを受けると、追尾する羽を展開して落下させる
-			より素早く落下できるようになり、落下ダメージを無効化する
-			回復魔法はさらに2ライフを回復する
-			移動速度が10%増加
-			'''
-	}
-
-	AuricTeslaFrilledHelmet: {
-		DisplayName: オーリックテスラの飾り髪付きヘルメット
-		Tooltip:
-			'''
-			旋律ダメージ、クリティカル確率、管楽器の追尾速度が20%増加
-			移動速度5%増加
-			インスピレーションの回復量が30%増加
-			インスピレーションの最大値+15
-			弦楽器のバウンド数+2
-			'''
-		SetBonus:
-			'''
-			タラゴン、ブラッドフレア、ゴッドスレイヤー、ラプソディストのアーマー効果を併せ持つ
-			「アーマーアビリティ」キーを押すと、ラプソディストの両方のアーマーアビリティが発動する
-			'''
-	}
-
-	AuricTeslaHealerHead: {
-		DisplayName: オーリックテスラの輝くヴィザージュ
-		Tooltip:
-			'''
-			神聖ダメージ70%増加、神聖以外のダメージ70%減少
-			神聖ダメージのクリティカル確率が25%増加
-			移動速度が5%増加
-			マナ使用量が25%減少
-			回復魔法によるライフ回復量が11増加
-			最大マナ+100
-			'''
-		SetBonus:
-			'''
-			タラゴン、ブラッドフレア、シルヴァ、夢織りのアーマー効果を併せ持つ
-			「アーマーアビリティ」キーを押すと、夢織りのアーマーアビリティが2つとも発動する
-			神聖ダメージが50%増加
-			'''
-	}
-
-	BlazingDrumBeat: {
-		DisplayName: エンブレム入りのドラムスティック
-		Tooltip:
-			'''
-			2回以上連続で成功させると炎の大斬撃を繰り出す
-			範囲内のすべての敵に聖なる炎を与える
-			'''
-	}
-
-	BloodflareHeadBard: {
-		DisplayName: ブラッドフレアのトゲ付きヘルメット
-		Tooltip:
-			'''
-			旋律ダメージが20%増加し、旋律ダメージのクリティカル確率が12%増加する
-			インスピレーションの再生が+15%増加し、インスピレーションの最大値が+6増加する
-			敵からインスピレーションノートをドロップする確率が+15%増加
-			'''
-		SetBonus:
-			'''
-			旋律ダメージを与えると、敵に灼熱の血が付与される
-			血の欲望が蓄積され、毎秒2ポイント、最大150ポイントまで蓄積される
-			100ポイントに達すると 旋律ダメージとクリティカルヒット確率が20%増加し、移動速度が25%増加する
-			エンパワーメントの効果が3秒間延長され、鼓舞の回復が10%速くなる
-			攻撃を受けると25ポイント失う
-			'''
-	}
-
-	BloodflareHeadHealer: {
-		DisplayName: ブラッドフレアの冷厳なヴィサージュ
-		Tooltip:
-			'''
-			マナ使用量が20%減少
-			非神聖ダメージ70%減少、神聖ダメージ50%増加
-			神聖ダメージのクリティカル確率が20%増加
-			回復魔法のライフ回復量が7増加
-			最大マナ+60
-			'''
-		SetBonus:
-			'''
-			神聖ダメージを与えると、敵に灼熱の血が付与される
-			血の欲望が蓄積され、毎秒2ポイント、最大150ポイントまで蓄積される
-			100ポイントに達すると 神聖ダメージとクリティカルヒット確率が20%増加し、移動速度が20%増加する
-			回復魔法はさらに3ライフ増加する
-			さらに、与えたダメージのごく一部だけ回復する
-			攻撃を受けると25ポイント失う
-			'''
-	}
-
-	CalamityBell: {
-		DisplayName: 災厄の鐘
-		Tooltip: 命中した敵は2秒間ブリムストーンフレアの効果を受ける
-	}
-
-	CelestialManaCost: マナコストが20％減少
-
-	DaedalusHeadBard: {
-		DisplayName: ダイダロスのヘッドギア
-		Tooltip:
-			'''
-			旋律ダメージ12%増加、旋律ダメージのクリティカル確率5%増加
-			インスピレーションの最大値+2
-			'''
-		SetBonus:
-			'''
-			インスピレーションの再生速度が+10%増加
-			「アーマーアビリティ」キーを押すと、15秒間、自分と味方に攻撃速度とダメージ強化が付与される
-			また、南極の創造力が付与される
-			バフ中はインスピレーション速度+15%、演奏速度+10%
-			インスピレーションコスト12
-			'''
-	}
-
-	DaedalusHeadHealer: {
-		DisplayName: ダイダロスのヴィザージュ
-		Tooltip:
-			'''
-			マナ使用量が10%減少
-			15%の非神聖ダメージ減少
-			神聖ダメージ15%増加、神聖ダメージのクリティカル確率7%増加
-			最大マナ+40
-			'''
-		SetBonus:
-			'''
-			回復魔法はさらに3ライフを回復する。
-			「アーマーアビリティ」キーを押すとライフを50シールドし、15秒間南極の加護を付与する
-			バフ中は防御力が+8され、回復魔法はさらにライフを2回復する
-			消費マナ100
-			'''
-	}
-
-	GodSlayerHeadBard: {
-		DisplayName: ゴッドスレイヤーのトライコーンヘルム
-		Tooltip:
-			'''
-			旋律ダメージ25%増加、旋律ダメージのクリティカル確率15%増加
-			インスピレーションの自然回復速度が15%増加
-			インスピレーションの最大値が+7される
-			敵からインスピレーションのメモをドロップする確率が+15%増加
-			'''
-		SetBonus: 楽器を持っている間、ランダムなエンパワーメントが適用される
-	}
-
-	SilvaHeadHealer: {
-		DisplayName: シルヴァの花輪付き兜
-		Tooltip:
-			'''
-			マナ使用量が25%減少
-			非神聖ダメージ70%減少、神聖ダメージのクリティカルダメージ55%増加
-			神聖ダメージのクリティカル確率が20%増加
-			回復魔法のライフ回復量が9増加
-			最大マナ+80
-			'''
-		SetBonus:
-			'''
-			回復魔法により、味方のライフ回復量とライフ回復速度が増加する
-			回復された味方の最大ライフが50増加する
-			回復やライフシールドの恩恵を受けることがある
-			ライフが低いほど発動確率が上がる
-			'''
-	}
-
-	StormFeather: {
-		DisplayName: 嵐の羽
-		Tooltip: グランドサンダーバードの羽のようだ。雷でパチパチと音を立てている。
-	}
-
-	StrangeAlienMotherBoard: {
-		DisplayName: エイリアンの奇妙なマザーボード
-		Tooltip:
-			'''
-			スタースカウターのマザーボード
-			驚異的なテクノロジーが詰め込まれている...
-			'''
-	}
-
-	BelchingSaxophoneOverride: {
-		DisplayName: ベリングサックス
-		Tooltip:
-			'''
-			汚れたリード、音符、硫黄の泡を発射する
-			「怪しい...」
-			'''
-	}
-
-	AnahitasArpeggioOverride: {
-		DisplayName: アナヒタのアルペジオ
-		Tooltip: ゆっくりとした動きのト音記号を発射し敵を混乱させる
-	}
-
-	FaceMelterOverride: {
-		DisplayName: フェイスメルター
-		Tooltip:
-			'''
-			音符を発射する
-			<right>を押すと、マウスに向かって自動で攻撃するアンプを呼び出す
-			「ワオ！ファンタジー万歳！」
-			'''
-	}
-
-	EmpoweredGranite: {
-		DisplayName: 強化された御影石
-		Tooltip: この御影石は、エネルギーストームから力を吸収したらしい
-	}
-
-	EnchantedMarble: {
-		DisplayName: 魔法の大理石
-		Tooltip: 古代の聖なる魔法を宿した特別な大理石
-	}
-
-	StatigelHeadBard: {
-		DisplayName: 精製ジェルの帽子
-		Tooltip:
-			'''
-			旋律ダメージ10%増加
-			旋律ダメージのクリティカル確率が7%増加
-			'''
-		SetBonus:
-			'''
-			一撃100以上のダメージを受けると、一定時間ダメージを受けなくなる
-			追加ジャンプとジャンプ高度が増加する
-			ジャンプ速度12%増加
-			インスピレーションノートドロップ確率+10
-			インスピレーション再生率+5
-			エンパワーメントの効果が2秒延長
-			'''
-	}
-
-	StatigelHeadHealer: {
-		DisplayName: 精製ジェルのヘアアクセサリー
-		Tooltip:
-			'''
-			非神聖ダメージ10%減少
-			神聖ダメージ10%増加
-			神聖ダメージのクリティカル確率7%増加
-			'''
-		SetBonus:
-			'''
-			一撃100以上のダメージを受けると、一定時間ダメージを受けなくなる
-			追加ジャンプとジャンプの高さ増加
-			ジャンプ速度が12%増加
-			回復魔法でライフをさらに2回復する
-			最大マナ+20
-			マナ使用量が5%減少
-			'''
-	}
-
-	StriderFang: {
-		DisplayName: ストライダーの牙
-		Tooltip: ボリアンストライダーの口から落ちた、氷のような牙
-	}
-
-	TarragonCowl: {
-		DisplayName: タラゴンのフード
-		Tooltip:
-			'''
-			ダメージ軽減5%増加
-			神聖以外のダメージが60%減少
-			神聖ダメージ40%増加、神聖ダメージのクリティカル確率15%増加
-			ボーナス回復量が6増加
-			マナが60増加
-			マナ使用量が15%減少
-			'''
-	}
-
-	TarragonShroud: {
-		DisplayName: タラゴンの死装束
-		Tooltip:
-			'''
-			ダメージ軽減率5%増加
-			旋律ダメージが20%増加し、旋律ダメージのクリティカル確率が15%増加する
-			演奏速度が15%増加
-			インスピレーションのリジェネが大幅に増加
-			敵からインスピレーションノートをドロップする確率が+15%増加
-			インスピレーションの最大値が+4される
-			'''
-	}
-
-	VictideHeadHealer: {
-		DisplayName: ヴィクタイドのフード
-		Tooltip: 神聖ダメージが5％増加し、非神聖ダメージが5％減少
-		SetBonus:
-			'''
-			敵に狙われにくくなる
-			液体に浸かっている間、ライフ回復量が+3され、神聖ダメージが10%増加するが、非神聖ダメージは10%減少する
-			武器使用時、10%の確率で貝殻を投擲する
-			この貝殻は真ダメージを与え、ダメージクラスの恩恵は受けない
-			水中での移動力が増加し、深淵での息切れをわずかに軽減する
-			'''
-	}
-
-	NightfallenHelmet: {
-		DisplayName: 黄昏の兜
-		Tooltip:
-			'''
-			非神聖ダメージ35%減少
-			神聖ダメージが35%増加し、神聖によるクリティカル確率が16%増加する
-			回復魔法によるライフ回復量が1増加
-			最大マナが60増加
-			'''
-		SetBonus:
-			'''
-			回復系スペルは追加でライフを4回復
-			神聖ダメージが33%増加
-			すべての攻撃が黄昏を付与
-			黄昏は毎秒100ダメージを与える
-			黄昏は対象の被ダメージを10%増加させる
-			'''
-	}
-
-	NightfallenBreastplate: {
-		DisplayName: 黄昏の鎧
-		Tooltip:
-			'''
-			45%の非神聖ダメージ減少
-			神聖ダメージ45%増加、神聖ダメージのクリティカル確率12%増加
-			回復魔法のライフ回復量が2増加
-			'''
-	}
-
-	NightfallenGreaves: {
-		DisplayName: 黄昏の足甲
-		Tooltip:
-			'''
-			神聖以外のダメージが35%減少
-			神聖ダメージ35%増加、神聖攻撃のクリティカル確率8%増加
-			マナコストが20%減少
-			回復魔法のライフ回復量が1増加
-			'''
-	}
-
-	VictideHeadBard: {
-		DisplayName: ヴィクタイドのハタネモネ
-		Tooltip: 旋律ダメージ5%増加
-		SetBonus:
-			'''
-			敵に狙われにくくなる
-			液体に浸かっている間、ライフが+3され、旋律ダメージが10%増加する
-			武器使用時、10%の確率で貝殻を投擲する
-			この貝殻は真ダメージを与え、ダメージクラスの恩恵は受けない
-			水中での移動力が増加し、深淵での息切れをわずかに軽減する
-			'''
-	}
-
-	EquivalentExchange: {
-		DisplayName: 均衡の魔導書
-		Tooltip:
-			'''
-			ライフを吸収する魔法を放つ
-			右クリックで高速の回復魔法を放つ
-			「等価交換の法則に従わなければならない」
-			「支払ったものと同じ価値のものしか得られない」
-			'''
-	}
-
-	ProfanedScythe: {
-		DisplayName: 冒涜された大鎌
-		Tooltip: 聖なる地獄の大鎌
-	}
-
-	MarbleScythe: {
-		DisplayName: 大理石の鎌
-		Tooltip: 魔法の大理石は、鎌の刃に特別な輝きを与える
-	}
-
-	ScoriaDualscythe: {
-		DisplayName: スコリアデュアルサイス
-		Tooltip: 蒸気で動いているため、鎌をより速く回転させることができる
-	}
-
-	InspirationEssence: {
-		DisplayName: インスピレーションエッセンス
-	}
-
-	AstralRipper: {
-		DisplayName: アストラルリッパー
-		Tooltip: 星の汚染を利用して、地獄の雨を降らせよう！
-	}
-
-	RadioMic: {
-		DisplayName: ラジオマイク
-		Tooltip:
-			'''
-			シャドウフレイムの音波を拡散させる歌を奏でる
-			中央の音波は呪われていく
-			呪われた音波は最初に命中した敵に触手を召喚して攻撃する
-			「遠い昔に滅びた悪魔のマイク」
-			'''
-	}
-
-	CorrosiveFlux: {
-		DisplayName: 浸食性の溶剤
-		Tooltip: 有毒な泡を3つ発射する
-	}
-
-	WindReaver: {
-		DisplayName: ウィンドリーバー
-		Tooltip: エアロスペックで作られた鎌は、風の刃を放つことがある
-	}
-
-	TrueSquirrelScarf: {
-		DisplayName: True Squirrel Scarf
-		Tooltip: The true, original form of the squirrel scarf.\nGrants +999 Sentry Slots
-	}
-
-	Prisma: {
-		DisplayName: プリズマ
-		Tooltip: 5つのトゲに分裂する聖水のヒトデを発射する
-	}
-
-	Fractal: {
-		DisplayName: フラクタル
-		Tooltip: 連鎖して分裂し、地形を貫通する聖なる魔法の球を発射する
-	}
-
-	VoidseerPearl: {
-		DisplayName: 虚の捜索者の真珠
-		Tooltip:
-			'''
-			美は見る人の目の中にあるという
-			しかし、彼らは言葉通りの意味で言ったのではないと思うが...
-			'''
-	}
-
-	QueenJelly: {
-		DisplayName: クイーンゼリー
-		Tooltip:
-			'''
-			美味しいクラゲゼリー
-			海で一番おいしいサンドイッチになる
-			HPを50回復する
-			満足感を与える
-			'''
-	}
-
-	Steampipes: {
-		DisplayName: スチームパイプ
-		Tooltip: 蒸気で動くバグパイプ
-	}
-
-	ElysianSong: {
-		DisplayName: エリシオンの歌
-		Tooltip: 「天使のトランペットに近いような、遠いような......」
-	}
-
-	ExecutionerMark05: {
-		DisplayName: エクスキューショナー: Mark 05
-		Tooltip:
-			'''
-			「XM-05タナトスのコアを大鎌に改造したもの」
-			最初はゆっくりだが、徐々にスピードが上がる
-			最大速度に達すると、最も近い敵に向かって発射し、大爆発を起こす
-			'''
-	}
-
-	JellySlicer: {
-		DisplayName: ゼリースライサー
-		Tooltip: 弾むスライム弾を発射する
-	}
-
-	Splattercannon: {
-		DisplayName: スプラッターキャノン
-		Tooltip:
-			'''
-			右クリックで薬室に8発追加
-			最大24発まで装填可能
-			左クリックで全弾一度に発射
-			ヒット時、確率で追尾する癒しの血飛沫を放つ
-			敵を倒した時に血飛沫を放つ確率が増加する
-			保持している間、ボーナス回復の効果は50%のみ
-			「BLOOD IS FUEL.」
-			'''
-	}
-
-	ProfanedBell: {
-		DisplayName: 冒涜された鐘
-		Tooltip:
-			'''
-			聖なる炎を放つ
-			命中した敵は3秒間聖なる炎に包まれる
-			'''
-	}
-
-	AuricDamru: {
-		DisplayName: オーリックのドラム
-		Tooltip:
-			'''
-			ボンゴを叩き、近くにいるすべての敵にダメージを与える
-			右クリックでフレアボムを発射
-			フレアボムは3秒間、敵にドラゴンファイアを与える
-			(提供：アイオロス）
-			'''
-	}
-
-	NewLichRequirement: {
-		DisplayName: New Lich Requirement
-		Tooltip: えっと...あなたは...これを見ちゃいけないんだ。見なかったことにしてくれ。
-	}
-
-	EldritchShellFragment: {
-		DisplayName: エルドリッチの殻の破片
-		Tooltip: 古代の神の牢獄から出てきた魔法の破片
-	}
-
-	SigilOfACruelWorld: {
-		DisplayName: 残酷な世界の紋章
-		Tooltip:
-			'''
-			旋律ダメージが15%増加
-			演奏速度が8%増加
-			インスピレーション再生率が8%増加
-			インスピレーションの最大値が3増加
-			'''
-	}
-
-	UniversalHeadset: {
-		DisplayName: 汎用ヘッドセット
-		Tooltip:
-			'''
-			旋律ダメージが20%増加
-			旋律ダメージのクリティカル確率が7%増加
-			演奏速度が10％増加
-			インスピレーション再生率が10％増加
-			インスピレーションの最大値が5増加する
-			ユニーク・エンパワーメントを持つごとに移動速度が2％、演奏速度が1％増加する
-			'''
-	}
-
-	GoldenBatDroppings: {
-		DisplayName: ゴールデンバットの糞
-		Tooltip:
-			'''
-			敵から得られるコインが25%増加（レイジモード中は50%）
-			所持コイン数に応じてダメージが増加（コインスロット内のみ）
-			このボーナスはアドレナリンモード中に50%増加
-			死亡時、所持コインの25%を永久に失う（マスターモードでは50%）
-			「欲張りなんかじゃない...ただイカれてるだけだ！」
-			'''
-	}
-
-	VerdurantBloom: {
-		DisplayName: 緑豊かな花
+	Thaumonomicon: {
 		Tooltip: ""
+		DisplayName: タウモノミコン
 	}
 
-	CosmicInjector: {
-		DisplayName: コズミックインジェクター
+	Aphelion: {
+		Tooltip:
+			'''
+			<left>長押しで大鎌を回転させ、周囲の敵を渦に引き込む
+			十分に回転させると、周囲を周回する2つの[c/A7B7E5:コ][c/9CACE0:ズ][c/8697D5:ミ][c/7B8CD0:ッ][c/7181CB:ク][c/6676C5:オ][c/5B6BC0:ー][c/5060BB:ブ]を召喚する
+			両方が出現している間に<right>を押すと、周回軌道を収束させて超新星を発生させる
+			命中時に[rbuff:CalamityMod/MiracleBlight]を付与
+			[c/A7B7E5:コ][c/9CACE0:ズ][c/8697D5:ミ][c/7B8CD0:ッ][c/7181CB:ク][c/6676C5:オ][c/5B6BC0:ー][c/5060BB:ブ]は接触時に[rbuff:CalamityMod/Dragonfire]、[rbuff:CalamityMod/GodSlayerInferno]、[rbuff:CalamityMod/Daybroken]を付与
+			'''
+		DisplayName: アフェリオン
+	}
+
+	GlacialHarvester: {
+		Cooldown: 氷河はクールダウン中
+		Tooltip:
+			'''
+			<left>長押しで大鎌を回転させる
+			<right>を押して大鎌を叩きつけ、巨大な氷の波を放つ
+			[rbuff:Frostburn]を付与
+			'''
+		DisplayName: グレイシャルハーベスター
+	}
+
+	CantStopWontStop: {
+		Tooltip: 「終わることのない歌……！」
+		DisplayName: 止まらない、止められない
+	}
+
+	FungalCastanets: {
+		Tooltip:
+			'''
+			カスタネットを交互に鳴らし、残留するキノコの胞子を撒き散らす
+			<right>を押して[c/00FFFF:「1NF3S+@+!0N」]のリフを演奏する！
+			リフ発動中はカスタネットがクラブロンの爪に変化し、上空から胞子が降り注ぐ
+			「カニの爪みたいな音！」
+			'''
+		DisplayName: キノコのカスタネット
+	}
+
+	Asterion: {
+		Tooltip:
+			'''
+			周囲に枝分かれする星明かりの幻影を生み出す
+			敵への攻撃に成功すると、ときおりスターバーストを獲得する
+			十分なスターバーストを所持した状態で<right>を押すと、アステリオンを生成する
+			アステリオンはスターバーストを急速に消費するが、絶えず星のパルスを放つ
+			パルスは自身と範囲内の味方を回復し、敵には[cbuff:CalamityMod/Voidfrost]を付与する
+			「猟犬のように忠実」
+			'''
+		DisplayName: アステリオン
+	}
+
+	InspirationSingularity: {
+		DisplayName: インスピレーションの特異点
+	}
+
+	MenuMusicBox: {
+		Tooltip: CrafterDaemon制作の「メニュー画面のテーマ」を再生する
+		DisplayName: オルゴール（Ragnarokタイトル）
+	}
+
+	WulfrumGuitar: {
+		DisplayName: ウルフラム製ギター
+		Tooltip:
+			'''
+			跳ね返る音波を放つ
+			<right>で音波を呼び戻す
+			戻る音波は地形を無視する
+			'''
+	}
+
+	StringsofOblivion: {
 		Tooltip: ""
+		DisplayName: 忘却の弦
 	}
 
-	Korobeiniki: {
-		DisplayName: コロブチカ
-		Tooltip: ""
-	}
-
-	GraspofVoid: {
-		DisplayName: グラスポ・ヴォイド
-		Tooltip: ""
-	}
-
-	PhantasmalEdge: {
-		DisplayName: 亡霊の刃
-		Tooltip: ""
-	}
-
-	GodSlayersReap: {
-		DisplayName: 神殺しの大鎌
-		Tooltip: ""
-	}
-
-	Arpeggiator: {
-		DisplayName: アルペジエーター
-		Tooltip: 弾を連射する
-	}
-
-	ElementalReaper: {
-		DisplayName: エレメンタルサイス
+	CrimslimeOboe: {
 		Tooltip:
 			'''
-			この鎌を振り回すと、追尾する弾が発生し、元素の炎を付与する
-			右クリックで自分とすべての仲間に10秒間元素の加護を付与する（クールダウン30秒）
-			元素の加護の効果は以下の通り:
-			砂: 攻撃ダメージ +5%
-			水: 攻撃速度 +5%
-			風: 移動速度と飛行時間 +20%
-			地: 防御力 +10
-			硫黄: すべての攻撃に硫黄の炎を付与
-			オアシス: 10秒間で50HPを回復
+			粘着性のクリムスライムダーツを発射する
+			{0}秒後にダーツは爆発する
 			'''
+		DisplayName: クリムスライムのオーボエ
 	}
 
-	BrimScythe: {
-		DisplayName: 煉獄の鎌
+	CorroslimeBass: {
+		DisplayName: 腐食スライムのベース
 		Tooltip:
 			'''
-			回転中、周囲に炎を発生させ、継続ダメージを与える
-			触れた敵は5秒間煉獄の炎が付与される
-			ライフが25%未満のとき、炎で敵を倒すと3+敵の最大ライフの5%分を回復する
-			'''
-	}
-
-	MaxEmpowermentTester: {
-		DisplayName: 最大強化テスター
-		Tooltip: アイテムコードに指定されたレベルですべての強化を付与する :P
-	}
-
-	UnbreakableCombatUkulele: {
-		DisplayName: 壊れにくい戦闘用ウクレレ
-		Tooltip:
-			'''
-			左クリックでウクレレを演奏する
-			右クリックでウクレレを投げる
-			「謝罪には不向き」
-			'''
-	}
-
-	NightmareFreezer: {
-		DisplayName: ナイトメア・フリーザー
-		Tooltip:
-			'''
-			鎌を振り回すと、定期的に冷たいダーツの弾幕を放つ
-			ハロウィンとクリスマスの期間中、どこかで見つかる
-			「ねえ、それで映画を作れるかも！」
-			'''
-	}
-
-	Armor: {
-		PostMoonLord: {
-			SilvaHeadHealer: {
-				DisplayName: シルヴァの癒し手の兜
-				Tooltip: ""
-			}
-		}
-	}
-
-	DragonForce: {
-		DisplayName: ドラゴンフォース
-		Tooltip:
-			'''
-			燃え盛る斬撃を放ち、地獄の音符に分裂する
-			「炎と怒りを超えろ」
-			'''
-	}
-
-	Lamentation: {
-		DisplayName: 嘆きのベル
-		Tooltip: 爆発すると拡散する火球を放つ
-	}
-
-	Virusprayer: {
-		DisplayName: ウイルスプレイヤー
-		Tooltip: 酸の泡を連射する
-	}
-
-	IntergelacticRobohelm: {
-		DisplayName: 星間のロボヘルム
-		Tooltip:
-			'''
-			旋律ダメージ、クリティカル率、演奏速度が20%増加
-			インスピレーション回復速度が15%増加
-			最大インスピレーションが6増加
-			エンパワーメント持続時間が3秒増加
-			被ダメージが12%減少
-			'''
-	}
-
-	IntergelacticRamhelm: {
-		DisplayName: 星間のラムヘルム
-		Tooltip:
-			'''
-			非神聖ダメージ40%減少
-			神聖ダメージが30%増加
-			神聖クリティカル率と攻撃速度が15%上昇
-			マナ消費が10%減少
-			最大マナが60増加
-			回復系スペルは追加でライフを5回復
-			'''
-	}
-
-	KellyPet: {
-		DisplayName: アナーキの杖
-		Tooltip:
-			'''
-			ケリーを召喚して追従させる
-			HayWire799によるドナーアイテム
-			スプライト：Zenovia
-			'''
-	}
-
-	LeviathanHeart: {
-		DisplayName: リヴァイアサンの心臓
-		Tooltip: ""
-	}
-
-	SirenScale: {
-		DisplayName: セイレーンの鱗
-		Tooltip:
-			'''
-			セイレーンがあなたの旋律に合わせて歌う
-
-			旋律ダメージが15%増加
-			インスピレーション回復速度が20%増加
-			アナヒタが弦楽器に合わせて歌い、水を発射する
-			'''
-	}
-
-	ScourgesFrets: {
-		DisplayName: スカージのフレット
-		Tooltip:
-			'''
-			砂でできたような跳ね返る音波を放つ
-			右クリックで[c/34C9EB:Guardian of the Former Seas]のリフを演奏する！
-			リフ発動中、このギターの攻撃サイズが2倍になり、ダメージが25%増加
-			リフ中に攻撃のタイミングを合わせるとクールダウン短縮
-			'''
-	}
-
-	AuricGreatscythe: {
-		DisplayName: オーリックの大鎌
-		Tooltip:
-			'''
-			回転させ続けるほどチャージされ、
-			信じられない速度まで加速する
-			右クリックで雷撃を放つ
-			'''
-	}
-
-	IrradiantInfinity: {
-		DisplayName: 無限の放輝
-		Tooltip:
-			'''
-			左クリックで強力なノックバックを持つ[c/FF5555:赤のオーブ]を放つ
-			右クリックでカーソルを追従する[c/55AAFF:青のオーブ]を召喚する
-			[c/55AAFF:青のオーブ]は周囲の敵を引き寄せ、ヒットごとに成長する
-			臨界質量に達したら[c/FF5555:赤のオーブ]で攻撃し、[c/CC44FF:紫のオーブ]を解放する
-			'''
-	}
-
-	PrimalTerror: {
-		DisplayName: プライマル・テラー
-		Tooltip: お気に入り登録してね ;P
-	}
-
-	DevourerOfSines: {
-		DisplayName: デバウアー・オブ・サイン
-		Tooltip:
-			'''
-			長押しで巨大な正弦波を生成する
-			右クリックで[c/501eb4:Universal Collapse]のリフを演奏する！
-			リフ発動中、範囲内の全プレイヤーは無限飛行が可能になる
-			'''
-	}
-
-	Ectambourine: {
-		DisplayName: エクタンバリン
-		Tooltip:
-			'''
-			無数の幽霊のタンバリンを投げる
-			右クリックで投げたタンバリンを鳴らし、周囲の敵にダメージを与える
-			'''
-	}
-
-	InfectedOcarina: {
-		DisplayName: 感染したオカリナ
-		Tooltip:
-			'''
-			呪われた音の衝撃波を放つ
-			汚染された吐瀉物を発射することがある
-			右クリックで[c/50477e:Filthy Mind]のリフを演奏する！
-			リフ発動中、周囲に膿疱が出現する
-			膿疱は最も近い敵に呪炎を吐く
-			'''
-	}
-
-	Shredder: {
-		DisplayName: シュレッダー
-		Tooltip:
-			'''
-			血まみれの衝撃波を放つ
-			右クリックで[c/AA1111:Blood Coagulant]のリフを演奏する！
-			リフ発動中、範囲内の全プレイヤーはライフ吸収を得る
-			'''
-	}
-
-	SquirrelScarf: {
-		DisplayName: リスのマフラー
-		Tooltip: デバッグ用であり、実際のゲームプレイ用ではありません。+999セントリースロットを追加します。
-	}
-
-	RiffTester: {
-		DisplayName: リフテスター
-		Tooltip: リフのクールダウンをリセット。使用は自己責任。
-	}
-
-	StellarRiff: {
-		DisplayName: 星間のリフ
-		Tooltip:
-			'''
-			追尾する星を放ち、さらに追尾する破片に分裂する
-			演奏成功で破片数が増加する
-			右クリックで[c/00FFC8:Interstellar Stomper]のリフを演奏する！
-			リフ発動中、上空から星が降り注ぐ
-			リフ発動中は追尾破片数が2倍になる
-			リフ中に攻撃のタイミングを合わせるとクールダウンが短縮される
-			'''
-	}
-
-	FateoftheGods: {
-		DisplayName: Ragnarok
-		Tooltip:
-			'''
-			「チーム全員、サポートしてくれたみんな、そしてこのMODをプレイし、存続させてくれているみんなに感謝します！
-			スペースが足りず、スタッフ全員を入れることができませんでした...」
-			SHIFTキーを押して、開発者リストを見る
-			'''
-	}
-
-	ProfanityFilter: {
-		DisplayName: プロファニティフィルター
-		Tooltip:
-			'''
-			電子武器はダメージが10%減少するが、演奏速度が50%増加
-			電子以外の武器は旋律ダメージが15%増加
-			旋律クリティカル率が10%上昇
-			最大インスピレーションが4増加
-			旋律ダメージ時、10%の確率で有効なエンパワーメントのレベルを1上昇
-			この効果は2.5秒ごとに1回のみ発動
-			'''
-	}
-
-	RedglassMonocle: {
-		DisplayName: レッドグラスのモノクル
-		Tooltip:
-			'''
-			「かつて悪名高い地下世界の住人が身につけていた」
-			旋律ダメージが25%増加
-			固定ダメージ系エンパワーメントの効果が2倍
-			ラジオマイクのインスピレーション消費が2減少させ、ダメージエンパワーメントのレベルが1増加し、5秒間魅了を付与する
+			跳ね返る腐食スライムを放つ
+			<right>で弾を{0}個の小弾に分裂する
+			この処理は{1}回まで可能
 			'''
 	}
 
 	RelicOfConvergenceOverride: {
+		DisplayName: 収束の遺物
 		Tooltip:
 			'''
 			カーソル位置に冒涜の結晶を生成し、破裂する前に回復オーラを展開する
@@ -1016,912 +692,1126 @@ Items: {
 			[c/FF8C00:　心を打ち明けられる誰かを願った。不安を洗い流してくれる存在を]
 			[c/FF8C00:　そして出会ったとき、彼女の輝く微笑みを見て、ようやく見つけたのだと悟った」]
 			'''
-		DisplayName: 収束の遺物
 	}
 
-	CorroslimeBass: {
+	RedglassMonocle: {
 		Tooltip:
 			'''
-			跳ね返る腐食スライムを放つ
-			右クリックで弾を{0}個の小弾に分裂する
-			この処理は{1}回まで可能
+			「かつて悪名高い地下世界のスターが身につけていた」
+			旋律ダメージが25%増加
+			固定ダメージ系エンパワーメントの効果が2倍になる
+			装備中、ラジオマイクに以下の効果を付与する
+			インスピレーション消費量が2減少
+			ダメージエンパワーメントのレベルが1増加
+			[rbuff:ThoriumMod/Charmed]を5秒間付与する
 			'''
-		DisplayName: 腐食スライムのベース
+		DisplayName: レッドグラスのモノクル
 	}
 
-	CrimslimeOboe: {
-		DisplayName: クリムスライムのオーボエ
+	ProfanityFilter: {
 		Tooltip:
 			'''
-			粘着性のクリムスライムダーツを発射する
-			{0}秒後にダーツは爆発する
+			電子武器はダメージが10%減少するが、演奏速度が50%増加
+			電子以外の武器は旋律ダメージが15%増加
+			旋律クリティカル率が10%上昇
+			最大インスピレーションが4増加
+			旋律ダメージ時、10%の確率で有効なエンパワーメントのレベルを1上昇
+			この効果は2.5秒ごとに1回のみ発動
 			'''
+		DisplayName: プロファニティフィルター
 	}
 
-	StringsofOblivion: {
-		DisplayName: 忘却の弦
-		Tooltip: ""
-	}
-
-	WulfrumGuitar: {
+	FateoftheGods: {
+		OtherDevelopers: その他の開発者
+		Programmers: プログラマー
+		Artists: アーティスト
+		Donors: 支援者
 		Tooltip:
 			'''
-			跳ね返る音波を放つ
-			右クリックで音波を呼び戻す
-			戻る音波は地形を無視する
+			「チーム全員、サポートしてくれたみんな、そしてこのMODをプレイし、存続させてくれているみんなに感謝します！
+			スペースが足りず、スタッフ全員を入れることができませんでした...」
+			[c/999999:左Shiftを長押しすると、過去および現在の開発者一覧を表示する]
 			'''
-		DisplayName: ウルフラム製ギター
-	}
-
-	MenuMusicBox: {
-		DisplayName: オルゴール（Ragnarokタイトル）
-		Tooltip: CrafterDaemon制作の「Menu Theme」を再生する
-	}
-}
-
-Projectiles: {
-	MelterAmpOverride: {
-		DisplayName: Melter Amp Override
-	}
-
-	BlazingDrumBeatFireSlash: {
-		DisplayName: Blazing Drum Beat Fire Slash
-	}
-
-	CalamityBellPro: {
-		DisplayName: Calamity Bell Pro
-	}
-
-	CalamityBellPro2: {
-		DisplayName: Calamity Bell Pro2
-	}
-
-	TendrilStrike: {
-		DisplayName: Tendril Strike
-	}
-
-	GuardianHealer: {
-		DisplayName: Guardian Healer
-	}
-
-	GuardianHealerBeam: {
-		DisplayName: Guardian Healer Beam
-	}
-
-	CorrosiveFluxPro: {
-		DisplayName: Corrosive Flux Pro
-	}
-
-	FractalPro1: {
-		DisplayName: Fractal Pro1
-	}
-
-	FractalPro2: {
-		DisplayName: Fractal Pro2
-	}
-
-	MarbleScythePro: {
-		DisplayName: Marble Scythe Pro
-	}
-
-	PrismaPro1: {
-		DisplayName: Prisma Pro1
-	}
-
-	PrismaPro2: {
-		DisplayName: Prisma Pro2
-	}
-
-	ProfanedScythePro: {
-		DisplayName: Profaned Scythe Pro
-	}
-
-	ScoriaDualscythePro: {
-		DisplayName: Scoria Dualscythe Pro
-	}
-
-	WindReaverPro: {
-		DisplayName: Wind Reaver Pro
-	}
-
-	WindSlashPro: {
-		DisplayName: Wind Slash Pro
-	}
-
-	NoProj: {
-		DisplayName: No Proj
-	}
-
-	SteampipesPro: {
-		DisplayName: Steampipes Pro
-	}
-
-	ElysianSongPro: {
-		DisplayName: Elysian Song Pro
-	}
-
-	FractalOrb: {
-		DisplayName: Fractal Orb
-	}
-
-	ExecutionerMark05Pro: {
-		DisplayName: Executioner Mark05 Pro
-	}
-
-	ExecutionerMark05ThrowPro: {
-		DisplayName: Executioner Mark05 Throw Pro
-	}
-
-	WapBamBoom: {
-		DisplayName: Wap Bam Boom
-	}
-
-	GelScythePro1: {
-		DisplayName: Gel Scythe Pro1
-	}
-
-	GelScythePro2: {
-		DisplayName: Gel Scythe Pro2
-	}
-
-	AstralRipperPro: {
-		DisplayName: Astral Ripper Pro
-	}
-
-	AstralRipperStarPro: {
-		DisplayName: Astral Ripper Star Pro
-	}
-
-	Splattershot: {
-		DisplayName: Splattershot
-	}
-
-	BloodOrb: {
-		DisplayName: Blood Orb
-	}
-
-	ProfaneBellBlast: {
-		DisplayName: Profane Bell Blast
-	}
-
-	ProfanedBellBlast: {
-		DisplayName: Profaned Bell Blast
-	}
-
-	BellBlastBoom: {
-		DisplayName: Bell Blast Boom
-	}
-
-	AuricDamruShock: {
-		DisplayName: Auric Damru Shock
-	}
-
-	AuricDamruFlareBombBoom: {
-		DisplayName: Auric Damru Flare Bomb Boom
-	}
-
-	AuricDamruFlareBomb: {
-		DisplayName: Auric Damru Flare Bomb
-	}
-
-	VerdurantBloomPro: {
-		DisplayName: Verdurant Bloom Pro
-	}
-
-	VerdurantBloomPro2: {
-		DisplayName: Verdurant Bloom Pro2
-	}
-
-	VerdurantBloomPro3: {
-		DisplayName: Verdurant Bloom Pro3
-	}
-
-	CosmicInjectorPro1: {
-		DisplayName: Cosmic Injector Pro1
-	}
-
-	CosmicInjectorPro2: {
-		DisplayName: Cosmic Injector Pro2
-	}
-
-	KorobeinikiPro1: {
-		DisplayName: Korobeiniki Pro1
-	}
-
-	KorobeinikiPro2: {
-		DisplayName: Korobeiniki Pro2
-	}
-
-	KorobeinikiPro3: {
-		DisplayName: Korobeiniki Pro3
-	}
-
-	KorobeinikiPro4: {
-		DisplayName: Korobeiniki Pro4
-	}
-
-	KorobeinikiPro5: {
-		DisplayName: Korobeiniki Pro5
-	}
-
-	KorobeinikiPro6: {
-		DisplayName: Korobeiniki Pro6
-	}
-
-	KorobeinikiPro7: {
-		DisplayName: Korobeiniki Pro7
-	}
-
-	GraspofVoidPro1: {
-		DisplayName: Graspof Void Pro1
-	}
-
-	GraspofVoidPro2: {
-		DisplayName: Graspof Void Pro2
-	}
-
-	PhantasmalEdgePro1: {
-		DisplayName: Phantasmal Edge Pro1
-	}
-
-	PhantasmalEdgeBombs: {
-		DisplayName: Phantasmal Edge Bombs
-	}
-
-	PhantasmalEdgeHook: {
-		DisplayName: Phantasmal Edge Hook
-	}
-
-	ArpeggiatorPro1: {
-		DisplayName: Arpeggiator Pro1
-	}
-
-	ArpeggiatorPro2: {
-		DisplayName: Arpeggiator Pro2
-	}
-
-	ElementalReaperPro: {
-		DisplayName: Elemental Reaper Pro
-	}
-
-	ElementalReaperPro2: {
-		DisplayName: Elemental Reaper Pro2
-	}
-
-	UnbreakableCombatUkulelePro1: {
-		DisplayName: Unbreakable Combat Ukulele Pro1
-	}
-
-	UnbreakableCombatUkulelePro2: {
-		DisplayName: Unbreakable Combat Ukulele Pro2
-	}
-
-	UnbreakableCombatUkulelePro3: {
-		DisplayName: Unbreakable Combat Ukulele Pro3
-	}
-
-	NightmareFreezerPro: {
-		DisplayName: Nightmare Freezer Pro
-	}
-
-	NightmareFreezerPro2: {
-		DisplayName: Nightmare Freezer Pro2
-	}
-
-	NightmareFreezerPro3: {
-		DisplayName: Nightmare Freezer Pro3
-	}
-
-	ElementalBuff: {
-		DisplayName: Elemental Buff
-	}
-
-	DragonForcePro1: {
-		DisplayName: Dragon Force Pro1
-	}
-
-	DragonForcePro2: {
-		DisplayName: Dragon Force Pro2
-	}
-
-	SupremeBellPro: {
-		DisplayName: Supreme Bell Pro
-	}
-
-	LamentationBoom: {
-		DisplayName: Lamentation Boom
-	}
-
-	LamentationPro: {
-		DisplayName: Lamentation Pro
-	}
-
-	VirusprayerPro1: {
-		DisplayName: Virusprayer Pro1
-	}
-
-	VirusprayerPro2: {
-		DisplayName: Virusprayer Pro2
-	}
-
-	KellyPetProjectile: {
-		DisplayName: Kelly Pet Projectile
-	}
-
-	GodSlayersReapPro1: {
-		DisplayName: God Slayer's Reap Pro1
-	}
-
-	MiniDoGHead: {
-		DisplayName: Mini DoG Head
-	}
-
-	MiniDoGExplosion: {
-		DisplayName: Mini DoG Explosion
-	}
-
-	MiniDoGDeathRenderer: {
-		DisplayName: Mini DoG Death Renderer
-	}
-
-	LeviathanHeartBubbleProj: {
-		DisplayName: Leviathan Heart Bubble Proj
-	}
-
-	BrimScytheFirePro: {
-		DisplayName: Brim Scythe Fire Pro
-	}
-
-	BrimScythePro: {
-		DisplayName: Brim Scythe Pro
-	}
-
-	AnahitaWaterNote: {
-		DisplayName: Anahita Water Note
-	}
-
-	MiniAnahitaCompanion: {
-		DisplayName: Mini Anahita Companion
-	}
-
-	AuricGreatscythePro: {
-		DisplayName: Auric Greatscythe Pro
-	}
-
-	ScourgesFretsPro: {
-		DisplayName: Scourge's Frets Pro
-	}
-
-	IrradiantBlue: {
-		DisplayName: Irradiant Blue
-	}
-
-	IrradiantExplosion: {
-		DisplayName: Irradiant Explosion
-	}
-
-	IrradiantPurple: {
-		DisplayName: Irradiant Purple
-	}
-
-	IrradiantRed: {
-		DisplayName: Irradiant Red
-	}
-
-	AuricGreatscytheBolt: {
-		DisplayName: Auric Greatscythe Bolt
-	}
-
-	AuricGreatscytheSwing: {
-		DisplayName: Auric Greatscythe Swing
-	}
-
-	RadioMicPro: {
-		DisplayName: Radio Mic Pro
-	}
-
-	RadioMicShadowBurst: {
-		DisplayName: Radio Mic Shadow Burst
-	}
-
-	PlayerBrimstoneBarrage: {
-		DisplayName: Player Brimstone Barrage
-	}
-
-	DevourerRiffSine: {
-		DisplayName: Devourer Riff Sine
-	}
-
-	ScourgesFretsWorm: {
-		DisplayName: Scourges Frets Worm
-	}
-
-	DevourerSineBeam: {
-		DisplayName: Devourer Sine Beam
-	}
-
-	EctambourinePro: {
-		DisplayName: Ectambourine Projectile
-	}
-
-	EctambourineProJingle: {
-		DisplayName: Ectambourine Jingle
-	}
-
-	InfectedOcarinaPro: {
-		DisplayName: Infected Ocarina Pro
-	}
-
-	VileSpitFriendly: {
-		DisplayName: Vile Spit Friendly
-	}
-
-	ShredderTendrils: {
-		DisplayName: Shredder Tendrils
-	}
-
-	ShredderPro: {
-		DisplayName: Shredder Pro
-	}
-
-	StellarRiffPro: {
-		DisplayName: Stellar Riff Pro
-	}
-
-	StellarAurora: {
-		DisplayName: Stellar Aurora
-	}
-
-	StellarShootingStar: {
-		DisplayName: Stellar Shooting Star
-	}
-
-	DragonForceRiffBeam: {
-		DisplayName: Dragon Force Riff Beam
-	}
-
-	InfectedPustule: {
-		DisplayName: Infected Pustule
-	}
-
-	InfectedSporeCloud: {
-		DisplayName: Infected Spore Cloud
-	}
-
-	InfectedSporeFire: {
-		DisplayName: Infected Spore Fire
-	}
-
-	RelicOfConvergenceCrystalOverride: {
-		DisplayName: Relic Of Convergence Crystal Override
-	}
-
-	CorroslimeBassPro: {
-		DisplayName: Corroslime Bass Pro
-	}
-
-	CrimslimeOboePro: {
-		DisplayName: Crimslime Oboe Pro
-	}
-
-	WulfrumGuitarPro: {
-		DisplayName: Wulfrum Guitar Pro
-	}
-
-	AcidicSaxBubbleOverride: {
-		DisplayName: Acidic Sax Bubble Override
-	}
-
-	AcidicReedOverride: {
-		DisplayName: Acidic Reed Override
-	}
-}
-
-Configs: {
-	BossProgressionConfig: {
-		DisplayName: Boss Progression Config
-
-		Headers: {
-			BossProgressionChanges: Boss Progression Changes
-		}
-
-		GrandFlareGun: {
-			Label: Grand Thunder Bird Recipe Change
-			Tooltip: Changes Grand Flare Gun and Storm Flare to require Stormlion Mandibles rather than Vulture Feathers. Defaults to True
-		}
-
-		DesertMedallion: {
-			Label: Desert Scourge Recipe Change
-			Tooltip: Changes Desert Medallion to use Storm Feathers from the Grand Thunder Bird. Defaults to True
-		}
-
-		DecapoditaSprout: {
-			Label: Crabulon Recipe Change
-			Tooltip: Changes Decapodita Sprout to use Pearl Shards, Storm Feathers, and Queen Jelly. Defaults to True
-		}
-
-		MarbleGranite: {
-			Label: Granite Energy Core and Buried Champion Recipe Changes
-			Tooltip: Changes Ancient Blade and Unstable Core to require Aerialite Bars and Dracula Fangs. Defaults to True
-		}
-
-		OverloadedSludge: {
-			Label: Slime God Recipe Change
-			Tooltip: Changes Overloaded Sludge to use Enchanted Marble and Empowered Granite. Defaults to True
-		}
+		DisplayName: Fate of the Gods
+	}
+
+	ToxicWaves: {
+		Tooltip:
+			'''
+			浮遊する毒雲を放ち、命中時に[cbuff:CalamityMod/SulphuricPoisoning]と[cbuff:CalamityMod/Irradiated]を付与する
+			毒雲は、弦楽器の追加バウンド数に応じて敵を貫通する
+			<right>を押して[c/37C300:「Toxic Wisdom」]のリフを演奏する！
+			リフ発動中は硫黄の渦が発生し、上空から酸性のシャークロンを召喚する
+			リフ中に攻撃のタイミングを合わせるとクールダウンが短縮される
+			'''
+		DisplayName: トキシックウェーブス
+	}
+
+	StellarRiff: {
+		Tooltip:
+			'''
+			追尾する星を放ち、さらに追尾する破片に分裂する
+			演奏成功で破片数が増加する
+			<right>で[c/00FFC8:「Interstellar Stomper」]のリフを演奏する！
+			リフ発動中、上空から星が降り注ぐ
+			リフ発動中は追尾破片数が2倍になる
+			リフ中に攻撃のタイミングを合わせるとクールダウンが短縮される
+			'''
+		DisplayName: 星間のリフ
+	}
+
+	RiffTester: {
+		Tooltip: リフのクールダウンをリセット。使用は自己責任。
+		DisplayName: リフテスター
+	}
+
+	SquirrelScarf: {
+		Tooltip:
+			'''
+			設置可能なセントリーの最大数が1増加
+			「リスの尻尾のようにふわふわ」
+			'''
+		DisplayName: リスのマフラー
+	}
+
+	Shredder: {
+		Tooltip:
+			'''
+			血の衝撃波を放つ
+			<right>を押すと[c/AA1111:「Blood Coagulant」]のリフを演奏する
+			リフの演奏中、範囲内のプレイヤー全員にライフ吸収効果を付与する
+			演奏中に攻撃のタイミングを合わせるとクールダウンが短縮される
+			演奏中にタイミングを外してもクールダウンは短縮されないが、ダメージも減少しない
+			'''
+		DisplayName: シュレッダー
+	}
+
+	InfectedOcarina: {
+		Tooltip:
+			'''
+			呪われた音の衝撃波を放つ
+			汚染された吐瀉物を放つことがある
+			<right>で[c/50477e:「Filthy Mind」]のリフを演奏する！
+			リフ発動中、周囲に膿疱が出現する
+			膿疱は最も近い敵に呪炎を吐く
+			'''
+		DisplayName: 感染したオカリナ
+	}
+
+	Ectambourine: {
+		Tooltip:
+			'''
+			無数の幽霊のタンバリンを投げる
+			<right>で投げたタンバリンを鳴らし、周囲の敵にダメージを与える
+			'''
+		DisplayName: エクタンバリン
+	}
+
+	DevourerOfSines: {
+		Tooltip:
+			'''
+			長押しで巨大な正弦波を生成する
+			<right>で[c/501eb4:「Universal Collapse」]のリフを演奏する！
+			リフ発動中、範囲内の全プレイヤーは無限飛行が可能になる
+			'''
+		DisplayName: デバウアー・オブ・サイン
+	}
+
+	PrimalTerror: {
+		HasAwoken: 原初のワームが目覚めた！
+		Tooltip: お気に入り登録してね ;P
+		DisplayName: プライマル・テラー
+	}
+
+	IrradiantInfinity: {
+		Tooltip:
+			'''
+			<left>で強力なノックバックを持つ[c/FF5555:赤のオーブ]を放つ
+			<right>でカーソルを追従する[c/55AAFF:青のオーブ]を召喚する
+			[c/55AAFF:青のオーブ]は周囲の敵を引き寄せ、ヒットごとに成長する
+			臨界質量に達したら[c/FF5555:赤のオーブ]で攻撃し、[c/CC44FF:紫のオーブ]を解放する
+			'''
+		DisplayName: 無限の放輝
+	}
 
-		StarCaller: {
-			Label: Star Scouter Recipe Change
-			Tooltip: Changes Star Caller to use Aerialite Bars. Defaults to True
-		}
-
-		CryoKey: {
-			Label: Cryogen Recipe Change
-			Tooltip: Changes Cryo Key to use Strider Fangs. Defaults to True
-		}
-
-		MechBosses: {
-			Label: Mech Bosses Recipe Change
-			Tooltip: Changes Mechanical Eye, Worm, and Skull to each require a Strange Alien Motherboard. Defaults to True
-		}
-
-		Lich: {
-			Label: Lich Summon Change
-			Tooltip: Changes the Ancient Phylactory to require Essence of Havoc to summon the Lich rather than pumpkins. Defaults to True
-		}
-
-		CharredIdol: {
-			Label: Brimstone Elemental Recipe Change
-			Tooltip: Changes Charred Idol to require a Voidseer's Pearl. Defaults to True
-		}
-
-		Seafood: {
-			Label: Aquatic Scourge Recipe Change
-			Tooltip: Changes Seafood to require Queen Jelly. Defaults to True
-		}
-
-		EyeOfDesolation: {
-			Label: Calamitas Clone Recipe Change
-			Tooltip: Changes Eye of Desolation to require Voidseer's Pearl. Defaults to True
-		}
-
-		DeathWhistle: {
-			Label: Ravager Recipe Change
-			Tooltip: Changes Death Whistle to require Cursed Cloth. Defaults to True
-		}
-
-		DoomSayerCoin: {
-			Label: Primordials Recipe Change
-			Tooltip: Changes Doom Sayer's Coin to require Eldritch Shell Fragments and Ashes of Calamity. Defaults to True
-		}
-
-		RuneOfKos: {
-			Label: Providence Spawning Changes
-			Tooltip: Changes Rune of Kos recipe to require Divine Geodes and Primordials Essences, and makes it no longer drop from Providence. Defaults to True
-		}
-	}
-
-	OtherConfig: {
-		DisplayName: Other Config
-
-		Headers: {
-			Other: Other Header
-		}
-
-		wip: {
-			Label: wip
-			Tooltip: ""
-		}
-	}
-
-	ClassBalancerConfig: {
-		DisplayName: クラスバランス設定
-
-		Headers: {
-			ClassBalanceChanges: クラスバランス調整
-			ClassMechanicChanges: クラスメカニクス調整
-		}
-
-		HealerDamageModifier: {
-			Label: ヒーラーダメージ倍率
-			Tooltip: ヒーラーダメージの倍率を変更する
-		}
-
-		BardDamageModifier: {
-			Label: 吟遊詩人ダメージ倍率
-			Tooltip: 吟遊詩人ダメージの倍率を変更する
-		}
-
-		RogueDamageModifier: {
-			Label: ローグダメージ倍率
-			Tooltip: ローグ/投擲ダメージの倍率を変更する
-		}
-
-		RangedDamageModifier: {
-			Label: 遠隔ダメージ倍率
-			Tooltip: 遠隔ダメージの倍率を変更する
-		}
-
-		MagicDamageModifier: {
-			Label: 魔法ダメージ倍率
-			Tooltip: 魔法ダメージの倍率を変更する
-		}
-
-		SummonDamageModifier: {
-			Label: 召喚ダメージ倍率
-			Tooltip: 召喚ダメージの倍率を変更する
-		}
-
-		MeleeDamageModifier: {
-			Label: 近接ダメージ倍率
-			Tooltip: 近接ダメージの倍率を変更する
-		}
-
-		HealingBonusModifier: {
-			Label: 回復ボーナス修正値
-			Tooltip: ""
-		}
-
-		RiffsRequireRiffInstrumentToBeHeld: {
-			Label: リフはリフ用楽器を装備していないと使用できない
-			Tooltip: ""
-		}
-	}
-
-	ItemBalancerConfig: {
-		DisplayName: アイテムバランス設定
-
-		Headers: {
-			ItemBalanceChanges: アイテムバランス調整
-		}
-
-		OmegaCore: {
-			Label: オメガのコア
-			Tooltip: ゲーム進行に合わせたバランスのため、オメガのコアの移動速度ボーナスを弱体化
-		}
-
-		genericweaponchanges: {
-			Label: 汎用武器調整
-			Tooltip: 全般的な武器のバランス調整を適用
-		}
+	AuricGreatscythe: {
+		Tooltip:
+			'''
+			回転させ続けるほどチャージされ、
+			信じられない速度まで加速する
+			<right>で雷撃を放つ
+			'''
+		DisplayName: オーリックの大鎌
 	}
 
-	UIConfig: {
-		DisplayName: UI設定
-
-		Headers: {
-			UITweaks: UI調整
-			Debug: デバッグ
-		}
-
-		BardEmpowermentBarOffsetX: {
-			Label: 吟遊詩人強化バーのX位置
-			Tooltip: 吟遊詩人強化バーのX位置を調整する デフォルト値でCalamityのアイテムクールダウンとの重なりを解消する
-		}
-
-		BardEmpowermentBarOffsetY: {
-			Label: 吟遊詩人強化バーのY位置
-			Tooltip: 吟遊詩人強化バーのY位置を調整する デフォルト値でCalamityのアイテムクールダウンとの重なりを解消する
-		}
-
-		ShowItemHitboxes: {
-			Label: アイテムヒットボックスを表示
-			Tooltip: ""
-		}
+	ScourgesFrets: {
+		Tooltip:
+			'''
+			砂でできたような跳ね返る音波を放つ
+			<right>で[c/34C9EB:「Guardian of the Former Seas」]のリフを演奏する！
+			リフ発動中、このギターの攻撃サイズが2倍になり、ダメージが25%増加
+			リフ中に攻撃のタイミングを合わせるとクールダウン短縮
+			'''
+		DisplayName: スカージのフレット
 	}
-
-	ModCompatConfig: {
-		DisplayName: Mod互換性設定
 
-		Headers: {
-			ModCompat: Mod互換性設定
-		}
+	SirenScale: {
+		Tooltip:
+			'''
+			セイレーンがあなたの旋律に合わせて歌う
 
-		item_deduplication_mode: {
-			Label: Calamity Bard & Healerのアイテム重複排除
-			Tooltip: 重複アイテムのレシピをどちらを読み込むか選択できる 無効で両方のMod版を有効化する
-		}
+			旋律ダメージが15%増加
+			インスピレーション回復速度が20%増加
+			アナヒタが弦楽器に合わせて歌い、水を発射する
+			'''
+		DisplayName: セイレーンの鱗
 	}
 
-	CalamityBardHealer_selection_mode: {
+	LeviathanHeart: {
 		Tooltip: ""
-
-		Off: {
-			Label: 無効
-			Tooltip: ""
-		}
-
-		Ragnarok: {
-			Label: Ragnarok
-			Tooltip: ""
-		}
-
-		CalamityBardHealer: {
-			Label: Calamity Bard & Healer
-			Tooltip: ""
-		}
+		DisplayName: リヴァイアサンの心臓
 	}
 
-	BossConfig: {
-		DisplayName: ボス設定
-
-		Headers: {
-			BossChanges: ボス変更
-		}
-
-		bird: {
-			Label: グランドサンダーバードのAI
-			Tooltip: どのAI改変を使用するかを選択できる 無効でデフォルトの挙動になる
-		}
-
-		jelly: {
-			Label: 女王クラゲのAI
-			Tooltip: どのAI改変を使用するかを選択できる 無効でデフォルトの挙動になる
-		}
-
-		bossstatstweak: {
-			Label: ボスステータス調整
-			Tooltip: ThoriumボスにCalamity対応のステータス調整（攻撃力・ライフ・防御力・被ダメージ軽減）を適用するかを選択できる
-		}
-
-		bossrush: {
-			Label: Thoriumボスラッシュ
-			Tooltip: どのボスラッシュモードを使用するかを選択 無効でボスラッシュを無効化する
-		}
-
-		viscount: {
-			Label: ヴァイカウントのAI
-			Tooltip: どのAI改変を使用するかを選択できる 無効でデフォルトの挙動になる
-		}
-
-		granite: {
-			Label: グラニットエナジーストームのAI
-			Tooltip: どのAI改変を使用するかを選択できる 無効でデフォルトの挙動になる
-		}
-
-		champion: {
-			Label: 埋もれた英雄のAI
-			Tooltip: どのAI改変を使用するかを選択できる 無効でデフォルトの挙動になる
-		}
-
-		scouter: {
-			Label: スタースカウターのAI
-			Tooltip: どのAI改変を使用するかを選択できる 無効でデフォルトの挙動になる
-		}
-
-		strider: {
-			Label: ボレアンストライダーのAI
-			Tooltip: どのAI改変を使用するかを選択できる 無効でデフォルトの挙動になる
-		}
-
-		beholder: {
-			Label: フォールンビホルダーのAI
-			Tooltip: どのAI改変を使用するかを選択できる 無効でデフォルトの挙動になる
-		}
+	KellyPet: {
+		Tooltip:
+			'''
+			ケリーを召喚して追従させる
+			HayWire799からの寄贈アイテム
+			スプライト：Zenovia
+			'''
+		DisplayName: アナーキの杖
 	}
 
-	ThoriumBossRework_selection_mode: {
-		Tooltip: ""
-
-		Off: {
-			Label: 無効
-			Tooltip: ""
-		}
-
-		Ragnarok: {
-			Label: Ragnarok
-			Tooltip: ""
-		}
-
-		ThoriumBossRework: {
-			Label: Thoriumボスリワーク
-			Tooltip: ""
-		}
-
-		Auto: {
-			Label: Auto
-			Tooltip: ""
-		}
+	IntergelacticRamhelm: {
+		Tooltip:
+			'''
+			非神聖ダメージ40%減少
+			神聖ダメージが30%増加
+			神聖クリティカル率と攻撃速度が15%上昇
+			マナ消費が10%減少
+			最大マナが60増加
+			回復系スペルは追加でライフを5回復
+			'''
+		DisplayName: 星間のラムヘルム
 	}
 
-	ClientConfig: {
-		DisplayName: クライアント設定
-
-		Headers: {
-			Audio: オーディオ
-			UITweaks: UI調整
-			WelcomeText: ウェルカムテキスト
-			Visual: 表示設定
-		}
-
-		BardEmpowermentBarOffsetX: {
-			Label: 吟遊詩人エンパワーメントバー X位置
-			Tooltip: ""
-		}
-
-		BardEmpowermentBarOffsetY: {
-			Label: 吟遊詩人エンパワーメントバー Y位置
-			Tooltip: ""
-		}
-
-		RiffMusicVolume: {
-			Label: リフ音量
-			Tooltip: ""
-		}
-
-		StartText: {
-			Label: 開始テキスト
-			Tooltip: ""
-		}
-
-		RiffScreenEffectIntensity: {
-			Label: リフ画面エフェクト強度
-			Tooltip: ""
-		}
+	IntergelacticRobohelm: {
+		Tooltip:
+			'''
+			旋律ダメージ、クリティカル率、演奏速度が20%増加
+			インスピレーション回復速度が15%増加
+			最大インスピレーションが6増加
+			エンパワーメント持続時間が3秒増加
+			被ダメージが12%減少
+			'''
+		DisplayName: 星間のロボヘルム
 	}
 
-	DebugConfig: {
-		DisplayName: デバッグ設定
+	Virusprayer: {
+		Tooltip: 酸の泡を連射する
+		DisplayName: ウイルスプレイヤー
+	}
 
-		Headers: {
-			Debugging: デバッグ
-		}
+	Lamentation: {
+		Tooltip: 爆発すると拡散する火球を放ち、命中時に[cbuff:CalamityMod/BrimstoneFlames]を付与する
+		DisplayName: 嘆きのベル
+	}
 
-		ItemHoldOffsetX: {
-			Label: アイテム保持位置 X位置
-			Tooltip: ""
-		}
+	DragonForce: {
+		Tooltip:
+			'''
+			カーソル方向に業火を放射し続けることができるが、インスピレーションを急速に消費する
+			<right>を押すと[c/FF4500:「Roar of the Jungle Dragon」]のリフを演奏する
+			リフの演奏中、この武器が放つ業火の威力が増幅される
+			'''
+		DisplayName: ドラゴンフォース
+	}
 
-		ItemHoldOffsetY: {
-			Label: アイテム保持位置 Y位置
-			Tooltip: ""
-		}
+	NightmareFreezer: {
+		Tooltip:
+			'''
+			鎌を振り回すと、定期的に冷たいダーツの弾幕を放つ
+			ハロウィンとクリスマスの期間中、どこかで見つかる
+			「ねえ、それで映画を作れるかも！」
+			'''
+		DisplayName: ナイトメア・フリーザー
+	}
 
-		ItemUseStylePerpendicular: {
-			Label: アイテム使用スタイル（垂直）
-			Tooltip: ""
-		}
+	UnbreakableCombatUkulele: {
+		Tooltip:
+			'''
+			<left>でウクレレを演奏する
+			<right>でウクレレを投げる
+			「謝罪には不向き」
+			'''
+		DisplayName: 壊れにくい戦闘用ウクレレ
+	}
 
-		ShootOffsetForward: {
-			Label: 射出前方位置
-			Tooltip: ""
-		}
+	MaxEmpowermentTester: {
+		Tooltip: アイテムコードに指定されたレベルですべての強化を付与する :P
+		DisplayName: 最大強化テスター
+	}
 
-		ShootOffsetPerpendicular: {
-			Label: 射出垂直位置
-			Tooltip: ""
-		}
+	BrimScythe: {
+		Tooltip:
+			'''
+			回転中、周囲に炎を発生させ、継続ダメージを与える
+			触れた敵は5秒間[cbuff:CalamityMod/BrimstoneFlames]が付与される
+			ライフが25%未満のとき、炎で敵を倒すと3+敵の最大ライフの5%分を回復する
+			'''
+		DisplayName: 煉獄の鎌
+	}
 
-		ItemHoldPerpendicular: {
-			Label: アイテム保持（垂直）
-			Tooltip: ""
-		}
+	ElementalReaper: {
+		Tooltip:
+			'''
+			この大鎌を回転させると、追尾する弾が発生し、[rbuff:CalamityMod/ElementalMix]を付与する
+			<right>を押すと、以下の属性の祝福のいずれか1つを自身と味方全員に10秒間付与する
+			[rbuff:RagnarokMod/ScytheAirBuff]
+			[rbuff:RagnarokMod/ScytheBrimstoneBuff]
+			[rbuff:RagnarokMod/ScytheEarthBuff]
+			[rbuff:RagnarokMod/ScytheOasisBuff]
+			[rbuff:RagnarokMod/ScytheSandBuff]
+			[rbuff:RagnarokMod/ScytheWaterBuff]
+			'''
+		DisplayName: エレメンタルリーパー
+	}
+
+	Arpeggiator: {
+		Tooltip: 弾を連射する
+		DisplayName: アルペジエーター
+	}
+
+	LucentGemini: {
+		Tooltip:
+			'''
+			この大鎌を回転させると、幻想的な月光のパルスが周囲を包み込む
+			攻撃を命中させると[c/78C8FF:魂のエッセンス]を生成し、確率で[c/78C8FF:ストラタス・スターバースト]も生成する
+			スターバーストを5個以上所持した状態で<right>を押すと、[c/A0DCFF:ジェミニ]の星座を召喚する
+			星はそれぞれ、[cbuff:CalamityMod/Voidfrost]を付与する貫通する月光線を放つ
+			もう一度<right>を押すと星座を消す
+			'''
+		DisplayName: ルーセント・ジェミニ
+	}
+
+		GodSlayersReap: {
+		Tooltip:
+			'''
+			鎌を回転させている間、その縁に神々の捕食者を模した小型ホログラムを生成する
+			ホログラムのダメージは時間経過とともに上昇し、上限に達すると[cbuff:CalamityMod/GodSlayerInferno]を付与する
+			ホログラムが存在する状態で鎌の使用を停止すると、ホログラムが解放され最も近い敵を攻撃する
+			解放されたホログラムはダメージが増加し、[cbuff:CalamityMod/WhisperingDeath]を付与する
+			'''
+		DisplayName: 神殺しの大鎌
+	}
+
+	PhantasmalEdge: {
+		Tooltip:
+			'''
+			この鎌を回転させると、火球を多数生成する
+			鎌を回転させ続ける間、火球はプレイヤーに追従する
+			鎌の回転を止めると、火球は即座に最も近い敵を追尾して爆発する
+
+			<right>を押すと、鎌をフックのように投げ、敵を自身のもとへ引き寄せる
+			ただし、強大な敵を相手にした場合は、逆に自身が引き寄せられる
+			'''
+		DisplayName: 亡霊の刃
+	}
+
+	GraspofVoid: {
+		Tooltip: ヴォイドエッセンスの欠片を発射し、命中時に[rbuff:ShadowFlame]を付与する
+		DisplayName: グラスポ・ヴォイド
+	}
+
+	Korobeiniki: {
+		Tooltip:
+			'''
+			空からテトリミノを降らせる
+			「何の変哲もないゲーム機」
+			'''
+		DisplayName: コロベイニキ
+	}
+
+	CosmicInjector: {
+		Tooltip:
+			'''
+			回復針と攻撃針を高速連射する
+			命中時に[cbuff:CalamityMod/GodSlayerInferno]を付与する
+			弾薬として注射器を使用する
+			'''
+		DisplayName: コズミックインジェクター
+	}
+
+	VerdurantBloom: {
+		Tooltip: さまざまな花びらを扇状に放つ
+		DisplayName: 緑豊かな花
+	}
+
+	GoldenBatDroppings: {
+		Tooltip:
+			'''
+			敵から得られるコインが25%増加（レイジモード中は50%）
+			所持コイン数に応じてダメージが増加（コインスロット内のみ）
+			このボーナスはアドレナリンモード中に50%増加
+			死亡時、所持コインの25%を永久に失う（マスターモードでは50%）
+			「欲張りなんかじゃない...ただイカれてるだけだ！」
+			'''
+		DisplayName: ゴールデンバットの糞
+	}
+
+	UniversalHeadset: {
+		Tooltip:
+			'''
+			旋律ダメージが20%増加
+			旋律ダメージのクリティカル確率が7%増加
+			演奏速度が10％増加
+			インスピレーション再生率が10％増加
+			インスピレーションの最大値が5増加する
+			ユニーク・エンパワーメントを持つごとに移動速度が2％、演奏速度が1％増加する
+			'''
+		DisplayName: 汎用ヘッドセット
+	}
+
+	SigilOfACruelWorld: {
+		Tooltip:
+			'''
+			旋律ダメージが15%増加
+			演奏速度が8%増加
+			インスピレーション再生率が8%増加
+			インスピレーションの最大値が3増加
+			'''
+		DisplayName: 残酷な世界の紋章
+	}
+
+	EldritchShellFragment: {
+		Tooltip:
+			'''
+			かなりの高値で売却できる
+			「古代の神を封じた牢獄に落ちていた魔法の欠片」
+			'''
+		DisplayName: エルドリッチの殻の破片
+	}
+
+	NewLichRequirement: {
+		Tooltip: えっと...あなたは...これを見ちゃいけないんだ。見なかったことにしてくれ。
+		DisplayName: リッチの新たな召喚条件
+	}
+
+	AuricDamru: {
+		Tooltip:
+			'''
+			ボンゴを演奏し、周囲の敵すべてにダメージを与える
+			<right>を押すとフレアボムを発射する
+			フレアボムは敵に[cbuff:CalamityMod/Dragonfire]を3秒間付与する
+			'''
+		DisplayName: オーリックのドラム
+	}
+
+	ProfanedBell: {
+		Tooltip:
+			'''
+			聖なる炎を放つ
+			命中した敵は3秒間[cbuff:CalamityMod/HolyFlames]に包まれる
+			'''
+		DisplayName: 冒涜された鐘
+	}
+
+	Splattercannon: {
+		Tooltip:
+			'''
+			<right>を押すと、8発弾を込める
+			装填数は最大64発まで
+			<left>を押すと、装填した弾丸を一斉に撃ち出す
+			常に8発は装填された状態を維持する
+			敵に命中するとブラッドオーブを放出する
+			ブラッドオーブを拾うと[rbuff:PotionSickness]の持続時間が短縮される
+			「BLOOD IS FUEL」
+			'''
+		DisplayName: スプラッターキャノン
+	}
+
+	JellySlicer: {
+		Tooltip: 弾むスライム弾を発射する
+		DisplayName: ゼリースライサー
+	}
+
+	ExecutionerMark05: {
+		Tooltip:
+			'''
+			最初はゆっくりだが、徐々にスピードが上がる
+			最大速度に達すると、最も近い敵に向かって発射し、大爆発を起こす
+			「XM-05タナトスのコアを大鎌に改造したもの」
+			'''
+		DisplayName: エクスキューショナー：マーク05
+	}
+
+	ElysianSong: {
+		Tooltip: 「天使のトランペットに近いような、遠いような......」
+		DisplayName: エリシオンの歌
+	}
+
+	Steampipes: {
+		Tooltip: 蒸気で動くバグパイプ
+		DisplayName: スチームパイプ
+	}
+
+	QueenJelly: {
+		Tooltip:
+			'''
+			ライフを100回復
+			すべてのステータスがほどよく増加
+			「おいしいクラゲゼリー
+			海で一番おいしいサンドイッチが作れるかもしれない」
+			'''
+		DisplayName: クイーンジェリー
+	}
+
+	VoidseerPearl: {
+		Tooltip:
+			'''
+			「美は見る人の目の中にあるという
+			しかし、彼らは言葉通りの意味で言ったのではないと思うが...」
+			'''
+		DisplayName: 虚の捜索者の真珠
+	}
+
+	Prisma: {
+		Tooltip: 5つのトゲに分裂する聖水のヒトデを発射する
+		DisplayName: プリズマ
+	}
+
+	TrueSquirrelScarf: {
+		Tooltip: 
+			'''
+			リスのマフラーの真の姿にして原型
+			セントリー設置数が999増加
+			'''
+		DisplayName: 真のリスのマフラー
+	}
+
+	WindReaver: {
+		Tooltip: エアロスペックで作られた鎌は、風の刃を放つことがある
+		DisplayName: ウィンドリーバー
+	}
+
+	CorrosiveFlux: {
+		Tooltip: 有毒な泡を3つ発射する
+		DisplayName: 浸食性の溶剤
+	}
+
+	RadioMic: {
+		Tooltip:
+			'''
+			シャドウフレイムの音波を拡散させる歌を奏でる
+			中央の音波は呪われていく
+			呪われた音波は最初に命中した敵に触手を召喚して攻撃する
+			「遠い昔に滅びた悪魔のマイク」
+			'''
+		DisplayName: ラジオマイク
+	}
+
+	AstralRipper: {
+		Tooltip:
+			'''
+			この鎌を回転させると、プレイヤーの周囲を旋回する星が生まれる
+			星は一周すると、一度脈動してから爆発する
+			<right>を長押しすると鎌のチャージを開始する
+			チャージ中、星がカーソルに向かって急速に落下し始める
+			チャージを解放すると、鎌を大きな弧を描いて振り抜く
+			この攻撃が命中すると、対象に大量の星が降り注ぐ
+			この武器のすべての攻撃は[cbuff:CalamityMod/AstralInfectionDebuff]を付与する
+			'''
+		DisplayName: アストラルリッパー
+	}
+
+	InspirationEssence: {
+		DisplayName: インスピレーションエッセンス
+	}
+
+	ScoriaDualscythe: {
+		Tooltip:
+			'''
+			[「蒸気で動いているため、鎌をより速く回転させることができる」]
+			<right>を押すと鎌を投げ、戻ってくる際に軌道がカーブし、投擲時のダメージが20%増加する
+			'''
+		DisplayName: スコリアデュアルサイス
+	}
+
+	MarbleScythe: {
+		Tooltip: 魔法の大理石は、鎌の刃に特別な輝きを与える
+		DisplayName: 大理石の鎌
+	}
+
+	ProfanedScythe: {
+		Tooltip:
+			'''
+			神聖なる業火を宿した鎌
+			<right>を押すと鎌を投げ、その後戻ってくる
+			投擲時のダメージが20%増加し、飛行中に溶融した塊を撒き散らす
+			'''
+		DisplayName: 冒涜された大鎌
+	}
+
+	EquivalentExchange: {
+		Tooltip:
+			'''
+			ライフを吸収する魔法を放つ
+			<right>で高速の回復魔法を放つ
+			「等価交換の法則に従わなければならない」
+			「支払ったものと同じ価値のものしか得られない」
+			'''
+		DisplayName: 均衡の魔導書
+	}
+
+	VictideHeadBard: {
+		SetBonus:
+			'''
+			敵に狙われにくくなる
+			液体中にいる間、ライフ自然回復が毎秒3増加し、旋律ダメージが10%増加する
+			'''
+		Tooltip: 旋律ダメージが5%増加
+		DisplayName: ヴィクタイドのハタネモネ
+	}
+
+	NightfallenGreaves: {
+		Tooltip:
+			'''
+			非神聖ダメージが20%減少
+			神聖ダメージが20%増加
+			神聖クリティカル率が12%上昇
+			マナ消費量が20%減少
+			移動速度が20%上昇
+			'''
+		DisplayName: 黄昏の足甲
+	}
+
+	NightfallenBreastplate: {
+		Tooltip:
+			'''
+			非神聖ダメージが25%減少
+			神聖ダメージが25%増加
+			神聖クリティカル率が16%上昇
+			マナ消費量が20%減少
+			'''
+		DisplayName: 黄昏の鎧
+	}
+
+	NightfallenHelmet: {
+		SetBonus:
+			'''
+			回復魔法によるライフ回復量が4増加
+			すべての攻撃が[rbuff:RagnarokMod/NightfallenDebuff]を付与する
+			'''
+		Tooltip:
+			'''
+			特定の神聖攻撃をダークエネルギーで強化する
+			非神聖ダメージが33%減少
+			神聖ダメージが33%増加
+			神聖クリティカル率が16%上昇
+			マナ消費量が25%減少
+			最大マナが60増加
+			'''
+		DisplayName: 黄昏の兜
+	}
+
+	VictideHeadHealer: {
+		SetBonus:
+			'''
+			敵に狙われにくくなる
+			液体中にいる間、ライフ自然回復が毎秒3増加し、神聖ダメージが10%増加するが、非神聖ダメージが10%減少する
+			'''
+		Tooltip: 神聖ダメージが5%増加するが、非神聖ダメージが5%減少する
+		DisplayName: ヴィクタイドのフード
+	}
+
+	TarragonShroud: {
+		SetBonus:
+			'''
+			旋律クリティカルが発生すると、発動中のエンパワーメントのうちランダムな1つのレベルが1上昇する
+			エンパワーメントの持続時間が50%増加
+			ハートの取得範囲が増加
+			敵を倒した際、追加のハートをドロップすることがある
+			'''
+		Tooltip:
+			'''
+			ダメージ軽減率5%増加
+			旋律ダメージが20%増加し、旋律ダメージのクリティカル確率が15%増加する
+			演奏速度が15%増加
+			インスピレーションのリジェネが大幅に増加
+			敵からインスピレーションノートをドロップする確率が+15%増加
+			インスピレーションの最大値が+4される
+			'''
+		DisplayName: タラゴンの死装束
+	}
+
+	TarragonCowl: {
+		SetBonus:
+			'''
+			守護者のヒーラーが味方の回復を支援する
+			ボーナス回復量+ライフ5に相当する量だけ味方を回復し、
+			20秒間[rbuff:RagnarokMod/GuardianHealerBeamBuff]を付与する
+			ハートの取得範囲が増加
+			敵を倒した際、追加のハートをドロップすることがある
+			'''
+		Tooltip:
+			'''
+			ダメージ軽減5%増加
+			神聖以外のダメージが60%減少
+			神聖ダメージ40%増加、神聖ダメージのクリティカル確率15%増加
+			ボーナス回復量が7増加
+			マナが60増加
+			マナ使用量が20%減少
+			'''
+		DisplayName: タラゴンのフード
+	}
+
+	StriderFang: {
+		Tooltip: 「ボレアンストライダーの口から落ちた、氷のような牙」
+		DisplayName: ストライダーの牙
+	}
+
+	StatigelHeadHealer: {
+		SetBonus:
+			'''
+			一撃100以上のダメージを受けると、一定時間ダメージを受けなくなる
+			追加ジャンプとジャンプの高さ増加
+			ジャンプ速度が12%増加
+			回復魔法でライフをさらに2回復する
+			最大マナ+20
+			マナ使用量が5%減少
+			'''
+		Tooltip:
+			'''
+			非神聖ダメージ10%減少
+			神聖ダメージ10%増加
+			神聖ダメージのクリティカル確率7%増加
+			'''
+		DisplayName: 精製ジェルのヘアアクセサリー
+	}
+
+	StatigelHeadBard: {
+		SetBonus:
+			'''
+			一撃100以上のダメージを受けると、一定時間ダメージを受けなくなる
+			追加ジャンプとジャンプ高度が増加する
+			ジャンプ速度12%増加
+			インスピレーションノートドロップ確率が10%上昇
+			インスピレーション再生率5%増加
+			エンパワーメントの効果が2秒延長
+			'''
+		Tooltip:
+			'''
+			旋律ダメージ10%増加
+			旋律ダメージのクリティカル確率が7%増加
+			'''
+		DisplayName: 精製ジェルの帽子
+	}
+
+	EnchantedMarble: {
+		Tooltip: 古代の聖なる魔法を宿した特別な大理石
+		DisplayName: 魔法の大理石
+	}
+
+	EmpoweredGranite: {
+		Tooltip: 「この御影石は、エネルギーストームから力を吸収したらしい」
+		DisplayName: 強化された御影石
+	}
+
+	FaceMelterOverride: {
+		Tooltip:
+			'''
+			音符を発射する
+			<right>を押すと、マウスに向かって自動で攻撃するアンプを呼び出す
+			「ワオ！ファンタジー万歳！」
+			'''
+		DisplayName: フェイスメルター
+	}
+
+	AnahitasArpeggioOverride: {
+		Tooltip: ゆっくりとした動きのト音記号を発射し敵を混乱させる
+		DisplayName: アナヒタのアルペジオ
+	}
+
+	BelchingSaxophoneOverride: {
+		Tooltip:
+			'''
+			汚れたリード、音符、硫黄の泡を発射する
+			「怪しい...」
+			'''
+		DisplayName: ベリングサックス
+	}
+
+	StrangeAlienMotherBoard: {
+		Tooltip:
+			'''
+			「スタースカウターのマザーボード
+			驚異的なテクノロジーが詰め込まれている...」
+			'''
+		DisplayName: エイリアンの奇妙なマザーボード
+	}
+
+	StormFeather: {
+		Tooltip:
+			'''
+			非常に高値で売却できる
+			「グランドサンダーバードから抜け落ちた小さな羽根で、雷の力を帯びている」
+			'''
+		DisplayName: ストームフェザー
+	}
+
+	SilvaHeadHealer: {
+		SetBonus:
+			'''
+			回復魔法を受けた味方のライフ回復量とライフ回復速度が増加
+			回復を受けた味方の最大ライフが50増加
+			時折、回復効果またはライフシールドの祝福を受ける
+			ライフが少ないほど発動頻度が上昇
+			ライフ自然回復が毎秒3増進
+			最大走行速度と加速度が5%上昇
+			致死ダメージを受けると復活し、5秒間すべてのダメージを無効化する
+			ボスまたはイベントが進行中の場合、この効果の5分間のクールダウンは減少しない
+			'''
+		Tooltip:
+			'''
+			マナ消費量が25%減少
+			非神聖ダメージが70%減少し、神聖ダメージが55%増加
+			神聖クリティカル率が20%上昇
+			回復魔法によるライフ回復量が9増加
+			最大マナが80増加
+			'''
+		DisplayName: シルヴァの花輪付き兜
+	}
+
+	GodSlayerHeadBard: {
+		SetBonus: 楽器を持っている間、ランダムなエンパワーメントが適用される
+		Tooltip:
+			'''
+			旋律ダメージ25%増加
+			旋律ダメージのクリティカル確率15%増加
+			インスピレーションの自然回復速度が15%増加
+			インスピレーションの最大値が+7される
+			敵からインスピレーションのメモをドロップする確率が+15%増加
+			'''
+		DisplayName: ゴッドスレイヤーのトライコーンヘルム
+	}
+
+	DaedalusHeadHealer: {
+		SetBonus:
+			'''
+			回復魔法はさらに3ライフを回復する
+			「アーマーアビリティ」キーを押すとライフを50シールドし、15秒間[rbuff:RagnarokMod/AntarcticReinforcementBuff]を付与する
+			消費マナ100
+			'''
+		Tooltip:
+			'''
+			マナ使用量が10%減少
+			非神聖ダメージが15%減少
+			神聖ダメージ15%増加、神聖ダメージのクリティカル確率7%増加
+			最大マナ+40
+			'''
+		DisplayName: ダイダロスのヴィザージュ
+	}
+
+	DaedalusHeadBard: {
+		SetBonus:
+			'''
+			インスピレーションの再生速度が+10%増加
+			「アーマーアビリティ」キーを押すと、15秒間[rbuff:RagnarokMod/AntarcticCreativityBuff]が付与される
+			インスピレーションコスト12
+			'''
+		Tooltip:
+			'''
+			旋律ダメージ12%増加、旋律ダメージのクリティカル確率5%増加
+			インスピレーションの最大値+2
+			'''
+		DisplayName: ダイダロスのヘッドギア
+	}
+
+	CelestialManaCost: マナコストが20％減少
+
+	CalamityBell: {
+		Tooltip: 追尾する煉獄の火球を生み出し、命中した敵は[cbuff:CalamityMod/BrimstoneFlames]が付与される
+		DisplayName: 災厄の鐘
+	}
+
+	BloodflareHeadHealer: {
+		SetBonus:
+			'''
+			神聖ダメージを与えると、敵に灼熱の血が付与される
+			敵に攻撃を命中させるたびに血への渇望が2ポイント増加する（1秒間に3回まで）
+			100ポイントに達すると、神聖ダメージとクリティカル率が20%上昇し、移動速度が20%上昇
+			さらに、回復魔法によるライフ回復量が3増加する
+			加えて、与えたダメージの一部に応じて自身のライフが回復する
+			「アーマーアビリティ」キーを押すと、20ポイントを消費してライフを25＋追加回復量回復する
+			攻撃を受けると25ポイント失い、5秒以上敵に攻撃を命中させないとポイントが急速に減少する
+			ボスが出現するとポイントがリセットされる
+			'''
+		Tooltip:
+			'''
+			マナ消費量が20%減少
+			非神聖ダメージが70%減少し、神聖ダメージが50%増加する
+			神聖クリティカル率が20%上昇
+			回復魔法によるライフ回復量が7増加
+			最大マナが60増加
+			'''
+		DisplayName: ブラッドフレアの冷厳なヴィサージュ
+	}
+
+	BloodflareHeadBard: {
+		SetBonus:
+			'''
+			旋律ダメージを与えると、敵に灼熱の血が付与される
+			敵に攻撃を命中させるたびに血への渇望が2ポイント増加する（1秒間に3回まで）
+			100ポイントに達すると、旋律ダメージとクリティカル率が20%上昇し、移動速度が25%上昇
+			強化効果の持続時間がさらに3秒延長され、インスピレーション回復速度が10%上昇
+			「アーマーアビリティ」キーを押すと、20ポイントを消費してインスピレーションを10回復する
+			攻撃を受けると25ポイント失い、5秒以上敵に攻撃を命中させないとポイントが急速に減少する
+			ボスが出現するとポイントがリセットされる
+			'''
+		Tooltip:
+			'''
+			旋律ダメージが20%増加し、旋律ダメージのクリティカル確率が12%増加する
+			インスピレーションの再生が+15%増加し、インスピレーションの最大値が+6増加する
+			敵からインスピレーションノートをドロップする確率が+15%増加
+			'''
+		DisplayName: ブラッドフレアのトゲ付きヘルメット
+	}
+
+	BlazingDrumBeat: {
+		Tooltip:
+			'''
+			攻撃のタイミングを正確に合わせると、ダメージと強化レベルが徐々に増加する
+			タイミングを外すと、これらのボーナスが大幅に減少し、インスピレーションを9消費する
+			これらのボーナスは武器を切り替えても維持されるが、他の武器を使用している間は徐々に減衰する
+			2回以上連続で成功すると、強力な炎の斬撃を放つ
+			炎の斬撃は範囲内のすべての敵に[cbuff:CalamityMod/HolyFlames]を付与する
+			'''
+		DisplayName: 刻印入りのドラムスティック
+	}
+
+	AuricTeslaHealerHead: {
+		SetBonusHelheim:
+			'''
+			タラゴン、ブラッドフレア、シルヴァの防具効果を併せ持つ
+			神聖ダメージが50%増加
+			'''
+		SetBonus:
+			'''
+			ブラッドフレア、シルヴァ、夢織りのアーマー効果を併せ持つ
+			「アーマーアビリティ」キーを押すと、夢織りのアーマーアビリティが2つとも発動する
+			神聖ダメージが50%増加
+			'''
+		ToggleTooltip: "[c/aaaaaa:インベントリ内でこのアイテムをShift+右クリックして切り替え] [c/CC44FF:堕落した神聖の力]"
+		Tooltip:
+			'''
+			特定の神聖攻撃をダークエネルギーで強化する
+			神聖ダメージが100%増加するが、非神聖ダメージが80%減少
+			神聖クリティカル率が25%上昇
+			移動速度が5%上昇
+			マナ消費量が25%減少
+			回復魔法によるライフ回復量が10増加
+			最大マナが100増加
+			'''
+		DisplayNameEclipse: プライモーディアルテスラの輝くヴィザージュ
+		DisplayName: オーリックテスラの輝くヴィザージュ
+	}
+
+	AuricTeslaFrilledHelmet: {
+		SetBonusHelheim: タラゴン、ブラッドフレア、ゴッドスレイヤーの防具効果を併せ持つ
+		SetBonus:
+			'''
+			ブラッドフレア、ゴッドスレイヤー、ラプソディストのアーマー効果を併せ持つ
+			「アーマーアビリティ」キーを押すと、ラプソディストの両方のアーマーアビリティが発動する
+			'''
+		Tooltip:
+			'''
+			旋律ダメージ、クリティカル確率、管楽器の追尾速度が20%増加
+			移動速度5%増加
+			インスピレーションの回復量が30%増加
+			インスピレーションの最大値+15
+			弦楽器のバウンド数+2
+			'''
+		DisplayNameEclipse: プライモーディアルテスラの飾り髪付きヘルメット
+		DisplayName: オーリックテスラの飾り髪付きヘルメット
+	}
+
+	AerospecHealer: {
+		SetBonus:
+			'''
+			非神聖ダメージが10%減少
+			神聖ダメージが10%増加
+			1回の被弾で25を超えるダメージを受けると、追尾する羽根が一斉に降り注ぐ
+			落下速度が上昇し、落下ダメージを無効化
+			回復魔法によるライフ回復量が2増加
+			移動速度が10%上昇
+			'''
+		Tooltip:
+			'''
+			非神聖ダメージ10%減少
+			神聖ダメージが10%増加
+			最大マナが20増加
+			'''
+		DisplayName: エアロスペックのフード
+	}
+
+	AerospecBard: {
+		SetBonus:
+			'''
+			1回の攻撃で25以上のダメージを受けると、追尾する羽を放つ
+			より素早く落下できるようになり、落下ダメージを無効化する
+			旋律ダメージが6%増加
+			移動速度が7%増加
+			'''
+		Tooltip:
+			'''
+			演奏速度とインスピレーションの再生速度が5%増加
+			強化持続時間+2秒
+			'''
+		DisplayName: エアロスペックのショベルハット
+	}
+
+	DrumStick: {
+		Tooltip: 敵をドラムだと思え！
+		DisplayName: ドラムスティック
 	}
 }
 
-WikiMessage: "[i:RagnarokMod/EquivalentExchange][c/FF2929:公式][c/B428FF:Ragnarok Mod][c/FF2929:Wikiの完成にご協力ください][c/3898FF:ragnarokmod.wiki.gg][c/FF2929:!][i:RagnarokMod/CorrosiveFlux]"
-
-FandomWarning: "[i:GolfCupFlagRed][c/B428FF:Ragnarok Mod][c/FF2929:にはFandom Wikiは存在しません。Fandomの情報は不正確な可能性があります！][i:GolfCupFlagRed]"
-
-DiscordInvite: "[i:WireKite][c/9696FF:公式 ][c/B428FF:Ragnarok Mod][c/9696FF: Discordに参加しよう！][c/3898FF:discord.gg/UBAQwtKCbf][i:WireKite]"
-
-PatreonAd: "[i:LuckyCoin][c/96FF96:このModが気に入ったら、Patreonでの支援を検討してください:][c/3898FF:patreon.com/c/DevTeamRagnarok][i:LuckyCoin]"
-
-DisableMe: "[i:Wrench][c/FFFF0A:これらのメッセージを表示したくない場合は、ポーズメニューの設定から無効化できます！][i:Wrench]"
-
-Riffs: {
-	Cooldown: リフのクールダウン
+Compat: {
+	Recoil: は反動に耐えられなかった
+	TurnedToAmmo: は弾薬に変換された
+	Darkness: は闇に落ちた
+	Smited: は天罰を受けた
+	Power: % パワー
+	NoGuideStack: 他のガイドとは効果が重複しない
+	DupeCap: 複製ダメージの上限は
+	DupeDamage: ローグダメージのうちが複製される
+	BasicDamage: 基本ダメージ
+	Recharge: および回復速度が
+	TechPoints: テクニカルポイントの最大値が増加
 }
 
-DamageClasses: {
-	ThoriumRogueClass: {
-		DisplayName: ローグダメージ
+Tooltips: {
+	LeviathanHeart: {
+		CorruptTooltip:
+			'''
+			リヴァイアサンの泡がプレイヤーの闇のエネルギーに反応する
+			ライフ消費量が1減少
+			ライフを消費すると[rbuff:RagnarokMod/LeviathanHeartBubbleCorrupted]を付与する
+			神聖攻撃速度が10%上昇
+			'''
+		NormalTooltip:
+			'''
+			回復魔法によるライフ回復量が25%増加
+			回復魔法を受けた対象に[rbuff:RagnarokMod/LeviathanHeartBubble]を付与する
+			'''
 	}
+
+	WhiteDwarfSetBonus:
+		'''
+		ローグ攻撃時、5%の確率で宇宙から象牙色の閃光を放ち、1.75倍のダメージを与える
+		閃光のダメージはクリティカル発生前のダメージを基準とするが、閃光自体はクリティカルが発生する
+		'''
 }
 
-Tiles: {
-	MenuMusicBoxTile: {
-		MapEntry: オルゴール
+Buffs: {
+	LeviathanHeartBubbleCorrupted: {
+		ItemTooltip: 攻撃ダメージ10%増加、すべての攻撃から受けるダメージ5%増加
+		Description:
+			'''
+			リヴァイアサンの腐敗した泡はダメージが10%増加する
+			ただし被ダメージが5%増加する
+			'''
+		DisplayName: リヴァイアサンの腐敗したハートバブル
+	}
+
+	LeviathanHeartBubble: {
+		ItemTooltip: ダメージ軽減率5%増加
+		Description: リヴァイアサンのバブルはダメージ軽減が5%増加
+		DisplayName: リヴァイアサンのハートバブル
+	}
+
+	NightfallenDebuff: {
+		ItemTooltip:
+			'''
+			無属性ダメージ：毎秒100
+			すべての攻撃から受けるダメージ10%増加
+			'''
+		Description: 闇が飲み込む
+		DisplayName: 黄昏
+	}
+
+	KellyPetBuff: {
+		Description: ケリーがあなたについてくる
+		DisplayName: ケリー!
+	}
+
+	AuricSurge: {
+		Description: 神罰を受けている
+		DisplayName: オーリックサージ
+	}
+
+	ScytheWaterBuff: {
+		ItemTooltip: 全攻撃速度5%上昇
+		Description: 水があなたの手を導く
+		DisplayName: 水の祝福
+	}
+
+	ScytheSandBuff: {
+		ItemTooltip: 攻撃ダメージ5%増加
+		Description: 砂があなたを強化する
+		DisplayName: 砂の祝福
+	}
+
+	ScytheOasisBuff: {
+		ItemTooltip: ライフ自然回復量が毎秒15増加
+		Description: 砂漠の泉によって活力が蘇る
+		DisplayName: 泉地の祝福
+	}
+
+	ScytheEarthBuff: {
+		ItemTooltip: 防御力10増加
+		Description: 大地があなたを守る
+		DisplayName: 大地の祝福
+	}
+
+	ScytheBrimstoneBuff: {
+		ItemTooltip: 命中時に[cbuff:CalamityMod/BrimstoneFlames]を付与
+		Description: 敵を呪われた炎で包み込む
+		DisplayName: 煉獄の祝福
+	}
+
+	ScytheAirBuff: {
+		ItemTooltip: 移動速度が20%上昇し、翼の飛行時間が20%増加
+		Description: 常に追い風を受けている
+		DisplayName: 風の祝福
+	}
+
+	ElementalScytheCooldown: {
+		Description: クールダウン中
+		DisplayName: エレメンタルサイスのクールダウン
+	}
+
+	GuardianHealerBeamBuff: {
+		ItemTooltip: ダメージ軽減率10%増加、ライフ自然回復量が毎秒5増加
+		Description: 冒涜的な祝福を受けている
+		DisplayName: 癒し手の守護
+	}
+
+	AntarcticExhaustionDebuff: {
+		Description: 冷気が骨の髄まで染み渡る
+		DisplayName: 南極の消耗
+	}
+
+	AntarcticReinforcementBuff: {
+		ItemTooltip: 防御力8増加、ボーナス回復量2増加
+		Description: 冷気があなたを護る
+		DisplayName: 南極の加護
+	}
+
+	AntarcticCreativityBuff: {
+		ItemTooltip: インスピレーション再生速度15%増加、旋律演奏速度10%上昇
+		Description: 寒さが大きなインスピレーションをもたらす
+		DisplayName: 南極の創造力
 	}
 }
 

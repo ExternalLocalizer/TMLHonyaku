@@ -67,7 +67,7 @@ Items: {
 		Tooltip:
 			'''
 			ミニオンダメージ+11
-			ミニオンは攻撃した敵の近くに浮遊する雪玉を召喚する
+			ミニオンは攻撃した敵の近くに浮遊する雪玉を召喚し、雪玉は氷の破片に分裂する
 			「クライオジェンの力が込められている」
 			'''
 		DisplayName: デイダラスのムチ
@@ -87,7 +87,7 @@ Items: {
 		Tooltip:
 			'''
 			硫黄の炎を付与する
-			ミニオンが攻撃すると爆発を発生させる
+			ミニオンが攻撃すると硫黄の爆発を発生させる
 			「ゲヘナの炎で苦しむがいい」
 			'''
 		DisplayName: ラッシュ・オブ・ランギッシュ
@@ -114,8 +114,8 @@ Items: {
 	RightousDawn: {
 		Tooltip:
 			'''
-			ミニオンが攻撃時に分裂する星屑のイカを放つようになる
-			「高みを目指せ。たとえ届かなくても、星々の中で輝けるだろう。」
+			「何かがおかしい……
+			これを使わない方がいいかもしれない……」
 			'''
 		DisplayName: スタークラッパー
 	}
@@ -254,7 +254,7 @@ Items: {
 			攻撃を当てた敵にミニオンが集中する
 			ミニオンが時折オーブを落とし、それを拾うと回復とバフを得られる  
 			- Community Designed Item -  
-			デザイン: CharlieTheFatCat
+			デザイン: BrodstyToasty
 			'''
 		DisplayName: サイレンの安寧
 	}
@@ -272,6 +272,11 @@ Items: {
 	HealingOrb: {
 		DisplayName: ヒーリングオーブ
 		Tooltip: ""
+	}
+
+	TrueStarScraper: {
+		DisplayName: トゥルースタースクレイパー
+		Tooltip: 「少し機嫌が悪かったが、今はもう大丈夫」
 	}
 }
 
@@ -304,6 +309,21 @@ Buffs: {
 	Alacrity: {
 		DisplayName: 敏捷
 		Description: スピードが10%上昇する
+	}
+
+	BlossomsBlessingBuff: {
+		DisplayName: 開花の祝福
+		Description: 防御力、ライフ自然回復、移動速度が増加する
+	}
+
+	DevourersHunger: {
+		DisplayName: 捕食者の飢え
+		Description: 捕食者の顎で攻撃するほど、防御力とミニオンダメージが増加する
+	}
+
+	HealingMelody: {
+		DisplayName: 癒やしの旋律
+		Description: 防御力とライフ自然回復が増加する
 	}
 
 	BitterCold: {
@@ -493,7 +513,7 @@ Projectiles: {
 	}
 
 	Neptune: {
-		DisplayName: Neptune
+		DisplayName: Typhoon
 	}
 
 	Saturn: {
@@ -571,6 +591,14 @@ Projectiles: {
 	WulfrumChainProjectile: {
 		DisplayName: Wulfrum Chain
 	}
+
+	StardustSquidHostile: {
+		DisplayName: Stardust Squid Hostile
+	}
+
+	EutrophicSpark: {
+		DisplayName: Eutrophic Spark
+	}
 }
 
 Configs: {
@@ -600,5 +628,24 @@ Configs: {
 			Label: Catalyst Modの免責事項
 			Tooltip: 無効にすると、Catalyst Modに関する免責事項が削除されます。
 		}
+	}
+}
+
+NPCs: {
+	ScraperOfStarsBody: {
+		DisplayName: スクレイパー・オブ・スターズ
+	}
+
+	ScraperOfStarsHead: {
+		DisplayName: スクレイパー・オブ・スターズ
+		BossFightName: スクレイパー・オブ・スターズ
+	}
+
+	ScraperOfStarsTail: {
+		DisplayName: スクレイパー・オブ・スターズ
+	}
+
+	ScraperOfStarsDisjoint: {
+		DisplayName: スタークレセント
 	}
 }
