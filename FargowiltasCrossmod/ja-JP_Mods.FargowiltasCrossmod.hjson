@@ -1,3 +1,813 @@
+EModeBalance: {
+	CrossBalanceGeneric: "MOD間のバランス調整： "
+	DamageUpGeneric: "ダメージが{0}%増加"
+	DamageDownGeneric: "ダメージが{0}%減少"
+	PickPowerDownGeneric: "採掘力が{0}%低下"
+	ProfanedCrystal: "ミニオンを1体でも召喚しているとダメージが大幅に減少"
+	MythrilEnch: "ローグ武器では効果が低下"
+	OrichalcumEnch: "デバフによるダメージの倍率が1.5倍に低下"
+	FlightMastery: "Souls Mod以外のボスとの戦闘中は飛行性能が低下"
+	EarthForce: "デバフによるダメージの増加量が100%に低下"
+	LifeForce: "Souls Mod以外のボスとの戦闘中は飛行性能が低下し、飛行時間が短縮"
+	OnionPackUpgrade: "追加スロットを] [i:FargowiltasSouls/MutantsPact][c/ffb3b3:ミュータントの契約と統合"
+	PactOnionUpgrade: "追加スロットを] [i:CalamityMod/CelestialOnion][c/ffb3b3:天上のタマネギと統合し、通常のスロットを1つ追加"
+	Laudanum: "デバフによる有益な効果の大半が半減"
+	TheSponge: "再チャージ開始までの待ち時間と再チャージにかかる時間が25%増加"
+	ExoBox: "速度が40%低下"
+	HardmodeSwords: "ステータスの上昇量が低下"
+	OceanCrest: "エタニティモードで水に入った時に受けるデバフを無効化する"
+	CalEnch: "累積ダメージの上限は500.000"
+	PickSpeedUpGeneric: "つるはしの採掘速度が{0}%上昇"
+}
+
+EternityRevDifficulty: {
+	Name: "エタニティ・リベンジェンス"
+	ShortDescription: "[c/00FFFF:CalamityとSoulsの併用時に推奨される設定。エキスパートモードでのみ有効にできる]"
+	ExpandedDescription:
+		'''
+		[c/00FFFF:エタニティモード]と[c/880808:リベンジェンスモード]を有効にし、マスターモードのドロップを解禁する。
+		一部のCalamityボスに[c/00FFFF:エタニティモード]専用の行動を追加する。現在の対応状況
+		・カラミタスクローンまでの全ボス
+		・オールドデューク
+		・エクソメカ
+		・残りのボスも順次対応予定！
+		初期設定では[c/00FFFF:エタニティモード]の行動が優先される。設定から変更可能。
+		{$Mods.FargowiltasSouls.UI.ExpandedFeatures}
+		[i:1612][c/00ff00:Fargo's Mutant Modの設定でデバフ表示を有効にすることを推奨]
+		'''
+	Activation: "エタニティ・リベンジェンスモードが有効になった！"
+	Deactivation: "エタニティ・リベンジェンスモードが無効になった。"
+}
+
+MasoDeathDifficulty: {
+	Name: "マゾヒスト・デス"
+	ShortDescription: "[c/00FFFF:さらなる挑戦を求める人向けのCalamityとSoulsの組み合わせ。マスターモードでのみ有効にできる]"
+	ExpandedDescription:
+		'''
+		[c/00FFFF:マゾヒストモード]と[c/800080:デスモード]を有効にする。
+		一部のCalamityボスに[c/00FFFF:エタニティモード]専用の行動を追加する。現在の対応状況
+		・カラミタスクローンまでの全ボス
+		・オールドデューク
+		・エクソメカ
+		・残りのボスも順次対応予定！
+		初期設定では[c/00FFFF:マゾヒストモード]の行動が優先される。設定から変更可能。
+		{$Mods.FargowiltasSouls.UI.ExpandedFeatures}
+		[i:1612][c/00ff00:Fargo's Mutant Modの設定でデバフ表示を有効にすることを推奨]
+		'''
+	Activation: "マゾヒスト・デスモードが有効になった！"
+	Deactivation: "マゾヒスト・デスモードが無効になった。"
+	FTWName: "マゾヒスト・マリスモード"
+}
+
+UI: {
+	ToggledWithCal: "Calamityの難易度選択メニューで切り替え可能"
+	HadesIconMessage: "ハデス：無敵の装甲と無数のレーザー砲塔を備えた蛇型の機体。"
+	AresIconMessage: "アレス：着脱可能な4基のエクソ兵器を搭載した、凶悪な重量級の機体。"
+	ArtemisAndApolloIconMessage: "アルテミス＆アポロ：不安定なエネルギーを動力源とする、極めて機動性の高い一対の自律型機体。"
+	EternityPriority: "CalamityよりエタニティモードのボスAIを優先"
+	CalamityPriority: "エタニティモードよりCalamityのボスAIを優先"
+	EternityPriorityToggle: "エタニティモードのボスAIを優先するように設定した"
+	CalamityPriorityToggle: "CalamityのボスAIを優先するように設定した"
+	WarningFTW:
+		'''
+		警告！ Fargo's Souls DLCはFor the worthyシードに対応していません！
+		For the worthyシードを無効にしないと、不具合やバランスの崩れ、他の機能との競合が発生するおそれがあります！
+		'''
+	WarningInfernum:
+		'''
+		警告！ Fargo's Souls DLCはInfernum Modeに対応していません！
+		Infernum Modeを無効にしないと、不具合やバランスの崩れ、他の機能との競合が発生するおそれがあります！
+		'''
+	WarningOverhaul:
+		'''
+		警告！ Fargo's Souls DLCはCalamity Overhaulに対応していません！
+		Calamity Overhaulを無効にしないと、不具合やバランスの崩れ、他の機能との競合が発生するおそれがあります！
+		'''
+
+	StatSheet: {
+		Rogue: "ローグ"
+		RogueDamage: "ローグダメージ：{0}%"
+		RogueCrit: "ローグクリティカル率：{0}%"
+		StealthMax: "最大ステルス：{0}"
+		StandingRegen: "静止時のステルス回復速度：{0}"
+		MovingRegen: "移動中のステルス回復速度：{0}"
+		RogueVelocity: "ローグの弾速ボーナス：{0}%"
+	}
+}
+
+Buffs: {
+	CalamitousPresenceBuff: {
+		Description: "防御力、ダメージ軽減率、ライフ自然回復が低下し、グレイズ範囲が狭くなる。さらに[cbuffplr:MoonLeech]の効果を受ける"
+		DisplayName: "災厄の存在"
+	}
+
+	RevealedBuff: {
+		DisplayName: "露見"
+		Description: "ローグのステルスと弾速に異常が生じている"
+	}
+}
+
+ExpandedTooltips: {
+	FountainAstral: "起動すると周囲のバイオームが「アストラル汚染地帯」扱いになる（ハードモード時のみ）"
+	FountainCrags: "起動すると周囲のバイオームが「煉獄の岩山」扱いになる"
+	FountainSulphur: "起動すると周囲のバイオームが「硫黄の海」扱いになる"
+	FountainSunken: "起動すると周囲のバイオームが「沈没海」扱いになる"
+	MasoModeDisabled: "[c/FF0000:Calamity連携：]エタニティモードはCalamityの難易度選択メニューから有効にしてください！"
+	UsablePostMutant: "[c/FF0000:Calamity連携：]ミュータント撃破後にのみ使用可能"
+	DisabledByDefault: "[c/FF0000:Calamity連携：]初期設定では無効"
+}
+
+RecipeGroups: {
+	GildedDagger: "ギルデッドダガー"
+	EvilBar: "不浄の地か真紅の地のインゴット"
+	AcidFruit: "硫黄の海の果物"
+	AstralFruit: "アストラル汚染地帯の果物"
+	VictideHelmet: "任意のヴィクタイドの頭装備"
+	AerospecHelmet: "任意のエアロスペックの頭装備"
+	StatigelHelmet: "任意の浄化されたジェルの頭装備"
+	ReaverHelmet: "任意のリーヴァーの頭装備"
+	DaedalusHelmet: "任意のダイダロスの頭装備"
+	HydrothermicHelmet: "任意のハイドロサーミックの頭装備"
+}
+
+BossRushDialogue: {
+	Start: "始めよう。"
+	EndP1_1: "退屈だな。"
+	EndP1_2: "手短に済ませよう。"
+}
+
+EmodeBannedByInfernum: "[c/9c0000:Infernum Mode]により[c/00ffee:エタニティモード]が無効になった。"
+
+Items: {
+	AddedEffects: {
+		AngelTreads: "エンジェルトレッズの効果を得る"
+		AeolusBoots: "アイオロスブーツの効果を得る"
+		NoStack: "（上位装備とは重複しない）"
+		CalBerserkerSoul0: "[i:CalamityMod/ElementalGauntlet] 近接攻撃とその飛び道具が敵に[cbuff:CalamityMod/ElementalMix]を付与する"
+		CalBerserkerSoul1: "真・近接ダメージが20%増加し、近接攻撃の防御貫通力が5増加する"
+		CalSniperSoul0: "[i:CalamityMod/PlanebreakersPouch] 弾薬の消費量が20%減少し、[KEY]を押すと弾薬スロット内の弾薬を入れ替える"
+		CalConjuristsSoul0: "[cbuffplr:CalamityMod/Shadowflame]と[cbuffplr:CalamityMod/Irradiated]を無効化する"
+		CalConjuristsSoul1: "[i:CalamityMod/Nucleogenesis] ミニオンの攻撃が敵にヒットすると様々なデバフを付与し、ダメージを与える火花を放つ"
+		CalamityUniverse:
+			'''
+			[i:CalamityMod/Nanotech] ローグの飛び道具が軌道に沿ってナノブレードを生み出し、ステルス攻撃が敵にヒットするとナノビームと火花を放つ
+			[i:CalamityMod/Nanotech] ステルス攻撃がライフを吸収し、与えるダメージが増加する。さらに10秒間、ステルス攻撃以外のクリティカル率が上昇する
+			[i:CalamityMod/EclipseMirror] ステルス攻撃で消費するステルスが最大値の50%になり、ステルスの回復が速くなる
+			[i:CalamityMod/EclipseMirror] 攻撃を回避できるようになり、すでに回避可能な場合はその効果を強化する。回避時にステルスを回復し、暗黒の太陽の光を放つ
+			'''
+		CalColossusSoul0: "[i:CalamityMod/AsgardianAegis] ダッシュで敵に体当たりできるようになる"
+		CalSupersonicSoul0: "[i:CalamityMod/StatisVoidSash][i:CalamityMod/TheAmalgam] 一定間隔で攻撃を回避し、[i:FargowiltasSouls/HallowedPendant] 近くの敵に光線を放つ"
+		CalTrawlerSoul0: "[i:CalamityMod/AbyssalDivingSuit] 水中では装甲ダイバーに変身し、能力が大幅に強化される。さらに、深淵で受ける影響の大半に耐性を得る"
+		CalWorldshaperSoul0: "[i:CalamityMod/ArchaicPowder] 落下ブロックとダーツの罠を無効化し、すべての罠から受けるダメージを65%軽減する"
+		CalWorldshaperSoul1: "[i:FargowiltasCrossmod/MarniteEnchant] 攻撃していない時や道具の使用中に、レーザーで近くの敵を攻撃する"
+		CalDimensionsSoul0: "[i:PanicNecklace] 被弾後に移動速度が上昇し、[i:FargowiltasSouls/HallowedPendant] 無敵時間が延びる。[i:CalamityMod/StatisVoidSash][i:CalamityMod/TheAmalgam] 一定間隔で攻撃を回避し、[i:FargowiltasSouls/HallowedPendant] 反撃する"
+		CalDimensionsSoul1: "[i:CalamityMod/ArchaicPowder] 罠への耐性を得る。[i:FargowiltasCrossmod/MarniteEnchant] 攻撃していない時や道具の使用中に、レーザーで近くの敵を攻撃する"
+	}
+
+	VagabondsSoul: {
+		DisplayName: "流離人のソウル"
+		Tooltip:
+			'''
+			ローグダメージが22%、ローグクリティカル率が10%上昇する
+			ローグの弾速が20%上昇し、最大ステルスが10増加する
+			[i:CalamityMod/Nanotech] ローグの飛び道具が軌道に沿ってナノブレードを生み出し、ステルス攻撃が敵にヒットするとナノビームと火花を放つ
+			[i:CalamityMod/Nanotech] ステルス攻撃がライフを吸収し、与えるダメージが増加する。さらに10秒間、ステルス攻撃以外のクリティカル率が上昇する
+			[i:CalamityMod/EclipseMirror] ステルス攻撃で消費するステルスが最大値の50%になり、ステルスの回復が速くなる
+			[i:CalamityMod/EclipseMirror] 攻撃を回避できるようになり、すでに回避可能な場合はその効果を強化する。回避時にステルスを回復し、暗黒の太陽の光を放つ
+			'''
+	}
+
+	ABombInMyNation: {
+		DisplayName: "疫病パルス発振装置"
+		Tooltip: "プレイグブリンガーゴライアスを召喚する"
+	}
+
+	AstrumCor: {
+		DisplayName: "アストラムコア"
+		Tooltip: "アストラムデウスを召喚する"
+	}
+
+	BirbPheromones: {
+		DisplayName: "バンブルバーブのフェロモン"
+		Tooltip: "ドラゴンフォリーを召喚する"
+	}
+
+	BlightedEye: {
+		DisplayName: "穢れた眼"
+		Tooltip: "カラミタスクローンを召喚する"
+	}
+
+	BloodyWorm: {
+		DisplayName: "血生臭いワーム"
+		Tooltip: "オールドデュークを召喚する"
+	}
+
+	ChunkyStardust: {
+		DisplayName: "粗雑な星屑"
+		Tooltip: "アストラムアウレウスを召喚する"
+	}
+
+	CryingKey: {
+		DisplayName: "凍った合鍵"
+		Tooltip: "クライオジェンを召喚する"
+	}
+
+	DefiledCore: {
+		DisplayName: "冒涜の炎のコア"
+		Tooltip: "プロヴィデンスを召喚する"
+	}
+
+	DefiledShard: {
+		DisplayName: "冒涜の炎の欠片"
+		Tooltip: "冒涜された守護者たちを召喚する"
+	}
+
+	DragonEgg: {
+		DisplayName: "灼熱の竜の卵"
+		Tooltip: "ヤーロンを召喚する"
+	}
+
+	PortableCodebreaker: {
+		DisplayName: "ポータブルコードブレイカー"
+		Tooltip: "ドレイドンを召喚する"
+	}
+
+	EyeofExtinction: {
+		DisplayName: "滅亡の眼"
+		Tooltip: "至高の魔女カラミタスを召喚する"
+	}
+
+	FriedDoll: {
+		DisplayName: "焼け焦げた偶像"
+		Tooltip: "ブリムストーンエレメンタルを召喚する"
+	}
+
+	HiveTumor: {
+		DisplayName: "小さなハイブトゥーマー"
+		Tooltip: "ハイブマインドを召喚する"
+	}
+
+	LetterofKos: {
+		DisplayName: "ゴースの手紙"
+		Tooltip: "シグナスを召喚する"
+	}
+
+	MedallionoftheDesert: {
+		DisplayName: "流砂のメダリオン"
+		Tooltip: "デザートスカージを召喚する"
+	}
+
+	MurkySludge: {
+		DisplayName: "濁ったヘドロ"
+		Tooltip: "スライムゴッドを召喚する"
+	}
+
+	NoisyWhistle: {
+		DisplayName: "悲鳴の笛"
+		Tooltip: "ラヴェジャーを召喚する"
+	}
+
+	OphiocordycipitaceaeSprout: {
+		DisplayName: "オフィオコルディセプスの芽"
+		Tooltip: "クラブロンを召喚する"
+	}
+
+	PolterplasmicBeacon: {
+		DisplayName: "ポルタープラズムのビーコン"
+		Tooltip: "ポルターガストを召喚する"
+	}
+
+	RiftofKos: {
+		DisplayName: "ゴースの裂け目"
+		Tooltip: "シースレスヴォイドを召喚する"
+	}
+
+	SeeFood: {
+		DisplayName: "シーフード"
+		Tooltip: "アクアティックスカージを召喚する"
+	}
+
+	SirensPearl: {
+		DisplayName: "セイレーンの真珠"
+		Tooltip: "アナヒタを召喚する"
+	}
+
+	SomeKindofSpaceWorm: {
+		DisplayName: "深宇宙のワーム"
+		Tooltip: "デバウアー・オブ・ゴッドを召喚する"
+	}
+
+	WormFoodofKos: {
+		DisplayName: "ゴースの食料"
+		Tooltip: "ストームウィーバーを召喚する"
+	}
+
+	ClamPearl: {
+		DisplayName: "ハマグリの真珠"
+		Tooltip:
+			'''
+			巨大ハマグリを召喚する
+			沈没海でのみ使用可能
+			'''
+	}
+
+	ColossalTentacle: {
+		DisplayName: "ダイオウイカの触手"
+		Tooltip:
+			'''
+			ダイオウイカを召喚する
+			深淵でのみ使用可能
+			'''
+	}
+
+	DeepseaProteinShake: {
+		DisplayName: "深淵のプロテインシェイク"
+		Tooltip:
+			'''
+			リーパーシャークを召喚する
+			深淵でのみ使用可能
+			'''
+	}
+
+	MaulerSkull: {
+		DisplayName: "モーラーの頭骨"
+		Tooltip:
+			'''
+			モーラーを召喚する
+			硫黄の海でのみ使用可能
+			'''
+	}
+
+	NuclearChunk: {
+		DisplayName: "核廃棄物"
+		Tooltip:
+			'''
+			ニュークリーアテラーを召喚する
+			硫黄の海でのみ使用可能
+			'''
+	}
+
+	PlaguedWalkieTalkie: {
+		DisplayName: "疫病呼び出し機"
+		Tooltip:
+			'''
+			プレイグブリンガーを召喚する
+			ジャングルでのみ使用可能
+			'''
+	}
+
+	QuakeIdol: {
+		DisplayName: "地震の偶像"
+		Tooltip:
+			'''
+			アースエレメンタルを召喚する
+			地下でのみ使用可能
+			'''
+	}
+
+	StormIdol: {
+		DisplayName: "暴風の偶像"
+		Tooltip: "クラウドエレメンタルを召喚する"
+	}
+
+	SulphurBearTrap: {
+		DisplayName: "硫黄のトラバサミ"
+		Tooltip:
+			'''
+			クラグモーマイヤーを召喚する
+			硫黄の海でのみ使用可能
+			'''
+	}
+
+	WyrmTablet: {
+		DisplayName: "竜の石板"
+		Tooltip:
+			'''
+			幽玄の竜を召喚する
+			深淵でのみ使用可能
+			'''
+	}
+
+	BrandoftheBrimstoneWitch: {
+		DisplayName: "煉獄の魔女の烙印"
+		Tooltip:
+			'''
+			ダメージが20%、ライフ自然回復が毎秒2、最大ライフが25%増加し、ライフポーションのクールダウンが25%短縮される
+			[i:CalamityMod/Affliction] チーム全員のライフ自然回復が毎秒0.5、最大ライフが10%、ダメージ軽減率が7%、防御力が9、ダメージが10%増加する
+			[i:CalamityMod/ChaliceOfTheBloodGod] 受けたダメージが継続ダメージに変わり、ライフポーションを使うと残りのダメージが減少する
+			[i:CalamityMod/Calamity] カーソルが炎に包まれ、敵に絶大なダメージを与え、[cbuff:CalamityMod/VulnerabilityHex]を付与する
+			[i:CalamityMod/BloodflareCore] 低下した防御力が戻るとライフが回復し、[i:CalamityMod/Apollyon] クリティカルヒット時に[cbuff:CalamityMod/Bane]を敵に付与する
+			'''
+	}
+
+	AerospecEnchant: {
+		DisplayName: "エアロスペックのエンチャント"
+		Tooltip:
+			'''
+			ジャンプや二段ジャンプをするたびに、クリティカル率と召喚ダメージがそれぞれ5%ずつ、最大15%まで上昇する
+			この効果はジャンプ回数がリセットされるか、マウントに乗るまで続く
+			'''
+		CritUp: "クリティカル率+{0}%"
+		CritReset: "クリティカル率-{0}%"
+		WizardEffect: "クリティカル率とダメージの上昇量が2倍になる"
+	}
+
+	MarniteEnchant: {
+		DisplayName: "マーナイトの建築用エンチャント"
+		Tooltip:
+			'''
+			設置速度が25%上昇し、設置範囲が5ブロック広がる
+			攻撃していない時や道具の使用中に、レーザーで近くの敵を攻撃する
+			[i:CalamityMod/MarniteRepulsionShield] 背後の敵を強くノックバックさせる硬質光の針で攻撃する
+			'''
+		WizardEffect: "レーザーのダメージと射程が増加し、設置速度と設置範囲の上昇量が2倍になる"
+	}
+
+	DesertProwlerEnchant: {
+		DisplayName: "デザートプロウラーのエンチャント"
+		Tooltip:
+			'''
+			上キーを押し続けると、横方向にも加速する強力なチャージジャンプの準備ができる
+			チャージジャンプは地上でのみ使用可能
+			空中で下キーを押しながらジャンプすると急降下する
+			チャージジャンプと急降下はどちらも周囲の敵を吹き飛ばす
+			急降下の直後に着地すると、周囲の敵にダメージを与えて吹き飛ばす
+			'''
+		WizardEffect: "ジャンプ力、ノックバック、ダメージが増加する"
+	}
+
+	WulfrumEnchant: {
+		DisplayName: "ウルフラムのエンチャント"
+		Tooltip:
+			'''
+			カーソルを追うウルフラムドローンを召喚する
+			ドローンは接触した敵をスキャンする
+			スキャンすると、どのデバフに弱く、どのデバフに耐性があるかがわかる
+			緑は弱点、赤は耐性を示す
+			スキャンした敵は何らかのデバフを受けている間、毎秒15の追加ダメージを受ける
+			'''
+		WizardEffect: "デバフ中の敵への追加ダメージが毎秒50に増加する"
+	}
+
+	GaleForce: {
+		DisplayName: "疾風のフォース"
+		Tooltip:
+			'''
+			空中で何度でもジャンプできる
+			この効果が有効な間は翼が無効になる
+			[i:FargowiltasCrossmod/DesertProwlerEnchant] 上キーを押しながらジャンプすると急上昇する
+			[i:FargowiltasCrossmod/DesertProwlerEnchant] 下キーを押しながらジャンプすると急降下する
+			[i:FargowiltasCrossmod/SnowRuffianEnchant] 上キーを押し続けるとゆっくり落下する
+			[i:FargowiltasCrossmod/VictideEnchant] ジャンプキーを押し続けると体に鋭いトゲが生える
+			[i:FargowiltasCrossmod/VictideEnchant] トゲが6本揃うと、次のジャンプで敵を追尾するトゲを発射する
+			[i:FargowiltasCrossmod/SulphurEnchant] トゲが敵に[cbuff:CalamityMod/SulphuricPoisoning]を付与する
+			[i:FargowiltasCrossmod/StatigelEnchant] 移動速度に応じてダメージが最大40%増加する
+			'''
+	}
+
+	SnowRuffianEnchant: {
+		DisplayName: "雪の無法者のエンチャント"
+		Tooltip:
+			'''
+			翼を装備していなくても滑空できる
+			翼でゆっくり落下している間は加速する
+			ゆっくり落下している時に上キーを押すと、勢いを保ったまま上昇する
+			ゆっくり落下している時に下キーを押すと、さらに加速する
+			'''
+		WizardEffect: "翼の性能が向上する"
+	}
+
+	DaedalusEnchant: {
+		DisplayName: "ダイダロスのエンチャント"
+		Tooltip:
+			'''
+			飛行時間が25%延びる
+			空中に1秒間留まると、攻撃時に空から強力な矢が降り注ぐ
+			被弾するか着地するとこの効果が失われ、翼の飛行時間が半減する
+			'''
+		WizardEffect: "矢のダメージ、本数、速度が増加する"
+	}
+
+	PlagueReaperEnchant: {
+		DisplayName: "プレイグリーパーのエンチャント"
+		Tooltip: "すべてのデバフが敵から敵へ伝染する"
+		WizardEffect:
+			'''
+			デバフの伝染範囲が広がる
+			敵がデバフを拡散し続ける時間が延びる
+			'''
+	}
+
+	PlaguebringerEnchant: {
+		DisplayName: "プレイグブリンガーのエンチャント"
+		Tooltip:
+			'''
+			すべての攻撃で敵に[cbuff:CalamityMod/Plague]を短時間付与する
+			プレイヤーを追う疫病の雲が現れ、[cbuff:CalamityMod/Plague]を受けている敵の近くで大きくなる
+			最大サイズに達すると雲は急速に広がり、プレイヤーを追わなくなる
+			その後、しばらくその場に留まる
+			'''
+		WizardEffect: "疫病の雲のダメージが増加し、[cbuff:CalamityMod/Plague]を受けている敵がより遠くにいても雲が成長する"
+	}
+
+	ReaverEnchant: {
+		DisplayName: "リーヴァーのエンチャント"
+		Tooltip: ""
+		WizardEffect: "防御力の上昇量が20に、ダメージ軽減率が24%になる。ライフ自然回復、移動速度、反射ダメージが増加し、バフの持続時間が延びる"
+	}
+
+	HydrothermicEnchant: {
+		DisplayName: "ハイドロサーミックのエンチャント"
+		Tooltip:
+			'''
+			攻撃すると熱が溜まる
+			熱が最大の時に攻撃をやめると放熱し、ダメージ軽減率が最大20%上昇する。さらに最大3秒間、カーソルに向けてカオスフレアを放つ
+			被弾時は熱の蓄積量にかかわらず放熱する
+			'''
+		WizardEffect: "オーバーヒートの持続時間が延び、ダメージ軽減率が30%に上昇し、カオスフレアのダメージが増加する"
+	}
+
+	ElementsForce: {
+		DisplayName: "元素のフォース"
+		Tooltip:
+			'''
+			[c/E03131:マグマモード：]
+			[i:FargowiltasCrossmod/HydrothermicEnchant] 攻撃すると熱が溜まる。熱が最大の時に攻撃をやめると放熱する。被弾時は熱の蓄積量にかかわらず放熱する
+			[i:FargowiltasCrossmod/HydrothermicEnchant] 放熱すると[cbuffplr:CalamityMod/ReaverRage]を得て、最大3秒間、強力なカオスフレアを召喚する
+			[i:FargowiltasCrossmod/ReaverEnchant] ノックバックを無効化し、防御力が20増加する。蓄積した熱に応じてダメージ軽減率が最大30%上昇する
+			[c/45A8EF:ブリザードモード：]
+			[i:FargowiltasCrossmod/ReaverEnchant] 飛行時間が延び、飛行速度、ライフ自然回復、フックの速度が上昇し、ダッシュのクールダウンが短縮される
+			[i:FargowiltasCrossmod/AerospecEnchant] 空中に留まる時間に応じてダメージが最大50%増加する
+			[i:FargowiltasCrossmod/DaedalusEnchant] 被弾せずに空中に1秒間留まると、攻撃時に空から強力な矢が降り注ぐ
+			'''
+	}
+
+	UmbraphileEnchant: {
+		DisplayName: "アンブラフィルのエンチャント"
+		Tooltip: ""
+		WizardEffect: "コウモリのダメージとライフ回復量が増加する"
+	}
+
+	TitanHeartEnchant: {
+		DisplayName: "タイタンハートのエンチャント"
+		Tooltip:
+			'''
+			アドレナリンのチャージ速度が20%上昇し、地上では上昇率が70%になる
+			アドレナリンゲージが一部だけ溜まっている間、ダメージを最大15%軽減する
+			最大移動速度と加速度が5%上昇する
+			'''
+		WizardEffect: "ダメージ軽減率が2倍になり、地上でのチャージ速度の上昇率が合計100%になる"
+	}
+
+	StatigelEnchant: {
+		DisplayName: "浄化されたジェルのエンチャント"
+		Tooltip:
+			'''
+			最大移動速度が上昇する
+			加速と減速が大幅に鈍くなる
+			移動速度に応じてダメージが最大25%増加する
+			'''
+		WizardEffect: "最大移動速度がさらに上昇し、ダメージの上昇量が2倍になる"
+	}
+
+	SulphurEnchant: {
+		DisplayName: "硫黄のエンチャント"
+		Tooltip:
+			'''
+			硫黄ジャンプが可能になり、使用時に硫黄の泡を生み出す
+			自分の攻撃が泡に当たると、ダメージを与えるガスが放出される
+			'''
+		WizardEffect: "ジャンプで泡が3つ発生する"
+	}
+
+	VictideEnchant: {
+		DisplayName: "ヴィクタイドのエンチャント"
+		Tooltip:
+			'''
+			体からウニのトゲが生える
+			トゲが生えている間は防御力が4増加する
+			攻撃中にトゲがチャージされ、攻撃をやめると周囲に発射される
+			'''
+		WizardEffect: "トゲがわずかに敵を追尾するようになり、ダメージが増加する。さらに、トゲが敵に[cbuff:Venom]を付与し、防御力の上昇量が10になる"
+	}
+
+	Lore: {
+		LoreDraedon: {
+			DisplayName: "ドレイドン"
+			Tooltip: ""
+		}
+	}
+
+	FathomSwarmerEnchant: {
+		DisplayName: "ファソムスワーマーのエンチャント"
+		Tooltip:
+			'''
+			カーソルを追うチョウチンアンコウの使い魔を召喚する
+			チョウチンアンコウの光が敵の移動速度と飛び道具の弾速を低下させる
+			'''
+		WizardEffect: "光の範囲が広がり、チョウチンアンコウの移動速度が上昇する"
+	}
+
+	AstralEnchant: {
+		DisplayName: "アストラルのエンチャント"
+		Tooltip: "移動した跡にダメージを与えるアストラルの星が連なる"
+		WizardEffect: "星の軌跡が長くなり、ダメージが増加する"
+	}
+
+	BrimflameEnchant: {
+		DisplayName: "ブリムフレイムのエンチャント"
+		Tooltip:
+			'''
+			「デバフインストール」のキーを押すと防御力をすべて消費し、全方向に煉獄の炎の波を放つ
+			消費した防御力が高いほど威力が増す
+			防御力は時間とともに回復する
+			防御力が最大の時のみ使用可能
+			'''
+		DefenseDown: "防御力-{0}"
+		DefenseUp: "防御力+{0}"
+		WizardEffect: "防御力の消費が半分になり、すべて消費した時と同じ効果を得られる"
+	}
+
+	MolluskEnchant: {
+		DisplayName: "軟体動物のエンチャント"
+		Tooltip:
+			'''
+			「特殊ダッシュ」のキーを押すと勢いよく急降下する
+			急降下中に敵にぶつかると大ダメージを与え、短時間無敵になる
+			敵に当たった時のみクールダウンが発生する
+			'''
+		WizardEffect: "ダメージが増加し、無敵時間が延びる"
+	}
+
+	NotConsumable: "消費されない"
+
+	EmpyreanEnchant: {
+		DisplayName: "エンピリアンのエンチャント"
+		Tooltip:
+			'''
+			低速での移動または静止を2秒間続けると、次の一撃が強化される
+			強化された一撃のダメージは2倍になる。ヒットするとライフが20回復し、レイジゲージが満タンになり、敵を追尾するエンピリアンの星が出現する
+			クールダウンは12秒で、レイジが溜まっているほど短くなり、最短で4秒になる
+			'''
+		WizardEffect: "ダメージ、ライフ回復量、レイジの獲得量が増加する"
+	}
+
+	Archmage: {
+		DisplayName: "大魔道士"
+		Tooltip: "「君には優れた魔術師の資質がある。さて、君は氷の魔法についてどう思う？」"
+	}
+
+	SeaKing: {
+		DisplayName: "海の王"
+		Tooltip: "「我が故郷は滅び、我が民は失われた。しかし、彼らの記憶に敬意を表して、汝を助けよう。」"
+	}
+
+	Bandit: {
+		DisplayName: "盗賊"
+		Tooltip: "「とりあえず投げつければ何でも武器になるさ。」"
+	}
+
+	BrimstoneWitch: {
+		DisplayName: "煉獄の魔女"
+		Tooltip: "「呪いを解いてほしい？...悪いが、私にはできない。」"
+	}
+}
+
+NPCs: {
+	FungalClump: {
+		DisplayName: "真菌の塊"
+	}
+
+	LargePerforatorBody: {
+		DisplayName: "巨大パーフォレーター"
+	}
+
+	LargePerforatorBody2: {
+		DisplayName: "巨大パーフォレーター"
+	}
+
+	LargePerforatorHead: {
+		DisplayName: "巨大パーフォレーター"
+	}
+
+	LargePerforatorTail: {
+		DisplayName: "巨大パーフォレーター"
+	}
+
+	PermafrostBoss: {
+		DisplayName: "パーマフロスト"
+	}
+
+	AresHand: {
+		DisplayName: "アレスの腕"
+		EnergyKatanaDisplayName: "XF-09 アレス エネルギーブレード"
+		PulseCannonDisplayName: "XF-09 アレス パルスキャノン"
+	}
+
+	Draedon: {
+		IntroductionMonologue1: "この瞬間を待ち望んでいました。"
+		IntroductionMonologue2: "私には理解できないからこそ...あなたの本質には興味があります。"
+		IntroductionMonologue3: "あなたには、神々をも超えた私の創造物と対峙してもらいます。"
+		IntroductionMonologue4: "そして、戦いを通じてあなたの在り方を観察させてもらいましょう。"
+		IntroductionMonologue5: "さあ、選んでください。"
+		IntroductionMonologueBrief: "選択してください。"
+		ExoMechChoiceResponse1: "実験の開始と同時に、あなたの飛行能力を強化します。"
+		ExoMechChoiceResponse2: "選んだ機体はまもなく到着します。"
+		Interjection1: "ふむ..."
+		Interjection2_Thermal_Minor: "軽度の熱傷が確認されました。"
+		Interjection2_Thermal_Major: "重度の熱傷が確認されました。"
+		Interjection2_Thermal_NearLethal: "熱傷を確認しました。致命傷に近い状態です。"
+		Interjection2_Plasma_Minor: "軽度のプラズマ熱傷が確認されました。"
+		Interjection2_Plasma_Major: "重度のプラズマ熱傷が確認されました。"
+		Interjection2_Plasma_NearLethal: "プラズマ熱傷を確認しました。致命傷に近い状態です。"
+		Interjection2_Electricity_Minor: "電撃による軽度の神経損傷が確認されました。"
+		Interjection2_Electricity_Major: "電撃による重度の神経損傷が確認されました。"
+		Interjection2_Electricity_NearLethal: "電撃による神経損傷を確認しました。致命傷に近い状態です。"
+		Interjection2_Internal_Minor: "軽度の内臓損傷が確認されました。"
+		Interjection2_Internal_Major: "重度の内臓損傷が確認されました。"
+		Interjection2_Internal_NearLethal: "内臓損傷を確認しました。致命傷に近い状態です。"
+		Interjection2_BluntForceTrauma_Minor: "軽度の鈍的外傷が確認されました。"
+		Interjection2_BluntForceTrauma_Major: "重度の鈍的外傷が確認されました。"
+		Interjection2_BluntForceTrauma_NearLethal: "鈍的外傷を確認しました。致命傷に近い状態です。"
+		Interjection2_Undamaged: "損傷は一切確認されませんでした。...興味深いですね。"
+		Interjection3: "実に満足のいく結果です。"
+		Interjection4: "次の実験段階に備え、変数を初期状態に戻しましょう。"
+		Interjection5: "では、次に備えてください。"
+		Interjection6: "残る機体はまもなく再展開されます。"
+		Interjection7: "見事です。"
+		Interjection8: "ここまでの戦闘であなたが示した能力は、実に興味深い。"
+		Interjection9: "これより、実験の最終段階に移ります。"
+		Interjection10: "最後の機体には、最大火力であなたを攻撃するよう命じてあります。"
+		Interjection10_Plural: "残るすべての機体に、最大火力であなたを攻撃するよう命じてあります。"
+		Interjection11: "幸運を祈ります。"
+		EndOfBattle_FirstDefeat1: "特筆すべき結果です。"
+		EndOfBattle_FirstDefeat2: "今回の結果は、私の仮説から大きく逸脱しています。"
+		EndOfBattle_FirstDefeat3: "私はまもなくここを離れます。この戦闘から得られたデータには、検証すべき点が数多くあります。その前に..."
+		EndOfBattle_FirstDefeat4: "これを受け取ってください。実験に時間を割いていただいたお礼です。"
+		EndOfBattle_FirstDefeat5: "再び私の機体と戦うのであれば、コードブレイカーの操作方法はご存じのはずです。"
+		EndOfBattle_FirstDefeat6: "それでは、またお会いしましょう。"
+		EndOfBattle_SuccessiveDefeat1: "今回の実験はこれで終了です。"
+		EndOfBattle_SuccessiveDefeat2: "少々お待ちください...結果を分析します。"
+		EndOfBattle_SuccessiveDefeat3_Perfect: "攻める姿勢、機を待つ忍耐力、攻撃の精度、そして技量。どの点を取っても申し分ありません。"
+		EndOfBattle_SuccessiveDefeat3_Excellent: "優れた資質です。もう少し精度が上がれば、完璧な結果も得られるでしょう。"
+		EndOfBattle_SuccessiveDefeat3_Good: "有益な結果です。"
+		EndOfBattle_SuccessiveDefeat3_Acceptable: "平凡ではありますが、参考にはなります。"
+		EndOfBattle_SuccessiveDefeat3_Bad: "このデータから得られる情報はわずかです。"
+		EndOfBattle_SuccessiveDefeat3_WhyDidYouMeltTheBoss: "このデータは私の研究には使えません。"
+		EndOfBattle_SuccessiveDefeat4_Perfect: "極めて質の高いデータが得られました。"
+		EndOfBattle_SuccessiveDefeat4_Excellent: "近いうちに、画期的な発見につながるかもしれません。"
+		EndOfBattle_SuccessiveDefeat4_ImproveFightTime: "次に私の機体と戦う際は、戦闘をもう少し長引かせてください。"
+		EndOfBattle_SuccessiveDefeat4_ImproveAggression: "次に私の機体と戦う際は、もう少し危険を冒して攻めてください。"
+		EndOfBattle_SuccessiveDefeat4_ImproveBuffs: "次に私の機体と戦う際は、消耗品による強化を少し控えてください。"
+		EndOfBattle_SuccessiveDefeat4_ImproveHitCounter: "次に私の機体と戦う際は、回避の精度をもう少し上げてください。"
+		EndOfBattle_SuccessiveDefeat4_Bad: "戦い方をもう少し工夫すれば、分析から得られる情報も増えるでしょう。"
+		EndOfBattle_SuccessiveDefeat4_WhyDidYouMeltTheBoss: "戦闘時間が短すぎます。これでは有意義な結論を導けません。"
+		EndOfBattle_SuccessiveDefeat5: "次の戦闘を待つとしましょう。"
+		EndOfBattle_FirstDefeatReconBodyKill1: "興味深いですね..."
+		EndOfBattle_FirstDefeatReconBodyKill2: "あなたの気性の激しさは、計算に入れていませんでした。"
+		EndOfBattle_FirstDefeatReconBodyKill3: "では、先ほどの話を続けましょう..."
+		Death: "計算の範囲内です。"
+		PlayerDeathAtAmusingTime: "少々間が悪かったようですが、これも計算の範囲内です。"
+		Error: "この現実を織りなす糸がほつれ、裂けていく。"
+	}
+
+	MutantGFBText: {
+		QuoteP2: "遊びはここまでだ。"
+		QuoteDoG: "世界が震えている..."
+	}
+
+	ShopModSwapper: {
+		Default: "MODを切り替え"
+		Vanilla: "バニラ"
+		Calamity: Calamity Mod
+	}
+
+	PermafrostChat: {
+		Defeat1: "見事な腕前だ！ 私を解放してくれた上に、凍りついていた戦いの勘まで取り戻させてくれるとは。感謝するよ。"
+		Defeat2: "ああ、いい手合わせだった。ちょうど体を動かしたいと思っていたのだ。感謝するよ。"
+	}
+
+	ThanatosRename: "XM-04 ハデス"
+	ApolloRename: "XS-11 アポロ"
+	ExoTwinsRenameNormal: "XS-01 アルテミス＆XS-11 アポロ"
+
+	MutantBR: {
+		DisplayName: "ミュータント-BR"
+	}
+
+	MediumWormBodySegment: {
+		DisplayName: "中型ワームの胴体"
+	}
+
+	MediumWormHeadSegment: {
+		DisplayName: "中型ワームの頭部"
+	}
+
+	MediumWormTailSegment: {
+		DisplayName: "中型ワームの尾部"
+	}
+}
+
 Projectiles: {
 	FungusBall: {
 		DisplayName: Fungus Ball
@@ -695,977 +1505,141 @@ Projectiles: {
 }
 
 Toggler: {
-	CalamitySoulHeader: 災厄のソウル
-	VagabondsSoulHeader: 流離人のソウル
-	NanotechEffect: "{$Mods.CalamityMod.Items.Accessories.Nanotech.DisplayName}の効果"
-	EclipseMirrorEffect: "{$Mods.CalamityMod.Items.Accessories.EclipseMirror.DisplayName}の効果"
-	AmalgamEffect: "{$Mods.CalamityMod.Items.Accessories.TheAmalgam.DisplayName}の効果"
-	AsgardianAegisEffect: "{$Mods.CalamityMod.Items.Accessories.AsgardianAegis.DisplayName}の効果"
-	RampartofDeitiesEffect: "{$Mods.CalamityMod.Items.Accessories.RampartofDeities.DisplayName}の効果"
-	ElementalGauntletEffect: "{$Mods.CalamityMod.Items.Accessories.ElementalGauntlet.DisplayName}の効果"
-	EtherealTalismanEffect: "{$Mods.CalamityMod.Items.Accessories.EtherealTalisman.DisplayName}の効果"
-	CalamitySniperHeader: Calamity {$Mods.FargowiltasSouls.Items.SnipersSoul.DisplayName}
-	ElementalQuiverEffect: "{$Mods.CalamityMod.Items.Accessories.ElementalQuiver.DisplayName}の効果"
-	QuiverofNihilityEffect: "{$Mods.CalamityMod.Items.Accessories.QuiverofNihility.DisplayName}の効果"
-	NucleogenesisEffect: "{$Mods.CalamityMod.Items.Accessories.Nucleogenesis.DisplayName}の効果"
-	StatisVoidSashEffect: "{$Mods.CalamityMod.Items.Accessories.StatisVoidSash.DisplayName}の効果"
-	AbyssalDivingSuitEffect: "{$Mods.CalamityMod.Items.Accessories.AbyssalDivingSuit.DisplayName}の効果"
-	BrandoftheBrimstoneWitchHeader: "{$Items.BrandoftheBrimstoneWitch.DisplayName}"
-	HeartoftheElementsEffect: "{$Mods.CalamityMod.Items.Accessories.HeartoftheElements.DisplayName}の効果"
-	OccultSkullCrownEffect: "{$Mods.CalamityMod.Items.Accessories.OccultSkullCrown.DisplayName}の効果"
-	PurityEffect: "{$Mods.CalamityMod.Items.Accessories.Radiance.DisplayName}の効果"
-	TheSpongeEffect: "{$Mods.CalamityMod.Items.Accessories.TheSponge.DisplayName}の効果"
-	ChaliceOfTheBloodGodEffect: "{$Mods.CalamityMod.Items.Accessories.ChaliceOfTheBloodGod.DisplayName}の効果"
-	NebulousCoreEffect: "{$Mods.CalamityMod.Items.Accessories.NebulousCore.DisplayName}の効果"
-	YharimsGiftEffect: "{$Mods.CalamityMod.Items.Accessories.YharimsGift.DisplayName}の効果"
-	DraedonsHeartEffect: "{$Mods.CalamityMod.Items.Accessories.DraedonsHeart.DisplayName}の効果"
-	CalamityEffect: "{$Mods.CalamityMod.Items.Accessories.Calamity.DisplayName}の効果"
-	GaleHeader: 疾風のフォース
-	SnowRuffianEffect: 雪の無法者のエアグライド
-	GaleSlowfallEffect: ゆっくり降下
-	StatigelEffect: 精製ジェルの移動ブースト
-	SulphurEffect: 硫黄の泡ジャンプ
-	VictideEffect: ヴィクタイドのトゲ
-	GaleSpineEffect: 疾風のトゲ
-	DesertProwlerEffect: チャージジャンプ
-	GaleJumpEffect: 無限ジャンプ
-	ElementsHeader: 元素のフォース
-	DaedalusEffect: ダイダロスの矢
-	ReaverEffect: リーヴァーのバフ
-	HydrothermicEffect: ハイドロサーミックの放熱
-	AerospecJumpEffect: エアロスペックの効果
-	MarniteRepulsionEffect: マーナイトの拒絶の盾効果
-	MarniteLasersEffect: マーナイトのレーザー
-	WulfrumEffect: ウルフラムドローン召喚
-	PlaguebringerEffect: 疫病の雲召喚
-	PlagueReaperEffect: デバフの伝染
-	TitanHeartEffect: Titan Size
-	UmbraphileEffect: コウモリフォーム
-	FathomSwarmerEffect: チョウチンアンコウ召喚
-	BrimflameEffect: ブリムフレイムバースト
-	MolluskEffect: 軟体動物の叩きつけ
-	EmpyreanEffect: エンピリアンの強化攻撃
-}
-
-WizardEffect: {
-	Aerospec: クリティカル率とダメージボーナスが2倍になる
-	Marnite: レーザーのダメージと射程が増加し、設置可能距離ボーナスが2倍になる
-	DesertProwler: 砂塵のノックバックとダメージが増加する
-	Wulfrum: スキャンされている敵がデバフ状態の時に発生する追加継続ダメージが増加する
-	Hydrothermic: 放熱の持続時間が増加、ダメージ軽減率が最大45%に上昇、カオスフレアのダメージが増加する
-	Daedalus: 氷の矢のダメージ、発射数、速度が増加する
-	SnowRuffian: 飛翔する能力を得る、飛行時間がなくなると滑空が可能となる
-	Reaver: 装甲モードの防御力とダメージ軽減率がそれぞれ30に増加、棘のダメージ増加、バフの持続時間が増加、迅速モードのライフ自然回復と移動速度を強化
-	Plaguebringer: 疫病の雲のダメージが上昇し、より遠くの感染した敵からでもチャージされる
-	PlagueReaper:
-		'''
-		デバフの伝染範囲が広がる  
-		敵がデバフを拡散し続ける時間が増加  
-		'''
-	Umbraphile: コウモリのダメージと回復量が増加する
-	Sulphur: 硫黄の泡が3個に増加する
-	Victide: トゲが重力の影響を受けなくなり、猛毒を付与するようになる
-	Statigel: 最大移動速度が上昇し、ダメージボーナスが2倍になる
-	TitanHeart: アドレナリンゲージによるダメージ軽減率が10%増加し、地上でのチャージ速度が100％に増加する
-	FathomSwarmer: ライトの範囲が拡大し、チョウチンアンコウの移動速度が上昇する
-	Astral: 星の軌跡が長くなり、ダメージが増加する
-	Brimflame: 防御力の消費が半分になる、半分になっても全防御力分の効果を得られる
-	Mollusk: ダメージと無敵時間が増加する
-	Empyrean: ダメージ、回復量、レイジゲージの増加量が上昇する
+	CalamitySoulHeader: "災厄のソウル"
+	VagabondsSoulHeader: "流離人のソウル"
+	NanotechEffect: "ナノビームと火花"
+	EclipseMirrorEffect: "日蝕の回避"
+	AmalgamEffect: "アマルガム"
+	AsgardianAegisEffect: "コズミックインフェルノダッシュ"
+	RampartofDeitiesEffect: "神々の防壁"
+	ElementalGauntletEffect: "元素の乱流"
+	EtherealTalismanEffect: "霊幻の護符"
+	CalamitySniperHeader: "Calamityの狙撃手のソウル"
+	ElementalQuiverEffect: "元素の矢筒"
+	QuiverofNihilityEffect: "虚無の矢筒"
+	NucleogenesisEffect: "ニュークレオジェネシスのデバフ"
+	StatisVoidSashEffect: "スタティスの深淵の帯"
+	AbyssalDivingSuitEffect: "深淵への潜水"
+	BrandoftheBrimstoneWitchHeader: "{$Mods.FargowiltasCrossmod.Items.BrandoftheBrimstoneWitch.DisplayName}"
+	HeartoftheElementsEffect: "ハート・オブ・エレメンタル"
+	OccultSkullCrownEffect: "オカルトスカルの王冠"
+	PurityEffect: "ラディアンス"
+	TheSpongeEffect: "スポンジ"
+	ChaliceOfTheBloodGodEffect: "血の神の聖杯によるライフ減少"
+	NebulousCoreEffect: "星雲のコア"
+	YharimsGiftEffect: "{$Mods.CalamityMod.Items.Accessories.YharimsGift.DisplayName}"
+	DraedonsHeartEffect: "ドレイドンの心臓"
+	CalamityEffect: "災厄のカーソル"
+	GaleHeader: "疾風のフォース"
+	SnowRuffianEffect: "雪の無法者の滑空"
+	GaleSlowfallEffect: "低速落下"
+	StatigelEffect: "浄化されたジェルの移動効果"
+	SulphurEffect: "硫黄ジャンプ"
+	VictideEffect: "ヴィクタイドのトゲ"
+	GaleSpineEffect: "疾風のトゲ"
+	DesertProwlerEffect: "デザートプロウラーのチャージジャンプ"
+	GaleJumpEffect: "疾風の無限ジャンプ"
+	ElementsHeader: "元素のフォース"
+	DaedalusEffect: "ダイダロスの矢"
+	ReaverEffect: "リーヴァーのバフ"
+	HydrothermicEffect: "ハイドロサーミックのオーバーヒート"
+	AerospecJumpEffect: "エアロスペックのクリティカル率上昇"
+	MarniteRepulsionEffect: "マーナイトの拒絶の盾"
+	MarniteLasersEffect: "マーナイトの建築用装備：レーザー"
+	WulfrumEffect: "ウルフラムドローン召喚"
+	PlaguebringerEffect: "プレイグブリンガー：疫病の雲"
+	PlagueReaperEffect: "プレイグリーパーのデバフ伝染"
+	TitanHeartEffect: "タイタンハートの巨大化"
+	UmbraphileEffect: "アンブラフィルのコウモリフォーム"
+	FathomSwarmerEffect: "ファソムスワーマーのチョウチンアンコウ"
+	BrimflameEffect: "ブリムフレイムバースト"
+	MolluskEffect: "軟体動物の急降下"
+	EmpyreanEffect: "エンピリアンの強化攻撃"
 }
 
 ActiveSkills: {
 	ReaverEffect: {
-		DisplayName: 適応能力
+		DisplayName: "適応能力"
 		Tooltip:
 			'''
-			スキルを発動することで装甲モードと迅速モードを切り替え、対応するバフを獲得する
-			装甲モード：防御力+15、ダメージ軽減率+15%、被弾時にリーヴァーの怒りバフを獲得し、棘を召喚する
-			迅速モード：ライフ自然回復が大幅に増加、飛行時間と速度+10%、ダッシュのクールダウン短縮、フックの速度上昇
+			装甲モードと迅速モードを切り替える
+			装甲モード：ノックバックを無効化し、防御力が10増加する。被弾時に[cbuffplr:CalamityMod/ReaverRage]を得る
+			迅速モード：ライフ自然回復が毎秒2.5増加し、翼の飛行時間と飛行速度がそれぞれ10%増加する。ダッシュのクールダウンが短縮され、フックの速度が上昇する
 			'''
 	}
 
 	UmbraphileEffect: {
-		DisplayName: コウモリフォーム
+		DisplayName: "コウモリフォーム"
 		Tooltip:
 			'''
-			一定時間コウモリの群れに変身する
-			この形態ではダメージを受けず、移動速度が30%上昇し、無限飛行が可能
-			コウモリは接触した敵にダメージを与え、ライフを吸収する
+			一時的にコウモリの群れに変身する
+			変身中はダメージを受けず、移動速度が30%上昇し、無限に飛行できる
+			コウモリの群れが敵にヒットするとダメージを与え、ライフを吸収する
 			'''
 	}
 
 	ElementsForceEffect: {
-		DisplayName: エレメンタルシフト
-		Tooltip: スキルを発動することでモードを切り替え、対応するバフを獲得する
+		DisplayName: "エレメンタルシフト"
+		Tooltip: "マグマモードとブリザードモードを切り替える"
 	}
 }
 
 Conditions: {
-	GiantClamDowned: 巨大ハマグリが討伐された後
-	PlaguebringerDowned: プレイグブリンガーが討伐された後
-	ReaperSharkDowned: リーパーシャークが討伐された後
-	ColossalSquidDowned: ダイオウイカが討伐された後
-	EidolonWyrmDowned: 幽玄の竜が討伐された後
-	CloudElementalDowned: クラウドエレメンタルが討伐された後
-	EarthElementalDowned: アースエレメンタルが討伐された後
-	ArmoredDiggerDowned: アーマードディガーが討伐された後
-	CragmawMireDowned: クラグモーマイヤーが討伐された後
-	MaulerDowned: モーラーが討伐された後
-	NuclearTerrorDowned: ニュークリアーテラーが討伐された後
-	GreatSandSharkDowned: グレートサンドシャークが討伐された後
-	InDeathMode: デスモード限定
-	MutantDefeated: ミュータントが討伐された後
+	GiantClamDowned: "巨大ハマグリ撃破後"
+	PlaguebringerDowned: "プレイグブリンガー撃破後"
+	ReaperSharkDowned: "リーパーシャーク撃破後"
+	ColossalSquidDowned: "ダイオウイカ撃破後"
+	EidolonWyrmDowned: "幽玄の竜撃破後"
+	CloudElementalDowned: "クラウドエレメンタル撃破後"
+	EarthElementalDowned: "アースエレメンタル撃破後"
+	CragmawMireDowned: "クラグモーマイヤー撃破後"
+	MaulerDowned: "モーラー撃破後"
+	NuclearTerrorDowned: "ニュークリーアテラー撃破後"
+	GreatSandSharkDowned: "グレートサンドシャーク撃破後"
+	InDeathMode: "デスモード中"
+	MutantDefeated: "ミュータント撃破後"
 }
 
 Configs: {
 	CalDLCConfig: {
-		DisplayName: Calamity 設定
+		DisplayName: "Calamityの設定"
 
 		Headers: {
-			Modes: モード
-			Balance: バランス
+			Modes: "モード"
+			Balance: "バランス調整"
 		}
 
 		ConsumableSummons: {
-			Label: エタニティモードでは召喚アイテムが消費型になる
+			Label: "エタニティモードで召喚アイテムを消耗品にする"
 			Tooltip:
 				'''
-				バニラおよびCalamityの召喚アイテムを消費型に変更し、Calamity側の非消費化の仕様を上書きします
-				この変更は、以下の機能との整合性のために存在します
-				・エタニティモードでのボス戦時に召喚アイテムが返還される仕組み（実質的に非消費と同等）
-				・ミュータントNPC
-				・ミュータントMODの召喚アイテム派生
+				召喚アイテムを消費しなくなるCalamityの仕様を上書きし、バニラとCalamityの召喚アイテムを消耗品にする。
+				以下の機能との整合性を保つための設定。
+				・エタニティモードでボスに挑戦すると召喚アイテムが返却される機能（実質的に消費されない）
+				・NPCのミュータント
+				・Mutant Mod版の召喚アイテム
 				'''
 		}
 
 		EternityPriorityOverRev: {
-			Label: エタニティモードのボスAI(挙動)を適用する
+			Label: "Calamityの各モードよりエタニティモードを優先"
 			Tooltip:
 				'''
-				有効：エタニティモードの挙動を優先します。一部のCalamityボスにはエタニティ専用のAIが適用されます
-				無効：CalamityのボスAIを使用します
+				有効：Calamityのボスの行動変更よりエタニティモードの行動を優先する。一部のCalamityボスにはエタニティモード専用の行動が追加される。
+				無効：エタニティモードよりCalamityのボスの行動変更を優先する。
 				'''
 		}
 
 		InfernumDisablesEternity: {
-			Label: InfernumモードがエタニティAIを無効化
+			Label: "Infernum Modeでエタニティモードを無効にする"
 			Tooltip:
 				'''
-				この設定は、Infernum MODが有効なときのみ関係があります
-				注意：Infernumは互換性がありません。この設定に関わらず、不具合が発生する可能性があります
-				有効：InfernumモードはエタニティAIを完全に無効化します
-				無効：Infernumモード中でもエタニティAIは有効になりますが、「Calamityよりエタニティ優先」の場合はInfernum側のボスAIが優先されます
+				MOD「Infernum Mode」が有効な場合にのみ適用される。
+				Infernum Modeとは互換性がないため、この設定にかかわらず不具合が発生するおそれがある。
+				有効：難易度がInfernum Modeの時はエタニティモードを完全に無効にする。
+				無効：Infernum Modeでもエタニティモードが有効になる。ただし「Calamityの各モードよりエタニティモードを優先」が無効の場合は、Infernum ModeのボスAIが優先される。
 				'''
 		}
-
-		VoiceActingEnabled: {
-			Label: ボイス演出を有効にする
-			Tooltip: ボイス演出を有効にするかどうかを設定する
-		}
-	}
-}
-
-EModeBalance: {
-	CrossBalanceGeneric: 複合MOD調整:
-	DamageUpGeneric: ダメージが{0}％増加
-	DamageDownGeneric: ダメージが{0}％減少
-	PickPowerDownGeneric: ツルハシパワーが{0}%減少
-	MagicDagger: ハードモード前はダメージが50％減少
-	ProfanedCrystal: ミニオンが出ている間はダメージが大幅に減少する
-	MythrilEnch: ローグ武器は効力減少
-	OrichalcumEnch: デバフダメージ増加が1.5倍に制限
-	Daawnlight: 錫のエンチャント効果が発動中は無効化
-	SlimyShield: オイル状態を付与しない
-	FlightMastery: Souls Mod以外のボスとの戦闘時、飛行能力が減少
-	EarthForce: デバフダメージ増加が2倍に制限
-	LifeForce: Souls Mod以外のボスとの戦闘時、飛行能力と飛行可能時間が減少
-	OnionPackUpgrade: "[i:FargowiltasSouls/MutantsPact] {$Mods.FargowiltasSouls.Items.MutantsPact.DisplayName}の上位互換となり、追加スロットに任意のアクセサリーを装備可能になる"
-	PactOnionUpgrade: "[i:CalamityMod/CelestialOnion] {$Mods.CalamityMod.Items.Misc.CelestialOnion.DisplayName}と統合され、完全なスロットを付与する"
-	Laudanum: デバフ効果変換時のバフの能力半減
-	TheSponge: 再充填時間と遅延が25%増加
-	ExoBox: 移動速度が40%減少
-	HardmodeSwords: ステータス強化効果減少
-	OceanCrest: 水に入ることで発生するエタニティ系デバフに対する免疫を付与
-	CalEnch: 累積ダメージが500,000に制限
-}
-
-EternityRevDifficulty: {
-	Name: Eternity-Revengeance
-	ShortDescription: "[c/00FFFF:Fargo's Modsによる高難度モード]かつ[c/880808:Revengeanceモード]の変更点を含みます。　　　　　　　　　　　　　　　　　　　　　　　　　 "
-	ExpandedDescription:
-		'''
-		[c/00FFFF:Eternityモード]の内容を含んだ[c/880808:Revengeanceモード]を有効にします。
-		マスターモード限定ドロップが有効になります。
-		いくつかのCalamityボスに対して、[c/00FFFF:Eternityモード]の戦闘AIが適用されます。
-
-		EternityAI実装済みのボス
-		・カラミタスクローンまでの全ボス  
-		・オールドデューク  
-		・エクソメカ  
-		他のボスについては開発中です！
-		初期設定では、[c/00FFFF:Eternityモード]のAIが優先されます。設定で変更可能です。 
-
-		特徴
-
-		・ボスや敵が強化されるリワークを適用
-		・マスターモードのドロップを有効化
-		・Eternityモード限定の新アイテムを追加
-		・「デビアント」がスターターパックを提供し、進行に応じたアドバイスを行う
-		・基本ステータスが向上し、ダメージ軽減（DR）の上限が75％に設定
-		・攻撃していない間、デバフの効果が早く切れる
-		・一部のアイテムの性能や機能が変更  
-		[i:1612][c/00ff00:Fargo's Mutant Modのデバフ表示機能（設定で有効化）を推奨]
-		'''
-	Activation: Eternity-Revengeanceモードが有効になりました！
-	Deactivation: Eternity-Revengeanceモードが無効になりました
-}
-
-EternityDeathDifficulty: {
-	Name: Eternity-Death
-	ShortDescription: "[c/00FFFF:Fargo's Modsによる高難度モード]かつ[c/800080:Deathモード] [c/FFFFFF:の変更点と、バニラボスへの追加挙動を含みます。　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　]"
-	ExpandedDescription:
-		'''
-		[c/00FFFF:Eternityモード]の内容を含んだ[c/800080:Deathモード]を有効にします。
-		[c/00FFFF:本MODの想定する基本的な難易度です。]
-		マスターモード限定ドロップが有効になります。
-		いくつかのCalamityボスに対して、[c/00FFFF:Eternityモード]の戦闘AIが適用されます。
-
-		EternityAI実装済みのボス
-		・カラミタスクローンまでの全ボス  
-		・オールドデューク  
-		・エクソメカ  
-		他のボスについては開発中です！
-		初期設定では、[c/00FFFF:Eternityモード]のAIが優先されます。設定で変更可能です。 
-
-		特徴
-
-		・ボスや敵が強化されるリワークを適用
-		・マスターモードのドロップを有効化
-		・Eternityモード限定の新アイテムを追加
-		・「デビアント」がスターターパックを提供し、進行に応じたアドバイスを行う
-		・基本ステータスが向上し、ダメージ軽減（DR）の上限が75％に設定
-		・攻撃していない間、デバフの効果が早く切れる
-		・一部のアイテムの性能や機能が変更  
-		[i:1612][c/00ff00:Fargo's Mutant Modのデバフ表示機能（設定で有効化）を推奨]
-		'''
-	Activation: Eternity-Deathモードが有効になりました！
-	Deactivation: Eternity-Deathモードが無効になりました
-}
-
-UI: {
-	ToggledWithCal: Calamityの難易度選択で切り替え可能
-	HadesIconMessage: ハデス ― 攻撃を通さない無敵の装甲と、無数のレーザー砲塔を備えた蛇型の戦闘兵器。
-	AresIconMessage: アレス ― 4基の分離型エクソ兵器を搭載した、重量級の殲滅兵器。
-	ArtemisAndApolloIconMessage: アルテミス＆アポロ ― 不安定なエネルギーを動力源とする、極めて高機動な双子の自律型兵器。
-}
-
-Buffs: {
-	CalamitousPresenceBuff: {
-		Description: 防御力、ダメージ軽減、ライフ自然回復が減少、グレイズ可能範囲が減少、ライフスティール無効
-		DisplayName: 災厄の存在
-	}
-}
-
-Cooldowns: {
-	DaedalusPlatformCooldown: ダイダロスの足場
-}
-
-ExpandedTooltips: {
-	FountainAstral: 起動すると周囲のバイオームが「アストラル汚染地帯」扱いになる（ハードモード時のみ）
-	FountainCrags: 起動すると周囲のバイオームが「煉獄の岩山」扱いになる
-	FountainSulphur: 起動すると周囲のバイオームが「硫黄の海」扱いになる
-	FountainSunken: 起動すると周囲のバイオームが「沈没海」扱いになる
-	MasoModeDisabled: "[c/FF0000:Calamity Crossmod サポート:] Calamityの難易度選択でEternityを有効化してください！"
-	UsablePostMutant: "[c/FF0000:Calamity Crossmod サポート:] ミュータント撃破後にのみ使用可能"
-	DisabledByDefault: "[c/FF0000:Calamity Crossmod サポート:] この設定はデフォルトで無効になっています"
-}
-
-RecipeGroups: {
-	GildedDagger: 金かプラチナのダガー
-	EvilBar: 任意の邪悪なインゴット
-	VictideHelmet: 任意のヴィクタイドの兜
-	AerospecHelmet: 任意のエアロスペックの兜
-	StatigelHelmet: 任意の精製ジェルの兜
-	ReaverHelmet: 任意のリーヴァーの兜
-	DaedalusHelmet: 任意のダイダロスの兜
-	HydrothermicHelmet: 任意のハイドロサーミックの兜
-}
-
-BossRushDialogue: {
-	Start: 始めよう。
-	EndP1_1: 退屈だな。
-	EndP1_2: 手短に済ませよう。
-}
-
-EmodeBannedByInfernum: "[c/00ffee:Eternityモード]は[c/9c0000:Infernumモード]により無効化されています。"
-
-Items: {
-	AddedEffects: {
-		AngelTreads: エンジェルトレッドの効果を得る
-		AeolusBoots: アイオロスブーツの効果を得る
-		CalamitySupersonic: スタティスの深淵の帯の効果を得る
-		ThoriumSuperSonic: エアーウォーカー、サバイバルブーツ、おもり付きウィングレットの効果を得る
-		CalamityColossus: ジ・アマルガム、アスガルドの護盾、神々の防壁の効果を得る
-		ThoriumColossus:
-			'''
-			スウィート・ヴェンジェンス、黒曜石の鱗、テラリウムの守護者、
-			リッチのお守り、ハート・オブ・ストーン、トゲトゲの貝殻の効果を得る
-			'''
-		CalamityBerserker: 勇気の印、エレメンタルのガントレットの効果を得る
-		ThoriumBerserker: レイピアバッジの効果を得る
-		CalamityWizard: エーテルのタリスマンの効果を得る
-		ThoriumWizard: 濁った触媒の効果を得る
-		CalamitySniper: エレメンタルの矢筒、虚無の矢筒の効果を得る
-		Vagabond: ナノテック、日蝕の鏡の効果を得る
-		ThoriumSniper: コンカッシブウォーヘッドの効果を得る
-		CalamityConjurist: ニュークレオジェネシスの効果を得る
-		ThoriumConjurist: ユマのペンダント、クリスタルのサソリの効果を得る
-		CalamityTrawler: 深海の潜水具の効果を得る
-		CalamityWorldShaper: マーナイトのエンチャントの効果を得る
-		ThoriumUniverse:
-			'''
-			投擲速度が15%増加
-			投擲の達人ガイド Vol3、人魚の水筒、殺し屋の眼帯の効果を得る
-			'''
-	}
-
-	OutlawsEssence: {
-		DisplayName: アウトローのエッセンス
-		Tooltip:
-			'''
-			ローグダメージが18%増加  
-			ローグ武器の弾速が5%増加
-			ローグのクリティカル確率が5%増加
-			'''
-	}
-
-	VagabondsSoul: {
-		DisplayName: 流離人のソウル
-		Tooltip:
-			'''
-			ローグダメージが22%増加  
-			ローグ武器の弾速が20%増加
-			ローグのクリティカル確率が10%増加
-			ナノテック、日蝕の鏡の効果を得る
-			'''
-	}
-
-	ABombInMyNation: {
-		DisplayName: 疫病パルス発振装置
-		Tooltip: プレイグブリンガーゴライアスを召喚する
-	}
-
-	AstrumCor: {
-		DisplayName: アストラムコア
-		Tooltip: アストラムデウスを召喚する
-	}
-
-	BirbPheromones: {
-		DisplayName: バンブルバーブのフェロモン
-		Tooltip: ドラゴンフォリーを召喚する
-	}
-
-	BlightedEye: {
-		DisplayName: 穢れた眼
-		Tooltip: カラミタスクローンを召喚する
-	}
-
-	BloodyWorm: {
-		DisplayName: 血生臭いワーム
-		Tooltip: オールドデュークを召喚する
-	}
-
-	ChunkyStardust: {
-		DisplayName: 粗雑な星屑
-		Tooltip: アストラムアウレウスを召喚する
-	}
-
-	CryingKey: {
-		DisplayName: 凍った合鍵
-		Tooltip: クライオジェンを召喚する
-	}
-
-	DefiledCore: {
-		DisplayName: 冒涜の炎のコア
-		Tooltip: プロヴィデンスを召喚する
-	}
-
-	DefiledShard: {
-		DisplayName: 冒涜の炎の欠片
-		Tooltip: 冒涜された守護者たちを召喚する
-	}
-
-	DragonEgg: {
-		DisplayName: 灼熱の竜の卵
-		Tooltip: ヤーロンを召喚する
-	}
-
-	PortableCodebreaker: {
-		DisplayName: ポータブルコードブレイカー
-		Tooltip: ドレイドンを召喚する
-	}
-
-	EyeofExtinction: {
-		DisplayName: 滅亡の眼
-		Tooltip: 至高の魔女カラミタスを召喚する
-	}
-
-	FriedDoll: {
-		DisplayName: 焼け焦げた偶像
-		Tooltip: ブリムストーンエレメンタルを召喚する
-	}
-
-	HiveTumor: {
-		DisplayName: 小さなハイブトゥーマー
-		Tooltip: ハイブマインドを召喚する
-	}
-
-	LetterofKos: {
-		DisplayName: ゴースの手紙
-		Tooltip: シグナスを召喚する
-	}
-
-	MedallionoftheDesert: {
-		DisplayName: 流砂のメダリオン
-		Tooltip: デザートスカージを召喚する
-	}
-
-	MurkySludge: {
-		DisplayName: 濁ったヘドロ
-		Tooltip: スライムゴッドを召喚する
-	}
-
-	NoisyWhistle: {
-		DisplayName: 悲鳴の笛
-		Tooltip: ラヴェジャーを召喚する
-	}
-
-	OphiocordycipitaceaeSprout: {
-		DisplayName: オフィオコルディセプスの芽
-		Tooltip: クラブロンを召喚する
-	}
-
-	PolterplasmicBeacon: {
-		DisplayName: ポルタープラズムのビーコン
-		Tooltip: ポルターガストを召喚する
-	}
-
-	RedStainedWormFood: {
-		DisplayName: 赤く染まったワームの餌
-		Tooltip: パーフォレーターハイヴを召喚する
-	}
-
-	RiftofKos: {
-		DisplayName: ゴースの裂け目
-		Tooltip: シースレスヴォイドを召喚する
-	}
-
-	SeeFood: {
-		DisplayName: シーフード
-		Tooltip: アクアティックスカージを召喚する
-	}
-
-	SirensPearl: {
-		DisplayName: セイレーンの真珠
-		Tooltip: アナヒタを召喚する
-	}
-
-	SomeKindofSpaceWorm: {
-		DisplayName: 深宇宙のワーム
-		Tooltip: デバウアー・オブ・ゴッドを召喚する
-	}
-
-	WormFoodofKos: {
-		DisplayName: ゴースの食料
-		Tooltip: ストームウィーバーを召喚する
-	}
-
-	AbandonedRemote: {
-		DisplayName: 放棄された通信機
-		Tooltip:
-			'''
-			アーマードディガーを召喚する
-			地下でのみ使用できる
-			'''
-	}
-
-	ClamPearl: {
-		DisplayName: ハマグリの真珠
-		Tooltip:
-			'''
-			巨大ハマグリを召喚する
-			沈没海でのみ使用できる
-			'''
-	}
-
-	ColossalTentacle: {
-		DisplayName: ダイオウイカの触手
-		Tooltip:
-			'''
-			ダイオウイカを召喚する
-			深淵でのみ使用できる
-			'''
-	}
-
-	DeepseaProteinShake: {
-		DisplayName: 深淵のプロテインシェイク
-		Tooltip:
-			'''
-			リーパーシャークを召喚する
-			深淵でのみ使用できる
-			'''
-	}
-
-	MaulerSkull: {
-		DisplayName: マウラーの頭骨
-		Tooltip:
-			'''
-			マウラーを召喚する
-			硫黄の海でのみ使用できる
-			'''
-	}
-
-	NuclearChunk: {
-		DisplayName: 核廃棄物
-		Tooltip:
-			'''
-			ニュークリアーテラーを召喚する
-			硫黄の海でのみ使用できる
-			'''
-	}
-
-	PlaguedWalkieTalkie: {
-		DisplayName: 疫病呼び出し機
-		Tooltip:
-			'''
-			プレイグブリンガーを召喚する
-			ジャングルでのみ使用できる
-			'''
-	}
-
-	QuakeIdol: {
-		DisplayName: 地震の偶像
-		Tooltip:
-			'''
-			アースエレメンタルを召喚する
-			地下でのみ使用できる
-			'''
-	}
-
-	StormIdol: {
-		DisplayName: 暴風の偶像
-		Tooltip: クラウドエレメンタルを召喚する
-	}
-
-	SulphurBearTrap: {
-		DisplayName: 硫黄のトラバサミ
-		Tooltip:
-			'''
-			クラグモーマイヤーを召喚する
-			硫黄の海でのみ使用できる
-			'''
-	}
-
-	WyrmTablet: {
-		DisplayName: 竜の石仮面
-		Tooltip:
-			'''
-			幽玄の竜を召喚する
-			深淵でのみ使用できる
-			'''
-	}
-
-	BrandoftheBrimstoneWitch: {
-		DisplayName: 煉獄の魔女の烙印
-		Tooltip:
-			'''
-			ハート・オブ・エレメンタル、ラディアンス、スポンジ、血の神の聖杯
-			星雲のコア、ヤリムのギフト、ドレイドンの心臓、災厄の効果を得る
-			'''
-	}
-
-	AerospecEnchant: {
-		DisplayName: エアロスペックのエンチャント
-		Tooltip:
-			'''
-			ジャンプ、または二段ジャンプを行うと、クリティカル確率と召喚ダメージが5%増加する  
-			この効果は着地などでジャンプ回数がリセットされるか、マウントを使用するまで続く
-			'''
-		CritUp: +{0}％ クリティカル確率
-		CritReset: -{0}％ クリティカル確率
-	}
-
-	MarniteEnchant: {
-		DisplayName: マーナイトのエンチャント
-		Tooltip:
-			'''
-			設置速度が10%増加し、設置可能距離が5タイル分延長される
-			攻撃していない時と道具を使用中の時は、周囲の敵にレーザーによる攻撃を行う
-			[i:CalamityMod/MarniteRepulsionShield] マーナイトの拒絶の盾の効果を得る
-			'''
-	}
-
-	DesertProwlerEnchant: {
-		DisplayName: デザートプロウラーのエンチャント
-		Tooltip:
-			'''
-			アップキーを押し続けてチャージを行うことができる
-			チャージ中は移動速度が増加し、地上でキーを離した時にチャージ量に応じた高度のジャンプを発動することができる
-			空中でダウンキーを押しながらジャンプすることで急降下を行う
-			チャージジャンプ、急降下発動時、急降下を発動して地面に着地時、周囲の敵にダメージを与えて吹き飛ばす砂塵が発生する
-			'''
-	}
-
-	WulfrumEnchant: {
-		DisplayName: ウルフラムのエンチャント
-		Tooltip:
-			'''
-			カーソルを追尾するウルフラムドローンを召喚する
-			ドローンは接触した敵をスキャンし、敵のデバフに対する弱点と耐性を表示する
-			スキャン結果の緑は弱点、赤は耐性を示す
-			スキャンされている敵はいずれかのデバフを受けている時、追加の継続ダメージを受ける
-			'''
-	}
-
-	GaleForce: {
-		DisplayName: 疾風のフォース
-		Tooltip:
-			'''
-			[i:FargowiltasCrossmod/GaleForce] 空中で無制限にジャンプできるようになる(この効果が有効な場合、翼は無効化される)
-			[i:FargowiltasCrossmod/DesertProwlerEnchant] アップキーを押すことで低重力化し、ジャンプを連打すると高速で上昇する
-			[i:FargowiltasCrossmod/DesertProwlerEnchant] ダウンキーを押しながらジャンプすると急降下する
-			[i:FargowiltasCrossmod/SnowRuffianEnchant] アップキー長押しでゆっくり降下する
-			[i:FargowiltasCrossmod/VictideEnchant] 空中ジャンプ時にジャンプキーを押し続けることでトゲが生える
-			[i:FargowiltasCrossmod/VictideEnchant] トゲが6本になると、次のジャンプで発射され近くにいる敵に追尾する
-			[i:FargowiltasCrossmod/SulphurEnchant] トゲが命中した敵に硫黄中毒を付与する
-			[i:FargowiltasCrossmod/StatigelEnchant] 現在の速度に応じてダメージが上昇する（最大+70%）
-			'''
-	}
-
-	SnowRuffianEnchant: {
-		DisplayName: 雪の無法者のエンチャント
-		Tooltip:
-			'''
-			翼を装備していない場合、空中でジャンプキーを長押しすることで滑空することができる
-			滑空中にダウンキーを押すと、下方向に向けて加速する
-			加速中にアップキーを押すと、勢いを上方向へ向けて上昇する
-			'''
-	}
-
-	DaedalusEnchant: {
-		DisplayName: ダイダロスのエンチャント
-		Tooltip:
-			'''
-			飛行時間が25%増加する
-			空中で1秒間ダメージを受けなければ、攻撃時に複数の氷の矢が降る
-			被弾、または着地するとこの効果は無効化され、被弾の場合は翼の飛行時間が半分になる
-			'''
-	}
-
-	PlagueReaperEnchant: {
-		DisplayName: プレイグリーパーのエンチャント
-		Tooltip: すべてのデバフが敵同士で伝染するようになる
-	}
-
-	PlaguebringerEnchant: {
-		DisplayName: プレイグブリンガーのエンチャント
-		Tooltip:
-			'''
-			すべての攻撃に短時間の疫病効果を付与する
-			疫病状態の敵が近くにいると、疫病の雲があなたの後を追いながら成長する
-			最大まで成長すると雲は急激に広がり、その場に留まるようになる
-			'''
-	}
-
-	ReaverEnchant: {
-		DisplayName: リーヴァーのエンチャント
-		Tooltip: ""
-	}
-
-	HydrothermicEnchant: {
-		DisplayName: ハイドロサーミックのエンチャント
-		Tooltip:
-			'''
-			攻撃することで熱が蓄積され、ダメージ軽減率が最大30%上昇する
-			最大まで蓄積された状態で攻撃をやめると放熱を開始し、最大3秒間カーソルに向かってカオスフレアを放つ
-			ダメージを受けると蓄積量に関係なく放熱を開始する
-			'''
-	}
-
-	ElementsForce: {
-		DisplayName: 元素のフォース
-		Tooltip:
-			'''
-			[c/E03131:マグマモード：]
-			[i:FargowiltasCrossmod/ReaverEnchant] ダメージ軽減率+30%、防御力+30
-			[i:FargowiltasCrossmod/HydrothermicEnchant] 攻撃することで熱が蓄積し、最大の状態で攻撃を止めるかダメージを受けると放熱を開始する
-			[i:FargowiltasCrossmod/HydrothermicEnchant] 放熱時にリーヴァーの怒りバフを獲得し、カオスフレアを発射する
-			[c/45A8EF:ブリザードモード：]
-			[i:FargowiltasCrossmod/ReaverEnchant] 飛行時間と速度、ライフ自然回復、フックの速度が上昇し、ダッシュのクールダウンが短縮される
-			[i:FargowiltasCrossmod/AerospecEnchant] 空中にいる時間が長いほどダメージが最大+50%まで上昇する
-			[i:FargowiltasCrossmod/DaedalusEnchant] 空中で1秒間被弾せずにいると、攻撃に強力な矢の追撃が発生する
-			'''
-	}
-
-	UmbraphileEnchant: {
-		DisplayName: アンブラフィルのエンチャント
-		Tooltip: ""
-	}
-
-	TitanHeartEnchant: {
-		DisplayName: タイタンハートのエンチャント
-		Tooltip:
-			'''
-			アドレナリンゲージのチャージ速度が20%上昇し、地上では70%に強化される
-			アドレナリンゲージが増加、および減少している間は、最大13%のダメージ軽減率を得る
-			この効果はアドレナリンゲージが最大の時に無効化される
-			移動速度と加速度が5%上昇する
-			'''
-	}
-
-	StatigelEnchant: {
-		DisplayName: 精製ジェルのエンチャント
-		Tooltip:
-			'''
-			最大移動速度が上昇する
-			移動時の加速力と減速力が低下する
-			移動速度に応じて最大35%のダメージボーナスを得る
-			'''
-	}
-
-	SulphurEnchant: {
-		DisplayName: 硫黄のエンチャント
-		Tooltip:
-			'''
-			二段ジャンプが可能になり、二段ジャンプ時に硫黄の泡を発生させる
-			泡に自身の攻撃が当たると有毒ガスを放出する
-			'''
-	}
-
-	VictideEnchant: {
-		DisplayName: ヴィクタイドのエンチャント
-		Tooltip:
-			'''
-			ウニのトゲが体から突き出るようになる
-			トゲが付いている間は防御力が4上昇する
-			攻撃することでトゲが縮み、攻撃をやめると毒のトゲが発射される
-			'''
-	}
-
-	Lore: {
-		LoreDraedon: {
-			DisplayName: ドレイドン
-		}
-	}
-
-	FathomSwarmerEnchant: {
-		DisplayName: ファソムスワーマーのエンチャント
-		Tooltip:
-			'''
-			マウスに追従するチョウチンアンコウのミニオンを召喚する
-			チョウチンアンコウの光は敵とその飛び道具を減速させる
-			'''
-	}
-
-	AstralEnchant: {
-		DisplayName: アストラルのエンチャント
-		Tooltip: 移動時、ダメージを与えるアストラルの軌跡が残る
-	}
-
-	BrimflameEnchant: {
-		DisplayName: ブリムフレイムのエンチャント
-		Tooltip:
-			'''
-			スキルを発動することで、防御力をすべて消費して全方向に業炎を放つ
-			消費した防御力が多いほど威力が増す
-			防御力は時間経過で回復する
-			防御力が完全に回復するまで再度使用することができない
-			'''
-		DefenseDown: -{0} 防御力
-		DefenseUp: +{0} 防御力
-	}
-
-	MolluskEnchant: {
-		DisplayName: 軟体動物のエンチャント
-		Tooltip:
-			'''
-			特殊ダッシュキーで真下に高速で叩きつける
-			叩きつけは敵に大ダメージを与え、無敵時間を得る
-			敵に命中した場合はクールダウンが発生する
-			'''
-	}
-
-	NotConsumable: 消費されない
-
-	EmpyreanEnchant: {
-		DisplayName: エンピリアンのエンチャント
-		Tooltip:
-			'''
-			2秒間移動を止めるかゆっくり移動すると、次の攻撃が強化される
-			強化攻撃は2倍のダメージを与え、HPを20回復し、レイジゲージが蓄積され、追尾する星を生成する
-			この効果はクールダウンがあり、レイジゲージが多いほど最短4秒まで短縮される（最大12秒）
-			'''
-	}
-
-	Archmage: {
-		DisplayName: 大魔道士
-		Tooltip: 「君には優れた魔術師の資質がある。さて、君は氷の魔法についてどう思う？」
-	}
-
-	SeaKing: {
-		DisplayName: 海の王
-		Tooltip: 「我が故郷は滅び、我が民は失われた。しかし、彼らの記憶に敬意を表して、汝を助けよう。」
-	}
-
-	Bandit: {
-		DisplayName: 盗賊
-		Tooltip: 「とりあえず投げつければ何でも武器になるさ。」
-	}
-
-	DrunkPrincess: {
-		DisplayName: 酔いどれ姫
-		Tooltip: 「魔法の空飛ぶユニコーンに変身できるものを飲めば、私のようになれるかもね。」
-	}
-
-	BrimstoneWitch: {
-		DisplayName: 煉獄の魔女
-		Tooltip: 「呪いを解いて欲しい？いや、私にはできない。」
-	}
-}
-
-NPCs: {
-	FungalClump: {
-		DisplayName: 真菌の塊
-	}
-
-	LargePerforatorBody: {
-		DisplayName: 巨大パーフォレーター
-	}
-
-	LargePerforatorBody2: {
-		DisplayName: 巨大パーフォレーター
-	}
-
-	LargePerforatorHead: {
-		DisplayName: 巨大パーフォレーター
-	}
-
-	LargePerforatorTail: {
-		DisplayName: 巨大パーフォレーター
-	}
-
-	PermafrostBoss: {
-		DisplayName: パーマフロスト
-	}
-
-	AresHand: {
-		DisplayName: XF-09 アレス
-		EnergyKatanaDisplayName: XF-09 アレス エネルギーブレード
-		PulseCannonDisplayName: XF-09 アレス パルスキャノン
-	}
-
-	Draedon: {
-		IntroductionMonologue1: この瞬間を待ち望んでいました。
-		IntroductionMonologue2: 私には理解できないからこそ...あなたの本質には興味があります。
-		IntroductionMonologue3: あなたには、神々をも超えた私の創造物と対峙してもらいます。
-		IntroductionMonologue4: そして、戦いを通じてあなたの在り方を観察させてもらいましょう。
-		IntroductionMonologue5: さあ、選んでください。
-		IntroductionMonologueBrief: 選択してください。
-		ExoMechChoiceResponse1: よろしい。実験の開始に伴い、あなたの飛行能力を一時的に強化します。
-		ExoMechChoiceResponse2: まもなく、彼らが到着するでしょう。
-		Interjection1: ふむ...
-		Interjection2_Thermal_Minor: どうやら、これまでに軽度の熱傷を負っているようですね。
-		Interjection2_Thermal_Major: 現時点で、かなり深刻な熱傷を負っているようです。
-		Interjection2_Thermal_NearLethal: 現時点で、致命傷に近い熱傷を負っているようですね。
-		Interjection2_Plasma_Minor: 現時点で、軽度のプラズマ熱傷が確認されています。
-		Interjection2_Plasma_Major: 現時点で、深刻なプラズマ熱傷が確認されています。
-		Interjection2_Plasma_NearLethal: 現時点で、致命的に近いプラズマ熱傷が確認されています。
-		Interjection2_Electricity_Minor: 電撃による軽度の神経損傷が見受けられますね。
-		Interjection2_Electricity_Major: 電撃によって深刻な神経損傷が発生しているようです。
-		Interjection2_Electricity_NearLethal: 電撃によって、致命的に近い神経損傷を負っているようですね。
-		Interjection2_Internal_Minor: 現在、軽度の内臓損傷が観測されています。
-		Interjection2_Internal_Major: 現在、重度の内臓損傷が観測されています。
-		Interjection2_Internal_NearLethal: 現在、致命傷に近い内臓損傷が観測されています。
-		Interjection2_BluntForceTrauma_Minor: 現在、軽度の鈍的外傷を受けているようですね。
-		Interjection2_BluntForceTrauma_Major: 現在、重度の鈍的外傷が確認されています。
-		Interjection2_BluntForceTrauma_NearLethal: 現在、致命傷に近い鈍的外傷を負っているようです。
-		Interjection2_Undamaged: ダメージは一切確認されませんでした。...興味深いですね。
-		Interjection3: 実に素晴らしい結果です。
-		Interjection4: 次の実験段階に備え、変数を初期状態に戻しましょう。
-		Interjection5: それでは、覚悟を決めてください。
-		Interjection6: 残る機体はまもなく再展開されます。
-		Interjection7: 見事です。
-		Interjection8: ここまでのあなたの能力、非常に興味深いですね。
-		Interjection9: いよいよ、最終段階です。
-		Interjection10: 最後の機体には、最大出力での稼働を命じてあります。
-		Interjection10_Plural: 最後の機体群には、最大出力での稼働を命じてあります。
-		Interjection11: 幸運を祈りますよ。
-		EndOfBattle_FirstDefeat1: 驚嘆すべき結果です...!
-		EndOfBattle_FirstDefeat2: この結末は、私の仮説から大きく逸脱していますね。
-		EndOfBattle_FirstDefeat3: 私はまもなく退きます。この戦闘から得られたデータは検証の価値があります。しかし、その前に―
-		EndOfBattle_FirstDefeat4: これを受け取ってください。貴重な時間を割いてくれたことへの謝意として。
-		EndOfBattle_FirstDefeat5: もし再び私の機体たちと戦いたいのであれば、コードブレイカーの操作方法はご存じのはずです。
-		EndOfBattle_FirstDefeat6: それでは、またお会いしましょう。
-		EndOfBattle_SuccessiveDefeat1: お疲れ様でした、実験は終了です。
-		EndOfBattle_SuccessiveDefeat2: 少々お待ちください...結果を分析します。
-		EndOfBattle_SuccessiveDefeat3_Perfect: 驚嘆に値します。あなたの戦闘能力、忍耐、精密さ、そして技術―すべて見届けました。
-		EndOfBattle_SuccessiveDefeat3_Excellent: 優れた資質です。もう少し正確性があれば、完璧に到達できるかもしれません。
-		EndOfBattle_SuccessiveDefeat3_Good: 有益な結果です。
-		EndOfBattle_SuccessiveDefeat3_Acceptable: 平凡ではありますが、参考にはなります。
-		EndOfBattle_SuccessiveDefeat3_Bad: 私にとって、このデータの価値は低いですね。
-		EndOfBattle_SuccessiveDefeat3_WhyDidYouMeltTheBoss: このようなデータでは、私の研究には何の意味もありません。
-		EndOfBattle_SuccessiveDefeat4_Perfect: このデータはまさに至高の逸品です。
-		EndOfBattle_SuccessiveDefeat4_Excellent: 近いうちに革新的な洞察が得られるかもしれませんね。
-		EndOfBattle_SuccessiveDefeat4_ImproveFightTime: もし次があるならば、戦闘時間をもう少し長引かせてみてください。
-		EndOfBattle_SuccessiveDefeat4_ImproveAggression: もし次があるならば、よりリスクのある戦術を試してみてはいかがでしょうか。
-		EndOfBattle_SuccessiveDefeat4_ImproveBuffs: もし次があるならば、消費アイテムによる強化を控えていただきたいです。
-		EndOfBattle_SuccessiveDefeat4_ImproveHitCounter: もし次があるならば、回避精度を高めると良いでしょう。
-		EndOfBattle_SuccessiveDefeat4_Bad: もっと洗練された戦い方であれば、有意義な分析ができたのですが。
-		EndOfBattle_SuccessiveDefeat4_WhyDidYouMeltTheBoss: あれでは...あまりにも短すぎて、何の考察もできません。
-		EndOfBattle_SuccessiveDefeat5: 次の挑戦を楽しみにしています。
-		EndOfBattle_FirstDefeatReconBodyKill1: 興味深いですね...
-		EndOfBattle_FirstDefeatReconBodyKill2: 気性の激しさ―その因子は想定外でした。
-		EndOfBattle_FirstDefeatReconBodyKill3: ......とはいえ、話を戻しましょうか。
-		Death: 計算の範囲内です。
-		PlayerDeathAtAmusingTime: ずいぶんと間の悪いタイミングでしたね......ですが、これも想定内です。
-		Error: この現実の織り目が、軋む音を立てて裂けていく...
-	}
-
-	MutantGFBText: {
-		QuoteP2: 遊びはここまでだ。
-		QuoteDoG: 世界が震えている...
-	}
-
-	ShopModSwapper: {
-		Default: Mod切り替え
-		Vanilla: バニラ
-		Calamity: Calamity
-	}
-
-	PermafrostChat: {
-		Defeat1: 君の腕前、確かに見せてもらった！私を解放し、久々に戦いの勘を取り戻す機会をくれて感謝する。
-		Defeat2: ふう、いい手合わせだった。たまには体を動かさないとな、感謝する。
-	}
-
-	ThanatosRename: XM-04 ハデス
-	ApolloRename: XS-11 アポロ
-	ExoTwinsRenameNormal: XS-01 アルテミス ＆ XS-11 アポロ
-
-	MutantBR: {
-		DisplayName: ミュータント-BR
-	}
-
-	MediumWormBodySegment: {
-		DisplayName: 中型ワームの胴体
-	}
-
-	MediumWormHeadSegment: {
-		DisplayName: 中型ワームの頭部
-	}
-
-	MediumWormTailSegment: {
-		DisplayName: 中型ワームの尾部
 	}
 }
 
