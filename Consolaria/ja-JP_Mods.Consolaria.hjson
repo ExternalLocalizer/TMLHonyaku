@@ -1,30 +1,85 @@
+OcramSummonCondition: ""
+EternalHorrorSummonCondition: レジェンダリーのワールドで
+CantUseSusSkull: "「このワールドでは効果がない」"
+Credits: Consolaria クレジット
+Credits_Terraria: Terraria クレジット
+Ty: "[w/0:プレイしてくれてありがとう！]"
+
+ConsolariaCreditsRollCategory_Creators: {
+	1: 開発者
+	2: has2r
+	3: peege.on
+	4: Serork
+}
+
+ConsolariaCreditsRollCategory_Contributors1: {
+	1: 貢献者
+	2: KondiU
+	3: DrunkenCat
+	4: Synoxsis
+	5: Jteoh
+	6: DeliciousSaturn
+	7: Fyerow
+	8: Croul
+	9: EduaRRdo
+	10: StrikerRKT
+	11: Sparcdoctor
+	12: CrezyDud
+}
+
+ConsolariaCreditsRollCategory_Contributors2: {
+}
+
+ConsolariaCreditsRollCategory_Contributors3: {
+	1: OnesAndZer0s
+	2: CKnight
+	3: Heretic
+	4: Bripe
+	5: Obesedog
+	6: Nokilos
+	7: MeuRan
+	8: shekel
+	9: OrcaRequiem
+	10: minichibis
+	11: cleo.
+	12: ma3allim
+}
+
+ConsolariaCreditsRollCategory_Contributors4: {
+}
+
+ConsolariaCreditsRollCategory_Contributors5: {
+	1: Lion8cake
+	2: Gaerzi
+	3: kittenchilly
+	4: Efromomr
+	5: HenryChe
+	6: htoya23
+	7: alinahvoshch
+	8: Kraken00011
+	9: Auraz
+	10: Ningunomas
+	11: KaffaZ
+}
+
 DownloadRoA: Consolariaチームによる「Rise of Ages」をチェックしよう！
-
 DownloadRoA2: （非表示）
-
+DownloadThorium: Consolaria × Thorium Mod のコラボアップデートが配信開始！
+DownloadThorium2: （非表示）
+HeartShrineGenerationMessage: 愛を注いでいます
 LepusDropCondition: レパスが存在しない場合にドロップ
-
 ValentineRingTooltip1: 特別な誰かに贈ろう！
-
 ValentineRingTooltip2:
 	'''
 	ライフ自然回復をゆっくり促進
 	ジャンプ力を上昇
 	'''
-
+ValentineRingTooltip3: 所有者: {0}
+ValentineRingTooltip4: 贈り主: {0}
 McMoneypantsInvitationUsage: 招待状は宛先に向かって飛んでいった……
-
-Munchies: {
-	McMoneypantsInvitation: {
-		HowToAcquire: 赤い封筒から入手
-	}
-}
-
+Munchies.McMoneypantsInvitation.HowToAcquire: 赤い封筒から入手
 McMoneypantsButton1Text: 投資する
-
-Others: {
-	NPCTitle: "{0} {1}"
-}
+Others.NPCTitle: "{0} {1}"
 
 Biomes: {
 	RabbitInvasionBiome: {
@@ -172,6 +227,36 @@ Buffs: {
 		DisplayName: ペットの老婦人
 		Description: 見た目で判断してはいけない
 	}
+
+	JadeBuff: {
+		DisplayName: 翡翠の祝福
+		Description: ダメージと防御力が増加する
+	}
+
+	UtensilPokerDebuff: {
+		DisplayName: 食器貫通デバフ
+		Description: Mods.Consolaria.Buffs.UtensilPokerDebuff.Description
+	}
+
+	SingerTurkeyBuff: {
+		DisplayName: 歌う七面鳥のバフ
+		Description: Mods.Consolaria.Buffs.SingerTurkeyBuff.Description
+	}
+
+	SeraphimCooldown: {
+		DisplayName: 天界からの拒絶
+		Description: 天使の抱擁のリキャスト中
+	}
+
+	SeraphimBuff: {
+		DisplayName: 天使の抱擁
+		Description: 自由に空を舞い、触れた味方を回復する
+	}
+
+	AlbinoRuntBuff: {
+		DisplayName: アルビノのちび
+		Description: 野生では生き残れない
+	}
 }
 
 Items: {
@@ -185,13 +270,19 @@ Items: {
 		Tooltip: ""
 	}
 
-	AncientPhantasmalHeadgear: {
+AncientPhantasmalHeadgear: {
 		DisplayName: 古代の幻影のヘッドギア
 		Tooltip:
 			'''
 			最大マナが50増加
-			魔法ダメージ10%増加
-			魔法クリティカル確率10%増加
+			魔法ダメージが10%増加
+			魔法クリティカル率が10%上昇
+			'''
+		Tooltip_Legendary:
+			'''
+			最大マナが50増加
+			魔法ダメージが15%増加
+			魔法クリティカル率が15%上昇
 			'''
 	}
 
@@ -199,8 +290,13 @@ Items: {
 		DisplayName: 古代の幻影のローブ
 		Tooltip:
 			'''
-			最大マナを70%増加
-			魔法ダメージ15%増加
+			最大マナが70増加
+			魔法ダメージが15%増加
+			'''
+		Tooltip_Legendary:
+			'''
+			最大マナが70増加し、マナ消費量が23%減少
+			魔法ダメージが23%増加
 			'''
 	}
 
@@ -208,9 +304,15 @@ Items: {
 		DisplayName: 古代の幻影のサブリガ
 		Tooltip:
 			'''
-			最大マナが30%増加
-			魔法ダメージ5%増加
+			最大マナが30増加
+			魔法ダメージが5%増加
 			移動速度が12%上昇
+			'''
+		Tooltip_Legendary:
+			'''
+			最大マナが30増加
+			魔法ダメージが8%増加
+			移動速度が18%上昇
 			'''
 	}
 
@@ -219,18 +321,29 @@ Items: {
 		Tooltip:
 			'''
 			最大マナが50増加
-			魔法ダメージ10%増加
-			魔法クリティカル確率10%増加
+			魔法ダメージが10%増加
+			魔法クリティカル率が10%上昇
 			'''
-		SetBonus: 近くの敵からマナを吸い取る
+		Tooltip_Legendary:
+			'''
+			最大マナが50増加
+			魔法ダメージが15%増加
+			魔法クリティカル率が15%上昇
+			'''
+		SetBonus: 周囲の敵からマナを吸収する
 	}
 
 	PhantasmalRobe: {
 		DisplayName: 幻影のローブ
 		Tooltip:
 			'''
-			最大マナを70%増加
-			魔法ダメージ15%増加
+			最大マナが70増加
+			魔法ダメージが15%増加
+			'''
+		Tooltip_Legendary:
+			'''
+			最大マナが70増加し、マナ消費量が23%減少
+			魔法ダメージが23%増加
 			'''
 	}
 
@@ -238,9 +351,15 @@ Items: {
 		DisplayName: 幻影のサブリガ
 		Tooltip:
 			'''
-			最大マナが30%増加
-			魔法ダメージ5%増加
+			最大マナが30増加
+			魔法ダメージが5%増加
 			移動速度が12%上昇
+			'''
+		Tooltip_Legendary:
+			'''
+			最大マナが30増加
+			魔法ダメージが8%増加
+			移動速度が18%上昇
 			'''
 	}
 
@@ -248,9 +367,17 @@ Items: {
 		DisplayName: 古代のドラゴンプレート
 		Tooltip:
 			'''
-			近接攻撃ダメージ10%増加
-			近接クリティカル確率10%増加
-			近接攻撃速度が15%増加
+			近接ダメージが10%増加
+			近接クリティカル率が10%上昇
+			近接攻撃速度が15%上昇
+			'''
+		Tooltip_Legendary:
+			'''
+			近接ダメージが15%増加
+			近接クリティカル率が15%上昇
+			近接攻撃速度が15%上昇
+			ライフ自然回復を少し増進
+			敵に狙われやすくなる
 			'''
 	}
 
@@ -258,9 +385,17 @@ Items: {
 		DisplayName: 古代のドラゴングリーブ
 		Tooltip:
 			'''
-			近接攻撃ダメージ5%増加
-			近接クリティカル確率5%増加
+			近接ダメージが5%増加
+			近接クリティカル率が5%上昇
 			移動速度が20%上昇
+			'''
+		Tooltip_Legendary:
+			'''
+			近接ダメージが8%増加
+			近接クリティカル率が8%上昇
+			移動速度が30%上昇
+			ライフ自然回復を少し増進
+			敵に狙われやすくなる
 			'''
 	}
 
@@ -268,8 +403,15 @@ Items: {
 		DisplayName: 古代のドラゴンマスク
 		Tooltip:
 			'''
-			近接攻撃ダメージ15%増加
-			近接攻撃速度が15%増加
+			近接ダメージが15%増加
+			近接攻撃速度が15%上昇
+			'''
+		Tooltip_Legendary:
+			'''
+			近接ダメージが23%増加
+			近接攻撃速度が15%上昇
+			ライフ自然回復を少し増進
+			敵に狙われやすくなる
 			'''
 	}
 
@@ -277,9 +419,17 @@ Items: {
 		DisplayName: ドラゴンプレート
 		Tooltip:
 			'''
-			近接攻撃ダメージ10%増加
-			近接クリティカル確率10%増加
-			近接攻撃速度が15%増加
+			近接ダメージが10%増加
+			近接クリティカル率が10%上昇
+			近接攻撃速度が15%上昇
+			'''
+		Tooltip_Legendary:
+			'''
+			近接ダメージが15%増加
+			近接クリティカル率が15%上昇
+			近接攻撃速度が15%上昇
+			ライフ自然回復を少し増進
+			敵に狙われやすくなる
 			'''
 	}
 
@@ -287,9 +437,17 @@ Items: {
 		DisplayName: ドラゴングリーブ
 		Tooltip:
 			'''
-			近接攻撃ダメージ5%増加
-			近接クリティカル確率5%増加
+			近接ダメージが5%増加
+			近接クリティカル率が5%上昇
 			移動速度が20%上昇
+			'''
+		Tooltip_Legendary:
+			'''
+			近接ダメージが8%増加
+			近接クリティカル率が8%上昇
+			移動速度が30%上昇
+			ライフ自然回復を少し増進
+			敵に狙われやすくなる
 			'''
 	}
 
@@ -297,10 +455,17 @@ Items: {
 		DisplayName: ドラゴンマスク
 		Tooltip:
 			'''
-			近接攻撃ダメージ15%増加
-			近接攻撃速度が15%増加
+			近接ダメージが15%増加
+			近接攻撃速度が15%上昇
 			'''
-		SetBonus: ダメージを受けた後、炎を発生させる
+		Tooltip_Legendary:
+			'''
+			近接ダメージが23%増加
+			近接攻撃速度が15%上昇
+			ライフ自然回復を少し増進
+			敵に狙われやすくなる
+			'''
+		SetBonus: ダメージを受けると炎を発生させる
 	}
 
 	OstaraBoots: {
@@ -310,22 +475,28 @@ Items: {
 
 	OstaraHat: {
 		DisplayName: オスタラの帽子
-		Tooltip: 移動速度が7％上昇
+		Tooltip: 移動速度が7%上昇
 		SetBonus: 落下ダメージを無効化
 	}
 
 	OstaraJacket: {
 		DisplayName: オスタラのジャケット
-		Tooltip: 移動速度が7％上昇
+		Tooltip: 移動速度が7%上昇
 	}
 
 	AncientTitanHelmet: {
 		DisplayName: 古代のチタンヘルム
 		Tooltip:
 			'''
-			射撃ダメージ10%増加
-			範囲攻撃のクリティカル確率が10%増加
-			25%の確率で弾薬を消費しない
+			遠距離ダメージが10%増加
+			遠距離クリティカル率が10%上昇
+			弾薬を消費しない確率が25%
+			'''
+		Tooltip_Legendary:
+			'''
+			遠距離ダメージが15%増加
+			遠距離クリティカル率が15%上昇
+			弾薬を消費しない確率が25%
 			'''
 	}
 
@@ -333,9 +504,15 @@ Items: {
 		DisplayName: 古代のチタンレギンス
 		Tooltip:
 			'''
-			射撃ダメージ10%増加
+			遠距離ダメージが10%増加
 			移動速度が18%上昇
-			15%の確率で弾薬を消費しない
+			弾薬を消費しない確率が15%
+			'''
+		Tooltip_Legendary:
+			'''
+			遠距離ダメージが15%増加
+			移動速度が27%上昇
+			弾薬を消費しない確率が15%
 			'''
 	}
 
@@ -343,9 +520,15 @@ Items: {
 		DisplayName: 古代のチタンプレート
 		Tooltip:
 			'''
-			射撃ダメージ15%増加
-			範囲攻撃のクリティカル確率が10%増加
-			20%の確率で弾薬を消費しない
+			遠距離ダメージが15%増加
+			遠距離クリティカル率が10%上昇
+			弾薬を消費しない確率が20%
+			'''
+		Tooltip_Legendary:
+			'''
+			遠距離ダメージが23%増加
+			遠距離クリティカル率が25%上昇
+			弾薬を消費しない確率が20%
 			'''
 	}
 
@@ -353,20 +536,36 @@ Items: {
 		DisplayName: チタンヘルメット
 		Tooltip:
 			'''
-			射撃ダメージ10%増加
-			範囲攻撃のクリティカル確率が10%増加
-			25%の確率で弾薬を消費しない
+			遠距離ダメージが10%増加
+			遠距離クリティカル率が10%上昇
+			弾薬を消費しない確率が25%
 			'''
-		SetBonus: 射撃武器を使用すると、反動で爆風が発生する
+		Tooltip_Legendary:
+			'''
+			遠距離ダメージが15%増加
+			遠距離クリティカル率が15%上昇
+			弾薬を消費しない確率が25%
+			'''
+		SetBonus:
+			'''
+			遠距離武器を使用すると、反動による爆発が発生する
+			{0}を2回連続で押すと、この効果のオン／オフを切り替えられる
+			'''
 	}
 
 	TitanLeggings: {
 		DisplayName: チタンレギンス
 		Tooltip:
 			'''
-			射撃ダメージ10%増加
+			遠距離ダメージが10%増加
 			移動速度が18%上昇
-			15%の確率で弾薬を消費しない
+			弾薬を消費しない確率が15%
+			'''
+		Tooltip_Legendary:
+			'''
+			遠距離ダメージが15%増加
+			移動速度が27%上昇
+			弾薬を消費しない確率が15%
 			'''
 	}
 
@@ -374,9 +573,15 @@ Items: {
 		DisplayName: チタンプレート
 		Tooltip:
 			'''
-			射撃ダメージ15%増加
-			範囲攻撃のクリティカル確率が10%増加
-			20%の確率で弾薬を消費しない
+			遠距離ダメージが15%増加
+			遠距離クリティカル率が10%上昇
+			弾薬を消費しない確率が20%
+			'''
+		Tooltip_Legendary:
+			'''
+			遠距離ダメージが23%増加
+			遠距離クリティカル率が25%上昇
+			弾薬を消費しない確率が20%
 			'''
 	}
 
@@ -386,6 +591,12 @@ Items: {
 			'''
 			召喚できるミニオンの数が1体増える
 			召喚ダメージが20%増加
+			'''
+		Tooltip_Legendary:
+			'''
+			召喚できるミニオンの数が1体増える
+			召喚ダメージが27%増加
+			鞭の射程が23%上昇
 			'''
 	}
 
@@ -397,6 +608,13 @@ Items: {
 			召喚ダメージが20%増加
 			移動速度が15%上昇
 			'''
+		Tooltip_Legendary:
+			'''
+			召喚できるミニオンの数が2体増える
+			召喚できるセントリーの数が1体増える
+			召喚ダメージが27%増加
+			移動速度が23%上昇
+			'''
 	}
 
 	AncientWarlockRobe: {
@@ -405,6 +623,12 @@ Items: {
 			'''
 			召喚できるミニオンの数が1体増える
 			召喚ダメージが20%増加
+			'''
+		Tooltip_Legendary:
+			'''
+			召喚できるミニオンの数が2体増える
+			召喚できるセントリーの数が1体増える
+			召喚ダメージが27%増加
 			'''
 	}
 
@@ -415,7 +639,13 @@ Items: {
 			召喚できるミニオンの数が1体増える
 			召喚ダメージが20%増加
 			'''
-		SetBonus: ミニオンが敵を倒すとプレイヤーを回復する
+		Tooltip_Legendary:
+			'''
+			召喚できるミニオンの数が1体増える
+			召喚ダメージが27%増加
+			鞭の射程が23%上昇
+			'''
+		SetBonus: ミニオンが敵を倒すとプレイヤーのライフを回復する
 	}
 
 	WarlockLeggings: {
@@ -426,6 +656,13 @@ Items: {
 			召喚ダメージが20%増加
 			移動速度が15%上昇
 			'''
+		Tooltip_Legendary:
+			'''
+			召喚できるミニオンの数が2体増える
+			召喚できるセントリーの数が1体増える
+			召喚ダメージが27%増加
+			移動速度が23%上昇
+			'''
 	}
 
 	WarlockRobe: {
@@ -433,7 +670,13 @@ Items: {
 		Tooltip:
 			'''
 			召喚できるミニオンの数が1体増える
-			召喚ダメージが20%増加%
+			召喚ダメージが20%増加
+			'''
+		Tooltip_Legendary:
+			'''
+			召喚できるミニオンの数が2体増える
+			召喚できるセントリーの数が1体増える
+			召喚ダメージが27%増加
 			'''
 	}
 
@@ -495,11 +738,6 @@ Items: {
 	MythicalWyvernBanner: {
 		DisplayName: 神話のワイバーンのバナー
 		Tooltip: 以下のモンスターに対してボーナスを得る：Mythical Wyvern
-	}
-
-	MythicalWyvern: {
-		DisplayName: 神話のワイバーンの凧
-		Tooltip: ""
 	}
 
 	OrcaBanner: {
@@ -601,6 +839,7 @@ Items: {
 
 	OcramBag: {
 		DisplayName: トレジャーバッグ（オクラム）
+		DisplayName_Legendary: トレジャーバッグ（闇の皇帝）
 		Tooltip: <right>で開く
 	}
 
@@ -628,8 +867,8 @@ Items: {
 		DisplayName: 影縛の外骨格
 		Tooltip:
 			'''
-			{0} 近接ダメージ
-			 {1} をダブルタップでロケットジャンプができるようになる
+			ロケットジャンプができるようになる
+			{1} をダブルタップ
 			'''
 	}
 
@@ -672,7 +911,7 @@ Items: {
 		DisplayName: 聖なる手榴弾
 		Tooltip:
 			'''
-			ほとんどのブロックを破壊する大爆発（現在バグがあります）
+			ほとんどのブロックを破壊する大爆発
 			「選ばれし武器」
 			'''
 	}
@@ -681,8 +920,8 @@ Items: {
 		DisplayName: 聖なる手榴弾Ⅱ
 		Tooltip:
 			'''
-			ほとんどのブロックを破壊する大爆発（現在バグがあります）
-			「神に選ばれし武器」
+			ほとんどのブロックを破壊する大爆発
+			「なんてこった」
 			'''
 	}
 
@@ -702,7 +941,7 @@ Items: {
 	}
 
 	Wiesnbrau: {
-		DisplayName: ヴァイスブロイ
+		DisplayName: ヴィーズンブロイ
 		Tooltip: 被ダメージを減少させるが、与えるダメージも減少させる。
 	}
 
@@ -1137,12 +1376,7 @@ Items: {
 
 	PrestigiousTopHat: {
 		DisplayName: プレステージトップハット
-		Tooltip: Smells like a fresh bill!
-	}
-
-	ExampleKite: {
-		DisplayName: Example Kite
-		Tooltip: ""
+		Tooltip: 「新札の匂いがする！」
 	}
 
 	CandiedFruit: {
@@ -1156,13 +1390,13 @@ Items: {
 	}
 
 	OktoberLocks: {
-		Tooltip: ""
 		DisplayName: オクトーバーロック
+		Tooltip: ""
 	}
 
 	PurpleThread: {
-		Tooltip: ""
 		DisplayName: 紫の糸
+		Tooltip: ""
 	}
 
 	OtherworldlyMusicBox1: {
@@ -1189,6 +1423,418 @@ Items: {
 		DisplayName: ナス
 		Tooltip: ""
 	}
+
+OldSeraphimChestplate: {
+		DisplayName: 古代のセラフィムの祭服
+		Tooltip:
+			'''
+			非神聖ダメージが30%減少
+			神聖ダメージが50%増加
+			マナ消費量が20%減少
+			回復魔法によるライフ回復量が3増加
+			'''
+		Tooltip_Legendary:
+			'''
+			非神聖ダメージが45%減少
+			神聖ダメージが75%増加
+			マナ消費量が30%減少
+			回復魔法によるライフ回復量が5増加
+			'''
+	}
+
+	OldSeraphimHelmet: {
+		DisplayName: 古代のセラフィムのヴィザージュ
+		Tooltip:
+			'''
+			非神聖ダメージが20%減少
+			神聖ダメージが35%増加
+			マナ消費量が20%減少
+			最大マナが60増加
+			回復魔法によるライフ回復量が2増加
+			'''
+		Tooltip_Legendary:
+			'''
+			非神聖ダメージが30%減少
+			神聖ダメージが53%増加
+			マナ消費量が30%減少
+			最大マナが90増加
+			回復魔法によるライフ回復量が4増加
+			'''
+	}
+
+	OldSeraphimLegs: {
+		DisplayName: 古代のセラフィムのブーツ
+		Tooltip:
+			'''
+			非神聖ダメージが20%減少
+			神聖ダメージが35%増加
+			マナ消費量が15%減少
+			回復魔法によるライフ回復量が2増加
+			移動速度が15%上昇
+			'''
+		Tooltip_Legendary:
+			'''
+			非神聖ダメージが30%減少
+			神聖ダメージが53%増加
+			マナ消費量が23%減少
+			回復魔法によるライフ回復量が4増加
+			移動速度が23%上昇
+			'''
+	}
+
+	OldSirenChestplate: {
+		DisplayName: 古代のセイレーンのブレストプレート
+		Tooltip:
+			'''
+			旋律ダメージが10%増加
+			インスピレーションノートのドロップ率が10%上昇
+			エンパワーメントの持続時間が6秒延長
+			'''
+		Tooltip_Legendary:
+			'''
+			旋律ダメージが15%増加
+			インスピレーションノートのドロップ率が15%上昇
+			エンパワーメントの持続時間が9秒延長
+			'''
+	}
+
+	OldSirenHelmet: {
+		DisplayName: 古代のセイレーンのヘッドギア
+		Tooltip:
+			'''
+			演奏速度が8%上昇
+			旋律クリティカル率が4%上昇
+			インスピレーション自然回復速度が20%上昇
+			'''
+		Tooltip_Legendary:
+			'''
+			演奏速度が12%上昇
+			旋律クリティカル率が6%上昇
+			インスピレーション自然回復速度が30%上昇
+			'''
+	}
+
+	OldSirenLegs: {
+		DisplayName: 古代のセイレーンの尾
+		Tooltip:
+			'''
+			旋律ダメージが10%増加
+			旋律クリティカル率が6%上昇
+			移動速度が15%上昇
+			'''
+		Tooltip_Legendary:
+			'''
+			旋律ダメージが15%増加
+			旋律クリティカル率が9%上昇
+			移動速度が23%上昇
+			'''
+	}
+
+	OldViperChestplate: {
+		DisplayName: 古代のヴァイパーのジャケット
+		Tooltip:
+			'''
+			投擲ダメージが10%増加
+			投擲速度が20%上昇
+			投擲攻撃速度が15%上昇
+			'''
+		Tooltip_Legendary:
+			'''
+			投擲ダメージが15%増加
+			投擲速度が30%上昇
+			投擲攻撃速度が23%上昇
+			'''
+	}
+
+	OldViperHelmet: {
+		DisplayName: 古代のヴァイパーのヘルメット
+		Tooltip:
+			'''
+			投擲ダメージが20%増加
+			33%の確率で投擲アイテムを消費しない
+			最大テクニカルポイントが2増加
+			'''
+		Tooltip_Legendary:
+			'''
+			投擲ダメージが30%増加
+			50%の確率で投擲アイテムを消費しない
+			最大テクニカルポイントが4増加
+			'''
+	}
+
+	OldViperLegs: {
+		DisplayName: 古代のヴァイパーのズボン
+		Tooltip:
+			'''
+			投擲ダメージが20%増加
+			投擲クリティカル率が25%上昇
+			移動速度が15%上昇
+			'''
+		Tooltip_Legendary:
+			'''
+			投擲ダメージが30%増加
+			投擲クリティカル率が38%上昇
+			移動速度が23%上昇
+			'''
+	}
+
+	SeraphimChestplate: {
+		DisplayName: セラフィムの祭服
+		Tooltip:
+			'''
+			非神聖ダメージが30%減少
+			神聖ダメージが50%増加
+			マナ消費量が20%減少
+			回復魔法によるライフ回復量が3増加
+			'''
+		Tooltip_Legendary:
+			'''
+			非神聖ダメージが45%減少
+			神聖ダメージが75%増加
+			マナ消費量が30%減少
+			回復魔法によるライフ回復量が5増加
+			'''
+	}
+
+	SeraphimHelmet: {
+		DisplayName: セラフィムのヴィザージュ
+		Tooltip:
+			'''
+			非神聖ダメージが20%減少
+			神聖ダメージが35%増加
+			マナ消費量が20%減少
+			最大マナが60増加
+			回復魔法によるライフ回復量が2増加
+			'''
+		Tooltip_Legendary:
+			'''
+			非神聖ダメージが30%減少
+			神聖ダメージが53%増加
+			マナ消費量が30%減少
+			最大マナが90増加
+			回復魔法によるライフ回復量が4増加
+			'''
+		SetBonus: 「アーマーアビリティ」キーを押すと「天使の抱擁」が発動し、{0}秒間、無限に飛行できるようになり、接触した味方を回復する
+	}
+
+	SeraphimLegs: {
+		DisplayName: セラフィムのブーツ
+		Tooltip:
+			'''
+			非神聖ダメージが20%減少
+			神聖ダメージが35%増加
+			マナ消費量が15%減少
+			回復魔法によるライフ回復量が2増加
+			移動速度が15%上昇
+			'''
+		Tooltip_Legendary:
+			'''
+			非神聖ダメージが30%減少
+			神聖ダメージが53%増加
+			マナ消費量が23%減少
+			回復魔法によるライフ回復量が4増加
+			移動速度が23%上昇
+			'''
+	}
+
+	SirenChestplate: {
+		DisplayName: セイレーンのブレストプレート
+		Tooltip:
+			'''
+			旋律ダメージが10%増加
+			インスピレーションノートのドロップ率が10%上昇
+			エンパワーメントの持続時間が6秒延長
+			'''
+		Tooltip_Legendary:
+			'''
+			旋律ダメージが15%増加
+			インスピレーションノートのドロップ率が15%上昇
+			エンパワーメントの持続時間が9秒延長
+			'''
+	}
+
+	SirenHelmet: {
+		DisplayName: セイレーンのヘッドギア
+		Tooltip:
+			'''
+			演奏速度が8%上昇
+			旋律クリティカル率が4%上昇
+			インスピレーション自然回復速度が20%上昇
+			'''
+		Tooltip_Legendary:
+			'''
+			演奏速度が12%上昇
+			旋律クリティカル率が6%上昇
+			インスピレーション自然回復速度が30%上昇
+			'''
+		SetBonus: 旋律ダメージを敵に与えると、時折海の生物を召喚し、周囲の味方にエンパワーメントを付与する
+	}
+
+	SirenLegs: {
+		DisplayName: セイレーンの尾
+		Tooltip:
+			'''
+			旋律ダメージが10%増加
+			旋律クリティカル率が6%上昇
+			移動速度が15%上昇
+			'''
+		Tooltip_Legendary:
+			'''
+			旋律ダメージが15%増加
+			旋律クリティカル率が9%上昇
+			移動速度が23%上昇
+			'''
+	}
+
+	ViperChestplate: {
+		DisplayName: ヴァイパーのジャケット
+		Tooltip:
+			'''
+			投擲ダメージが10%増加
+			投擲速度が20%上昇
+			投擲攻撃速度が15%上昇
+			'''
+		Tooltip_Legendary:
+			'''
+			投擲ダメージが15%増加
+			投擲速度が30%上昇
+			投擲攻撃速度が23%上昇
+			'''
+	}
+
+	ViperHelmet: {
+		DisplayName: ヴァイパーのヘルメット
+		Tooltip:
+			'''
+			投擲ダメージが20%増加
+			33%の確率で投擲アイテムを消費しない
+			最大テクニカルポイントが2増加
+			'''
+		Tooltip_Legendary:
+			'''
+			投擲ダメージが30%増加
+			50%の確率で投擲アイテムを消費しない
+			最大テクニカルポイントが4増加
+			'''
+		SetBonus:
+			'''
+			投擲ダメージを与えた敵を{0}%の確率で毒状態にする
+			周囲の敵が毒と猛毒によって受けるダメージが増加する
+			'''
+	}
+
+	ViperLegs: {
+		DisplayName: ヴァイパーのズボン
+		Tooltip:
+			'''
+			投擲ダメージが20%増加
+			投擲クリティカル率が25%上昇
+			移動速度が15%上昇
+			'''
+		Tooltip_Legendary:
+			'''
+			投擲ダメージが30%増加
+			投擲クリティカル率が38%上昇
+			移動速度が23%上昇
+			'''
+	}
+
+	ScytheFantasma: {
+		DisplayName: ファンタズマサイズ
+		Tooltip:
+			'''
+			幻影の大鎌を素早く回転させる
+			直接ダメージを与えると、追尾する霊体を召喚することがある
+			'''
+	}
+
+	SpineCracker: {
+		DisplayName: スパインクラッカー
+		Tooltip:
+			'''
+			その場で回転したあと、影の大鎌を周囲に放つ
+			この武器を使いすぎると疲労し、与えるダメージが大幅に減少する
+			敵を倒すと疲労が一部回復する
+			'''
+	}
+
+	JadeSeal: {
+		DisplayName: ジェイドシール
+		Tooltip:
+			'''
+			左クリックで、その場に浮遊して味方を回復する黄金のランタンを召喚する
+			右クリックで、味方のダメージと防御力を強化する翡翠のランタンを召喚する
+			'''
+	}
+
+	Omunikodo: {
+		DisplayName: オムニコード
+		Tooltip: 混沌とした騒音の波を放つ
+	}
+
+	PortableSpecialCorn: {
+		DisplayName: 携帯用スペシャルコーン
+		Tooltip: 4回目ごとの旋律攻撃を、その50%のダメージで再現する
+	}
+
+	UtensilPoker: {
+		DisplayName: ユーテンシルピアサー
+		Tooltip:
+			'''
+			右クリックで最大5本の投げられるフォークを構える
+			フォークは敵に突き刺さり、出血させる
+			この武器を使いすぎると疲労し、与えるダメージが大幅に減少する
+			敵を倒すと疲労が一部回復する
+			'''
+	}
+
+	Chocoplotion: {
+		DisplayName: チョックスプロージョン
+		Tooltip:
+			'''
+			敵に向かって跳ね、チョコレートの粒となって爆発する
+			この武器を使いすぎると疲労し、与えるダメージが大幅に減少する
+			敵を倒すと疲労が一部回復する
+			'''
+	}
+
+	FiveStarBuffet: {
+		DisplayName: 五つ星ビュッフェ
+		Tooltip:
+			'''
+			最大5食の豪華な料理を用意し、最もライフの少ない味方に食べさせる
+			自身のライフが最も少ない場合は、回復量が減少する
+			'''
+	}
+
+	AlbinoSwarmerBanner: {
+		DisplayName: アルビノスウォーマーのバナー
+		Tooltip: 以下のモンスターに対してボーナスを得る：アルビノスウォーマー
+	}
+
+	BleachCanister: {
+		DisplayName: 漂白剤の容器
+		Tooltip: アルビノの小さなペットを召喚する
+	}
+
+	SuspiciousLookingSkull_EternalHorror: {
+		DisplayName: あやしいドクロ
+		Tooltip:
+			'''
+			？？？を召喚する
+			「本当にやめておいたほうがいい」
+			'''
+	}
+
+	ConfettiGun_UI: {
+		DisplayName: ""
+		Tooltip: ""
+	}
+
+	ArchWyvernKite: {
+		DisplayName: アークワイバーンの凧
+		Tooltip: ""
+	}
 }
 
 NPCs: {
@@ -1212,33 +1858,13 @@ NPCs: {
 		Bestiary: 伝説によれば、ワイバーンは火を噴くことができる。しかし、そのような力を得るほど長生きできる個体はほとんどいない。
 	}
 
-	ArchWyvernBody1: {
-		DisplayName: アークワイバーン
-	}
-
-	ArchWyvernBody2: {
-		DisplayName: アークワイバーン
-	}
-
-	ArchWyvernBody3: {
-		DisplayName: アークワイバーン
-	}
-
-	ArchWyvernLegs: {
-		DisplayName: アークワイバーン
-	}
-
-	ArchWyvernTail: {
-		DisplayName: アークワイバーン
-	}
-
-	BigEgg: {
-		DisplayName: レパスのタマゴ
-	}
-
-	ChocolateEgg: {
-		DisplayName: チョコレートエッグ
-	}
+	ArchWyvernBody1.DisplayName: アークワイバーン
+	ArchWyvernBody2.DisplayName: アークワイバーン
+	ArchWyvernBody3.DisplayName: アークワイバーン
+	ArchWyvernLegs.DisplayName: アークワイバーン
+	ArchWyvernTail.DisplayName: アークワイバーン
+	BigEgg.DisplayName: レパスのタマゴ
+	ChocolateEgg.DisplayName: チョコレートエッグ
 
 	DisasterBunny: {
 		DisplayName: わざわいのウサギ
@@ -1255,9 +1881,7 @@ NPCs: {
 		}
 	}
 
-	SmallEgg: {
-		DisplayName: レパス
-	}
+	SmallEgg.DisplayName: レパス
 
 	Ocram: {
 		DisplayName: オクラム
@@ -1274,9 +1898,7 @@ NPCs: {
 		Bestiary: オクラムから現れた邪悪なクリーチャーは、どんな手段を使っても主人を守るために現れた。
 	}
 
-	TurkorNeck: {
-		DisplayName: ターコールネック
-	}
+	TurkorNeck.DisplayName: ターコールネック
 
 	TurkortheUngrateful: {
 		DisplayName: おんしらずタルコル
@@ -1289,9 +1911,7 @@ NPCs: {
 		}
 	}
 
-	TurkortheUngratefulHead: {
-		DisplayName: おんしらずタルコルの頭
-	}
+	TurkortheUngratefulHead.DisplayName: おんしらずタルコルの頭
 
 	DragonHornet: {
 		DisplayName: ドラゴンホーネット
@@ -1333,25 +1953,11 @@ NPCs: {
 		Bestiary: 伝説の存在であるワイバーンは、1年のうち特定の時期にしか姿を現さない。
 	}
 
-	MythicalWyvernBody: {
-		DisplayName: 神話のワイバーン
-	}
-
-	MythicalWyvernBody2: {
-		DisplayName: 神話のワイバーン
-	}
-
-	MythicalWyvernBody3: {
-		DisplayName: 神話のワイバーン
-	}
-
-	MythicalWyvernLegs: {
-		DisplayName: 神話のワイバーン
-	}
-
-	MythicalWyvernTail: {
-		DisplayName: 神話のワイバーン
-	}
+	MythicalWyvernBody.DisplayName: 神話のワイバーン
+	MythicalWyvernBody2.DisplayName: 神話のワイバーン
+	MythicalWyvernBody3.DisplayName: 神話のワイバーン
+	MythicalWyvernLegs.DisplayName: 神話のワイバーン
+	MythicalWyvernTail.DisplayName: 神話のワイバーン
 
 	Orca: {
 		DisplayName: シャチ
@@ -1427,302 +2033,144 @@ NPCs: {
 		Quote9: 俺のアドバイス？そのひどい銃でコインを撃つのはやめておけ。
 		Quote10: ビットコインだって？なぜ俺がコインに負ける必要がある？
 	}
+
+AlbinoSwarmer: {
+		Bestiary: アルビノアントリオンは砂丘に溶け込むには不向きかもしれないが、その青白い姿を目にした獲物は、本能的な恐怖に襲われるという。
+		DisplayName: アルビノスウォーマー
+	}
+
+	GiantAlbinoSwarmer: {
+		Bestiary: アルビノアントリオンは砂丘に溶け込むには不向きかもしれないが、その青白い姿を目にした獲物は、本能的な恐怖に襲われるという。
+		DisplayName: ジャイアントアルビノスウォーマー
+	}
+
+	EternalHorror: {
+		DisplayName: 闇の皇帝
+		Bestiary: 100万もの魂から力を得たオクラムは、ついにテラリア最大の脅威としての地位を取り戻した！
+
+		BossChecklistIntegration: {
+			EntryName: 闇の皇帝
+			SpawnInfo: "[i:Consolaria/SuspiciousLookingSkull_EternalHorror]を使用する。"
+			DespawnMessage: "{0}は深淵へと姿を消した..."
+		}
+	}
+
+	EternalServant: {
+		DisplayName: 闇の従者
+		Bestiary: 闇の皇帝から生み出された邪悪な存在。いかなる手段を用いてでも主を守るために現れる。
+	}
+
+	EyeOfTheEnd: {
+		Bestiary: Mods.Consolaria.NPCs.EyeOfTheEnd.Bestiary
+		DisplayName: 終焉の目
+	}
 }
 
 Projectiles: {
-	Stomp: {
-		DisplayName: Lepus Stomp
-	}
-
-	ArchFlames: {
-		DisplayName: Arch Flames
-	}
-
-	ArchScythe: {
-		DisplayName: Arch Scythe
-	}
-
-	FireTrail: {
-		DisplayName: Fire Trail
-	}
-
-	OcramLaser1: {
-		DisplayName: Ocram Laser
-	}
-
-	OcramLaser2: {
-		DisplayName: Ocram Laser
-	}
-
-	OcramScythe: {
-		DisplayName: Supreme Demon Scythe
-	}
-
-	OcramSkull: {
-		DisplayName: Dread Skull
-	}
-
-	SpectralBomb: {
-		DisplayName: Spectral Bomb
-	}
-
-	SpectrallBall: {
-		DisplayName: Spectrall Ball
-	}
-
-	TurkorFeather: {
-		DisplayName: Turkor's Feather
-	}
-
-	TurkorKnife: {
-		DisplayName: Turkor's Knife
-	}
-
-	AlbinoMandible: {
-		DisplayName: Albino Mandible
-	}
-
-	DreadSkull: {
-		DisplayName: Dread Skull
-	}
-
-	EasterBunny: {
-		DisplayName: Easter Bunny
-	}
-
-	EasterEgg: {
-		DisplayName: Easter Egg
-	}
-
-	EternalLaser: {
-		DisplayName: Eternal Laser
-	}
-
-	EternalScythe: {
-		DisplayName: Eternal Scythe
-	}
-
-	EyeOfEternity: {
-		DisplayName: Eye of Eternity
-	}
-
-	HeartArrow: {
-		DisplayName: Heart Arrow
-	}
-
-	HolyHandgrenade: {
-		DisplayName: Holy Hand Grenade
-	}
-
-	HolyHandgrenade2: {
-		DisplayName: Holy Hand Grenade II
-	}
-
-	ManaDrain: {
-		DisplayName: Mana Drain
-	}
-
-	OcramEyeGlow: {
-		DisplayName: Ocram Eye Glow
-	}
-
-	OcramEyeLaser: {
-		DisplayName: Ocram Eye Laser
-	}
-
-	AndroidGuy: {
-		DisplayName: Android Guy
-	}
-
-	Bat: {
-		DisplayName: Bat
-	}
-
-	Cupid: {
-		DisplayName: Cupid
-	}
-
-	Drone: {
-		DisplayName: Drone
-	}
-
-	Elfa: {
-		DisplayName: Elfa
-	}
-
-	GoldenTurtle: {
-		DisplayName: Golden Turtle
-	}
-
-	GuineaPig: {
-		DisplayName: Guinea Pig
-	}
-
-	Leprechaun: {
-		DisplayName: Leprechaun
-	}
-
-	LilMarco: {
-		DisplayName: Lil Marco
-	}
-
-	MythicalWyvernling: {
-		DisplayName: Mythical Wyvernling
-	}
-
-	PetTurkey: {
-		DisplayName: Turkey
-	}
-
-	Slime: {
-		DisplayName: Slime
-	}
-
-	SmallLepus: {
-		DisplayName: Baby Lepus
-	}
-
-	Tiphia: {
-		DisplayName: Tiphia
-	}
-
-	Werewolf: {
-		DisplayName: Werewolf
-	}
-
-	Zombie: {
-		DisplayName: Zombie
-	}
-
-	RomanFlame: {
-		DisplayName: Roman Flame
-	}
-
-	RomanFlameFinal: {
-		DisplayName: Roman Flame Final
-	}
-
-	RomanFlameMid: {
-		DisplayName: Roman Flame Mid
-	}
-
-	ShadowflameBreath: {
-		DisplayName: Shadowflame Breath
-	}
-
-	ShadowflameBurst: {
-		DisplayName: Shadowflame Burst
-	}
-
-	SharpFeather: {
-		DisplayName: Sharp Feather
-	}
-
-	SpectralArrow: {
-		DisplayName: Spectral Arrow
-	}
-
-	SpectralSpirit: {
-		DisplayName: Spectral Spirit
-	}
-
-	SpicyExplosion: {
-		DisplayName: Spicy Explosion
-	}
-
-	SpicySauce: {
-		DisplayName: Spicy Sauce
-	}
-
-	Squib: {
-		DisplayName: Fiery Cracker
-	}
-
-	TitanBlast: {
-		DisplayName: Titan Blast
-	}
-
-	TonbogiriSpear: {
-		DisplayName: Tonbogiri
-	}
-
-	TurkeyHead: {
-		DisplayName: Weird Turkey
-	}
-
-	VulcanBlast: {
-		DisplayName: Vulcan Blast
-	}
-
-	VulcanBolt: {
-		DisplayName: Vulcan Bolt
-	}
-
-	"Lepus Stomp": {
-		DisplayName: Lepus Stomp
-	}
-
-	"": {
-		DisplayName: ""
-	}
-
-	TizonaProjectile: {
-		DisplayName: Tizona
-	}
-
-	TizonaShoot: {
-		DisplayName: Tizona
-	}
-
-	Worm: {
-		DisplayName: Worm
-	}
-
-	OldLady: {
-		DisplayName: Old Lady
-	}
-
-	WormTombstone: {
-		DisplayName: Strange Looking Tombstone
-	}
-
-	McMoneypantsAttackProjectile: {
-		DisplayName: Mc Moneypants Attack Projectile
-	}
-
-	Explosion: {
-		DisplayName: Explosion
-	}
-
-	MythicalWyvernProjectile: {
-		DisplayName: Mythical Wyvern Projectile
-	}
-
-	MythicalWyvernKiteProjectile: {
-		DisplayName: Mythical Wyvern Kite Projectile
-	}
-
-	Eggplant_Root: {
-		DisplayName: Eggplant
-	}
-
-	Eggplant_Shoot: {
-		DisplayName: Eggplant
-	}
-
-	Eggplant_Stem: {
-		DisplayName: Eggplant
-	}
+	Stomp.DisplayName: Lepus Stomp
+	ArchFlames.DisplayName: Arch Flames
+	ArchScythe.DisplayName: Arch Scythe
+	FireTrail.DisplayName: Fire Trail
+	OcramLaser1.DisplayName: Ocram Laser
+	OcramLaser2.DisplayName: Ocram Laser
+	OcramScythe.DisplayName: Supreme Demon Scythe
+	OcramSkull.DisplayName: Dread Skull
+	SpectralBomb.DisplayName: Spectral Bomb
+	SpectrallBall.DisplayName: Spectrall Ball
+	TurkorFeather.DisplayName: Turkor's Feather
+	TurkorKnife.DisplayName: Turkor's Knife
+	AlbinoMandible.DisplayName: Albino Mandible
+	DreadSkull.DisplayName: Dread Skull
+	EasterBunny.DisplayName: Easter Bunny
+	EasterEgg.DisplayName: Easter Egg
+	EternalLaser.DisplayName: Eternal Laser
+	EternalScythe.DisplayName: Eternal Scythe
+	EyeOfEternity.DisplayName: Eye of Eternity
+	HeartArrow.DisplayName: Heart Arrow
+	HolyHandgrenade.DisplayName: Holy Hand Grenade
+	HolyHandgrenade2.DisplayName: Holy Hand Grenade II
+	ManaDrain.DisplayName: Mana Drain
+	OcramEyeGlow.DisplayName: Ocram Eye Glow
+	OcramEyeLaser.DisplayName: Ocram Eye Laser
+	AndroidGuy.DisplayName: Android Guy
+	Bat.DisplayName: Bat
+	Cupid.DisplayName: Cupid
+	Drone.DisplayName: Drone
+	Elfa.DisplayName: Elfa
+	GoldenTurtle.DisplayName: Golden Turtle
+	GuineaPig.DisplayName: Guinea Pig
+	Leprechaun.DisplayName: Leprechaun
+	LilMarco.DisplayName: Lil Marco
+	MythicalWyvernling.DisplayName: Mythical Wyvernling
+	PetTurkey.DisplayName: Turkey
+	Slime.DisplayName: Slime
+	SmallLepus.DisplayName: Baby Lepus
+	Tiphia.DisplayName: Tiphia
+	Werewolf.DisplayName: Werewolf
+	Zombie.DisplayName: Zombie
+	RomanFlame.DisplayName: Roman Flame
+	RomanFlameFinal.DisplayName: Roman Flame Final
+	RomanFlameMid.DisplayName: Roman Flame Mid
+	ShadowflameBreath.DisplayName: Shadowflame Breath
+	ShadowflameBurst.DisplayName: Shadowflame Burst
+	SharpFeather.DisplayName: Sharp Feather
+	SpectralArrow.DisplayName: Spectral Arrow
+	SpectralSpirit.DisplayName: Spectral Spirit
+	SpicyExplosion.DisplayName: Spicy Explosion
+	SpicySauce.DisplayName: Spicy Sauce
+	Squib.DisplayName: Fiery Cracker
+	TitanBlast.DisplayName: Titan Blast
+	TonbogiriSpear.DisplayName: Tonbogiri
+	TurkeyHead.DisplayName: Weird Turkey
+	VulcanBlast.DisplayName: Vulcan Blast
+	VulcanBolt.DisplayName: Vulcan Bolt
+	TizonaProjectile.DisplayName: Tizona
+	TizonaShoot.DisplayName: Tizona
+	Worm.DisplayName: Worm
+	OldLady.DisplayName: Old Lady
+	WormTombstone.DisplayName: Strange Looking Tombstone
+	McMoneypantsAttackProjectile.DisplayName: Mc Moneypants Attack Projectile
+	Explosion.DisplayName: Explosion
+	MythicalWyvernProjectile.DisplayName: Mythical Wyvern Projectile
+	MythicalWyvernKiteProjectile.DisplayName: Mythical Wyvern Kite Projectile
+	Eggplant_Root.DisplayName: Eggplant
+	Eggplant_Shoot.DisplayName: Eggplant
+	Eggplant_Stem.DisplayName: Eggplant
+	ScytheFantasma_Use.DisplayName: Scythe Fantasma
+	ScytheFantasma_Spirit.DisplayName: Phantasm
+	SpineCracker_Throw.DisplayName: Spine Cracker
+	SpineCracker_Scythe.DisplayName: Spine Cracker Scythe
+	JadeSeal_Lamp.DisplayName: Jade Lamp
+	JadeSeal_GoldenLamp.DisplayName: Golden Lamp
+	Omunikodo_Shot.DisplayName: Noise Wave
+	UtensilPoker_Fork.DisplayName: Fork
+	UtensilPoker_Throw.DisplayName: Utensil Piercer
+	UtensilPoker_BigFork.DisplayName: Big Fork
+	PortableSpecialCorn_Summon.DisplayName: Singer Turkey
+	Chocoplotion_Throw.DisplayName: Choxplosion
+	FiveStarBuffet_Use.DisplayName: Five Star Buffet
+	FiveStarBuffet_Food.DisplayName: Five Star Meal
+	Chocoplotion_Droplet.DisplayName: Chocolate Droplet
+	SeraphimHeal.DisplayName: Seraphim Heal
+	SirenSeaCreature.DisplayName: Siren Sea Creature
+	AlbinoRunt.DisplayName: Albino Runt
+	.DisplayName: ""
+	EternalHorrorLaser.DisplayName: Death Laser
+	EternalHorrorCloneExplosion.DisplayName: Demonic Explosion
+	EternalHorrorCloneExplosionSkull.DisplayName: Dread Skull
+	EternalHorrorScythe.DisplayName: Supreme Demon Scythe
+	EternalHorrorLaser_Big.DisplayName: Lethal Laser
+	EternalHorrorLaser_Holdout.DisplayName: ""
+	ConfettiGun_UI_Shot.DisplayName: ""
+	EternalLaser_Remade.DisplayName: Eternal Laser
+	FlamethrowerShotCopy.DisplayName: Flamethrower Shot Copy
+	EternalScythe_Remade.DisplayName: Eternal Scythe
+	ArchWyvernKiteProjectile.DisplayName: Arch Wyvern Kite
 }
 
 Tiles: {
-	SanctumLantern: {
-		MapEntry: キャリッジランタン
-	}
-
-	SoulOfBlightInABottleTile: {
-		MapEntry: 瓶詰めの穢れたソウル
-	}
+	SanctumLantern.MapEntry: キャリッジランタン
+	SoulOfBlightInABottleTile.MapEntry: 瓶詰めの穢れたソウル
 }
 
 Conditions: {
@@ -1744,116 +2192,117 @@ Configs: {
 			SeasonalEvents: 季節のイベント
 			Miscellaneous: その他
 			WorldGeneration: ワールド生成
+			Special: 特殊
 		}
 
 		easterEnabled: {
-			Label: システムの日付で季節のコンテンツを制限する（イースター）
+			Label: システムの日付に基づいて季節のイベントを制限する（イースター）
 			Tooltip:
 				'''
 				有効にすると、イースター期間中のみ、関連するアイテムや敵が出現します
-				4月1日～4月30日
+				期間：4月1日～4月30日
 				'''
 		}
 
 		thanksgivingEnabled: {
-			Label: システム日付による季節コンテンツの制限（感謝祭）
+			Label: システムの日付に基づいて季節のイベントを制限する（感謝祭）
 			Tooltip:
 				'''
 				有効にすると、感謝祭期間中のみ、関連するアイテムや敵が出現します
-				11月1日～11月30日
+				期間：11月1日～11月30日
 				'''
 		}
 
 		smallEventsEnabled: {
-			Label: 季節のコンテンツをシステムの日付で制限する（その他のイベント）
-			Tooltip: 有効な場合、該当するアイテムや敵は、該当する休日中、またはウィッシュボーン使用時のみ出現します
+			Label: システムの日付に基づいて季節のイベントを制限する（その他のイベント）
+			Tooltip: 有効にすると、関連するアイテムや敵は、対応する祝祭期間中またはウィッシュボーンの使用時のみ出現します。
 		}
 
 		vanillaBossMusicEnabled: {
-			Label: コンソラリアのボスのためのバニラ・ミュージック
-			Tooltip: 有効にすると、カスタムサウンドトラックは、コンソール版で元々使用されていたテーマに置き換えられます
+			Label: コンソラリアのボスにバニラ版のBGMを使用する
+			Tooltip: 有効にすると、カスタムサウンドトラックがコンソール版で元々使用されていたテーマ曲に置き換わります。
 		}
 
 		tizonaZenithIntegrationEnabled: {
-			Label: TizonaのZenithへの統合
-			Tooltip: 有効にすると、ZenithのクラフトレシピにTizonaが追加されます
+			Label: ティソナのゼニスへの統合
+			Tooltip: 有効にすると、ゼニスのクラフトレシピとその投射物にティソナが追加されます。
 		}
 
 		oktoberLocksEnabled: {
-			Label: Oktober Locks vanity item
-			Tooltip: 有効にすると、オクトーバーフェスト期間中、Clothierでオクトーバーロックを購入できるようになります
-		}
-
-		mythicalWyvernKiteVanillaDropruleEnabled: {
-			Label: 神話のワイバーンの凧のバニラ・ドロップルール
-			Tooltip: 有効化した場合、神話のワイバーンの凧は風の強い日の間、赤い封筒からではなく神話のワイバーンから4%の確率でドロップするようになります
+			Label: オクトーバーロック（見た目用アイテム）
+			Tooltip: 有効にすると、オクトーバーフェスト期間中、仕立屋からオクトーバーロックを購入できるようになります。
 		}
 
 		heartbeatariaIntegrationEnabled: {
-			Label: Heartbeataria Modの統合
-			Tooltip: 有効にすると、Heartbeataria Mod専用アイテムをRed Envelopeから入手できます
+			Label: Heartbeataria Modとの連携
+			Tooltip: 有効にすると、赤い封筒からHeartbeataria Mod専用のアイテムを入手できるようになります。
 		}
 
 		originalAncientHeroSetRecipeEnabled: {
-			Label: オリジナルの古代の勇者セットのクラフトレシピ
-			Tooltip: 有効にすると、古代英雄のセットは、煌めきの代わりに織機で絹糸と紫糸を使って作ることができます
+			Label: 古代の勇者セットのオリジナルクラフトレシピ
+			Tooltip: 有効にすると、古代の勇者セットをシマーの代わりに、織機でシルクと紫の糸を使って作成できるようになります。
 		}
 
-		genderRestrictShopEnabled: {
-			Label: ジョージのセットとファビュラスのセットをプレイヤーの性別で制限します
-			Tooltip:
-				'''
-				有効にすると、ブラッドムーンの間、プレイヤーの性別が特定の場合のみ、関連するセットがクロティエのショップに出現します
-				男性 - ジョージのセット
-				女性 - ファビュラスセット
-				'''
-		}
-
-		pyramidEnabled: { 
+		pyramidEnabled: {
 			Label: ピラミッドの確定生成
-			Tooltip: 有効にすると、ワールドに必ず1つ以上のピラミッドが生成されます
+			Tooltip: 有効にすると、ワールドに必ず1つ以上のピラミッドが生成されます。
 		}
 
 		pyramidMessageLoot: {
-			Label: 特別なピラミッド戦利品
-			Tooltip: 有効にすると、2番目のピラミッドの宝箱に特別なメッセージが表示されます
+			Label: ピラミッドの特別なメッセージ
+			Tooltip: 有効にすると、2つ目のピラミッドの宝箱に特別なメッセージが表示されます。
+		}
+
+		Ocram: {
+			Label: オクラムの真の姿
+			Tooltip: オクラムの真の姿がすべてのワールドで有効になります。
 		}
 	}
 }
 
 Achievements: {
-	KillLepus: {
-		Name: ウサギの絶望
-		Description: イースター最大のトラブルメーカー、レパスを倒せ。
+	LepusKillAchievement: {
+		FriendlyName: 野ウサギの絶望
+		Description: イースター最大の厄介者、レパスを倒す。
 	}
 
-	KillTurkor: {
-		Name: ケンタッキーフライドターキー
-		Description: 燃え盛る感謝祭の怪物、おんしらずタルコルを倒せ。
+	OcramKillAchievement: {
+		FriendlyName: 脳天を揺さぶる乱闘
+		Description: 星なき空に巣食う呪われた魔物、オクラムを倒す。
 	}
 
-	KillOcram: {
-		Name: 獣の聖書
-		Description: 星のない空に取り憑いた呪われた悪魔、オクラムを倒せ。
+	TurkorKillAchievement: {
+		FriendlyName: ケンタッキーフライドターキー
+		Description: 感謝祭の燃え盛る怪物、おんしらずタルコルを倒す。
+	}
+
+	EmperorOfDarknessKillAchievement: {
+		FriendlyName: 魂の暗夜
+		Description: オクラムの真の化身、闇の皇帝を倒す。
+	}
+
+	WiensbrauAchievement: {
+		FriendlyName: ビールと怪力
+		Description: ヴィーズンブロイの力で、致命傷を生き延びる。
+	}
+
+	McMoneypantsAchievement: {
+		FriendlyName: 幸運を呼ぶ儲け話
+		Description: Mc リッチパンツをワールドに招待し、3日連続で投資する。
+	}
+
+	HeartShrineAchievement: {
+		FriendlyName: 寒さの中のぬくもり
+		Description: 凍てつく洞窟でハートの祠を発見する。
 	}
 }
 
+
 Emotes: {
-	McMoneyPantsEmote: {
-		Command: mcmoneypants
-	}
-
-	TurkorEmote: {
-		Command: turkor
-	}
-
-	OcramEmote: {
-		Command: ocram
-	}
-
-	LepusEmote: {
-		Command: lepus
-	}
+	McMoneyPantsEmote.Command: mcmoneypants
+	TurkorEmote.Command: turkor
+	OcramEmote.Command: ocram
+	LepusEmote.Command: lepus
 }
 
 MusicDisplayCompability: {
@@ -1892,4 +2341,3 @@ MusicDisplayCompability: {
 		DisplayName: Ungracious Givings (Otherworldly Turkor)
 	}
 }
-
